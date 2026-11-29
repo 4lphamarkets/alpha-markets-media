@@ -6,9 +6,22 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (estilo noticia) ETF BTC: récord de salidas en noviembre 5,78B$ (Farside), racha de 8 sesiones -3,44B$ (SoSoValue); BTC 59.273, F&G 9; fuentes Reuters/Investing 28-11 + titular CMC 29-11 09:05. IG STORY 10:00 id 446186872."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Vídeo nuevo: Crypto.com (cliente con ~15.000$ en BTC bloqueados 4 días; última prueba de reservas dic-2022 según Alex Thorn/Galaxy; BTC<60K). Fuente crypto.news 29-11 09:05 UTC. Modo dinámico, 37,4 s. Programado 12:00: IG Reel id 446265338 + YT Short id 446265349. Audio 605 créditos (~91.250 restantes aprox.). Carpeta Escritorio 2026_11_29_cryptocom_reservas_2022 OK."
   }
  },
  "noticias": [
-  {"titular": "ETF Bitcoin: récord de salidas en noviembre (5,78B$), 8 sesiones seguidas", "hora_pub": "10:00", "tipo": "historia"}
+  {
+   "titular": "ETF Bitcoin: récord de salidas en noviembre (5,78B$), 8 sesiones seguidas",
+   "hora_pub": "10:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Crypto.com: 15.000$ BTC bloqueados y sin prueba de reservas desde 2022",
+   "hora_pub": "12:00",
+   "tipo": "video"
+  }
  ]
 }
