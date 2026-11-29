@@ -14,6 +14,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo alerta) WLFI -52% 24h, mínimo histórico $0,0158 (Binance), World Liberty vende ETH (~20M$, pérdida ~19,3M$) y préstamo Dolomite; USD1 mínimo 0,94; cap. 543M$. Fuentes The Block 28-11 + CEOWORLD 29-11. IG STORY 14:00 id 446340105."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 (estilo velas, BTC 15 MIN): BTC 58.589$ a las 11:00 -> 59.972$ a las 17:06 (+2,36%), máx 59.983, mín 58.273; datos CMC 17:05. IG STORY 18:00 id 446545233."
   }
  },
  "noticias": [
@@ -31,6 +35,14 @@
    "titular": "WLFI cae 52% en 24h a mínimo histórico",
    "hora_pub": "14:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "BITCOIN 15 MIN: BTC +2,36% desde las 11:00",
+   "hora_pub": "18:00",
+   "tipo": "btc15m"
   }
- ]
+ ],
+ "btc15m": {
+  "tarde": "17:00"
+ }
 }
