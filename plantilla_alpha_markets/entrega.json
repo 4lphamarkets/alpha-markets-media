@@ -1,10 +1,57 @@
 {
-  "slug": "2026_11_28_binance_hackeo_6300_millones",
-  "titulo_seo": "Binance reabre retiradas tras el mayor hackeo cripto: 6.300 millones de dólares",
-  "descripcion": "Binance perdió 6.300 millones de dólares en un solo ataque 🚨\n\nEs el mayor robo de la historia cripto. Hace cuatro semanas el exchange congeló las retiradas y ahora las ha reabierto en casi todas las redes, aunque las de USDC siguen en pausa en algunas.\n\nTodo, con Bitcoin por debajo de 60.000 dólares y el Índice de Miedo y Codicia en 10 (miedo extremo). La confianza en los exchanges pesa más que nunca.\n\n¿Dejas tus monedas en un exchange o en tu propia wallet? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
-  "hashtags": ["binance", "bitcoin", "criptomonedas", "hackeo", "btc", "noticiascripto", "mercadosfinancieros", "inversiones", "finanzas", "cripto", "4lphamarkets"],
-  "palabras_clave": ["Binance hackeo", "Binance retiradas", "mayor robo cripto", "Bitcoin miedo extremo"],
-  "portada": {"t1":"BINANCE","t2":"6.300M $ ROBADOS","tag":"MAYOR HACKEO","sub":"Reabre retiradas tras el <b>mayor robo</b> cripto",
-    "rows":[{"n":"ROBADO","s":"HACE 4 SEMANAS","p":"6.300M$","c":"","cc":"r"},{"n":"USDC","s":"RETIRADAS","p":"EN PAUSA","c":"","cc":"r"}],
-    "dir":"down","iconos":["skull","lock"],"estilos":["alerta","gigante"]}
+ "slug": "2026_11_29_cryptocom_reservas_2022",
+ "titulo_seo": "Crypto.com: 15.000$ en Bitcoin bloqueados y sin prueba de reservas",
+ "descripcion": "¿Te fiarías de un exchange que no enseña sus reservas desde 2022? 🚨\n\nSegún un cliente, su cuenta de Crypto.com se suspendió al intentar retirar casi 15.000 dólares en Bitcoin, cinco años de ahorros de una amiga. Tardó cuatro días en recuperarlos, cuando el caso se hizo viral.\n\nAlex Thorn, de Galaxy Digital, recuerda que la última prueba de reservas de Crypto.com es de diciembre de 2022.\n\nCon Bitcoin por debajo de 60.000 dólares, la confianza en los exchanges importa más que nunca. ¿Dejas tus monedas en un exchange o en tu propia wallet? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "cryptocom",
+  "bitcoin",
+  "criptomonedas",
+  "pruebadereservas",
+  "exchange",
+  "btc",
+  "noticiascripto",
+  "mercadosfinancieros",
+  "inversiones",
+  "finanzas",
+  "cripto",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "Crypto.com reservas",
+  "Crypto.com retirada bloqueada",
+  "prueba de reservas exchange",
+  "Alex Thorn Galaxy"
+ ],
+ "portada": {
+  "t1": "CRYPTO.COM",
+  "t2": "SIN RESERVAS DESDE 2022",
+  "tag": "15.000$ BLOQUEADOS",
+  "sub": "La última <b>prueba de reservas</b> es de diciembre de 2022",
+  "rows": [
+   {
+    "n": "BTC",
+    "s": "BLOQUEADOS",
+    "p": "15.000$",
+    "c": "",
+    "cc": "r"
+   },
+   {
+    "n": "RESERVAS",
+    "s": "ÚLTIMA PRUEBA",
+    "p": "2022",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "iconos": [
+   "lock",
+   "doc"
+  ],
+  "logo": "btc",
+  "estilos": [
+   "noticia",
+   "tweet"
+  ]
+ }
 }

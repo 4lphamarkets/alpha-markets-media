@@ -1,145 +1,45 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "HACKEO BINANCE",
+ "tag": "CRYPTO.COM",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "HACKEO BINANCE",
+   "tag": "SIN PRUEBA DE RESERVAS",
    "mood": "red",
    "comps": [
     {
-     "type": "logo",
-     "src": "img/logos/binance.svg",
+     "type": "icon",
+     "name": "question",
      "size": 380,
      "y": 330,
-     "at": 0.05,
-     "enter": "zoom"
-    },
-    {
-     "type": "odo",
-     "value": "6.300",
-     "prefix": "$",
-     "suffix": "M",
-     "size": 190,
-     "y": 800,
-     "at": 0.7,
-     "color": "#ff4d5a",
-     "label": "ROBADOS"
-    },
-    {
-     "type": "icon",
-     "name": "skull",
-     "size": 260,
-     "x": 830,
-     "y": 420,
-     "at": 2.4,
-     "enter": "slam",
-     "anim": "shake"
-    },
-    {
-     "type": "rain",
-     "sym": "usd",
-     "n": 24,
-     "dir": "down",
-     "at": 2.0,
-     "spread": 3
-    }
-   ],
-   "fx": [
-    {
-     "at": 3.9,
-     "type": "crash",
-     "dur": 1.6,
-     "text": "HACKEO"
-    }
-   ],
-   "segs": [
-    [
-     0.2,
-     5.1,
-     "¿Y si te digo que *Binance* perdió #6.300 millones# en un solo *ataque*?"
-    ]
-   ]
-  },
-  {
-   "id": "s2",
-   "a": 5.3,
-   "tag": "RÉCORD",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "bomb",
-     "size": 420,
-     "y": 340,
-     "at": 0.1,
-     "enter": "slam",
-     "anim": "pulse"
-    },
-    {
-     "type": "stamp",
-     "text": "MAYOR ROBO CRIPTO",
-     "tone": "red",
-     "size": 110,
-     "y": 900,
-     "at": 0.6,
-     "rot": -4
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.6,
-     "type": "shake",
-     "dur": 0.5,
-     "amp": 14
-    }
-   ],
-   "segs": [
-    [
-     5.4,
-     7.7,
-     "Es el #mayor robo# de la historia *cripto*"
-    ]
-   ]
-  },
-  {
-   "id": "s3",
-   "a": 7.85,
-   "tag": "4 SEMANAS",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "clock",
-     "size": 380,
-     "y": 340,
      "at": 0.1,
      "enter": "pop",
      "anim": "wiggle"
     },
     {
-     "type": "icon",
-     "name": "lock",
-     "size": 300,
-     "x": 820,
+     "type": "odo",
+     "value": "2022",
+     "size": 230,
      "y": 760,
-     "at": 1.8,
-     "enter": "slam"
+     "at": 1.2,
+     "color": "#ff4d5a",
+     "label": "ÚLTIMA PRUEBA DE RESERVAS"
     },
     {
-     "type": "stamp",
-     "text": "RETIRADAS CONGELADAS",
-     "tone": "white",
-     "size": 84,
-     "y": 1100,
-     "at": 2.2,
-     "rot": 3
+     "type": "icon",
+     "name": "scales",
+     "size": 240,
+     "x": 840,
+     "y": 420,
+     "at": 2.6,
+     "enter": "slam",
+     "anim": "bob"
     }
    ],
    "fx": [
     {
-     "at": 2.0,
+     "at": 1.2,
      "type": "zoom",
      "dur": 0.4,
      "amt": 0.06
@@ -147,104 +47,216 @@
    ],
    "segs": [
     [
-     7.95,
-     11.5,
-     "Hace *cuatro semanas*, y el exchange #congeló# las *retiradas*"
+     0.1,
+     4.3,
+     "¿Te fiarías de un exchange que no enseña sus *reservas* desde #2022#?"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 4.5,
+   "tag": "CRYPTO.COM",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 340,
+     "y": 330,
+     "at": 0.1,
+     "enter": "zoom",
+     "mode": "spin"
+    },
+    {
+     "type": "odo",
+     "value": "15.000",
+     "prefix": "$",
+     "size": 190,
+     "y": 780,
+     "at": 1.6,
+     "color": "#ff4d5a",
+     "label": "BTC BLOQUEADOS"
+    },
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 280,
+     "x": 830,
+     "y": 380,
+     "at": 3.6,
+     "enter": "slam",
+     "anim": "shake"
+    },
+    {
+     "type": "stamp",
+     "text": "5 AÑOS DE AHORROS",
+     "tone": "white",
+     "size": 90,
+     "y": 1130,
+     "at": 5.2,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 12
+    }
+   ],
+   "segs": [
+    [
+     4.6,
+     11.8,
+     "Un cliente de *Crypto.com* se quedó con casi #15.000 dólares# en *Bitcoin* bloqueados, 5 años de ahorros"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 11.95,
+   "tag": "CUENTA SUSPENDIDA",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "siren",
+     "size": 400,
+     "y": 330,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "CUENTA SUSPENDIDA",
+     "tone": "red",
+     "size": 100,
+     "y": 900,
+     "at": 0.9,
+     "rot": 4
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "glitch",
+     "dur": 0.5
+    }
+   ],
+   "segs": [
+    [
+     12.05,
+     14.9,
+     "Su cuenta se #suspendió# justo al *retirar*"
     ]
    ]
   },
   {
    "id": "s4",
-   "a": 11.65,
-   "tag": "REABIERTO",
-   "mood": "green",
+   "a": 15.05,
+   "tag": "4 DÍAS",
    "comps": [
     {
      "type": "icon",
-     "name": "shield",
-     "size": 400,
+     "name": "clock",
+     "size": 380,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "4 DÍAS",
+     "tone": "gold",
+     "size": 170,
+     "y": 850,
+     "at": 1.0,
+     "rot": -4
+    },
+    {
+     "type": "icon",
+     "name": "fire",
+     "size": 260,
+     "x": 830,
+     "y": 1000,
+     "at": 2.3,
+     "enter": "slam",
+     "anim": "pulse"
+    }
+   ],
+   "segs": [
+    [
+     15.15,
+     18.7,
+     "Tardó *cuatro días* en recuperarlos, cuando se hizo #viral#"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 18.85,
+   "tag": "GALAXY DIGITAL",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 360,
      "y": 330,
      "at": 0.1,
      "enter": "pop",
      "anim": "bob"
     },
     {
-     "type": "logo",
-     "src": "img/logos/binance.svg",
-     "size": 260,
-     "x": 780,
-     "y": 900,
+     "type": "stamp",
+     "text": "ALEX THORN",
+     "tone": "white",
+     "size": 100,
+     "y": 800,
      "at": 1.0,
-     "enter": "pop"
+     "rot": -3
     },
     {
-     "type": "bars",
-     "at": 1.2,
-     "y": 1000
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.2,
-     "type": "flash",
-     "color": "#34F5B0"
-    }
-   ],
-   "segs": [
-    [
-     11.75,
-     15.0,
-     "Ahora las ha *reabierto* en casi *todas* las redes"
-    ]
-   ]
-  },
-  {
-   "id": "s5",
-   "a": 15.1,
-   "tag": "USDC EN PAUSA",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "coin",
-     "sym": "usd",
-     "size": 380,
-     "y": 340,
-     "at": 0.1,
-     "enter": "zoom",
-     "mode": "spin"
+     "type": "vs",
+     "a": {
+      "label": "ÚLTIMA PRUEBA",
+      "value": "DIC 2022",
+      "tone": "red"
+     },
+     "b": {
+      "label": "HOY",
+      "value": "NOV 2026",
+      "tone": "green"
+     },
+     "y": 1000,
+     "at": 3.6
     },
     {
      "type": "icon",
-     "name": "warning",
-     "size": 300,
-     "x": 820,
-     "y": 760,
-     "at": 1.3,
-     "enter": "slam",
-     "anim": "wiggle"
-    },
-    {
-     "type": "stamp",
-     "text": "USDC PAUSADO",
-     "tone": "gold",
-     "size": 120,
-     "y": 1100,
-     "at": 1.9,
-     "rot": -4
+     "name": "eye",
+     "size": 220,
+     "x": 850,
+     "y": 400,
+     "at": 5.6,
+     "enter": "slam"
     }
    ],
    "segs": [
     [
-     15.2,
-     18.4,
-     "Eso sí: las retiradas de *USDC* siguen en #pausa#"
+     18.95,
+     26.55,
+     "Alex Thorn, de *Galaxy Digital*, recuerda que la última prueba de reservas es de #diciembre de 2022#"
     ]
    ]
   },
   {
    "id": "s6",
-   "a": 18.45,
-   "tag": "MIEDO EXTREMO",
+   "a": 26.7,
+   "tag": "BITCOIN <60K",
    "mood": "red",
    "comps": [
     {
@@ -253,90 +265,42 @@
      "style": "candles",
      "title": "BITCOIN",
      "price0": 61000,
-     "price1": 59700,
+     "price1": 59300,
      "n": 30,
-     "dur": 3.2,
-     "h": 500,
+     "dur": 2.4,
+     "h": 300,
      "y": 330,
      "at": 0.1
     },
     {
-     "type": "gauge",
-     "from": 30,
-     "to": 10,
-     "label": "MIEDO EXTREMO",
-     "y": 790,
-     "at": 2.4
-    },
-    {
      "type": "coin",
      "sym": "btc",
-     "size": 240,
-     "x": 820,
+     "size": 220,
+     "x": 830,
      "y": 330,
      "at": 0.2,
      "mode": "spin"
-    }
-   ],
-   "fx": [
+    },
     {
-     "at": 1.8,
-     "type": "glitch",
-     "dur": 0.6
+     "type": "gauge",
+     "from": 30,
+     "to": 9,
+     "label": "MIEDO EXTREMO",
+     "y": 650,
+     "at": 1.9
     }
    ],
    "segs": [
     [
-     18.55,
-     23.3,
-     "Con *Bitcoin* bajo #60.000 dólares# y el miedo en *10*"
+     26.8,
+     30.45,
+     "Con *Bitcoin* bajo #60.000 dólares#, la *confianza* importa"
     ]
    ]
   },
   {
    "id": "s7",
-   "a": 23.4,
-   "tag": "CONFIANZA",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "scales",
-     "size": 420,
-     "y": 330,
-     "at": 0.1,
-     "enter": "pop",
-     "anim": "wiggle"
-    },
-    {
-     "type": "icon",
-     "name": "question",
-     "size": 260,
-     "x": 830,
-     "y": 760,
-     "at": 1.2,
-     "enter": "slam"
-    },
-    {
-     "type": "stamp",
-     "text": "¿TUS CLAVES?",
-     "tone": "white",
-     "size": 110,
-     "y": 1100,
-     "at": 2.0,
-     "rot": -3
-    }
-   ],
-   "segs": [
-    [
-     23.5,
-     26.8,
-     "La *confianza* en los exchanges nunca pesó *tanto*"
-    ]
-   ]
-  },
-  {
-   "id": "s8",
-   "a": 26.95,
+   "a": 30.6,
    "tag": "4LPHA MARKETS",
    "tagTone": "g",
    "comps": [
@@ -376,12 +340,20 @@
      "y": 1190,
      "at": 3.0,
      "rot": -4
+    },
+    {
+     "type": "rain",
+     "sym": "usd",
+     "n": 10,
+     "dir": "up",
+     "at": 4.2,
+     "spread": 2
     }
    ],
    "segs": [
     [
-     27.0,
-     32.2,
+     30.65,
+     36.1,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
    ]
