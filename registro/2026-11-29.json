@@ -18,6 +18,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 3 (estilo velas, BTC 15 MIN): BTC 58.589$ a las 11:00 -> 59.972$ a las 17:06 (+2,36%), máx 59.983, mín 58.273; datos CMC 17:05. IG STORY 18:00 id 446545233."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Cripto hoy (leído 21:38 CMC): BTC 60.262 +1,69%, ETH 1.664, HYPE 65,05, SOL 72,00, BNB 556,91, LIT 2,83 +11,5%, F&G 10. IG STORY 22:00 id 446801691."
   }
  },
  "noticias": [
@@ -40,6 +44,11 @@
    "titular": "BITCOIN 15 MIN: BTC +2,36% desde las 11:00",
    "hora_pub": "18:00",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Cripto hoy (precios)",
+   "hora_pub": "22:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
