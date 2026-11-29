@@ -1,0 +1,14 @@
+{
+ "fecha": "2026-11-29",
+ "modo": "cripto",
+ "nota_modo": "Domingo: 100% cripto",
+ "huecos": {
+  "09:00": {
+   "estado": "ok",
+   "detalle": "Historia 1 (estilo noticia) ETF BTC: récord de salidas en noviembre 5,78B$ (Farside), racha de 8 sesiones -3,44B$ (SoSoValue); BTC 59.273, F&G 9; fuentes Reuters/Investing 28-11 + titular CMC 29-11 09:05. IG STORY 10:00 id 446186872."
+  }
+ },
+ "noticias": [
+  {"titular": "ETF Bitcoin: récord de salidas en noviembre (5,78B$), 8 sesiones seguidas", "hora_pub": "10:00", "tipo": "historia"}
+ ]
+}
