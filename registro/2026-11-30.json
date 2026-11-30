@@ -30,6 +30,10 @@
   "14:00": {
    "estado": "ok",
    "detalle": "Vídeo C: posible fusión Tesla-SpaceX 100% en acciones (WSJ dom 29-nov; Cointelegraph 30-11 03:00 UTC, Investing.com 29-11, Yahoo/Investing 30-11, XTB 30-11). HECHOS: WSJ cerca de fusión all-stock, sin acuerdo definitivo, posible antes de fin de año o poco después; comités especiales creados en octubre (Musk, llamada resultados oct); Tesla necesita voto del 50% de todas las acciones (Musk); TSLA +4,92% (Yahoo) / +5,22% a 400$ (Investing) en preapertura. Valoraciones (solo Cointelegraph) omitidas. Modo dinámico 39,8 s. Audio 627 créditos (~88.945 restantes). Portada subida nº2 (icono cohete fondo rojo, distinta de la crema anterior); las 4 entregadas (claro, icono, anillo 50%, versus). Programado 15:30 IG Reel + YT Short, Metricool id 447722668 (uuid -7277878093198440810). Carpeta Escritorio 2026_11_30_tesla_spacex_fusion."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 (estilo tweet): BITCOIN, LOS PUTS DOMINAN: put/call ~0,85 (Glassnode vía CoinDesk, más alto que cualquier lectura de 2022), mín. 21-nov $55.000, BTC ~$59K. Fuentes: CoinDesk live blog 30-11 (8:39 EST) y CoinDesk markets 30-11 (opciones/puts); NOTA: sin segunda fuente independiente localizada (solo CoinDesk/Glassnode), cifra atribuida y redactada con ≈. Programada 16:00, Metricool id 447803717 (uuid 3930669613133221285)."
   }
  },
  "noticias": [
@@ -77,6 +81,11 @@
    "titular": "Tesla y SpaceX, cerca de una fusión 100% en acciones (WSJ)",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Bitcoin: los puts dominan, put/call ~0,85 (Glassnode)",
+   "hora_pub": "16:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
