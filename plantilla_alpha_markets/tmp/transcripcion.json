@@ -1,42 +1,37 @@
 [
  {
   "a": 0,
-  "b": 4.6,
-  "texto": "¿Un 99% de probabilidad de que la FED suba tipos el 9 de diciembre?"
+  "b": 6.08,
+  "texto": "Mañana a las 15.00, hora de Madrid, Jensen Huang se sienta ante el Congreso de Estados Unidos."
  },
  {
-  "a": 4.89,
-  "b": 7.9,
-  "texto": "Eso descuenta al mercado, según CMF-edwatch."
+  "a": 6.31,
+  "b": 14.1,
+  "texto": "Es una entrevista a puerta cerrada, con transcripción, ante comisiones de la Cámara de Representantes sobre las ventas de chips de Nvidia a China."
  },
  {
-  "a": 8.15,
-  "b": 13.6,
-  "texto": "Hoy están en el 3,75 a 4%, y se espera una subida de un cuarto de punto."
+  "a": 14.29,
+  "b": 17.0,
+  "texto": "empiezan media hora antes de que abra Wall Street."
  },
  {
-  "a": 13.85,
-  "b": 17.46,
-  "texto": "Hace una semana esa probabilidad era del 89%."
+  "a": 17.17,
+  "b": 22.6,
+  "texto": "Y no acaba ahí, el jueves, según AFP, habría una audiencia pública en el Senado."
  },
  {
-  "a": 17.67,
-  "b": 23.3,
-  "texto": "El dólar ya lo nota. Sube más de un 2% en noviembre y está cerca de máximos de 20 meses."
+  "a": 22.81,
+  "b": 25.8,
+  "texto": "Ojo, es una citación, no una sentencia."
  },
  {
-  "a": 23.55,
-  "b": 27.16,
-  "texto": "Bitcoin mientras cierra su peor mes desde 2022."
+  "a": 25.99,
+  "b": 27.7,
+  "texto": "Hoy nadie sabe qué dirá."
  },
  {
-  "a": 27.35,
-  "b": 30.16,
-  "texto": "Y ojo, este viernes llega el informe de empleo."
- },
- {
-  "a": 30.39,
-  "b": 35.48,
+  "a": 28.03,
+  "b": 33.38,
   "texto": "Sígueme para no perderte nada de los mercados financieros. Esto es AlphaMarkets."
  }
 ]
