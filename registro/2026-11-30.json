@@ -48,8 +48,8 @@
    "detalle": "Historia 9 = BITCOIN 15 MIN (velas 6 h, ref 15:30 $59,021 -> $58,912 a las 18:06, -0,19%; máx 59.722, mín 58.574). Datos CoinMarketCap 18:06. Programada 19:00, Metricool id 448102166 (uuid 4629097713956178169)."
   },
   "19:00": {
-   "estado": "parcial",
-   "detalle": "Historia 10 (estilo poster): EL DÓLAR SUBE A MÁXIMOS, DXY 104,39 +0,4% (máx. desde inicio 2º mandato Trump; CoinDesk live 30-11 10:51 EST), DXY +2,2% en noviembre (Reuters 30-11), BTC $58.850 -1,6% 24h. Programada 20:00, Metricool id 448200492 (uuid -999053124840895766). Vídeo E en curso (publicar 21:00)."
+   "estado": "ok",
+   "detalle": "Historia 10 (estilo poster): EL DÓLAR SUBE A MÁXIMOS, DXY 104,39 +0,4% (máx. desde inicio 2º mandato Trump; CoinDesk live 30-11 10:51 EST), DXY +2,2% en noviembre (Reuters 30-11), BTC $58.850 -1,6% 24h. Programada 20:00, Metricool id 448200492 (uuid -999053124840895766). VÍDEO E (martes 1-dic, cita semana clave): Jensen Huang, entrevista a puerta cerrada ante comisiones de la Cámara, mañana 15:00 Madrid (9:00 ET), 30 min antes de abrir Wall Street; jueves 3-dic audiencia pública Senado según AFP (por confirmar). ISM no verificado: omitido. Modo dinámico 34,6 s. Audio 532 créditos (~87.890 restantes). Portada subida nº2 (candado rojo, distinta de la versus del vídeo D); las 4 entregadas. Programado 21:00 IG Reel + YT Short, Metricool id 448218025 (uuid 5162699091282578227). Carpeta Escritorio 2026_11_30_huang_congreso_1_diciembre."
   }
  },
  "noticias": [
@@ -127,6 +127,11 @@
    "titular": "El dólar (DXY 104,39) sube a máximos del 2º mandato Trump",
    "hora_pub": "20:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Huang ante el Congreso mañana 15:00 (puerta cerrada)",
+   "hora_pub": "21:00",
+   "tipo": "video"
   }
  ],
  "btc15m": {
@@ -139,5 +144,10 @@
   "DXY 104,19, +2,2% nov, cerca de máx. 20 meses": "Reuters 30-nov",
   "BTC peor mes desde 2022": "CoinDesk 30-nov, Bitcoin Magazine, Bolsamania",
   "informe de empleo vie 4-dic": "Investing.com 27-nov; dolarhoy 30-nov"
+ },
+ "hechos_videoE": {
+  "Huang entrevista cerrada mar 1-dic 9:00 ET (15:00 Madrid), comisiones HFAC/Select CCP": "Aviso oficial Cámara (foreignaffairs.house.gov, 30-nov 08:39 ET); Euronews/Yahoo 17-nov; AFP/IBTimes 1-dic",
+  "Senado público jueves 3-dic": "AFP vía IBTimes (1-dic) y Newsquawk 27-nov (NVDA hearings); atribuido a AFP, fecha por confirmar",
+  "Wall Street abre 15:30 Madrid": "regla RUTINA §5b"
  }
 }
