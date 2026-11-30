@@ -17,6 +17,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Historia 3 = BITCOIN 15 MIN (velas 6 h, ref 09:00 $59,638 -> $59,266, -0,62%; máx 60.465, mín 59.201). Datos CoinMarketCap 11:05. Programada 11:35, Metricool id 447450918 (uuid -2122028628116159127)."
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 (estilo poster): NASDAQ casi 23 horas, sesión nocturna desde dom 6-dic 21:00 ET (03:00 Madrid lun 7), hasta 4:00 ET, sujeto a condiciones de lanzamiento. Fuentes CoinDesk 30-11, Euronews 18-08. Programada 12:30, Metricool id 447536998 (uuid -6737049860722766384)."
   }
  },
  "noticias": [
@@ -49,6 +53,11 @@
    "titular": "BTC 15 MIN: -0,62% desde las 09:00 ($59.266)",
    "hora_pub": "11:35",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Nasdaq casi 23 horas desde el 6 dic",
+   "hora_pub": "12:30",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
