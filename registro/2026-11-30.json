@@ -8,7 +8,7 @@
   },
   "09:00": {
    "estado": "parcial",
-   "detalle": "Historia 1 (estilo noticia): Wall Street rebota, cierre viernes S&P +1,60% / Nasdaq +2,31% / Dow +1,18% (KuCoin, Trading Economics). Programada 09:30, Metricool id 447317350. Vídeo B pendiente (publicar 12:00)."
+   "detalle": "Historia 1 (estilo noticia) corregida a petición de Antonio: 'WALL STREET ABRE 15:30', cifras del cierre del viernes (S&P +1,60%, Nasdaq +2,31%, Dow +1,18%; KuCoin, Trading Economics). Programada 09:30, Metricool id 447325842 (uuid 2360600016154217839). Vídeo B en curso (publicar 12:00): calendario semanal, audio 577 créditos."
   }
  },
  "noticias": [
@@ -18,7 +18,7 @@
    "tipo": "video"
   },
   {
-   "titular": "Wall Street rebota: S&P +1,6%, Nasdaq +2,3% el viernes",
+   "titular": "Wall Street abre 15:30: cierre del viernes S&P +1,6%, Nasdaq +2,3%",
    "hora_pub": "09:30",
    "tipo": "historia"
   }
