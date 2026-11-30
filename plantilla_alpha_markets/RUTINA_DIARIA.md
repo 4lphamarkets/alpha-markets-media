@@ -93,6 +93,14 @@ Origen: el 30-11-2026 un vídeo decía «hoy cierra Wall Street» y la bolsa abr
 9. **Si no hay noticia que cumpla 2 y 3, no se hace el vídeo**: se hace una historia más o se pasa al siguiente hueco. Mejor 4 vídeos buenos que 5 con un error.
 10. **Si se detecta un error ya publicado**: corregir de inmediato, avisar a Antonio (notificación push) y anotarlo en el registro. Las publicaciones ya salidas no se pueden editar con las herramientas: se rehace la pieza y se avisa para que se borre la antigua.
 
+## 5 bis. SEGUIMIENTO DE LA SEMANA CLAVE (orden de Antonio, 30-11-2026)
+A Antonio le gustó mucho el vídeo «¿Aguantará bitcoin los 60.000$? 4 citas de la semana» (30-11). **Cada día, sacar en vídeo la noticia de la cita que toca ese día** (uno de los vídeos A-D del día, o el más adecuado; buscar la noticia fresca y verificar antes de guionizar; nunca repetir noticia ni dar consejo de inversión):
+- **Mar 1-dic:** ISM manufacturero EEUU + Jensen Huang ante las comisiones de la Cámara (a puerta cerrada) por los chips de Nvidia a China.
+- **Mié 2-dic:** Malasia lanza su primer ETF spot de bitcoin.
+- **Jue 3-dic:** audiencia pública en el Senado con Nvidia y Lutnick (fecha por confirmar; si no se celebra, usar la noticia real que haya).
+- **Vie 4-dic:** informe de empleo de EEUU (payrolls).
+Si una cita se cae o se aplaza, decirlo con claridad en el vídeo o elegir otra noticia importante del día y anotarlo en el registro. **Repetir la fórmula cada semana** (vídeo «semana clave» el lunes y, de martes a viernes, un vídeo por cada cita) mientras Antonio no diga lo contrario.
+
 ## 6. Historias de precios (cierre del día)
 Generador: `plantilla-historias/build_story.py` (ver `plantilla-historias/PROCEDIMIENTO.md`).
 - **Cripto hoy:** BTC, ETH, HYPE, SOL, BNB, LIT (Lighter) + Fear & Greed abajo del todo. Datos de coinmarketcap.com (navegador integrado).
