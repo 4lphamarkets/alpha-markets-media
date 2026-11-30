@@ -1,129 +1,54 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "MSCI vs STRATEGY",
+ "tag": "SEMANA CLAVE",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "MSCI vs STRATEGY",
+   "tag": "¿AGUANTA 60K?",
    "comps": [
     {
-     "type": "coin",
-     "sym": "btc",
-     "size": 380,
+     "type": "candles",
+     "trend": "dip",
+     "style": "candles",
+     "title": "BITCOIN",
+     "price0": 61000,
+     "price1": 60000,
+     "n": 30,
+     "dur": 2.6,
+     "h": 300,
      "y": 330,
-     "at": 0.05,
-     "enter": "zoom",
-     "mode": "spin"
+     "at": 0.1
     },
     {
-     "type": "headline",
-     "text": "EXPULSADA",
-     "size": 150,
-     "y": 780,
-     "at": 0.9
-    },
-    {
-     "type": "stamp",
-     "text": "HOY AL CIERRE",
-     "tone": "red",
-     "size": 110,
-     "y": 1030,
-     "at": 2.0,
-     "rot": -4
+     "type": "odo",
+     "value": "60.000",
+     "prefix": "$",
+     "size": 170,
+     "y": 700,
+     "at": 0.5,
+     "color": "#fff",
+     "label": "NIVEL CLAVE"
     },
     {
      "type": "icon",
-     "name": "siren",
-     "size": 260,
-     "x": 820,
-     "y": 380,
-     "at": 3.1,
+     "name": "question",
+     "size": 240,
+     "x": 840,
+     "y": 1200,
+     "at": 3.9,
      "enter": "slam",
      "anim": "wiggle"
     },
     {
-     "type": "ticker",
-     "text": "¿VENTA FORZADA?",
-     "tone": "red",
-     "y": 1300,
-     "at": 4.4
-    }
-   ],
-   "segs": [
-    [
-     0.2,
-     2.9,
-     "Hoy cierra Wall Street y *MSCI* expulsa a #Strategy# de sus índices"
-    ],
-    [
-     3.0,
-     6.3,
-     "¿Venta forzada de *bitcoin*?"
-    ]
-   ],
-   "mood": "red",
-   "fx": [
-    {
-     "at": 2.1,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
-    },
-    {
-     "at": 3.1,
-     "type": "flash",
-     "color": "#ff3b3b"
-    }
-   ]
-  },
-  {
-   "id": "s2",
-   "a": 6.55,
-   "tag": "BTC DE STRATEGY",
-   "comps": [
-    {
-     "type": "rain",
-     "sym": "btc",
-     "n": 24,
-     "at": 0.2,
-     "spread": 3
-    },
-    {
-     "type": "odo",
-     "value": "850.849",
-     "suffix": " BTC",
-     "size": 170,
-     "y": 360,
-     "at": 0.3,
-     "color": "#fff",
-     "label": "EN SU TESORERÍA"
-    },
-    {
-     "type": "coin",
-     "sym": "btc",
-     "size": 330,
-     "y": 720,
-     "at": 2.2,
-     "enter": "pop",
-     "mode": "beat"
-    },
-    {
      "type": "stamp",
-     "text": "4% DEL SUMINISTRO",
+     "text": "4 CITAS",
      "tone": "gold",
-     "size": 86,
-     "y": 1100,
-     "at": 4.2,
-     "rot": -4
+     "size": 160,
+     "y": 960,
+     "at": 4.3,
+     "rot": -5
     }
-   ],
-   "segs": [
-    [
-     6.6,
-     13.3,
-     "Strategy guarda *850.849 bitcoin*, el *4%* de todo el suministro"
-    ]
    ],
    "fx": [
     {
@@ -132,231 +57,340 @@
      "dur": 0.5,
      "amt": 0.06
     }
+   ],
+   "segs": [
+    [
+     0.1,
+     3.5,
+     "¿Aguantará *bitcoin* los *60.000 dólares* antes del viernes?"
+    ],
+    [
+     3.97,
+     6.0,
+     "Esta semana trae *cuatro citas*"
+    ]
    ]
   },
   {
-   "id": "s3",
-   "a": 13.53,
-   "tag": "VENTAS PASIVAS",
+   "id": "s2",
+   "a": 6.15,
+   "tag": "MARTES 1 DIC",
    "comps": [
     {
-     "type": "odo",
-     "value": "2.800",
-     "prefix": "$",
-     "suffix": "M",
-     "size": 210,
-     "y": 330,
-     "at": 0.2,
-     "color": "#ffd24a",
-     "label": "ESTIMACIÓN DE JPMORGAN"
+     "type": "stamp",
+     "text": "MARTES",
+     "tone": "gold",
+     "size": 150,
+     "y": 340,
+     "at": 0.1,
+     "rot": -4
+    },
+    {
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 340,
+     "x": 300,
+     "y": 620,
+     "at": 3.0,
+     "enter": "pop"
     },
     {
      "type": "icon",
      "name": "bank",
      "size": 330,
-     "y": 720,
-     "at": 1.8,
-     "enter": "left",
-     "anim": "bob"
+     "x": 790,
+     "y": 640,
+     "at": 1.0,
+     "enter": "zoom"
     },
     {
-     "type": "stamp",
-     "text": "VENTAS DE ACCIONES",
-     "tone": "red",
-     "size": 76,
-     "y": 1060,
-     "at": 3.6,
-     "rot": -3
+     "type": "pill",
+     "text": "ISM MANUFACTURERO",
+     "y": 1040,
+     "at": 0.9
     },
     {
-     "type": "stamp",
-     "text": "NO DE BITCOIN",
-     "tone": "green",
-     "size": 104,
-     "y": 1230,
-     "at": 5.0,
-     "rot": 3
+     "type": "card",
+     "text": "Huang ante la Cámara: *chips a China*",
+     "size": 58,
+     "y": 1150,
+     "at": 4.6,
+     "tone": "red"
     }
    ],
    "segs": [
     [
-     13.6,
-     19.8,
-     "*JPMorgan* estimaba hasta *2.800 millones* en ventas pasivas de *acciones*, no de bitcoin"
+     6.27,
+     7.0,
+     "*Martes*"
+    ],
+    [
+     7.19,
+     13.78,
+     "El *ISM manufacturero* y *Jensen Huang* responde a la Cámara, a puerta cerrada, por los *chips* de Nvidia a China"
     ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 13.95,
+   "tag": "MIÉRCOLES 2 DIC",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "MIÉRCOLES",
+     "tone": "gold",
+     "size": 140,
+     "y": 340,
+     "at": 0.1,
+     "rot": -4
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 420,
+     "y": 560,
+     "at": 0.9,
+     "enter": "zoom",
+     "mode": "spin"
+    },
+    {
+     "type": "rain",
+     "sym": "btc",
+     "dir": "up",
+     "n": 18,
+     "at": 1.4,
+     "spread": 2
+    },
+    {
+     "type": "stamp",
+     "text": "ETF EN MALASIA",
+     "tone": "green",
+     "size": 100,
+     "y": 1060,
+     "at": 2.4,
+     "rot": 3
+    }
    ],
-   "mood": "red",
    "fx": [
     {
-     "at": 3.7,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 8
+     "at": 1.0,
+     "type": "flash",
+     "color": "#34F5B0"
     }
+   ],
+   "segs": [
+    [
+     14.07,
+     14.84,
+     "*Miércoles*"
+    ],
+    [
+     15.03,
+     17.84,
+     "*Malasia* lanza su primer *ETF de bitcoin*"
+    ]
    ]
   },
   {
    "id": "s4",
-   "a": 20.09,
-   "tag": "SOLO 3,1%",
+   "a": 18.0,
+   "tag": "JUEVES 3 DIC",
    "comps": [
     {
-     "type": "odo",
-     "value": "3,1",
-     "suffix": "%",
-     "size": 260,
-     "y": 320,
-     "at": 0.2,
-     "color": "#34F5B0",
-     "label": "DE SUS ACCIONES EN FONDOS MSCI"
+     "type": "stamp",
+     "text": "JUEVES",
+     "tone": "gold",
+     "size": 150,
+     "y": 340,
+     "at": 0.1,
+     "rot": -4
     },
     {
      "type": "icon",
-     "name": "clock",
-     "size": 380,
-     "x": 540,
-     "y": 640,
-     "at": 3.0,
-     "enter": "zoom",
-     "anim": "wiggle"
+     "name": "scales",
+     "size": 430,
+     "y": 560,
+     "at": 0.8,
+     "enter": "slam"
     },
     {
-     "type": "stamp",
-     "text": "< 1 DÍA DE VOLUMEN",
-     "tone": "white",
-     "size": 88,
-     "y": 1080,
-     "at": 4.2,
-     "rot": -3
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 260,
+     "x": 820,
+     "y": 1000,
+     "at": 1.8,
+     "enter": "pop"
+    },
+    {
+     "type": "pill",
+     "text": "SENADO · NVIDIA Y LUTNICK",
+     "y": 1060,
+     "at": 1.5
     }
    ],
    "segs": [
     [
-     20.2,
-     26.1,
-     "Los fondos de MSCI tienen solo el *3,1%* de sus acciones, menos de *un día de volumen*"
+     18.17,
+     18.82,
+     "*Jueves*"
+    ],
+    [
+     19.01,
+     21.56,
+     "El *Senado* quiere sentar a *Nvidia* y a *Lutnick*"
     ]
    ]
   },
   {
    "id": "s5",
-   "a": 26.41,
-   "tag": "TAMBIÉN SALEN",
+   "a": 21.65,
+   "tag": "VIERNES 4 DIC",
    "comps": [
     {
-     "type": "headline",
-     "text": "METAPLANET",
-     "size": 120,
-     "y": 420,
-     "at": 0.1
-    },
-    {
-     "type": "headline",
-     "text": "+ UPEXI",
-     "size": 120,
-     "y": 640,
-     "at": 0.8
+     "type": "stamp",
+     "text": "VIERNES",
+     "tone": "gold",
+     "size": 150,
+     "y": 340,
+     "at": 0.1,
+     "rot": -4
     },
     {
      "type": "icon",
-     "name": "down",
-     "size": 300,
-     "y": 900,
-     "at": 1.3,
-     "enter": "down",
-     "anim": "bob"
+     "name": "doc",
+     "size": 400,
+     "y": 560,
+     "at": 0.6,
+     "enter": "down"
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 260,
+     "x": 830,
+     "y": 1000,
+     "at": 1.2,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "ticker",
+     "text": "INFORME DE EMPLEO",
+     "tone": "red",
+     "y": 1300,
+     "at": 1.4
     }
    ],
    "segs": [
     [
-     26.45,
-     28.7,
-     "Se van también *Metaplanet* y *Upexi*"
+     21.77,
+     23.92,
+     "Y el *viernes*, el informe de *empleo*"
     ]
    ]
   },
   {
    "id": "s6",
-   "a": 28.99,
-   "tag": "¿DESCONTADO?",
+   "a": 24.1,
+   "tag": "MIEDO 19",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "8",
+     "suffix": " SESIONES",
+     "size": 150,
+     "y": 330,
+     "at": 0.3,
+     "color": "#FF3B48",
+     "label": "ETF BTC · SALIDAS SEGUIDAS"
+    },
+    {
+     "type": "gauge",
+     "from": 30,
+     "to": 19,
+     "label": "MIEDO EXTREMO",
+     "y": 760,
+     "at": 0.9
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 200,
+     "x": 880,
+     "y": 340,
+     "at": 1.0,
+     "enter": "drop"
+    }
+   ],
+   "segs": [
+    [
+     24.21,
+     30.54,
+     "Mientras tanto, los *ETF de bitcoin* suman #ocho sesiones# seguidas de salidas y el *miedo* marca solo *diecinueve*"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 30.65,
+   "tag": "4LPHA MARKETS",
+   "tagTone": "g",
    "comps": [
     {
      "type": "icon",
-     "name": "question",
-     "size": 420,
-     "y": 360,
+     "name": "clock",
+     "size": 230,
+     "x": 540,
+     "y": 330,
      "at": 0.1,
-     "enter": "slam",
+     "enter": "pop",
      "anim": "wiggle"
     },
     {
-     "type": "stamp",
-     "text": "¿DESCONTADO?",
-     "tone": "gold",
-     "size": 110,
+     "type": "follow",
+     "y": 700,
+     "at": 1.6,
+     "tapAt": 4.6
+    },
+    {
+     "type": "disc",
      "y": 960,
-     "at": 0.6,
+     "at": 2.0
+    },
+    {
+     "type": "stamp",
+     "text": "SEMANA CLAVE",
+     "tone": "gold",
+     "size": 90,
+     "y": 1180,
+     "at": 3.4,
      "rot": -3
     }
    ],
    "segs": [
     [
-     29.0,
-     30.45,
-     "¿Ya estaba todo *descontado*?"
+     30.73,
+     31.84,
+     "*Apunta* las fechas"
+    ],
+    [
+     32.09,
+     37.4,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
    ],
    "fx": [
     {
-     "at": 0.2,
-     "type": "flash",
-     "color": "#34F5B0"
+     "at": 3.4,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
     }
    ]
-  },
-  {
-   "id": "s7",
-   "a": 30.75,
-   "tag": "4LPHA MARKETS",
-   "comps": [
-    {
-     "type": "coin",
-     "sym": "btc",
-     "size": 320,
-     "y": 340,
-     "at": 0.1,
-     "mode": "float",
-     "enter": "pop"
-    },
-    {
-     "type": "follow",
-     "y": 760,
-     "at": 0.6,
-     "tapAt": 3.4
-    },
-    {
-     "type": "disc",
-     "y": 990,
-     "at": 1.2
-    },
-    {
-     "type": "stamp",
-     "text": "SÍGUEME",
-     "tone": "green",
-     "size": 120,
-     "y": 1190,
-     "at": 3.4,
-     "rot": -4
-    }
-   ],
-   "segs": [
-    [
-     30.8,
-     35.95,
-     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
-    ]
-   ],
-   "tagTone": "g"
   }
  ]
 }

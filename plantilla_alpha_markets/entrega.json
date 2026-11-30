@@ -1,15 +1,15 @@
 {
- "slug": "2026_11_30_msci_strategy_indices",
- "titulo_seo": "MSCI expulsa a Strategy de sus índices hoy: ¿venta forzada de bitcoin?",
- "descripcion": "Hoy, tras el cierre de Wall Street, MSCI saca a Strategy de sus índices. ¿Venta forzada de bitcoin? 🚨\n\nStrategy guarda 850.849 bitcoin, el 4% de todo el suministro (a 20 de noviembre). JPMorgan estimaba hasta 2.800 millones de dólares en ventas pasivas, pero de acciones de Strategy, no de bitcoin. Según la propia compañía, los fondos ligados a MSCI tienen solo el 3,1% de sus acciones, menos de un día de volumen.\n\nTambién salen Metaplanet y Upexi. ¿Estaba ya todo descontado? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_11_30_semana_clave_bitcoin_60000",
+ "titulo_seo": "¿Aguantará bitcoin los 60.000$? 4 citas que mueven los mercados esta semana",
+ "descripcion": "¿Aguantará bitcoin los 60.000 dólares antes del viernes? Esta semana trae 4 citas 📅\n\n• Martes 1-dic: ISM manufacturero. Jensen Huang responde a las comisiones de la Cámara de EEUU, a puerta cerrada, por los chips de Nvidia a China.\n• Miércoles 2-dic: Malasia lanza su primer ETF spot de bitcoin.\n• Jueves 3-dic: el presidente de la comisión bancaria del Senado pidió una audiencia pública con Nvidia y Lutnick (fecha por confirmar).\n• Viernes 4-dic: informe de empleo de EEUU.\n\nMientras tanto, los ETF de bitcoin al contado en EEUU suman 8 sesiones seguidas de salidas netas (5.780M$ en noviembre, récord) y el índice de Miedo y Codicia marca 19.\n\n¿Mantiene bitcoin los 60.000$ o los pierde? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
-  "strategy",
-  "msci",
   "bitcoin",
-  "metaplanet",
-  "criptomonedas",
   "btc",
+  "criptomonedas",
+  "nvidia",
+  "etfbitcoin",
   "wallstreet",
+  "informedeempleo",
   "noticiascripto",
   "mercadosfinancieros",
   "inversiones",
@@ -17,37 +17,37 @@
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "MSCI Strategy",
-  "Strategy índices MSCI",
-  "Metaplanet MSCI",
-  "Upexi MSCI",
-  "Strategy 850.849 bitcoin"
+  "bitcoin 60.000",
+  "semana clave mercados",
+  "ETF bitcoin Malasia",
+  "Jensen Huang Cámara",
+  "informe de empleo EEUU"
  ],
  "portada": {
-  "t1": "STRATEGY",
-  "t2": "EXPULSADA DE MSCI",
-  "tag": "HOY AL CIERRE",
-  "sub": "MSCI la saca de sus <b>índices</b> tras el cierre del 30-N",
+  "t1": "BITCOIN",
+  "t2": "¿AGUANTA 60K?",
+  "tag": "SEMANA CLAVE",
+  "sub": "<b>4 citas</b> hasta el viernes 4-dic",
   "rows": [
    {
     "n": "BTC",
-    "s": "EN TESORERÍA",
-    "p": "850.849",
+    "s": "NIVEL CLAVE",
+    "p": "$60.000",
     "c": "",
     "cc": "r"
    },
    {
-    "n": "JPMORGAN",
-    "s": "VENTAS PASIVAS",
-    "p": "2.800M$",
+    "n": "MIEDO",
+    "s": "ÍNDICE",
+    "p": "19",
     "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
   "iconos": [
-   "siren",
-   "bank"
+   "clock",
+   "question"
   ],
   "logo": "btc",
   "estilos": [
@@ -57,38 +57,39 @@
  },
  "portada4": {
   "fecha": "30 NOV 2026",
-  "kicker": "MSCI vs STRATEGY",
-  "fuente": "MSCI · Cointelegraph · The Motley Fool",
-  "cifra": "850.849",
-  "cifra_unidad": "BTC EN JUEGO",
-  "pregunta": "¿Venta forzada de *bitcoin*?",
-  "sub": "MSCI saca a <b>Strategy</b> de sus índices tras el cierre de hoy.",
-  "pct": 3.1,
-  "pct_texto": "DE SUS ACCIONES",
-  "pct_pie": "EN FONDOS LIGADOS A MSCI",
+  "kicker": "SEMANA CLAVE",
+  "fuente": "KuCoin · StockAnalysis · Al Jazeera",
+  "cifra": "60.000$",
+  "cifra_unidad": "NIVEL CLAVE DE BTC",
+  "pregunta": "¿Aguanta *bitcoin* los 60.000$?",
+  "sub": "<b>4 citas</b> hasta el viernes 4-dic: ISM, ETF en Malasia, Nvidia y empleo.",
+  "pct": 19,
+  "pct_texto": "MIEDO Y CODICIA",
+  "pct_pie": "ÍNDICE HOY (MIEDO EXTREMO)",
   "antes": {
-   "t": "JPMORGAN ESTIMABA",
-   "v": "2.800M"
+   "t": "MIEDO Y CODICIA ANTES",
+   "v": "12"
   },
   "hoy": {
-   "t": "FONDOS MSCI TIENEN",
-   "v": "3,1%"
+   "t": "MIEDO Y CODICIA HOY",
+   "v": "19"
   },
-  "versus_pie": "VENTAS DE ACCIONES, NO DE BITCOIN",
-  "icono": "siren",
-  "pie_icono": "STRATEGY · MSCI · HOY AL CIERRE",
-  "frase": "MSCI expulsa a Strategy de sus índices hoy",
-  "t1": "STRATEGY",
-  "t2": "FUERA DE MSCI",
+  "versus_pie": "8 SESIONES SEGUIDAS DE SALIDAS EN ETF DE BTC",
+  "icono": "clock",
+  "pie_icono": "SEMANA CLAVE · 1-4 DIC",
+  "frase": "4 citas que mueven bitcoin y la bolsa esta semana",
+  "t1": "BITCOIN",
+  "t2": "¿AGUANTA 60K?",
   "rows": [
    {
     "n": "BTC",
-    "s": "EN TESORERÍA",
-    "p": "850.849",
+    "s": "NIVEL CLAVE",
+    "p": "$60.000",
     "c": "",
     "cc": "r"
    }
   ],
-  "dir": "down"
+  "dir": "down",
+  "pct_etq": "MIEDO Y CODICIA"
  }
 }
