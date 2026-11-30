@@ -46,6 +46,10 @@
   "18:00": {
    "estado": "ok",
    "detalle": "Historia 9 = BITCOIN 15 MIN (velas 6 h, ref 15:30 $59,021 -> $58,912 a las 18:06, -0,19%; máx 59.722, mín 58.574). Datos CoinMarketCap 18:06. Programada 19:00, Metricool id 448102166 (uuid 4629097713956178169)."
+  },
+  "19:00": {
+   "estado": "parcial",
+   "detalle": "Historia 10 (estilo poster): EL DÓLAR SUBE A MÁXIMOS, DXY 104,39 +0,4% (máx. desde inicio 2º mandato Trump; CoinDesk live 30-11 10:51 EST), DXY +2,2% en noviembre (Reuters 30-11), BTC $58.850 -1,6% 24h. Programada 20:00, Metricool id 448200492 (uuid -999053124840895766). Vídeo E en curso (publicar 21:00)."
   }
  },
  "noticias": [
@@ -118,6 +122,11 @@
    "titular": "BTC 15 MIN: -0,19% desde las 15:30 ($58.912)",
    "hora_pub": "19:00",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "El dólar (DXY 104,39) sube a máximos del 2º mandato Trump",
+   "hora_pub": "20:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
