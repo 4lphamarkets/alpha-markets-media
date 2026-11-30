@@ -1,308 +1,323 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "CRYPTO.COM",
+ "tag": "MSCI vs STRATEGY",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "SIN PRUEBA DE RESERVAS",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "question",
-     "size": 380,
-     "y": 330,
-     "at": 0.1,
-     "enter": "pop",
-     "anim": "wiggle"
-    },
-    {
-     "type": "odo",
-     "value": "2022",
-     "size": 230,
-     "y": 760,
-     "at": 1.2,
-     "color": "#ff4d5a",
-     "label": "ÚLTIMA PRUEBA DE RESERVAS"
-    },
-    {
-     "type": "icon",
-     "name": "scales",
-     "size": 240,
-     "x": 840,
-     "y": 420,
-     "at": 2.6,
-     "enter": "slam",
-     "anim": "bob"
-    }
-   ],
-   "fx": [
-    {
-     "at": 1.2,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.06
-    }
-   ],
-   "segs": [
-    [
-     0.1,
-     4.3,
-     "¿Te fiarías de un exchange que no enseña sus *reservas* desde #2022#?"
-    ]
-   ]
-  },
-  {
-   "id": "s2",
-   "a": 4.5,
-   "tag": "CRYPTO.COM",
-   "mood": "red",
+   "tag": "MSCI vs STRATEGY",
    "comps": [
     {
      "type": "coin",
      "sym": "btc",
-     "size": 340,
+     "size": 380,
      "y": 330,
-     "at": 0.1,
+     "at": 0.05,
      "enter": "zoom",
      "mode": "spin"
     },
     {
-     "type": "odo",
-     "value": "15.000",
-     "prefix": "$",
-     "size": 190,
+     "type": "headline",
+     "text": "EXPULSADA",
+     "size": 150,
      "y": 780,
-     "at": 1.6,
-     "color": "#ff4d5a",
-     "label": "BTC BLOQUEADOS"
-    },
-    {
-     "type": "icon",
-     "name": "lock",
-     "size": 280,
-     "x": 830,
-     "y": 380,
-     "at": 3.6,
-     "enter": "slam",
-     "anim": "shake"
+     "at": 0.9
     },
     {
      "type": "stamp",
-     "text": "5 AÑOS DE AHORROS",
-     "tone": "white",
-     "size": 90,
-     "y": 1130,
-     "at": 5.2,
-     "rot": -3
-    }
-   ],
-   "fx": [
-    {
-     "at": 3.6,
-     "type": "shake",
-     "dur": 0.5,
-     "amp": 12
-    }
-   ],
-   "segs": [
-    [
-     4.6,
-     11.8,
-     "Un cliente de *Crypto.com* se quedó con casi #15.000 dólares# en *Bitcoin* bloqueados, 5 años de ahorros"
-    ]
-   ]
-  },
-  {
-   "id": "s3",
-   "a": 11.95,
-   "tag": "CUENTA SUSPENDIDA",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "siren",
-     "size": 400,
-     "y": 330,
-     "at": 0.1,
-     "enter": "slam",
-     "anim": "pulse"
-    },
-    {
-     "type": "stamp",
-     "text": "CUENTA SUSPENDIDA",
+     "text": "HOY AL CIERRE",
      "tone": "red",
-     "size": 100,
-     "y": 900,
-     "at": 0.9,
-     "rot": 4
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.1,
-     "type": "glitch",
-     "dur": 0.5
-    }
-   ],
-   "segs": [
-    [
-     12.05,
-     14.9,
-     "Su cuenta se #suspendió# justo al *retirar*"
-    ]
-   ]
-  },
-  {
-   "id": "s4",
-   "a": 15.05,
-   "tag": "4 DÍAS",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "clock",
-     "size": 380,
-     "y": 330,
-     "at": 0.1,
-     "enter": "pop",
-     "anim": "wiggle"
-    },
-    {
-     "type": "stamp",
-     "text": "4 DÍAS",
-     "tone": "gold",
-     "size": 170,
-     "y": 850,
-     "at": 1.0,
+     "size": 110,
+     "y": 1030,
+     "at": 2.0,
      "rot": -4
     },
     {
      "type": "icon",
-     "name": "fire",
+     "name": "siren",
      "size": 260,
-     "x": 830,
-     "y": 1000,
-     "at": 2.3,
+     "x": 820,
+     "y": 380,
+     "at": 3.1,
      "enter": "slam",
-     "anim": "pulse"
+     "anim": "wiggle"
+    },
+    {
+     "type": "ticker",
+     "text": "¿VENTA FORZADA?",
+     "tone": "red",
+     "y": 1300,
+     "at": 4.4
     }
    ],
    "segs": [
     [
-     15.15,
-     18.7,
-     "Tardó *cuatro días* en recuperarlos, cuando se hizo #viral#"
+     0.2,
+     2.9,
+     "Hoy cierra Wall Street y *MSCI* expulsa a #Strategy# de sus índices"
+    ],
+    [
+     3.0,
+     6.3,
+     "¿Venta forzada de *bitcoin*?"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 2.1,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 3.1,
+     "type": "flash",
+     "color": "#ff3b3b"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 6.55,
+   "tag": "BTC DE STRATEGY",
+   "comps": [
+    {
+     "type": "rain",
+     "sym": "btc",
+     "n": 24,
+     "at": 0.2,
+     "spread": 3
+    },
+    {
+     "type": "odo",
+     "value": "850.849",
+     "suffix": " BTC",
+     "size": 170,
+     "y": 360,
+     "at": 0.3,
+     "color": "#fff",
+     "label": "EN SU TESORERÍA"
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 330,
+     "y": 720,
+     "at": 2.2,
+     "enter": "pop",
+     "mode": "beat"
+    },
+    {
+     "type": "stamp",
+     "text": "4% DEL SUMINISTRO",
+     "tone": "gold",
+     "size": 86,
+     "y": 1100,
+     "at": 4.2,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     6.6,
+     13.3,
+     "Strategy guarda *850.849 bitcoin*, el *4%* de todo el suministro"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 4.3,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 13.53,
+   "tag": "VENTAS PASIVAS",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "2.800",
+     "prefix": "$",
+     "suffix": "M",
+     "size": 210,
+     "y": 330,
+     "at": 0.2,
+     "color": "#ffd24a",
+     "label": "ESTIMACIÓN DE JPMORGAN"
+    },
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 330,
+     "y": 720,
+     "at": 1.8,
+     "enter": "left",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "VENTAS DE ACCIONES",
+     "tone": "red",
+     "size": 76,
+     "y": 1060,
+     "at": 3.6,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "NO DE BITCOIN",
+     "tone": "green",
+     "size": 104,
+     "y": 1230,
+     "at": 5.0,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     13.6,
+     19.8,
+     "*JPMorgan* estimaba hasta *2.800 millones* en ventas pasivas de *acciones*, no de bitcoin"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 3.7,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 20.09,
+   "tag": "SOLO 3,1%",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "3,1",
+     "suffix": "%",
+     "size": 260,
+     "y": 320,
+     "at": 0.2,
+     "color": "#34F5B0",
+     "label": "DE SUS ACCIONES EN FONDOS MSCI"
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 380,
+     "x": 540,
+     "y": 640,
+     "at": 3.0,
+     "enter": "zoom",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "< 1 DÍA DE VOLUMEN",
+     "tone": "white",
+     "size": 88,
+     "y": 1080,
+     "at": 4.2,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     20.2,
+     26.1,
+     "Los fondos de MSCI tienen solo el *3,1%* de sus acciones, menos de *un día de volumen*"
     ]
    ]
   },
   {
    "id": "s5",
-   "a": 18.85,
-   "tag": "GALAXY DIGITAL",
-   "mood": "red",
+   "a": 26.41,
+   "tag": "TAMBIÉN SALEN",
    "comps": [
     {
+     "type": "headline",
+     "text": "METAPLANET",
+     "size": 120,
+     "y": 420,
+     "at": 0.1
+    },
+    {
+     "type": "headline",
+     "text": "+ UPEXI",
+     "size": 120,
+     "y": 640,
+     "at": 0.8
+    },
+    {
      "type": "icon",
-     "name": "doc",
-     "size": 360,
-     "y": 330,
-     "at": 0.1,
-     "enter": "pop",
+     "name": "down",
+     "size": 300,
+     "y": 900,
+     "at": 1.3,
+     "enter": "down",
      "anim": "bob"
-    },
-    {
-     "type": "stamp",
-     "text": "ALEX THORN",
-     "tone": "white",
-     "size": 100,
-     "y": 800,
-     "at": 1.0,
-     "rot": -3
-    },
-    {
-     "type": "vs",
-     "a": {
-      "label": "ÚLTIMA PRUEBA",
-      "value": "DIC 2022",
-      "tone": "red"
-     },
-     "b": {
-      "label": "HOY",
-      "value": "NOV 2026",
-      "tone": "green"
-     },
-     "y": 1000,
-     "at": 3.6
-    },
-    {
-     "type": "icon",
-     "name": "eye",
-     "size": 220,
-     "x": 850,
-     "y": 400,
-     "at": 5.6,
-     "enter": "slam"
     }
    ],
    "segs": [
     [
-     18.95,
-     26.55,
-     "Alex Thorn, de *Galaxy Digital*, recuerda que la última prueba de reservas es de #diciembre de 2022#"
+     26.45,
+     28.7,
+     "Se van también *Metaplanet* y *Upexi*"
     ]
    ]
   },
   {
    "id": "s6",
-   "a": 26.7,
-   "tag": "BITCOIN <60K",
-   "mood": "red",
+   "a": 28.99,
+   "tag": "¿DESCONTADO?",
    "comps": [
     {
-     "type": "candles",
-     "trend": "crash",
-     "style": "candles",
-     "title": "BITCOIN",
-     "price0": 61000,
-     "price1": 59300,
-     "n": 30,
-     "dur": 2.4,
-     "h": 300,
-     "y": 330,
-     "at": 0.1
+     "type": "icon",
+     "name": "question",
+     "size": 420,
+     "y": 360,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "wiggle"
     },
     {
-     "type": "coin",
-     "sym": "btc",
-     "size": 220,
-     "x": 830,
-     "y": 330,
-     "at": 0.2,
-     "mode": "spin"
-    },
-    {
-     "type": "gauge",
-     "from": 30,
-     "to": 9,
-     "label": "MIEDO EXTREMO",
-     "y": 650,
-     "at": 1.9
+     "type": "stamp",
+     "text": "¿DESCONTADO?",
+     "tone": "gold",
+     "size": 110,
+     "y": 960,
+     "at": 0.6,
+     "rot": -3
     }
    ],
    "segs": [
     [
-     26.8,
+     29.0,
      30.45,
-     "Con *Bitcoin* bajo #60.000 dólares#, la *confianza* importa"
+     "¿Ya estaba todo *descontado*?"
     ]
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#34F5B0"
+    }
    ]
   },
   {
    "id": "s7",
-   "a": 30.6,
+   "a": 30.75,
    "tag": "4LPHA MARKETS",
-   "tagTone": "g",
    "comps": [
     {
      "type": "coin",
@@ -325,38 +340,23 @@
      "at": 1.2
     },
     {
-     "type": "rain",
-     "sym": "btc",
-     "n": 14,
-     "dir": "up",
-     "at": 2.6,
-     "spread": 2
-    },
-    {
      "type": "stamp",
      "text": "SÍGUEME",
      "tone": "green",
-     "size": 100,
+     "size": 120,
      "y": 1190,
-     "at": 3.0,
+     "at": 3.4,
      "rot": -4
-    },
-    {
-     "type": "rain",
-     "sym": "usd",
-     "n": 10,
-     "dir": "up",
-     "at": 4.2,
-     "spread": 2
     }
    ],
    "segs": [
     [
-     30.65,
-     36.1,
+     30.8,
+     35.95,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
-   ]
+   ],
+   "tagTone": "g"
   }
  ]
 }

@@ -254,5 +254,21 @@
   "concepto": "Portada diseño tweet: CRYPTO.COM SIN RESERVAS DESDE 2022",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-11-30T06:15:10",
+  "slug": "2026_11_30_msci_strategy_indices",
+  "arquetipo": "est_noticia",
+  "concepto": "Portada diseño noticia: STRATEGY EXPULSADA DE MSCI",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-11-30T06:15:10",
+  "slug": "2026_11_30_msci_strategy_indices",
+  "arquetipo": "est_poster",
+  "concepto": "Portada diseño poster: STRATEGY EXPULSADA DE MSCI",
+  "tipografia": "",
+  "paleta": ""
  }
 ]
