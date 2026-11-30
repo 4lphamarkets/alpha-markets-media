@@ -4,7 +4,7 @@
  "huecos": {
   "06:00": {
    "estado": "ok",
-   "detalle": "Vídeo A: MSCI expulsa a Strategy de sus índices (cierre 30-11): 850.849 BTC, JPMorgan ~2.800M$ ventas pasivas de acciones, fondos MSCI 3,1% de acciones (<1 día volumen), también Metaplanet y Upexi. Fuentes Cointelegraph 12-11, Motley Fool 21-11, KuCoin 30-11. Modo dinámico 37,2 s. Portada subida: nº1 (claro editorial); las 4 entregadas. Programado 09:00: IG Reel + YT Short id 447196946. Audio 595 créditos (~90.650 restantes aprox.). Carpeta Escritorio 2026_11_30_msci_strategy_indices."
+   "detalle": "Vídeo A: MSCI expulsa a Strategy de sus índices (cierre 30-11): 850.849 BTC, JPMorgan ~2.800M$ ventas pasivas de acciones, fondos MSCI 3,1% de acciones (<1 día volumen), también Metaplanet y Upexi. Fuentes Cointelegraph 12-11, Motley Fool 21-11, KuCoin 30-11. Modo dinámico 37,2 s. Portada subida: nº1 (claro editorial); las 4 entregadas. Programado 09:00: IG Reel + YT Short id 447196946. Audio 595 créditos (~90.650 restantes aprox.). Carpeta Escritorio 2026_11_30_msci_strategy_indices. CORRECCIÓN 30-11 (Antonio): el vídeo A decía 'Hoy cierra Wall Street' pero hoy la bolsa abre 15:30; Antonio borró el publicado. Rehecho como v2 ('Hoy, al terminar la sesión de Wall Street…'), audio nuevo 507 créditos (~89.570 restantes), 37,8 s, 4 portadas (subida nº1). Reprogramado IG Reel + YT Short 10:12, Metricool id 447375248. Carpeta Escritorio 2026_11_30_msci_strategy_indices_v2."
   },
   "09:00": {
    "estado": "ok",
@@ -25,6 +25,11 @@
   {
    "titular": "¿Aguantará bitcoin los 60.000$? 4 citas de la semana (1-4 dic)",
    "hora_pub": "12:00",
+   "tipo": "video"
+  },
+  {
+   "titular": "MSCI expulsa a Strategy de sus índices hoy (v2 corregida)",
+   "hora_pub": "10:12",
    "tipo": "video"
   }
  ]

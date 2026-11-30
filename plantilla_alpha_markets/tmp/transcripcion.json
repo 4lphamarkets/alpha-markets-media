@@ -1,67 +1,42 @@
 [
  {
-  "a": 0.03,
-  "b": 3.5,
-  "texto": "¿Aguantará Bitcoin los 60.000 dólares antes del viernes?"
+  "a": 0.01,
+  "b": 5.66,
+  "texto": "Hoy, al terminar la sesión de Wall Street, MSFI expulsa estrategia de sus índices."
  },
  {
-  "a": 3.97,
-  "b": 6.02,
-  "texto": "Esta semana trae cuatro citas."
+  "a": 5.95,
+  "b": 7.5,
+  "texto": "¿Venta forzada de Bitcoin?"
  },
  {
-  "a": 6.27,
-  "b": 7.0,
-  "texto": "Martes."
+  "a": 7.81,
+  "b": 14.52,
+  "texto": "Estratey guarda 850.849 bitcóin, el 4% de todo el suministro."
  },
  {
-  "a": 7.19,
-  "b": 13.78,
-  "texto": "El ISM-Manufacturero y Jensen Huang responde a la cámara, a puerta cerrada, por los chips de Nvidia a China."
+  "a": 14.73,
+  "b": 20.4,
+  "texto": "JP Morgan estimaba hasta 2.800 millones en ventas pasivas de acciones, no de Bitcoin."
  },
  {
-  "a": 14.07,
-  "b": 14.84,
-  "texto": "Miércoles"
+  "a": 20.65,
+  "b": 26.74,
+  "texto": "Los fondos de MSCI tienen sólo el 3,1% de sus acciones, menos de un día de volumen."
  },
  {
-  "a": 15.03,
-  "b": 17.84,
-  "texto": "Malaysia lanza su primer ETF de Bitcoin."
+  "a": 26.97,
+  "b": 29.22,
+  "texto": "Se van también Metaplanet y Upexi."
  },
  {
-  "a": 18.17,
-  "b": 18.82,
-  "texto": "jueves"
+  "a": 29.47,
+  "b": 30.92,
+  "texto": "¿Ya estaba todo descontado?"
  },
  {
-  "a": 19.01,
-  "b": 21.56,
-  "texto": "El Senado quiere sentar a Nvidia y a Ludnik."
- },
- {
-  "a": 21.77,
-  "b": 23.92,
-  "texto": "y el viernes, el informe de empleo."
- },
- {
-  "a": 24.21,
-  "b": 30.54,
-  "texto": "Mientras tanto, los ETF de Bitcoin suman ocho sesiones seguidas de salidas y el miedo marca solo 19."
- },
- {
-  "a": 30.73,
-  "b": 31.84,
-  "texto": "apunta las fechas."
- },
- {
-  "a": 32.09,
-  "b": 35.96,
-  "texto": "Sígueme para no perderte nada de los mercados financieros. Esto es..."
- },
- {
-  "a": 36.15,
-  "b": 37.36,
-  "texto": "AlphaMarkets"
+  "a": 31.15,
+  "b": 36.54,
+  "texto": "Sígueme para no perderte nada de los mercados financieros. Esto es... AlfaMarkets."
  }
 ]
