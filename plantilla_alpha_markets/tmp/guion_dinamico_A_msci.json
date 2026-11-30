@@ -1,0 +1,362 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "MSCI vs STRATEGY",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "MSCI vs STRATEGY",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 380,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom",
+     "mode": "spin"
+    },
+    {
+     "type": "headline",
+     "text": "EXPULSADA",
+     "size": 150,
+     "y": 780,
+     "at": 0.9
+    },
+    {
+     "type": "stamp",
+     "text": "HOY AL CIERRE",
+     "tone": "red",
+     "size": 110,
+     "y": 1030,
+     "at": 2.0,
+     "rot": -4
+    },
+    {
+     "type": "icon",
+     "name": "siren",
+     "size": 260,
+     "x": 820,
+     "y": 380,
+     "at": 3.1,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "ticker",
+     "text": "¿VENTA FORZADA?",
+     "tone": "red",
+     "y": 1300,
+     "at": 4.4
+    }
+   ],
+   "segs": [
+    [
+     0.2,
+     2.9,
+     "Hoy cierra Wall Street y *MSCI* expulsa a #Strategy# de sus índices"
+    ],
+    [
+     3.0,
+     6.3,
+     "¿Venta forzada de *bitcoin*?"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 2.1,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 3.1,
+     "type": "flash",
+     "color": "#ff3b3b"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 6.55,
+   "tag": "BTC DE STRATEGY",
+   "comps": [
+    {
+     "type": "rain",
+     "sym": "btc",
+     "n": 24,
+     "at": 0.2,
+     "spread": 3
+    },
+    {
+     "type": "odo",
+     "value": "850.849",
+     "suffix": " BTC",
+     "size": 170,
+     "y": 360,
+     "at": 0.3,
+     "color": "#fff",
+     "label": "EN SU TESORERÍA"
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 330,
+     "y": 720,
+     "at": 2.2,
+     "enter": "pop",
+     "mode": "beat"
+    },
+    {
+     "type": "stamp",
+     "text": "4% DEL SUMINISTRO",
+     "tone": "gold",
+     "size": 86,
+     "y": 1100,
+     "at": 4.2,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     6.6,
+     13.3,
+     "Strategy guarda *850.849 bitcoin*, el *4%* de todo el suministro"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 4.3,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 13.53,
+   "tag": "VENTAS PASIVAS",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "2.800",
+     "prefix": "$",
+     "suffix": "M",
+     "size": 210,
+     "y": 330,
+     "at": 0.2,
+     "color": "#ffd24a",
+     "label": "ESTIMACIÓN DE JPMORGAN"
+    },
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 330,
+     "y": 720,
+     "at": 1.8,
+     "enter": "left",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "VENTAS DE ACCIONES",
+     "tone": "red",
+     "size": 76,
+     "y": 1060,
+     "at": 3.6,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "NO DE BITCOIN",
+     "tone": "green",
+     "size": 104,
+     "y": 1230,
+     "at": 5.0,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     13.6,
+     19.8,
+     "*JPMorgan* estimaba hasta *2.800 millones* en ventas pasivas de *acciones*, no de bitcoin"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 3.7,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 20.09,
+   "tag": "SOLO 3,1%",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "3,1",
+     "suffix": "%",
+     "size": 260,
+     "y": 320,
+     "at": 0.2,
+     "color": "#34F5B0",
+     "label": "DE SUS ACCIONES EN FONDOS MSCI"
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 380,
+     "x": 540,
+     "y": 640,
+     "at": 3.0,
+     "enter": "zoom",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "< 1 DÍA DE VOLUMEN",
+     "tone": "white",
+     "size": 88,
+     "y": 1080,
+     "at": 4.2,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     20.2,
+     26.1,
+     "Los fondos de MSCI tienen solo el *3,1%* de sus acciones, menos de *un día de volumen*"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 26.41,
+   "tag": "TAMBIÉN SALEN",
+   "comps": [
+    {
+     "type": "headline",
+     "text": "METAPLANET",
+     "size": 120,
+     "y": 420,
+     "at": 0.1
+    },
+    {
+     "type": "headline",
+     "text": "+ UPEXI",
+     "size": 120,
+     "y": 640,
+     "at": 0.8
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 300,
+     "y": 900,
+     "at": 1.3,
+     "enter": "down",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     26.45,
+     28.7,
+     "Se van también *Metaplanet* y *Upexi*"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 28.99,
+   "tag": "¿DESCONTADO?",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 420,
+     "y": 360,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿DESCONTADO?",
+     "tone": "gold",
+     "size": 110,
+     "y": 960,
+     "at": 0.6,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     29.0,
+     30.45,
+     "¿Ya estaba todo *descontado*?"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#34F5B0"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 30.75,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 320,
+     "y": 340,
+     "at": 0.1,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.4
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "SÍGUEME",
+     "tone": "green",
+     "size": 120,
+     "y": 1190,
+     "at": 3.4,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     30.8,
+     35.95,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "tagTone": "g"
+  }
+ ]
+}

@@ -1,37 +1,67 @@
 [
  {
-  "a": 0,
-  "b": 6.28,
-  "texto": ""
+  "a": 0.03,
+  "b": 3.5,
+  "texto": "¿Aguantará Bitcoin los 60.000 dólares antes del viernes?"
  },
  {
-  "a": 6.55,
-  "b": 13.32,
-  "texto": ""
+  "a": 3.97,
+  "b": 6.02,
+  "texto": "Esta semana trae cuatro citas."
  },
  {
-  "a": 13.53,
-  "b": 19.86,
-  "texto": ""
+  "a": 6.27,
+  "b": 7.0,
+  "texto": "Martes."
  },
  {
-  "a": 20.09,
-  "b": 26.22,
-  "texto": ""
+  "a": 7.19,
+  "b": 13.78,
+  "texto": "El ISM-Manufacturero y Jensen Huang responde a la cámara, a puerta cerrada, por los chips de Nvidia a China."
  },
  {
-  "a": 26.41,
-  "b": 28.74,
-  "texto": ""
+  "a": 14.07,
+  "b": 14.84,
+  "texto": "Miércoles"
  },
  {
-  "a": 28.99,
-  "b": 30.5,
-  "texto": ""
+  "a": 15.03,
+  "b": 17.84,
+  "texto": "Malaysia lanza su primer ETF de Bitcoin."
  },
  {
-  "a": 30.75,
-  "b": 35.98,
-  "texto": ""
+  "a": 18.17,
+  "b": 18.82,
+  "texto": "jueves"
+ },
+ {
+  "a": 19.01,
+  "b": 21.56,
+  "texto": "El Senado quiere sentar a Nvidia y a Ludnik."
+ },
+ {
+  "a": 21.77,
+  "b": 23.92,
+  "texto": "y el viernes, el informe de empleo."
+ },
+ {
+  "a": 24.21,
+  "b": 30.54,
+  "texto": "Mientras tanto, los ETF de Bitcoin suman ocho sesiones seguidas de salidas y el miedo marca solo 19."
+ },
+ {
+  "a": 30.73,
+  "b": 31.84,
+  "texto": "apunta las fechas."
+ },
+ {
+  "a": 32.09,
+  "b": 35.96,
+  "texto": "Sígueme para no perderte nada de los mercados financieros. Esto es..."
+ },
+ {
+  "a": 36.15,
+  "b": 37.36,
+  "texto": "AlphaMarkets"
  }
 ]

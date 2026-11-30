@@ -270,5 +270,21 @@
   "concepto": "Portada diseño poster: STRATEGY EXPULSADA DE MSCI",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-11-30T09:35:52",
+  "slug": "2026_11_30_semana_clave_bitcoin_60000",
+  "arquetipo": "est_noticia",
+  "concepto": "Portada diseño noticia: BITCOIN ¿AGUANTA 60K?",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-11-30T09:35:52",
+  "slug": "2026_11_30_semana_clave_bitcoin_60000",
+  "arquetipo": "est_poster",
+  "concepto": "Portada diseño poster: BITCOIN ¿AGUANTA 60K?",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

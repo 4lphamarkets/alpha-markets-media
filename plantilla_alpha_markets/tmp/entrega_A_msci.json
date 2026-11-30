@@ -1,0 +1,94 @@
+{
+ "slug": "2026_11_30_msci_strategy_indices",
+ "titulo_seo": "MSCI expulsa a Strategy de sus índices hoy: ¿venta forzada de bitcoin?",
+ "descripcion": "Hoy, tras el cierre de Wall Street, MSCI saca a Strategy de sus índices. ¿Venta forzada de bitcoin? 🚨\n\nStrategy guarda 850.849 bitcoin, el 4% de todo el suministro (a 20 de noviembre). JPMorgan estimaba hasta 2.800 millones de dólares en ventas pasivas, pero de acciones de Strategy, no de bitcoin. Según la propia compañía, los fondos ligados a MSCI tienen solo el 3,1% de sus acciones, menos de un día de volumen.\n\nTambién salen Metaplanet y Upexi. ¿Estaba ya todo descontado? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "strategy",
+  "msci",
+  "bitcoin",
+  "metaplanet",
+  "criptomonedas",
+  "btc",
+  "wallstreet",
+  "noticiascripto",
+  "mercadosfinancieros",
+  "inversiones",
+  "finanzas",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "MSCI Strategy",
+  "Strategy índices MSCI",
+  "Metaplanet MSCI",
+  "Upexi MSCI",
+  "Strategy 850.849 bitcoin"
+ ],
+ "portada": {
+  "t1": "STRATEGY",
+  "t2": "EXPULSADA DE MSCI",
+  "tag": "HOY AL CIERRE",
+  "sub": "MSCI la saca de sus <b>índices</b> tras el cierre del 30-N",
+  "rows": [
+   {
+    "n": "BTC",
+    "s": "EN TESORERÍA",
+    "p": "850.849",
+    "c": "",
+    "cc": "r"
+   },
+   {
+    "n": "JPMORGAN",
+    "s": "VENTAS PASIVAS",
+    "p": "2.800M$",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "iconos": [
+   "siren",
+   "bank"
+  ],
+  "logo": "btc",
+  "estilos": [
+   "noticia",
+   "poster"
+  ]
+ },
+ "portada4": {
+  "fecha": "30 NOV 2026",
+  "kicker": "MSCI vs STRATEGY",
+  "fuente": "MSCI · Cointelegraph · The Motley Fool",
+  "cifra": "850.849",
+  "cifra_unidad": "BTC EN JUEGO",
+  "pregunta": "¿Venta forzada de *bitcoin*?",
+  "sub": "MSCI saca a <b>Strategy</b> de sus índices tras el cierre de hoy.",
+  "pct": 3.1,
+  "pct_texto": "DE SUS ACCIONES",
+  "pct_pie": "EN FONDOS LIGADOS A MSCI",
+  "antes": {
+   "t": "JPMORGAN ESTIMABA",
+   "v": "2.800M"
+  },
+  "hoy": {
+   "t": "FONDOS MSCI TIENEN",
+   "v": "3,1%"
+  },
+  "versus_pie": "VENTAS DE ACCIONES, NO DE BITCOIN",
+  "icono": "siren",
+  "pie_icono": "STRATEGY · MSCI · HOY AL CIERRE",
+  "frase": "MSCI expulsa a Strategy de sus índices hoy",
+  "t1": "STRATEGY",
+  "t2": "FUERA DE MSCI",
+  "rows": [
+   {
+    "n": "BTC",
+    "s": "EN TESORERÍA",
+    "p": "850.849",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "down"
+ }
+}
