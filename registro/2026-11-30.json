@@ -38,6 +38,10 @@
   "16:00": {
    "estado": "ok",
    "detalle": "Historia 7 (estilo noticia): WALL STREET REBOTA, S&P 500 7.330 +0,45%, Nasdaq 24.316 +0,77%, Dow 50.907 +0,26% (Investing.com 16:10 Madrid; Bolsamania apertura 15:30: S&P +0,44%, Nasdaq +0,73%). Programada 17:00, Metricool id 447905411 (uuid -441232075555320232). Vídeo D (publicar 18:30): Fed, subida 25 pb casi segura el 9-dic. VÍDEO D: La Fed sube tipos 9-dic (99%+ CME FedWatch; 89% hace una semana; tipos 3,75-4% -> 4-4,25%; DXY 104,19, +2,2% en noviembre, cerca de máximos de 20 meses; BTC peor mes desde 2022; payrolls viernes 4-dic). Modo dinámico 36,7 s. Portada subida nº4 (versus 89%->99%, distinta de la crema y del icono rojo anteriores); las 4 entregadas. Programado 18:30 IG Reel + YT Short, Metricool id 447924442 (uuid -806403529056695342). Audio 524 créditos (~88.420 restantes). Carpeta Escritorio 2026_11_30_fed_subida_9_diciembre."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 8 (estilo alerta): ETHEREUM -27% EN NOVIEMBRE (ETH ~$1.633-1.656 el 30-11), 9 sesiones seguidas de salidas en ETF de ETH, ~$593M (Farside vía crypto.news 30-11 15:24 UTC; precio The Company Chronicle 30-11 8:20 ET). NOTA: cifras de ETF de una sola fuente (crypto.news/Farside), atribuidas; sin segunda fuente independiente localizada. Programada 18:00, Metricool id 448000239 (uuid -7932820556118669309). Sorteo BTC 15 MIN de la tarde: cae en historia 9 (18:00)."
   }
  },
  "noticias": [
@@ -100,10 +104,16 @@
    "titular": "La Fed subirá tipos el 9 de diciembre: 99% (CME FedWatch)",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Ethereum -27% en noviembre; 9 sesiones de salidas en ETF de ETH",
+   "hora_pub": "18:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
-  "manana": "11:00 (hecho)"
+  "manana": "11:00 (hecho)",
+  "tarde": "18:00 (historia 9, pendiente)"
  },
  "hechos_videoD": {
   "99%+ prob. subida 9-dic": "Motley Fool 29-nov (CME FedWatch); Reuters vía regionalmedianews 30-nov 03:01 ('casi segura', frente al 89% de hace una semana)",
