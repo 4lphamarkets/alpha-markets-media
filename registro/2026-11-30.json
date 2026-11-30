@@ -42,6 +42,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 (estilo alerta): ETHEREUM -27% EN NOVIEMBRE (ETH ~$1.633-1.656 el 30-11), 9 sesiones seguidas de salidas en ETF de ETH, ~$593M (Farside vía crypto.news 30-11 15:24 UTC; precio The Company Chronicle 30-11 8:20 ET). NOTA: cifras de ETF de una sola fuente (crypto.news/Farside), atribuidas; sin segunda fuente independiente localizada. Programada 18:00, Metricool id 448000239 (uuid -7932820556118669309). Sorteo BTC 15 MIN de la tarde: cae en historia 9 (18:00)."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 = BITCOIN 15 MIN (velas 6 h, ref 15:30 $59,021 -> $58,912 a las 18:06, -0,19%; máx 59.722, mín 58.574). Datos CoinMarketCap 18:06. Programada 19:00, Metricool id 448102166 (uuid 4629097713956178169)."
   }
  },
  "noticias": [
@@ -109,11 +113,16 @@
    "titular": "Ethereum -27% en noviembre; 9 sesiones de salidas en ETF de ETH",
    "hora_pub": "18:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "BTC 15 MIN: -0,19% desde las 15:30 ($58.912)",
+   "hora_pub": "19:00",
+   "tipo": "btc15m"
   }
  ],
  "btc15m": {
   "manana": "11:00 (hecho)",
-  "tarde": "18:00 (historia 9, pendiente)"
+  "tarde": "18:00 (hecho)"
  },
  "hechos_videoD": {
   "99%+ prob. subida 9-dic": "Motley Fool 29-nov (CME FedWatch); Reuters vía regionalmedianews 30-nov 03:01 ('casi segura', frente al 89% de hace una semana)",
