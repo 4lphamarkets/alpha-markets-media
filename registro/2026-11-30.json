@@ -34,6 +34,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Historia 6 (estilo tweet): BITCOIN, LOS PUTS DOMINAN: put/call ~0,85 (Glassnode vía CoinDesk, más alto que cualquier lectura de 2022), mín. 21-nov $55.000, BTC ~$59K. Fuentes: CoinDesk live blog 30-11 (8:39 EST) y CoinDesk markets 30-11 (opciones/puts); NOTA: sin segunda fuente independiente localizada (solo CoinDesk/Glassnode), cifra atribuida y redactada con ≈. Programada 16:00, Metricool id 447803717 (uuid 3930669613133221285)."
+  },
+  "16:00": {
+   "estado": "en curso",
+   "detalle": "Historia 7 (estilo noticia): WALL STREET REBOTA, S&P 500 7.330 +0,45%, Nasdaq 24.316 +0,77%, Dow 50.907 +0,26% (Investing.com 16:10 Madrid; Bolsamania apertura 15:30: S&P +0,44%, Nasdaq +0,73%). Programada 17:00, Metricool id 447905411 (uuid -441232075555320232). Vídeo D (publicar 18:30): Fed, subida 25 pb casi segura el 9-dic."
   }
  },
  "noticias": [
@@ -85,6 +89,11 @@
   {
    "titular": "Bitcoin: los puts dominan, put/call ~0,85 (Glassnode)",
    "hora_pub": "16:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Wall Street rebota con la IA (S&P +0,45%, Nasdaq +0,77%)",
+   "hora_pub": "17:00",
    "tipo": "historia"
   }
  ],
