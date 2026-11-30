@@ -1,0 +1,374 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "TESLA + SPACEX",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "TESLA + SPACEX",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 330,
+     "x": 300,
+     "y": 340,
+     "at": 0.1,
+     "enter": "left",
+     "anim": "pulse"
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 330,
+     "x": 780,
+     "y": 340,
+     "at": 0.5,
+     "enter": "right",
+     "anim": "bob"
+    },
+    {
+     "type": "headline",
+     "text": "¿UNA SOLA EMPRESA?",
+     "size": 120,
+     "y": 800,
+     "at": 1.0
+    }
+   ],
+   "segs": [
+    [
+     0.2,
+     2.6,
+     "¿*Tesla* y *SpaceX*, una sola empresa?"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#34F5B0"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 2.87,
+   "tag": "FUSIÓN HISTÓRICA",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 420,
+     "y": 330,
+     "at": 0.1,
+     "enter": "left",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "100 % EN ACCIONES",
+     "tone": "gold",
+     "size": 88,
+     "y": 820,
+     "at": 2.0,
+     "rot": -4
+    },
+    {
+     "type": "icon",
+     "name": "trophy",
+     "size": 260,
+     "x": 850,
+     "y": 420,
+     "at": 4.8,
+     "enter": "pop"
+    },
+    {
+     "type": "ticker",
+     "text": "WSJ · LA MAYOR DE LA HISTORIA",
+     "y": 1250,
+     "at": 5.2
+    }
+   ],
+   "segs": [
+    [
+     2.9,
+     9.3,
+     "Según el *Wall Street Journal*, están cerca de cerrar una fusión *cien por cien en acciones*, la *mayor de la historia*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 2.0,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 9.49,
+   "tag": "SIN ACUERDO",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 360,
+     "x": 330,
+     "y": 340,
+     "at": 0.1,
+     "enter": "down"
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 300,
+     "x": 790,
+     "y": 380,
+     "at": 2.8,
+     "enter": "spin"
+    },
+    {
+     "type": "stamp",
+     "text": "SIN ACUERDO TODAVÍA",
+     "tone": "red",
+     "size": 80,
+     "y": 820,
+     "at": 1.0,
+     "rot": -3
+    },
+    {
+     "type": "card",
+     "text": "Antes de *fin de año* o poco después",
+     "size": 62,
+     "y": 1060,
+     "at": 3.4,
+     "tone": "g"
+    }
+   ],
+   "segs": [
+    [
+     9.5,
+     15.1,
+     "Ojo: todavía *no hay acuerdo definitivo*, y podría llegar *antes de fin de año* o poco después"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 14
+    }
+   ],
+   "mood": "red"
+  },
+  {
+   "id": "s4",
+   "a": 15.41,
+   "tag": "COMITÉS ESPECIALES",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 430,
+     "y": 330,
+     "at": 0.1,
+     "enter": "zoom",
+     "anim": "wiggle"
+    },
+    {
+     "type": "pill",
+     "text": "OCTUBRE",
+     "y": 850,
+     "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "COMITÉS ESPECIALES",
+     "tone": "white",
+     "size": 100,
+     "y": 1000,
+     "at": 1.8,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     15.4,
+     18.8,
+     "Los consejos de ambas crearon en *octubre* comités especiales"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 18.97,
+   "tag": "VOTO DE TESLA",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "50",
+     "suffix": " %",
+     "size": 260,
+     "y": 330,
+     "at": 0.4,
+     "color": "#FFC93C",
+     "label": "DE TODAS LAS ACCIONES DE TESLA"
+    },
+    {
+     "type": "stamp",
+     "text": "LISTÓN ALTO",
+     "tone": "red",
+     "size": 130,
+     "y": 1010,
+     "at": 5.2,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     19.0,
+     26.2,
+     "*Musk* avisó: en Tesla hace falta el *voto favorable del cincuenta por ciento* de todas las acciones, un *listón alto*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 5.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 26.55,
+   "tag": "PREAPERTURA",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "pump",
+     "style": "area",
+     "h": 520,
+     "y": 700,
+     "at": 0.2,
+     "dur": 3.0,
+     "title": "TESLA · ANTES DE ABRIR",
+     "w": 920,
+     "price0": 380.14,
+     "price1": 400
+    },
+    {
+     "type": "odo",
+     "value": "+4",
+     "suffix": " %",
+     "size": 210,
+     "y": 340,
+     "at": 0.3,
+     "color": "#34F5B0",
+     "label": "MÁS DE",
+     "dur": 1.6
+    },
+    {
+     "type": "rain",
+     "sym": "usd",
+     "dir": "up",
+     "n": 14,
+     "at": 1.5,
+     "spread": 2
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 240,
+     "x": 850,
+     "y": 400,
+     "at": 3.0,
+     "enter": "pop"
+    }
+   ],
+   "segs": [
+    [
+     26.6,
+     30.6,
+     "Aun así, *Tesla sube más de un cuatro por ciento* antes de abrir *Wall Street*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 1.4,
+     "type": "pump",
+     "dur": 1.2
+    }
+   ],
+   "mood": "green"
+  },
+  {
+   "id": "s7",
+   "a": 31.01,
+   "tag": "AVISO",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "shield",
+     "size": 380,
+     "y": 340,
+     "at": 0.1,
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "NO ES CONSEJO FINANCIERO",
+     "tone": "white",
+     "size": 68,
+     "y": 900,
+     "at": 0.5,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     31.0,
+     33.0,
+     "Esto *no es consejo financiero*"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 33.25,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 320,
+     "y": 340,
+     "at": 0.1,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.6
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    }
+   ],
+   "segs": [
+    [
+     33.25,
+     38.6,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ]
+  }
+ ]
+}

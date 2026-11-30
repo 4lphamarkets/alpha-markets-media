@@ -1,55 +1,47 @@
 {
- "slug": "2026_11_30_msci_strategy_indices_v2",
- "titulo_seo": "MSCI expulsa a Strategy de sus índices hoy: ¿venta forzada de bitcoin?",
- "descripcion": "Hoy, al terminar la sesión de Wall Street (que abre a las 15:30, hora de Madrid), MSCI saca a Strategy de sus índices. ¿Venta forzada de bitcoin? 🚨\n\nStrategy guarda 850.849 bitcoin, el 4% de todo el suministro (a 20 de noviembre). JPMorgan estimaba hasta 2.800 millones de dólares en ventas pasivas, pero de acciones de Strategy, no de bitcoin. Según la propia compañía, los fondos ligados a MSCI tienen solo el 3,1% de sus acciones, menos de un día de volumen.\n\nTambién salen Metaplanet y Upexi. ¿Estaba ya todo descontado? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_11_30_tesla_spacex_fusion",
+ "titulo_seo": "Tesla y SpaceX: ¿la mayor fusión de la historia?",
+ "descripcion": "Según el Wall Street Journal, Tesla y SpaceX están cerca de cerrar una fusión 100 % en acciones. 🚀⚡\n\nTodavía no hay acuerdo definitivo: podría llegar antes de fin de año o poco después. Los consejos de ambas empresas crearon comités especiales en octubre y Musk avisó de que en Tesla hace falta el voto favorable del 50 % de todas las acciones, un listón alto. Aun así, Tesla sube más de un 4 % antes de la apertura de Wall Street.\n\n¿Fusión del siglo o castillo en el aire? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
-  "strategy",
-  "msci",
-  "bitcoin",
-  "metaplanet",
-  "criptomonedas",
-  "btc",
+  "tesla",
+  "spacex",
+  "elonmusk",
+  "fusion",
   "wallstreet",
-  "noticiascripto",
+  "acciones",
+  "bolsa",
+  "nasdaq",
   "mercadosfinancieros",
   "inversiones",
   "finanzas",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "MSCI Strategy",
-  "Strategy índices MSCI",
-  "Metaplanet MSCI",
-  "Upexi MSCI",
-  "Strategy 850.849 bitcoin"
+  "Tesla SpaceX fusión",
+  "fusión Tesla SpaceX Wall Street Journal",
+  "Elon Musk Tesla SpaceX",
+  "TSLA preapertura",
+  "SpaceX SPCX"
  ],
  "portada": {
-  "t1": "STRATEGY",
-  "t2": "EXPULSADA DE MSCI",
-  "tag": "HOY, FIN DE SESIÓN",
-  "sub": "MSCI la saca de sus <b>índices</b> al terminar la sesión de hoy",
+  "t1": "TESLA + SPACEX",
+  "t2": "FUSIÓN EN ACCIONES",
+  "tag": "WSJ · 30-NOV",
+  "sub": "Cerca de una fusión <b>100 % en acciones</b>, sin acuerdo definitivo",
   "rows": [
    {
-    "n": "BTC",
-    "s": "EN TESORERÍA",
-    "p": "850.849",
+    "n": "TESLA",
+    "s": "PREAPERTURA",
+    "p": "+4 %",
     "c": "",
-    "cc": "r"
-   },
-   {
-    "n": "JPMORGAN",
-    "s": "VENTAS PASIVAS",
-    "p": "2.800M$",
-    "c": "",
-    "cc": "r"
+    "cc": "v"
    }
   ],
-  "dir": "down",
+  "dir": "up",
   "iconos": [
-   "siren",
-   "bank"
+   "bolt",
+   "rocket"
   ],
-  "logo": "btc",
   "estilos": [
    "noticia",
    "poster"
@@ -57,39 +49,39 @@
  },
  "portada4": {
   "fecha": "30 NOV 2026",
-  "kicker": "MSCI vs STRATEGY",
-  "fuente": "MSCI · Cointelegraph · The Motley Fool",
-  "cifra": "850.849",
-  "cifra_unidad": "BTC EN JUEGO",
-  "pregunta": "¿Venta forzada de *bitcoin*?",
-  "sub": "MSCI saca a <b>Strategy</b> de sus índices al terminar la sesión de hoy.",
-  "pct": 3.1,
-  "pct_texto": "DE SUS ACCIONES",
-  "pct_pie": "EN FONDOS LIGADOS A MSCI",
+  "kicker": "TESLA + SPACEX",
+  "fuente": "Wall Street Journal · Cointelegraph · Investing.com",
+  "cifra": "100 %",
+  "cifra_unidad": "EN ACCIONES",
+  "pregunta": "¿Tesla y *SpaceX*, una sola empresa?",
+  "sub": "El WSJ dice que están <b>cerca de una fusión</b> 100 % en acciones. Aún sin acuerdo definitivo.",
+  "pct": 50,
+  "pct_texto": "DE TODAS LAS ACCIONES",
+  "pct_pie": "VOTO FAVORABLE EN TESLA",
   "antes": {
-   "t": "JPMORGAN ESTIMABA",
-   "v": "2.800M"
+   "t": "ACUERDO DEFINITIVO",
+   "v": "NO"
   },
   "hoy": {
-   "t": "FONDOS MSCI TIENEN",
-   "v": "3,1%"
+   "t": "PLAZO POSIBLE",
+   "v": "FIN AÑO"
   },
-  "versus_pie": "VENTAS DE ACCIONES, NO DE BITCOIN",
-  "icono": "siren",
-  "pie_icono": "STRATEGY · MSCI · HOY",
-  "frase": "MSCI expulsa a Strategy de sus índices hoy",
-  "t1": "STRATEGY",
-  "t2": "FUERA DE MSCI",
+  "versus_pie": "SEGÚN EL WSJ",
+  "icono": "rocket",
+  "pie_icono": "TESLA · SPACEX · WSJ",
+  "frase": "Tesla y SpaceX, cerca de una fusión 100 % en acciones",
+  "t1": "TESLA + SPACEX",
+  "t2": "FUSIÓN EN ACCIONES",
   "rows": [
    {
-    "n": "BTC",
-    "s": "EN TESORERÍA",
-    "p": "850.849",
+    "n": "TESLA",
+    "s": "PREAPERTURA",
+    "p": "+4 %",
     "c": "",
-    "cc": "r"
+    "cc": "v"
    }
   ],
-  "dir": "down",
-  "pct_etq": "FONDOS MSCI"
+  "dir": "up",
+  "pct_etq": "VOTO NECESARIO"
  }
 }

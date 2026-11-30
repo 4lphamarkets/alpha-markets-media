@@ -302,5 +302,21 @@
   "concepto": "Portada diseño poster: STRATEGY EXPULSADA DE MSCI",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-11-30T14:15:02",
+  "slug": "2026_11_30_tesla_spacex_fusion",
+  "arquetipo": "est_noticia",
+  "concepto": "Portada diseño noticia: TESLA + SPACEX FUSIÓN EN ACCIONES",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-11-30T14:15:02",
+  "slug": "2026_11_30_tesla_spacex_fusion",
+  "arquetipo": "est_poster",
+  "concepto": "Portada diseño poster: TESLA + SPACEX FUSIÓN EN ACCIONES",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

@@ -1,0 +1,87 @@
+{
+ "slug": "2026_11_30_tesla_spacex_fusion",
+ "titulo_seo": "Tesla y SpaceX: ¿la mayor fusión de la historia?",
+ "descripcion": "Según el Wall Street Journal, Tesla y SpaceX están cerca de cerrar una fusión 100 % en acciones. 🚀⚡\n\nTodavía no hay acuerdo definitivo: podría llegar antes de fin de año o poco después. Los consejos de ambas empresas crearon comités especiales en octubre y Musk avisó de que en Tesla hace falta el voto favorable del 50 % de todas las acciones, un listón alto. Aun así, Tesla sube más de un 4 % antes de la apertura de Wall Street.\n\n¿Fusión del siglo o castillo en el aire? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "tesla",
+  "spacex",
+  "elonmusk",
+  "fusion",
+  "wallstreet",
+  "acciones",
+  "bolsa",
+  "nasdaq",
+  "mercadosfinancieros",
+  "inversiones",
+  "finanzas",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "Tesla SpaceX fusión",
+  "fusión Tesla SpaceX Wall Street Journal",
+  "Elon Musk Tesla SpaceX",
+  "TSLA preapertura",
+  "SpaceX SPCX"
+ ],
+ "portada": {
+  "t1": "TESLA + SPACEX",
+  "t2": "FUSIÓN EN ACCIONES",
+  "tag": "WSJ · 30-NOV",
+  "sub": "Cerca de una fusión <b>100 % en acciones</b>, sin acuerdo definitivo",
+  "rows": [
+   {
+    "n": "TESLA",
+    "s": "PREAPERTURA",
+    "p": "+4 %",
+    "c": "",
+    "cc": "v"
+   }
+  ],
+  "dir": "up",
+  "iconos": [
+   "bolt",
+   "rocket"
+  ],
+  "estilos": [
+   "noticia",
+   "poster"
+  ]
+ },
+ "portada4": {
+  "fecha": "30 NOV 2026",
+  "kicker": "TESLA + SPACEX",
+  "fuente": "Wall Street Journal · Cointelegraph · Investing.com",
+  "cifra": "100 %",
+  "cifra_unidad": "EN ACCIONES",
+  "pregunta": "¿Tesla y *SpaceX*, una sola empresa?",
+  "sub": "El WSJ dice que están <b>cerca de una fusión</b> 100 % en acciones. Aún sin acuerdo definitivo.",
+  "pct": 50,
+  "pct_texto": "DE TODAS LAS ACCIONES",
+  "pct_pie": "VOTO FAVORABLE EN TESLA",
+  "antes": {
+   "t": "ACUERDO DEFINITIVO",
+   "v": "NO"
+  },
+  "hoy": {
+   "t": "PLAZO POSIBLE",
+   "v": "FIN AÑO"
+  },
+  "versus_pie": "SEGÚN EL WSJ",
+  "icono": "rocket",
+  "pie_icono": "TESLA · SPACEX · WSJ",
+  "frase": "Tesla y SpaceX, cerca de una fusión 100 % en acciones",
+  "t1": "TESLA + SPACEX",
+  "t2": "FUSIÓN EN ACCIONES",
+  "rows": [
+   {
+    "n": "TESLA",
+    "s": "PREAPERTURA",
+    "p": "+4 %",
+    "c": "",
+    "cc": "v"
+   }
+  ],
+  "dir": "up",
+  "pct_etq": "VOTO NECESARIO"
+ }
+}
