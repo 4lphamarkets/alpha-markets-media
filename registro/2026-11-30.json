@@ -13,6 +13,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo alerta): BITCOIN PEOR MES — noviembre -23%, peor mes desde jun-2022; ETF spot BTC salidas netas -5.780M$ (récord, 8 sesiones; anterior 4.510M$); Fear&Greed 19. Fuentes KuCoin 30-11, CoinGecko/agentic-blog. Programada 10:30, Metricool id 447377995 (uuid 7399733709302548647)."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 = BITCOIN 15 MIN (velas 6 h, ref 09:00 $59,638 -> $59,266, -0,62%; máx 60.465, mín 59.201). Datos CoinMarketCap 11:05. Programada 11:35, Metricool id 447450918 (uuid -2122028628116159127)."
   }
  },
  "noticias": [
@@ -40,9 +44,14 @@
    "titular": "Bitcoin cierra su peor mes desde 2022 (-23%) con salidas récord de ETF",
    "hora_pub": "10:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BTC 15 MIN: -0,62% desde las 09:00 ($59.266)",
+   "hora_pub": "11:35",
+   "tipo": "btc15m"
   }
  ],
  "btc15m": {
-  "manana": "11:00"
+  "manana": "11:00 (hecho)"
  }
 }
