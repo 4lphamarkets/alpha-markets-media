@@ -21,6 +21,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 (estilo poster): NASDAQ casi 23 horas, sesión nocturna desde dom 6-dic 21:00 ET (03:00 Madrid lun 7), hasta 4:00 ET, sujeto a condiciones de lanzamiento. Fuentes CoinDesk 30-11, Euronews 18-08. Programada 12:30, Metricool id 447536998 (uuid -6737049860722766384)."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo gigante): FUTUROS NASDAQ SUBEN +0,71% (Nasdaq 100 E-mini), S&P 500 +0,37%, Dow +0,13% a las 5:01 ET (11:01 Madrid), la IA se estabiliza tras un mes duro, Wall Street abre 15:30. Fuentes Reuters (wkzo.com 30-11, 5:34) y CoinDesk 30-11 (rebote de la IA, futuros al alza). Programada 13:30, Metricool id 447625691 (uuid 5772944777620442851)."
   }
  },
  "noticias": [
@@ -57,6 +61,11 @@
   {
    "titular": "Nasdaq casi 23 horas desde el 6 dic",
    "hora_pub": "12:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Futuros Nasdaq suben +0,71% antes de abrir Wall Street (IA se estabiliza)",
+   "hora_pub": "13:30",
    "tipo": "historia"
   }
  ],
