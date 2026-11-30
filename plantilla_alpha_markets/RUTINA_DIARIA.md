@@ -1,4 +1,6 @@
-# RUTINA DIARIA v28 — ALPHA MARKETS (desde el 29-11-2026)
+# RUTINA DIARIA v29 — ALPHA MARKETS (desde el 30-11-2026)
+
+> **v29 (30-11-2026, orden de Antonio): 5 VÍDEOS AL DÍA, TODOS LOS DÍAS (2 de mañana + 3 de tarde/noche) y CONTROL ANTI-ERRORES (§5b).** Motivo: los ~121.000 créditos mensuales de ElevenLabs sobraban (~44.000 sin gastar al mes con 4 vídeos). Se añade el **Vídeo E** (L-V: hueco 19:00 → publica 21:00) y en fin de semana pasan a ser 3 vídeos nuevos + los 2 de la cola atemporal. Las horas de publicación de vídeos (09:00, 12:00, 15:30, 18:30, 21:00) quedan siempre ≥30 min de cualquier historia. Ese mismo día, un vídeo salió con un error de calendario («hoy cierra Wall Street» cuando abría a las 15:30): por eso **toda noticia debe estar actualizada, contrastada y sin errores** (§5b es obligatorio antes de generar audio y antes de publicar).
 
 > **v28 (29-11-2026, orden de Antonio):** de **CADA vídeo** se generan **4 portadas radicalmente distintas entre sí** (`scripts/portadas4.py`, ver §5). Claude elige la mejor para subir el vídeo automáticamente (Instagram + YouTube) y **las 4 se entregan a Antonio** (chat + carpeta del Escritorio) para que pueda cambiarla si quiere.
 
@@ -18,37 +20,41 @@ Zona horaria: Europe/Madrid. Metricool: blogId 8199629. Instagram @4lphamarkets 
 ## 1. Mapa de huecos — LUNES a VIERNES
 | Hora (Madrid) | Qué hacer | Se publica a |
 |---|---|---|
-| 06:00 | Vídeo A (el más importante de la noche/mañana temprana) | 09:00 |
-| 09:00 | Historia 1 (noticia fresca) **y después** Vídeo B | historia 09:30 · vídeo 12:00 |
+| 06:00 | Vídeo A (el más importante de la noche/mañana temprana) · **mañana 1** | 09:00 |
+| 09:00 | Historia 1 (noticia fresca) **y después** Vídeo B · **mañana 2** | historia 09:30 · vídeo 12:00 |
 | 10:00 | Historia 2 | 10:30 |
 | 11:00 | Historia 3 (una de las dos de la mañana es la **gráfica BTC 15 MIN**, al azar) | 11:30 |
 | 12:00 | Historia 4 | 12:30 |
 | 13:00 | Historia 5 | 13:30 |
-| 14:00 | Vídeo C (noticia de la apertura de Wall Street / mañana) | 15:30 |
+| 14:00 | Vídeo C (noticia de la apertura de Wall Street / mañana) · **tarde 1** | 15:30 |
 | 15:00 | Historia 6 | 16:00 |
-| 16:00 | Historia 7 **y después** Vídeo D | historia 17:00 · vídeo 18:30 |
+| 16:00 | Historia 7 **y después** Vídeo D · **tarde 2** | historia 17:00 · vídeo 18:30 |
 | 17:00 | Historia 8 (una de las de la tarde es la **gráfica BTC 15 MIN**, al azar) | 18:00 |
 | 18:00 | Historia 9 | 19:00 |
-| 19:00 | Historia 10 | 20:00 |
+| 19:00 | Historia 10 **y después** Vídeo E (**NUEVO v29**: «qué pasa mañana»: evento/calendario con hora, o la noticia fuerte de la tarde) · **tarde 3** | historia 20:00 · vídeo 21:00 |
 | 21:00 | Historias de precios: leer precios ~21:20 y publicar **"Cripto hoy" a las 21:30** y **"Wall Street hoy" a las 21:31** | 21:30 / 21:31 |
 
 Notas L-V:
 - Si en un hueco de historia la mejor noticia es de última hora y crítica (hackeo grande, ETF, caída/subida >5 %, decisión de la SEC/Fed, quiebra, etc.), **priorizarla**: publicarla a +5 min en vez de la hora prevista, y la noticia que iba a tocar pasa al hueco siguiente si sigue vigente.
 - Las historias del hueco 09:00…13:00 (mañana) y 15:00…19:00 (tarde): la tarde busca noticias que hayan pasado por la mañana o en la apertura de Wall Street, y **jamás repite** una noticia ya publicada (consultar el registro del día).
-- Los vídeos A, B, C y D duran **máximo 40 s**, con las reglas y el **estilo dinámico** de la plantilla (`montar.py … dinamico`, `entrega.py`, `qa_video.py`): ilustrar con imagen/animación TODO lo que se nombra, nunca >3 s con la pantalla quieta, gráfica/ruleta si hay BTC/ETH/bolsa, `crash` si es una caída. Cada vídeo sale de una de las noticias ya vistas ese día (las más importantes).
-- Entre semana también se puede añadir algún vídeo atemporal de la cola (carpeta de vídeos atemporales del Escritorio) si hay hueco y sin pasar de 5 vídeos al día; así se acaba la carpeta.
+- Los vídeos A, B, C, D y E duran **máximo 40 s**, con las reglas y el **estilo dinámico** de la plantilla (`montar.py … dinamico`, `entrega.py`, `qa_video.py`): ilustrar con imagen/animación TODO lo que se nombra, nunca >3 s con la pantalla quieta, gráfica/ruleta si hay BTC/ETH/bolsa, `crash` si es una caída. Cada vídeo sale de una de las noticias ya vistas ese día (las más importantes).
+- **L-V: 5 vídeos nuevos (A-E) y ninguno de la cola atemporal** (ya se llega al tope de 5). Cada vídeo es de una noticia/tema distinto; el E mira hacia mañana (calendario, evento con hora) y no repite el tema de A-D. Si a las 19:00 no hay candidata que supere el filtro y el §5b, no se gastan créditos: se hace solo la historia y se anota el motivo.
+- Reparto de publicación (nunca coincide con una historia, mínimo 30 min): vídeos 09:00 · 12:00 · 15:30 · 18:30 · 21:00; historias 09:30 · 10:30 · 11:30 · 12:30 · 13:30 · 16:00 · 17:00 · 18:00 · 19:00 · 20:00 · 21:30 · 21:31.
+- **Candidatas del día:** el hueco de las 06:00 apunta en el registro (`candidatas`) 6-8 noticias puntuadas con el filtro (≥70 vídeo), con sus fuentes; cada hueco de vídeo toma la mejor no usada y la refresca con una búsqueda nueva antes de escribir el guion. 5 temas distintos al día, mezcla cripto/bolsa según el modo del día.
 
 ## 2. Mapa de huecos — SÁBADO y DOMINGO
 | Hora (Madrid) | Qué hacer | Se publica a |
 |---|---|---|
+| 07:00 | **Vídeo W1** (noticia cripto más importante de la noche) · mañana 1 | 09:00 |
 | 09:00 | Historia 1 | 10:00 |
-| 11:00 | Vídeo nuevo del día (la noticia cripto más importante) | 12:00 |
+| 11:00 | **Vídeo W2** (la noticia cripto más importante de la mañana) · mañana 2 | 12:00 |
 | 13:00 | Historia 2 | 14:00 |
+| 15:00 | **Vídeo W3** (noticia/tema de la tarde o «qué pasa el lunes») · tarde 3 | 18:30 |
 | 17:00 | Historia 3 | 18:00 |
 | 21:00 | Leer precios ~21:40 y publicar historia **"Cripto hoy" a las 22:00** | 22:00 |
-Además (ya están programados en Metricool, no hay que hacer nada salvo comprobar que han salido): vídeos atemporales de la cola a las 16:00 y 20:00. **Máximo 3 vídeos al día en fin de semana.**
+Además (ya están programados en Metricool, no hay que hacer nada salvo comprobar que han salido): vídeos atemporales de la cola a las 16:00 y 20:00. **Fin de semana v29: 5 vídeos al día = 3 nuevos (W1 09:00, W2 12:00, W3 18:30) + los 2 de la cola (16:00 y 20:00).** Si la cola atemporal se acaba o hay un hueco, se sustituye por un vídeo nuevo con el mismo procedimiento (nunca más de 5 al día).
 Fin de semana = modo 100 % cripto. Si hay una noticia crítica, priorizarla igual.
-Las horas de ejecución de fin de semana: el reloj se despierta cada hora, pero en fin de semana solo actúa en 09:00, 11:00, 13:00, 17:00 y 21:00; en el resto termina sin hacer nada.
+Las horas de ejecución de fin de semana: el reloj se despierta cada hora, pero en fin de semana solo actúa en 07:00, 09:00, 11:00, 13:00, 15:00, 17:00 y 21:00; en el resto termina sin hacer nada.
 
 ## 3. Cómo se hace una HISTORIA de noticia (just-in-time) — v27: CADA UNA, UN DISEÑO RADICALMENTE DISTINTO
 1. **Buscar la noticia más fresca** (últimos 30-60 min) justo antes: WebSearch (modo `extended` si lo normal sale flojo). Solo dos nichos: **cripto** y **acciones/índices de EEUU**. Relevantes, con atención real, verificadas en 2 fuentes si es posible. Descartar las ya publicadas hoy (registro) y las de más de 12 h (salvo que sigan siendo el tema del día).
@@ -74,6 +80,19 @@ Seguir `FLUJO_DE_TRABAJO.md` con `montar.py … dinamico` / `entrega.py` / `qa_v
 - Vídeos de la cola atemporal: no se generan; ya están programados en Metricool. Si se quiere usar uno entre semana, reprogramarlo con `updateScheduledPost` (necesita el `info` completo original; el `id` cambia, el `uuid` no).
 - Dos vídeos del mismo día jamás deben ser de la misma noticia.
 
+## 5b. CONTROL ANTI-ERRORES (v29, obligatorio en cada vídeo e historia de noticia)
+Origen: el 30-11-2026 un vídeo decía «hoy cierra Wall Street» y la bolsa abría a las 15:30; hubo que borrarlo y rehacerlo (507 créditos y 40 min). Antes de generar el audio y otra vez antes de programar:
+1. **Tabla de hechos.** Escribir en el registro (`hechos`) cada afirmación del guion con su fuente y la fecha/hora de la fuente. Lo que no tenga fuente, se quita.
+2. **Actualidad.** Noticia de las últimas 12 h (vídeos: hasta 24 h si sigue siendo el tema del día). Fecha y día de la semana de **cada** evento citado, comprobados contra el calendario real (¿hoy es festivo en EEUU?, ¿qué día cae «el jueves»?). Nunca escribir «cierra/abre/hoy/mañana/viernes» sin verificar día y hora de Madrid: **Wall Street abre 15:30 y cierra 22:00 hora de Madrid** (en festivo, no abre). Los cierres de índices y de MSCI/S&P ocurren al terminar la sesión, no antes.
+3. **Contrastada.** **Mínimo 2 fuentes independientes y fiables** (Reuters, Bloomberg, CNBC, CoinDesk, Cointelegraph, The Block, comunicados oficiales: SEC, Fed, MSCI, bolsas, empresas). Agregadores, resúmenes automáticos o blogs (KuCoin news, substacks, «live briefs») solo valen como pista, nunca como única fuente. Si dos fuentes discrepan en una cifra, se usa la oficial o se omite la cifra.
+4. **Cifras.** Cada cifra se rastrea a su fuente y se recalcula (porcentajes, sumas). Precios y % de índices: leídos del navegador integrado en el momento. Una cifra sin fecha de corte se escribe con ella («a 20 de noviembre»).
+5. **Lo no confirmado se dice como no confirmado.** Audiencias sin fecha firme, rumores y «según fuentes» se redactan en condicional o se descartan; nunca como hecho. Sin consejos de inversión ni promesas.
+6. **Revisión del guion final** frase a frase contra la tabla de hechos, y del **audio transcrito** (`transcribir.py`) contra el guion (nombres y cifras). Si el audio dice algo distinto de lo verificado y es grave, avisar en el registro; no regenerar salvo error de hecho (cada audio gasta créditos).
+7. **Revisión visual** (hoja de contacto y fotogramas finales): cifras y medidores terminan en el valor correcto, sin solapes con subtítulos, textos de sellos/portadas sin las palabras «cierre/abre» incorrectas, portadas con la fecha del día y sin etiquetas heredadas de otra plantilla.
+8. **Descripción y portadas** con las mismas reglas (sin «tras el cierre» si no es cierto, aviso «esto no es consejo financiero» al final).
+9. **Si no hay noticia que cumpla 2 y 3, no se hace el vídeo**: se hace una historia más o se pasa al siguiente hueco. Mejor 4 vídeos buenos que 5 con un error.
+10. **Si se detecta un error ya publicado**: corregir de inmediato, avisar a Antonio (notificación push) y anotarlo en el registro. Las publicaciones ya salidas no se pueden editar con las herramientas: se rehace la pieza y se avisa para que se borre la antigua.
+
 ## 6. Historias de precios (cierre del día)
 Generador: `plantilla-historias/build_story.py` (ver `plantilla-historias/PROCEDIMIENTO.md`).
 - **Cripto hoy:** BTC, ETH, HYPE, SOL, BNB, LIT (Lighter) + Fear & Greed abajo del todo. Datos de coinmarketcap.com (navegador integrado).
@@ -95,4 +114,4 @@ Generador: `plantilla-historias/build_story.py` (ver `plantilla-historias/PROCED
 Estructura mínima: `{"fecha": "...", "modo": "cripto+bolsa|cripto", "huecos": {"06:00": {"estado": "ok|error|omitido", "detalle": "..."}}, "noticias": [{"titular": "...", "hora_pub": "...", "tipo": "historia|video|btc15m"}], "btc15m": {"manana": "11:00", "tarde": "17:00"}}`. Hacer `git pull --rebase` antes y push después.
 
 ## 9. Resumen final
-A las 21:00 L-V (tras publicar los precios) dejar al dueño un resumen de 5 líneas en el chat: qué salió bien, qué falló, créditos ElevenLabs restantes y cola Metricool de mañana.
+A las 21:00 L-V (tras publicar los precios) dejar al dueño un resumen de 5 líneas en el chat: qué salió bien, qué falló, créditos ElevenLabs restantes (objetivo: llegar al 19-dic con <10.000 sobrantes) y cola Metricool de mañana.
