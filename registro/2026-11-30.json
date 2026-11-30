@@ -25,7 +25,8 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 5 (estilo gigante): FUTUROS NASDAQ SUBEN +0,71% (Nasdaq 100 E-mini), S&P 500 +0,37%, Dow +0,13% a las 5:01 ET (11:01 Madrid), la IA se estabiliza tras un mes duro, Wall Street abre 15:30. Fuentes Reuters (wkzo.com 30-11, 5:34) y CoinDesk 30-11 (rebote de la IA, futuros al alza). Programada 13:30, Metricool id 447625691 (uuid 5772944777620442851)."
-  }
+  },
+  "nota_portadas": "Reels 10:12 y 12:00 salieron con la misma portada crema (nº1). 12:00 ya publicado, no modificable. Regla añadida a RUTINA §5: la portada nunca debe parecerse a la del reel anterior. Siguiente vídeo: usar diseño distinto del claro editorial (p. ej. reloj rojo / anillo % / versus)."
  },
  "noticias": [
   {
