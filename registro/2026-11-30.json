@@ -50,6 +50,10 @@
   "19:00": {
    "estado": "ok",
    "detalle": "Historia 10 (estilo poster): EL DÓLAR SUBE A MÁXIMOS, DXY 104,39 +0,4% (máx. desde inicio 2º mandato Trump; CoinDesk live 30-11 10:51 EST), DXY +2,2% en noviembre (Reuters 30-11), BTC $58.850 -1,6% 24h. Programada 20:00, Metricool id 448200492 (uuid -999053124840895766). VÍDEO E (martes 1-dic, cita semana clave): Jensen Huang, entrevista a puerta cerrada ante comisiones de la Cámara, mañana 15:00 Madrid (9:00 ET), 30 min antes de abrir Wall Street; jueves 3-dic audiencia pública Senado según AFP (por confirmar). ISM no verificado: omitido. Modo dinámico 34,6 s. Audio 532 créditos (~87.890 restantes). Portada subida nº2 (candado rojo, distinta de la versus del vídeo D); las 4 entregadas. Programado 21:00 IG Reel + YT Short, Metricool id 448218025 (uuid 5162699091282578227). Carpeta Escritorio 2026_11_30_huang_congreso_1_diciembre."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Precios leídos 21:06-21:08 (CMC / Investing). Cripto hoy: BTC $58.078 -3,97%, ETH $1.621 -2,82%, F&G 8 (miedo extremo); programada 21:30, Metricool id 448369539 (uuid 2665463782088917826). Wall Street hoy: S&P 7.350 +0,72%, Nasdaq 24.440 +1,29%, ANT +11,92%, GOOGL +6,31%; programada 21:31, Metricool id 448369569 (uuid 4042034417715662382). NVDA releída (primera lectura daba 0%): +0,05%."
   }
  },
  "noticias": [
