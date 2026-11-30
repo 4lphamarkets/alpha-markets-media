@@ -5,6 +5,10 @@
   "06:00": {
    "estado": "ok",
    "detalle": "Vídeo A: MSCI expulsa a Strategy de sus índices (cierre 30-11): 850.849 BTC, JPMorgan ~2.800M$ ventas pasivas de acciones, fondos MSCI 3,1% de acciones (<1 día volumen), también Metaplanet y Upexi. Fuentes Cointelegraph 12-11, Motley Fool 21-11, KuCoin 30-11. Modo dinámico 37,2 s. Portada subida: nº1 (claro editorial); las 4 entregadas. Programado 09:00: IG Reel + YT Short id 447196946. Audio 595 créditos (~90.650 restantes aprox.). Carpeta Escritorio 2026_11_30_msci_strategy_indices."
+  },
+  "09:00": {
+   "estado": "parcial",
+   "detalle": "Historia 1 (estilo noticia): Wall Street rebota, cierre viernes S&P +1,60% / Nasdaq +2,31% / Dow +1,18% (KuCoin, Trading Economics). Programada 09:30, Metricool id 447317350. Vídeo B pendiente (publicar 12:00)."
   }
  },
  "noticias": [
@@ -12,6 +16,11 @@
    "titular": "MSCI expulsa a Strategy de sus índices hoy: ¿venta forzada de bitcoin?",
    "hora_pub": "09:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Wall Street rebota: S&P +1,6%, Nasdaq +2,3% el viernes",
+   "hora_pub": "09:30",
+   "tipo": "historia"
   }
  ]
 }
