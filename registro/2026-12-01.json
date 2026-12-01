@@ -29,6 +29,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 5 (estilo gigante) 'ETFs BITCOIN: 9 DÍAS DE SALIDAS': -423M$ lunes 30-nov (9ª sesión seguida), noviembre -6,2B$ récord, IBIT -410M$, BTC -23% en noviembre. Fuentes CoinDesk 1-dic 06:43 ET (Farside) + crypto.news 1-dic 05:56 UTC (SoSoValue), ambas leídas. Programada 13:30, Metricool id 449294057."
+  },
+  "14:00": {
+   "estado": "ok (atemporal, sin vídeo nuevo)",
+   "detalle": "Vídeo C: sin noticia fresca que pase §5b (BTC peor mes desde jun-2022 y ETF -6,2B ya cubiertos en historias 4/5 y vídeo A/extra; cifra -24% y 55% en pérdidas solo en The Block; Trump Media ya fue vídeo). v32: se sube atemporal 'ETF vs fondo indexado: diferencia fiscal' (carpeta PENDIENTES/FISALIDAD ETF VS FONDO), reprogramado del 19-12 16:00 a hoy 15:30. Metricool IG 449377233, YT 449377455. Sin gasto de créditos ElevenLabs. Portada la ya programada. Candidata mañana: Malaysia ETF 2-dic."
   }
  },
  "noticias": [
@@ -66,6 +70,11 @@
    "titular": "ETFs Bitcoin: 9 días de salidas (-423M$, nov -6,2B$)",
    "hora_pub": "13:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "ETF vs fondo indexado: diferencia fiscal en España (atemporal)",
+   "hora_pub": "15:30",
+   "tipo": "video"
   }
  ],
  "hechos_videoA": {
