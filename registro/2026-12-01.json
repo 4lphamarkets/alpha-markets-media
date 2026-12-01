@@ -21,6 +21,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 (estilo poster) 'STRATEGY COMPRA 1.195 BTC': 71,5M$ (23-29 nov, precio medio compra de la semana 59.842$), total 852.500 BTC, compra media 75.424$, pérdida latente ~13,5B$ (The Block). Fuentes The Block 30-nov 8:08 ET + Cointelegraph 30-nov + 8-K SEC. Noticia de ~22 h, tema del día (MSCI). Programada 12:30, Metricool id 449211269."
+  },
+  "EXTRA_hype_etf": {
+   "estado": "ok",
+   "detalle": "Vídeo extra pedido por Antonio (en lugar del B omitido): Franklin Crypto Index ETF (EZPZ) añade HYPE como 8º activo desde 1-dic (The Block y Crypto Briefing, 25-nov; suplemento de folleto SEC). 34,6 s, audio 501 créditos (~87.400 restantes). Programado IG Reel + YT Short 12:38 (Metricool ids 449249705 / 449249730). 7 portadas (primera vez v31); subida nº6 'movil'. Carpeta Escritorio 2026_12_01_etf_franklin_ezpz_hyperliquid."
   }
  },
  "noticias": [
@@ -48,6 +52,11 @@
    "titular": "Strategy compra 1.195 BTC (852.500 en total)",
    "hora_pub": "12:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "HYPE entra en el ETF EZPZ de Franklin Templeton",
+   "hora_pub": "12:38",
+   "tipo": "video"
   }
  ],
  "hechos_videoA": {
