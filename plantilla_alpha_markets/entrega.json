@@ -1,16 +1,16 @@
 {
- "slug": "2026_11_30_huang_congreso_1_diciembre",
- "titulo_seo": "Jensen Huang ante el Congreso mañana a las 15:00",
- "descripcion": "Mañana martes 1 de diciembre, a las 15:00 (hora de Madrid), Jensen Huang tiene una entrevista a puerta cerrada con comisiones de la Cámara de Representantes de EEUU sobre las ventas de chips de Nvidia a China. 🏛️💻\n\nEmpieza media hora antes de que abra Wall Street (15:30). Según AFP, el jueves 3 habría además una audiencia pública en el Senado, fecha pendiente de confirmar.\n\nUna citación no es una sentencia: hoy nadie sabe qué dirá. ¿Cómo crees que lo recibirá el mercado? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_01_huang_ism_tres_citas_hoy",
+ "titulo_seo": "Hoy hay 3 citas en Wall Street: Huang, ISM y empleo",
+ "descripcion": "Martes 1 de diciembre, tres citas para Wall Street y bitcoin. ⏰\n\n🕒 15:00 (Madrid): Jensen Huang, CEO de Nvidia, declara a puerta cerrada ante las comisiones de la Cámara de Representantes sobre los chips que llegaron a China. Según el comité, será bajo juramento y podría durar unas siete horas.\n\n🕓 16:00 (Madrid): ISM manufacturero de EEUU. El mercado espera 55,2 frente al 55,5 anterior. A la misma hora, JOLTS (ofertas de empleo): previsión de 7,49 millones.\n\n🏛️ Jueves 3 de diciembre: Huang vuelve a declarar, esta vez en público, ante el Senado.\n\n¿Sorpresa o calma? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
   "nvidia",
   "jensenhuang",
-  "congreso",
-  "china",
-  "chips",
+  "ism",
   "wallstreet",
+  "bitcoin",
   "bolsa",
-  "nasdaq",
+  "acciones",
+  "economia",
   "mercadosfinancieros",
   "inversiones",
   "finanzas",
@@ -18,29 +18,29 @@
  ],
  "palabras_clave": [
   "Jensen Huang Congreso",
+  "ISM manufacturero diciembre",
   "Nvidia China chips",
-  "Huang 1 de diciembre",
-  "Wall Street apertura 15:30",
-  "audiencia Senado Nvidia"
+  "JOLTS ofertas de empleo",
+  "Wall Street hoy"
  ],
  "portada": {
-  "t1": "JENSEN HUANG",
-  "t2": "AL CONGRESO",
-  "tag": "MAÑANA 15:00",
-  "sub": "Entrevista a <b>puerta cerrada</b> por los chips de Nvidia a China",
+  "t1": "HOY 3 CITAS",
+  "t2": "HUANG · ISM · EMPLEO",
+  "tag": "HOY 15:00",
+  "sub": "Huang declara <b>15:00</b>, ISM y JOLTS <b>16:00</b>",
   "rows": [
    {
-    "n": "MAÑANA",
-    "s": "HORA MADRID",
-    "p": "15:00",
+    "n": "ISM",
+    "s": "PREVISIÓN",
+    "p": "55,2",
     "c": "",
-    "cc": "v"
+    "cc": ""
    }
   ],
   "dir": "up",
   "iconos": [
-   "bank",
-   "lock"
+   "clock",
+   "bank"
   ],
   "estilos": [
    "noticia",
@@ -48,34 +48,34 @@
   ]
  },
  "portada4": {
-  "fecha": "30 NOV 2026",
-  "kicker": "MAÑANA · 1 DIC",
-  "fuente": "Cámara de Representantes · AFP",
+  "fecha": "1 DIC 2026",
+  "kicker": "HOY · 3 CITAS",
+  "fuente": "Investing.com · TokenPost · GSM Global",
   "cifra": "15:00",
-  "cifra_unidad": "HORA DE MADRID",
-  "pregunta": "¿Qué dirá *Huang* mañana?",
-  "sub": "Entrevista a <b>puerta cerrada</b> a las <b>15:00</b>, media hora antes de que abra Wall Street.",
+  "cifra_unidad": "HUANG, A PUERTA CERRADA",
+  "pregunta": "¿Qué pasa *hoy* a las 15:00 y a las 16:00?",
+  "sub": "Huang declara ante el Congreso a las <b>15:00</b>; a las <b>16:00</b>, ISM y empleo.",
   "antes": {
-   "t": "CONGRESO · HUANG",
-   "v": "15:00"
+   "t": "ISM ANTERIOR",
+   "v": "55,5"
   },
   "hoy": {
-   "t": "WALL STREET ABRE",
-   "v": "15:30"
+   "t": "ISM PREVISIÓN",
+   "v": "55,2"
   },
-  "versus_pie": "MEDIA HORA ANTES DE LA APERTURA",
-  "icono": "lock",
-  "pie_icono": "PUERTA CERRADA · CHIPS A CHINA",
-  "frase": "Huang, a puerta cerrada ante el Congreso a las 15:00",
-  "t1": "HUANG",
-  "t2": "AL CONGRESO 15:00",
+  "versus_pie": "HOY A LAS 16:00 (MADRID)",
+  "icono": "clock",
+  "pie_icono": "HUANG · ISM · JOLTS",
+  "frase": "Hoy: Huang 15:00, ISM y empleo 16:00",
+  "t1": "HOY 3 CITAS",
+  "t2": "HUANG · ISM · EMPLEO",
   "rows": [
    {
-    "n": "MAÑANA",
-    "s": "HORA MADRID",
-    "p": "15:00",
+    "n": "ISM",
+    "s": "PREVISIÓN",
+    "p": "55,2",
     "c": "",
-    "cc": "v"
+    "cc": ""
    }
   ],
   "dir": "up"
