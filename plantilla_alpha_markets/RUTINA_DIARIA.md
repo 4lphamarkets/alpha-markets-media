@@ -12,6 +12,8 @@ Una sola tarea programada ("RELOJ ALPHA MARKETS") se despierta cada hora en punt
 
 Zona horaria: Europe/Madrid. Metricool: blogId 8199629. Instagram @4lphamarkets + YouTube.
 
+> **v31b (1-12-2026, orden de Antonio): carpeta `C:\Users\orden\Desktop\PENDIENTES DE SUBIR` = cola de vídeos atemporales.** Se pueden subir **cualquier día** (también entre semana) cuando encaje. Mantenimiento (cada vez que se toque la cola y a las 21:00): comprobar en Metricool (`getScheduledPosts`) qué vídeos ya están PUBLISHED y **borrar su carpeta** del Escritorio (`device_request_delete_permission` + `rm`); los PENDING (programados) se conservan hasta que salgan. Estado 1-12: borrados HL STRATEGIES, saylor_tomlee, trump_media_bonos_tae, visa_usdpt_western_union (publicados). Programados y pendientes de salir: BTC Y HYPE (12-12 20:00), ETF VS FONDO (12-13 20:00), FISALIDAD ETF VS FONDO (12-19 16:00), RAINBOW (12-13 16:00; ojo: la carpeta tiene una versión NEON más nueva que la programada, sin subir), SATOSHI (reel 12-19 20:00; el vídeo largo se sube a mano a YouTube), TXFLOW (12-12 16:00), hyperliquid_strategies_cftc (12-05 16:00), strategy_compra_bitcoin (12-06 16:00).
+
 ## 0. Al despertar (siempre, ≤2 min)
 1. Hora y día de la semana de Madrid: `TZ=Europe/Madrid date`. Si la hora no está en la tabla, no hay nada que hacer: termina.
 2. Clonar el repo (`GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/4lphamarkets/alpha-markets-media`) y leer `registro/AAAA-MM-DD.json` de hoy (qué se ha hecho ya: noticias usadas, huecos hechos, vídeos). **Si el hueco ya consta como hecho, no repetirlo** (otra ejecución pudo adelantarse).
