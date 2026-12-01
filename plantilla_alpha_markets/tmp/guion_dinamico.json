@@ -1,353 +1,41 @@
-{
- "audio": "tmp/voz.mp3",
- "tag": "ETF + HYPE",
- "scenes": [
-  {
-   "id": "s1",
-   "a": 0.0,
-   "tag": "ETF + HYPE",
-   "mood": "green",
-   "comps": [
-    {
-     "type": "logo",
-     "src": "img/logos/hyperliquid.png",
-     "size": 420,
-     "y": 340,
-     "at": 0.05,
-     "enter": "zoom",
-     "bg": "#0d2b24"
-    },
-    {
-     "type": "stamp",
-     "text": "¿UN ETF CON HYPE?",
-     "tone": "gold",
-     "size": 110,
-     "y": 960,
-     "at": 0.6,
-     "rot": -4
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.1,
-     "type": "flash",
-     "color": "#34F5B0"
-    }
-   ],
-   "segs": [
-    [
-     0.05,
-     2.16,
-     "¿Un *ETF* con *Hyperliquid* dentro?"
-    ]
-   ]
-  },
-  {
-   "id": "s2",
-   "a": 2.4,
-   "tag": "EZPZ · 1 DIC",
-   "mood": "green",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "rocket",
-     "size": 360,
-     "x": 800,
-     "y": 330,
-     "at": 0.2,
-     "enter": "slam",
-     "anim": "bob"
-    },
-    {
-     "type": "stamp",
-     "text": "FRANKLIN TEMPLETON",
-     "tone": "white",
-     "size": 84,
-     "y": 420,
-     "at": 0.5,
-     "rot": -3
-    },
-    {
-     "type": "odo",
-     "value": "8",
-     "suffix": " CRIPTOS",
-     "size": 190,
-     "y": 760,
-     "at": 3.4,
-     "color": "#34F5B0",
-     "dur": 1.6
-    }
-   ],
-   "fx": [
-    {
-     "at": 5.4,
-     "type": "pump",
-     "dur": 1.4
-    }
-   ],
-   "segs": [
-    [
-     2.47,
-     9.18,
-     "Desde *hoy*, el fondo cripto de *Franklin Templeton*, el *EZPZ*, suma *HYPE* como su *octava criptomoneda*"
-    ]
-   ]
-  },
-  {
-   "id": "s3",
-   "a": 9.3,
-   "tag": "LAS 8 DEL FONDO",
-   "comps": [
-    {
-     "type": "rain",
-     "sym": "btc,eth,sol",
-     "n": 26,
-     "at": 0.2,
-     "spread": 3
-    },
-    {
-     "type": "coin",
-     "sym": "btc",
-     "size": 300,
-     "x": 300,
-     "y": 340,
-     "at": 0.3,
-     "enter": "pop",
-     "mode": "spin"
-    },
-    {
-     "type": "coin",
-     "sym": "eth",
-     "size": 300,
-     "x": 780,
-     "y": 340,
-     "at": 1.2,
-     "enter": "pop",
-     "mode": "spin"
-    },
-    {
-     "type": "coin",
-     "sym": "sol",
-     "size": 300,
-     "y": 700,
-     "at": 2.2,
-     "enter": "pop",
-     "mode": "float"
-    },
-    {
-     "type": "stamp",
-     "text": "XRP · DOGE · ADA · XLM",
-     "tone": "white",
-     "size": 70,
-     "y": 1090,
-     "at": 3.4,
-     "rot": -3
-    }
-   ],
-   "segs": [
-    [
-     9.35,
-     14.78,
-     "Ya tenía *bitcoin*, *ether*, XRP, *Solana*, Dogecoin, Cardano y Stellar"
-    ]
-   ]
-  },
-  {
-   "id": "s4",
-   "a": 14.95,
-   "tag": "ÍNDICE",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "clock",
-     "size": 380,
-     "x": 300,
-     "y": 340,
-     "at": 0.2,
-     "enter": "slam",
-     "anim": "wiggle"
-    },
-    {
-     "type": "icon",
-     "name": "scales",
-     "size": 380,
-     "x": 790,
-     "y": 340,
-     "at": 0.9,
-     "enter": "pop",
-     "anim": "bob"
-    },
-    {
-     "type": "stamp",
-     "text": "CADA TRIMESTRE",
-     "tone": "gold",
-     "size": 100,
-     "y": 820,
-     "at": 2.0,
-     "rot": -3
-    },
-    {
-     "type": "stamp",
-     "text": "PESO SEGÚN EL ÍNDICE",
-     "tone": "white",
-     "size": 60,
-     "y": 1020,
-     "at": 3.4,
-     "rot": 2
-    }
-   ],
-   "segs": [
-    [
-     15.01,
-     19.9,
-     "Sigue un *índice* y lo reequilibra *cada trimestre*, así que *HYPE* entra con su peso"
-    ]
-   ]
-  },
-  {
-   "id": "s5",
-   "a": 20.1,
-   "tag": "YA TENÍA 3 ETF",
-   "mood": "gold",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "eye",
-     "size": 420,
-     "y": 340,
-     "at": 0.1,
-     "enter": "slam",
-     "anim": "pulse"
-    },
-    {
-     "type": "stamp",
-     "text": "3 ETF PROPIOS",
-     "tone": "gold",
-     "size": 110,
-     "y": 930,
-     "at": 1.6,
-     "rot": -4
-    }
-   ],
-   "fx": [
-    {
-     "at": 1.6,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
-    }
-   ],
-   "segs": [
-    [
-     20.17,
-     20.66,
-     "*Ojo*:"
-    ],
-    [
-     20.83,
-     24.16,
-     "*HYPE* ya tenía *tres ETF* propios en EEUU"
-    ]
-   ]
-  },
-  {
-   "id": "s6",
-   "a": 24.3,
-   "tag": "DIVERSIFICADO",
-   "mood": "green",
-   "comps": [
-    {
-     "type": "rain",
-     "sym": "usd",
-     "n": 20,
-     "dir": "up",
-     "at": 0.2,
-     "spread": 2
-    },
-    {
-     "type": "icon",
-     "name": "trophy",
-     "size": 420,
-     "y": 340,
-     "at": 0.2,
-     "enter": "pop",
-     "anim": "bob"
-    },
-    {
-     "type": "stamp",
-     "text": "JUNTO A LAS GRANDES",
-     "tone": "green",
-     "size": 90,
-     "y": 960,
-     "at": 1.4,
-     "rot": -3
-    }
-   ],
-   "fx": [
-    {
-     "at": 1.2,
-     "type": "pump",
-     "dur": 1.2
-    }
-   ],
-   "segs": [
-    [
-     24.35,
-     27.8,
-     "Pero ahora entra en un fondo *diversificado*, junto a *las grandes*"
-    ]
-   ]
-  },
-  {
-   "id": "s7",
-   "a": 28.0,
-   "tag": "4LPHA MARKETS",
-   "tagTone": "g",
-   "comps": [
-    {
-     "type": "coin",
-     "sym": "btc",
-     "size": 320,
-     "y": 340,
-     "at": 0.1,
-     "mode": "float",
-     "enter": "pop"
-    },
-    {
-     "type": "follow",
-     "y": 760,
-     "at": 0.6,
-     "tapAt": 3.4
-    },
-    {
-     "type": "disc",
-     "y": 990,
-     "at": 1.2
-    },
-    {
-     "type": "icon",
-     "name": "bolt",
-     "size": 200,
-     "x": 850,
-     "y": 420,
-     "at": 3.6,
-     "enter": "slam"
-    }
-   ],
-   "segs": [
-    [
-     28.05,
-     33.44,
-     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
-    ]
-   ],
-   "fx": [
-    {
-     "at": 3.0,
-     "type": "flash",
-     "color": "#34F5B0"
-    }
-   ]
-  }
- ]
-}
+{"audio":"tmp/voz.mp3","tag":"MALASIA · ETF BTC","scenes":[
+{"id":"s1","a":0,"tag":"MAÑANA · 2 DIC","comps":[
+ {"type":"rain","sym":"btc","n":24,"at":0.4,"spread":3},
+ {"type":"coin","sym":"btc","size":430,"y":330,"at":0.05,"enter":"zoom","mode":"spin"},
+ {"type":"stamp","text":"MIÉRCOLES 2 DIC","tone":"gold","size":120,"y":900,"at":2.0,"rot":-4},
+ {"type":"icon","name":"clock","size":260,"x":820,"y":380,"at":3.6,"enter":"slam"}],
+ "fx":[{"at":2.1,"type":"zoom","dur":0.5,"amt":0.06}],
+ "segs":[[0.2,6.0,"Mañana, *miércoles 2 de diciembre*, Malasia estrena su *primer ETF de bitcoin* al contado"]]},
+{"id":"s2","a":6.37,"tag":"HALOGEN ETF","comps":[
+ {"type":"icon","name":"doc","size":400,"y":330,"at":0.1,"enter":"left","anim":"wiggle"},
+ {"type":"headline","text":"HALOGEN SHARIAH BITCOIN ETF","size":96,"y":820,"at":0.9},
+ {"type":"stamp","text":"BOLSA DE MALASIA","tone":"green","size":96,"y":1120,"at":3.0,"rot":-3}],
+ "segs":[[6.4,11.3,"Se llama *Halogen Shariah Bitcoin ETF* y cotizará en la *Bolsa de Malasia*"]]},
+{"id":"s3","a":11.73,"tag":"95% EN BITCOIN","comps":[
+ {"type":"coin","sym":"btc","size":300,"y":330,"at":0.05,"enter":"pop","mode":"beat"},
+ {"type":"odo","value":"95","suffix":"%","size":210,"y":700,"at":0.5,"color":"#34F5B0","label":"MÍNIMO INVERTIDO EN BITCOIN","dur":2.2},
+ {"type":"odo","value":"0,60","suffix":"% /AÑO","size":150,"y":1080,"at":3.4,"color":"#fff","label":"COMISIÓN DE GESTIÓN (HASTA)","dur":2.0}],
+ "segs":[[11.75,17.8,"Invierte al menos el *95%* en bitcoin y cobra hasta un *0,60%* anual"]]},
+{"id":"s4","a":18.19,"tag":"ANTES","comps":[
+ {"type":"icon","name":"lock","size":420,"y":330,"at":0.1,"enter":"slam"},
+ {"type":"stamp","text":"SOLO CUALIFICADOS","tone":"red","size":104,"y":900,"at":1.6,"rot":-4},
+ {"type":"ticker","text":"ACCESO RESTRINGIDO","y":1230,"at":2.8}],
+ "segs":[[18.2,22.5,"Hasta ahora, este fondo solo estaba abierto a *inversores cualificados*"]]},
+{"id":"s5","a":22.83,"tag":"DESDE MAÑANA","tagTone":"g","comps":[
+ {"type":"rain","sym":"btc","dir":"up","n":22,"at":0.1,"spread":2},
+ {"type":"icon","name":"rocket","size":420,"y":330,"at":0.2,"enter":"zoom","anim":"bob"},
+ {"type":"stamp","text":"TODO MINORISTA","tone":"green","size":110,"y":900,"at":1.6,"rot":-3},
+ {"type":"pill","text":"DESDE SU BRÓKER","tone":"green","y":1150,"at":2.8}],
+ "fx":[{"at":0.2,"type":"pump","dur":1.4}],
+ "segs":[[22.85,26.7,"Desde mañana, cualquier *minorista* podrá comprarlo desde su *bróker*"]]},
+{"id":"s6","a":27.09,"tag":"¿ASIA?","comps":[
+ {"type":"icon","name":"question","size":460,"y":330,"at":0.1,"enter":"slam","anim":"wiggle"},
+ {"type":"stamp","text":"¿PUERTA DE ENTRADA?","tone":"white","size":92,"y":930,"at":1.2,"rot":-3}],
+ "fx":[{"at":0.2,"type":"flash","color":"#34F5B0"}],
+ "segs":[[27.1,30.5,"¿Será *Asia* la próxima gran puerta de entrada para *bitcoin*?"]]},
+{"id":"s7","a":30.85,"tag":"4LPHA MARKETS","tagTone":"g","comps":[
+ {"type":"coin","sym":"btc","size":300,"y":340,"at":0.1,"mode":"float","enter":"pop"},
+ {"type":"follow","y":760,"at":0.4,"tapAt":1.0},
+ {"type":"disc","y":990,"at":0.6}],
+ "segs":[[30.85,32.2,"Te leo en *comentarios*"]]}
+]}

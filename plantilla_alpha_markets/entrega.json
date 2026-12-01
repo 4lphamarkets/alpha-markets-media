@@ -1,45 +1,44 @@
 {
- "slug": "2026_12_01_etf_franklin_ezpz_hyperliquid",
- "titulo_seo": "Hyperliquid (HYPE) entra hoy en el ETF cripto de Franklin Templeton",
- "descripcion": "Hyperliquid ya está dentro de un ETF de Franklin Templeton 📈\n\nDesde hoy, 1 de diciembre, el Franklin Crypto Index ETF (EZPZ) incluye HYPE como su octava criptomoneda, según el suplemento de folleto presentado ante la SEC el 25 de noviembre. Hasta ahora llevaba bitcoin, ether, XRP, Solana, Dogecoin, Cardano y Stellar.\n\nEl fondo sigue un índice y lo reequilibra cada trimestre. HYPE ya tenía tres ETF propios en EEUU, pero ahora entra en un fondo diversificado junto a las grandes.\n\n¿Señal de que HYPE juega en otra liga? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_01_malasia_etf_bitcoin_halogen",
+ "titulo_seo": "Malasia estrena mañana su primer ETF de bitcoin al contado",
+ "descripcion": "Malasia estrena mañana su primer ETF de bitcoin al contado 🇲🇾\n\nEl miércoles 2 de diciembre empieza a cotizar en la Bolsa de Malasia el Halogen Shariah Bitcoin ETF. Invierte al menos el 95% de su patrimonio en bitcoin y cobra hasta un 0,60% anual de gestión, según CoinDesk y Altcoin Buzz.\n\nHasta ahora, este tipo de fondo solo estaba abierto a inversores cualificados. Desde mañana, cualquier minorista podrá comprarlo desde su cuenta de bróker. Cuenta con el aval de un asesor Shariah, que según CoinDesk cubre la estructura del fondo, no el riesgo de bitcoin.\n\n¿Será Asia la próxima gran puerta de entrada para bitcoin? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
-  "hyperliquid",
-  "hype",
-  "etf",
-  "franklintempleton",
+  "bitcoin",
+  "etfbitcoin",
+  "malasia",
   "criptomonedas",
   "noticiascripto",
-  "bitcoin",
+  "btc",
   "mercadosfinancieros",
   "inversiones",
   "finanzas",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "Hyperliquid ETF",
-  "HYPE ETF",
-  "Franklin Templeton EZPZ",
-  "ETF cripto índice",
-  "Hyperliquid noticias"
+  "ETF bitcoin Malasia",
+  "Halogen Shariah Bitcoin ETF",
+  "Bursa Malaysia bitcoin",
+  "ETF bitcoin al contado",
+  "bitcoin noticias"
  ],
  "portada": {
-  "t1": "HYPE",
-  "t2": "ENTRA EN UN ETF",
-  "tag": "EZPZ · 1 DIC",
-  "sub": "Franklin Templeton suma <b>HYPE</b> hoy",
+  "t1": "MALASIA",
+  "t2": "ESTRENA ETF DE BITCOIN",
+  "tag": "MAÑANA · 2 DIC",
+  "sub": "Primer ETF de <b>bitcoin</b> al contado",
   "rows": [
    {
-    "n": "ACTIVOS DEL ETF",
-    "s": "CON HYPE",
-    "p": "8",
+    "n": "EN BITCOIN",
+    "s": "MÍNIMO",
+    "p": "95%",
     "c": "",
     "cc": "v"
    }
   ],
   "dir": "up",
   "iconos": [
-   "trophy",
-   "rocket"
+   "rocket",
+   "bank"
   ],
   "estilos": [
    "gigante",
@@ -47,115 +46,118 @@
   ]
  },
  "portada4": {
-  "fecha": "1 DIC 2026",
-  "kicker": "HYPERLIQUID · ETF",
-  "fuente": "The Block · Crypto Briefing",
-  "cifra": "8",
-  "cifra_unidad": "CRIPTOS EN EL ETF",
-  "pregunta": "¿Quién entra hoy en el *ETF* de Franklin?",
-  "sub": "<b>HYPE</b> se une a bitcoin, ether, XRP, Solana, Dogecoin, Cardano y Stellar.",
+  "fecha": "2 DIC 2026",
+  "kicker": "MALASIA · ETF BITCOIN",
+  "fuente": "CoinDesk · Altcoin Buzz",
+  "cifra": "95%",
+  "cifra_unidad": "EN BITCOIN",
+  "pregunta": "¿Cuál es el primer *ETF* de bitcoin de Malasia?",
+  "sub": "El <b>Halogen Shariah Bitcoin ETF</b> cotiza mañana en la Bolsa de Malasia.",
+  "pct": 95,
+  "pct_texto": "DEL FONDO EN BITCOIN",
+  "pct_pie": "MÍNIMO · HALOGEN ETF",
   "antes": {
-   "t": "ANTES · ACTIVOS",
-   "v": "7"
+   "t": "ANTES · ACCESO",
+   "v": "CUALIFICADOS"
   },
   "hoy": {
-   "t": "HOY 1 DIC · ACTIVOS",
-   "v": "8"
+   "t": "MAÑANA 2 DIC · ACCESO",
+   "v": "MINORISTAS"
   },
-  "versus_pie": "HYPE ENTRA EN EL ETF EZPZ",
-  "icono": "trophy",
-  "pie_icono": "EZPZ · FRANKLIN TEMPLETON",
-  "frase": "HYPE, la octava cripto del ETF de Franklin",
-  "t1": "HYPE",
-  "t2": "ENTRA EN UN ETF",
+  "versus_pie": "ETF DE BITCOIN EN BURSA MALASIA",
+  "icono": "rocket",
+  "pie_icono": "MALASIA · 2 DIC",
+  "frase": "Malasia estrena su primer ETF de bitcoin al contado",
+  "t1": "MALASIA",
+  "t2": "ESTRENA ETF DE BITCOIN",
   "rows": [
    {
-    "n": "ACTIVOS",
-    "s": "ETF EZPZ",
-    "p": "8",
+    "n": "EN BITCOIN",
+    "s": "MÍNIMO",
+    "p": "95%",
     "c": "",
     "cc": "v"
    }
   ],
   "dir": "up",
   "veredicto": {
-   "pre1": "¿QUIÉN ENTRA EN",
-   "pre2": "EL ETF FRANKLIN?",
-   "centro": "HYPE",
-   "etq": "NUEVO FICHAJE",
-   "nota_etq": "OCTAVA",
-   "nota": "8/8",
+   "pre1": "¿QUIÉN ABRE EL",
+   "pre2": "PRIMER ETF BTC?",
+   "centro": "MALASIA",
+   "etq": "PRIMICIA",
+   "nota_etq": "BURSA",
+   "nota": "2 DIC",
    "lat": [
     "BTC",
-    "ETH"
+    "ETF"
    ]
   },
   "barras": {
-   "tit": "¡FICHAJE!",
-   "sub": "HYPE *ENTRA* HOY",
+   "tit": "¡PRIMICIA!",
+   "sub": "MALASIA *ESTRENA* ETF",
    "items": [
     {
-     "n": "ANTES",
-     "s": "activos del ETF",
-     "v": 7,
+     "n": "HOY",
+     "s": "ETF de bitcoin en Malasia",
+     "v": 0,
      "claro": true
     },
     {
-     "n": "HOY",
-     "s": "con HYPE",
-     "v": 7,
-     "extra": 1
+     "n": "MAÑANA",
+     "s": "Halogen Shariah",
+     "v": 1
     }
    ],
-   "nota": "* ETF EZPZ · 1 DIC 2026"
+   "nota": "* BURSA MALAYSIA · 2 DIC 2026"
   },
   "movil": {
    "dia": "martes, 1 de diciembre",
-   "hora": "9:41",
+   "hora": "19:41",
    "notifs": [
     {
-     "app": "FRANKLIN TEMPLETON",
-     "t": "HYPE ENTRA AL ETF",
-     "s": "El EZPZ suma su octava cripto desde hoy",
+     "app": "BURSA MALAYSIA",
+     "t": "MAÑANA SE ESTRENA EL ETF",
+     "s": "Halogen Shariah Bitcoin ETF cotiza el 2 de diciembre",
      "rojo": true
     },
     {
-     "app": "HYPERLIQUID",
-     "cuando": "hace 2 min",
-     "t": "HYPE en el ETF",
-     "s": "Se une a BTC, ETH, XRP, SOL..."
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "Primer ETF de bitcoin de Malasia",
+     "s": "Abierto a minoristas desde su bróker"
     }
    ],
-   "cierre1": "¿OTRA",
-   "cierre2": "LIGA?"
+   "cierre1": "¿ASIA",
+   "cierre2": "EN MARCHA?"
   },
   "ticket": {
-   "tit_rojo": "HYPE ENTRA EN UN ETF",
-   "recibo": "ETF EZPZ",
+   "tit_rojo": "MALASIA ESTRENA ETF BTC",
+   "recibo": "HALOGEN ETF",
    "filas": [
     [
      "FONDO",
-     "FRANKLIN CRYPTO"
+     "HALOGEN SHARIAH"
     ],
     [
-     "NUEVO",
-     "HYPERLIQUID"
+     "BOLSA",
+     "BURSA MALAYSIA"
     ],
     [
      "FECHA",
-     "1 DIC 2026"
+     "2 DIC 2026"
     ],
     [
-     "REEQUILIBRIO",
-     "TRIMESTRAL"
+     "GESTIÓN",
+     "HASTA 0,60%"
     ]
    ],
-   "gran": "8",
-   "unidad": "CRIPTOS",
-   "gran_sub": "en el índice",
-   "sello": "FICHADO",
-   "banda": "HYPE · OCTAVA CRIPTO",
+   "gran": "95%",
+   "unidad": "EN BITCOIN",
+   "gran_sub": "mínimo del fondo",
+   "sello": "MAÑANA",
+   "banda": "MALASIA · PRIMER ETF BTC",
    "fs": 100
-  }
+  },
+  "pct_etq": "EN BITCOIN"
  }
 }
