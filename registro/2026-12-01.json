@@ -25,6 +25,10 @@
   "EXTRA_hype_etf": {
    "estado": "ok",
    "detalle": "Vídeo extra pedido por Antonio (en lugar del B omitido): Franklin Crypto Index ETF (EZPZ) añade HYPE como 8º activo desde 1-dic (The Block y Crypto Briefing, 25-nov; suplemento de folleto SEC). 34,6 s, audio 501 créditos (~87.400 restantes). Programado IG Reel + YT Short 12:38 (Metricool ids 449249705 / 449249730). 7 portadas (primera vez v31); subida nº6 'movil'. Carpeta Escritorio 2026_12_01_etf_franklin_ezpz_hyperliquid."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo gigante) 'ETFs BITCOIN: 9 DÍAS DE SALIDAS': -423M$ lunes 30-nov (9ª sesión seguida), noviembre -6,2B$ récord, IBIT -410M$, BTC -23% en noviembre. Fuentes CoinDesk 1-dic 06:43 ET (Farside) + crypto.news 1-dic 05:56 UTC (SoSoValue), ambas leídas. Programada 13:30, Metricool id 449294057."
   }
  },
  "noticias": [
@@ -57,6 +61,11 @@
    "titular": "HYPE entra en el ETF EZPZ de Franklin Templeton",
    "hora_pub": "12:38",
    "tipo": "video"
+  },
+  {
+   "titular": "ETFs Bitcoin: 9 días de salidas (-423M$, nov -6,2B$)",
+   "hora_pub": "13:30",
+   "tipo": "historia"
   }
  ],
  "hechos_videoA": {
