@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-01",
+ "modo": "cripto+bolsa",
+ "huecos": {
+  "06:00": {
+   "estado": "ok",
+   "detalle": "Vídeo A: 'Hoy 3 citas' (Huang 15:00 Madrid a puerta cerrada, comisiones HFAC+China, bajo juramento según portavoz HFAC, ~7 h; ISM manuf. 16:00 prev 55,2 vs 55,5; JOLTS 7,49M; Senado público jue 3-dic). Huang ya fue vídeo E del 30-11: ángulo de calendario del día. Fuentes TokenPost 30-nov 21:45 ET, GSM Global 30-nov, political.org 30-nov, Investing.com x2 (previsiones). Modo dinámico 43,5 s (audio 42,3 s, >40 s: no regenerado). Portada subida nº1 claro editorial (el anterior fue candado); 4 entregadas. Programado 09:00 IG Reel + YT Short, Metricool id 448879528. Audio 696 créditos (~87.900 restantes aprox.). Carpeta Escritorio 2026_12_01_huang_ism_tres_citas_hoy."
+  }
+ },
+ "noticias": [
+  {
+   "titular": "Hoy 3 citas: Huang 15:00, ISM y JOLTS 16:00",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ],
+ "hechos_videoA": {
+  "Huang 9:00 ET (15:00 Madrid) cerrada, HFAC+China, Inteligencia fuera": "TokenPost 30-nov, GSM Global 30-nov, political.org 30-nov",
+  "bajo juramento": "political.org (portavoz HFAC) - redactado 'según el comité'",
+  "~7 h": "TokenPost (estimación Rep. Meeks)",
+  "Senado público jue 3-dic 10:00 ET": "TokenPost, political.org, GSM",
+  "ISM 10:00 ET prev 55,2 ant 55,5; JOLTS 7,49M": "Investing.com x2 (consenso)"
+ }
+}
