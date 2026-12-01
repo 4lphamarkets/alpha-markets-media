@@ -17,6 +17,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Historia 3 = BITCOIN 15 MIN (sorteo mañana: 11:00). BTC 60.626 (09:00) -> 60.919 (11:05) +0,48%, 24h +2,90%. Datos CMC 11:05. Programada 11:30, Metricool id 449131265."
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 (estilo poster) 'STRATEGY COMPRA 1.195 BTC': 71,5M$ (23-29 nov, precio medio compra de la semana 59.842$), total 852.500 BTC, compra media 75.424$, pérdida latente ~13,5B$ (The Block). Fuentes The Block 30-nov 8:08 ET + Cointelegraph 30-nov + 8-K SEC. Noticia de ~22 h, tema del día (MSCI). Programada 12:30, Metricool id 449211269."
   }
  },
  "noticias": [
@@ -39,6 +43,11 @@
    "titular": "BITCOIN 15 MIN (+0,48% desde las 09:00)",
    "hora_pub": "11:30",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Strategy compra 1.195 BTC (852.500 en total)",
+   "hora_pub": "12:30",
+   "tipo": "historia"
   }
  ],
  "hechos_videoA": {
