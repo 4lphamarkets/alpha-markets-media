@@ -37,6 +37,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Historia 6 (estilo tweet) 'MIEDO EXTREMO: 11': Fear&Greed CMC 11/100 (15:06) con BTC 60.520 +2,52% y ETH 1.700 +3,94%; ETFs 9 días de salidas. Fuentes CoinMarketCap (lectura directa) + CoinDesk 1-dic 6:43 ET (F&G 12 a primera hora). Programada 16:00, Metricool id 449467782."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 8 (estilo gigante) 'ISM INDUSTRIAL 55,4 SUPERA PREVISIÓN': ISM manufacturero nov 55,4 vs 55,0 previsto (Reuters poll), ant. 55,5; nuevos pedidos 56,9; empleo 54,2; precios 70,2 (ant. 75,2); 11º mes de expansión. Fuentes StockAnalysis 1-dic 10:26 ET (leída) + Newsquawk/SeekingAlpha (titulares coincidentes). Programada 18:00, Metricool id 449657361. Sorteo BTC 15 MIN tarde aún pendiente para 18:00 (hueco 9). Nota: huecos 16:00 (historia 7/vídeo D) no constaban en el registro al llegar."
   }
  },
  "noticias": [
@@ -83,6 +87,11 @@
   {
    "titular": "Miedo extremo: Fear&Greed 11 con BTC rebotando",
    "hora_pub": "16:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "ISM manufacturero 55,4 supera previsión",
+   "hora_pub": "18:00",
    "tipo": "historia"
   }
  ],
