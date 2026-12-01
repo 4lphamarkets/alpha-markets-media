@@ -49,11 +49,12 @@ def anillo():
 
 def versus():
     a, h = P['antes'], P['hoy']
+    fa = min(330, int(940 / max(3, len(str(a['v']))) / 0.5)); fh = min(330, int(940 / max(3, len(str(h['v']))) / 0.5))
     return f"""<style>{F}body{{background:#06110d}}
 .a{{position:absolute;inset:0;background:linear-gradient(160deg,#0f6b4b 0 50%,transparent 50%)}}.r{{position:absolute;inset:0;background:linear-gradient(160deg,transparent 50%,#b5121f 50%)}}
 .l{{position:absolute;left:60px;top:60px;width:400px}}
-.x1{{position:absolute;left:70px;top:330px;font:900 56px Mont;letter-spacing:5px;color:#c9ffe9}}.n1{{position:absolute;left:60px;top:400px;font:400 330px/1 Anton;color:#fff}}
-.x2{{position:absolute;right:70px;top:1010px;font:900 56px Mont;letter-spacing:5px;color:#ffd5d8;text-align:right}}.n2{{position:absolute;right:60px;top:1070px;font:400 330px/1 Anton;color:#fff;text-align:right}}
+.x1{{position:absolute;left:70px;top:330px;font:900 56px Mont;letter-spacing:5px;color:#c9ffe9}}.n1{{position:absolute;left:60px;top:400px;font:400 {fa}px/1 Anton;color:#fff;white-space:nowrap}}
+.x2{{position:absolute;right:70px;top:1010px;font:900 56px Mont;letter-spacing:5px;color:#ffd5d8;text-align:right}}.n2{{position:absolute;right:60px;top:1070px;font:400 {fh}px/1 Anton;color:#fff;text-align:right;white-space:nowrap}}
 .ar{{position:absolute;left:0;right:0;top:700px;text-align:center;font:900 130px Mont;color:#fff;text-shadow:0 8px 30px #000}}
 .q{{position:absolute;left:70px;right:70px;bottom:110px;font:900 62px/1.1 Mont;text-transform:uppercase;color:#fff;text-align:right}}</style>
 <div class=a></div><div class=r></div><img class=l src={LOGO}>
@@ -77,8 +78,8 @@ def claro():
 def candado():
     return f"""<style>{F}body{{background:radial-gradient(circle at 50% 38%,#c3182b 0,#5a0912 45%,#0b0204 85%);color:#fff}}
 .l{{position:absolute;left:60px;top:60px;width:400px}}.ic{{position:absolute;left:90px;top:230px}}
-.m{{position:absolute;left:0;right:0;top:1130px;text-align:center;font:400 150px/1 Anton;letter-spacing:2px;text-transform:uppercase}}.m em{{font-style:normal;color:#ffd23f}}
-.s{{position:absolute;left:70px;right:70px;top:1470px;text-align:center;font:800 56px/1.15 Mont;text-transform:uppercase}}
+.m{{position:absolute;left:30px;right:30px;top:1090px;text-align:center;font:400 118px/1.05 Anton;letter-spacing:2px;text-transform:uppercase}}.m em{{font-style:normal;color:#ffd23f}}
+.s{{position:absolute;left:70px;right:70px;top:1500px;text-align:center;font:800 50px/1.15 Mont;text-transform:uppercase}}
 .tag{{position:absolute;left:0;right:0;top:1700px;text-align:center}}.tag span{{background:#fff;color:#a40f1f;font:900 44px Mont;padding:14px 34px;letter-spacing:4px}}</style>
 <img class=l src={LOGO}><div class=ic>{ms.icon(P.get('icono', 'warning'), 900, -6)}</div>
 <div class=m>{esc(P.get('cifra', ''))} <em>{esc(P.get('cifra_unidad', '').split(' ')[0])}</em><br>{esc(' '.join(P.get('cifra_unidad', '').split(' ')[1:]))}</div>
@@ -120,7 +121,7 @@ def barras():
         cols += f"<div style='position:absolute;left:{x-20}px;width:{W+40}px;top:1520px;text-align:center'><div style='font:900 48px Mont;color:#fff'>{esc(i['n'])}</div><div style='font:600 38px/1.1 Mont;color:#d9d1c3'>{esc(i.get('s',''))}</div></div>"
     return f"""<style>{F}body{{background:#0a0a0c;color:#fff}}
 .lg{{position:absolute;left:0;right:0;top:130px;text-align:center}}.lg img{{width:430px}}
-.t{{position:absolute;left:0;right:0;top:330px;text-align:center;font:400 230px/1 Anton;color:#f4c542;text-shadow:0 10px 30px #000}}
+.t{{position:absolute;left:0;right:0;top:330px;text-align:center;font:400 {min(230, int(980/max(5,len(B['tit']))/0.46))}px/1 Anton;color:#f4c542;white-space:nowrap;text-shadow:0 10px 30px #000}}
 .s{{position:absolute;left:0;right:0;top:640px;text-align:center;font:900 italic 64px Mont}}.s em{{font-style:normal;color:#f4c542}}
 .base{{position:absolute;left:40px;right:40px;top:1500px;height:8px;background:#f4c542}}
 .n{{position:absolute;left:0;right:0;top:1700px;text-align:center;font:800 32px Mont;letter-spacing:3px;color:#cfc7b8}}</style>
@@ -138,7 +139,7 @@ def movil():
 .pill{{position:absolute;left:50%;margin-left:-125px;top:40px;width:250px;height:70px;border-radius:40px;background:#000}}
 .d{{position:absolute;left:0;right:0;top:150px;text-align:center;font:700 44px Mont;color:#f3dfe2}}.h{{position:absolute;left:0;right:0;top:200px;text-align:center;font:900 330px/1 Mont;color:#ffe9ec;letter-spacing:-10px}}
 .nt{{position:absolute;left:0;right:0;top:560px}}
-.c1{{position:absolute;left:0;right:0;top:1190px;text-align:center;font:900 italic 110px Mont;color:#fff}}.c2{{position:absolute;left:0;right:0;top:1300px;text-align:center;font:900 italic 150px Mont;color:#ff3b48;text-shadow:0 0 40px #ff3b4888}}</style>
+.c1{{position:absolute;left:0;right:0;top:1190px;text-align:center;font:900 italic {min(110, int(740/max(5,len(M['cierre1']))/0.62))}px Mont;color:#fff;white-space:nowrap}}.c2{{position:absolute;left:0;right:0;top:1300px;text-align:center;font:900 italic {min(150, int(740/max(5,len(M['cierre2']))/0.68))}px Mont;white-space:nowrap;color:#ff3b48;text-shadow:0 0 40px #ff3b4888}}</style>
 <div class=ph><div class=pill></div><div class=d>{esc(M.get('dia',''))}</div><div class=h>{esc(M.get('hora','9:41'))}</div><div class=nt>{ns}</div>
 <div class=c1>{esc(M['cierre1'])}</div><div class=c2>{esc(M['cierre2'])}</div></div>"""
 

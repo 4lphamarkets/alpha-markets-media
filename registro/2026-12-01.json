@@ -87,5 +87,22 @@
  "btc15m": {
   "manana": "11:00",
   "tarde": "pendiente (sorteo en 15:00-19:00)"
+ },
+ "EXTRA_atemporales": {
+  "estado": "10 vídeos atemporales producidos y entregados en Desktop/PENDIENTES DE SUBIR (7 portadas cada uno)",
+  "slugs": [
+   "atemporal_01",
+   "atemporal_02",
+   "atemporal_03",
+   "atemporal_04",
+   "atemporal_05",
+   "atemporal_06",
+   "atemporal_07",
+   "atemporal_08",
+   "atemporal_09",
+   "atemporal_10"
+  ],
+  "creditos_elevenlabs": "~4538",
+  "restantes_aprox": 82000
  }
 }
