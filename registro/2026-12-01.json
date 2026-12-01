@@ -33,6 +33,10 @@
   "14:00": {
    "estado": "ok (atemporal, sin vídeo nuevo)",
    "detalle": "Vídeo C: sin noticia fresca que pase §5b (BTC peor mes desde jun-2022 y ETF -6,2B ya cubiertos en historias 4/5 y vídeo A/extra; cifra -24% y 55% en pérdidas solo en The Block; Trump Media ya fue vídeo). v32: se sube atemporal 'ETF vs fondo indexado: diferencia fiscal' (carpeta PENDIENTES/FISALIDAD ETF VS FONDO), reprogramado del 19-12 16:00 a hoy 15:30. Metricool IG 449377233, YT 449377455. Sin gasto de créditos ElevenLabs. Portada la ya programada. Candidata mañana: Malaysia ETF 2-dic."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 (estilo tweet) 'MIEDO EXTREMO: 11': Fear&Greed CMC 11/100 (15:06) con BTC 60.520 +2,52% y ETH 1.700 +3,94%; ETFs 9 días de salidas. Fuentes CoinMarketCap (lectura directa) + CoinDesk 1-dic 6:43 ET (F&G 12 a primera hora). Programada 16:00, Metricool id 449467782."
   }
  },
  "noticias": [
@@ -75,6 +79,11 @@
    "titular": "ETF vs fondo indexado: diferencia fiscal en España (atemporal)",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Miedo extremo: Fear&Greed 11 con BTC rebotando",
+   "hora_pub": "16:00",
+   "tipo": "historia"
   }
  ],
  "hechos_videoA": {
