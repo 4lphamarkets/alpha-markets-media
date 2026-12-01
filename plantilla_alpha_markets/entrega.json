@@ -1,83 +1,161 @@
 {
- "slug": "2026_12_01_huang_ism_tres_citas_hoy",
- "titulo_seo": "Hoy hay 3 citas en Wall Street: Huang, ISM y empleo",
- "descripcion": "Martes 1 de diciembre, tres citas para Wall Street y bitcoin. ⏰\n\n🕒 15:00 (Madrid): Jensen Huang, CEO de Nvidia, declara a puerta cerrada ante las comisiones de la Cámara de Representantes sobre los chips que llegaron a China. Según el comité, será bajo juramento y podría durar unas siete horas.\n\n🕓 16:00 (Madrid): ISM manufacturero de EEUU. El mercado espera 55,2 frente al 55,5 anterior. A la misma hora, JOLTS (ofertas de empleo): previsión de 7,49 millones.\n\n🏛️ Jueves 3 de diciembre: Huang vuelve a declarar, esta vez en público, ante el Senado.\n\n¿Sorpresa o calma? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_01_etf_franklin_ezpz_hyperliquid",
+ "titulo_seo": "Hyperliquid (HYPE) entra hoy en el ETF cripto de Franklin Templeton",
+ "descripcion": "Hyperliquid ya está dentro de un ETF de Franklin Templeton 📈\n\nDesde hoy, 1 de diciembre, el Franklin Crypto Index ETF (EZPZ) incluye HYPE como su octava criptomoneda, según el suplemento de folleto presentado ante la SEC el 25 de noviembre. Hasta ahora llevaba bitcoin, ether, XRP, Solana, Dogecoin, Cardano y Stellar.\n\nEl fondo sigue un índice y lo reequilibra cada trimestre. HYPE ya tenía tres ETF propios en EEUU, pero ahora entra en un fondo diversificado junto a las grandes.\n\n¿Señal de que HYPE juega en otra liga? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
-  "nvidia",
-  "jensenhuang",
-  "ism",
-  "wallstreet",
+  "hyperliquid",
+  "hype",
+  "etf",
+  "franklintempleton",
+  "criptomonedas",
+  "noticiascripto",
   "bitcoin",
-  "bolsa",
-  "acciones",
-  "economia",
   "mercadosfinancieros",
   "inversiones",
   "finanzas",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "Jensen Huang Congreso",
-  "ISM manufacturero diciembre",
-  "Nvidia China chips",
-  "JOLTS ofertas de empleo",
-  "Wall Street hoy"
+  "Hyperliquid ETF",
+  "HYPE ETF",
+  "Franklin Templeton EZPZ",
+  "ETF cripto índice",
+  "Hyperliquid noticias"
  ],
  "portada": {
-  "t1": "HOY 3 CITAS",
-  "t2": "HUANG · ISM · EMPLEO",
-  "tag": "HOY 15:00",
-  "sub": "Huang declara <b>15:00</b>, ISM y JOLTS <b>16:00</b>",
+  "t1": "HYPE",
+  "t2": "ENTRA EN UN ETF",
+  "tag": "EZPZ · 1 DIC",
+  "sub": "Franklin Templeton suma <b>HYPE</b> hoy",
   "rows": [
    {
-    "n": "ISM",
-    "s": "PREVISIÓN",
-    "p": "55,2",
+    "n": "ACTIVOS DEL ETF",
+    "s": "CON HYPE",
+    "p": "8",
     "c": "",
-    "cc": ""
+    "cc": "v"
    }
   ],
   "dir": "up",
   "iconos": [
-   "clock",
-   "bank"
+   "trophy",
+   "rocket"
   ],
   "estilos": [
-   "noticia",
+   "gigante",
    "poster"
   ]
  },
  "portada4": {
   "fecha": "1 DIC 2026",
-  "kicker": "HOY · 3 CITAS",
-  "fuente": "Investing.com · TokenPost · GSM Global",
-  "cifra": "15:00",
-  "cifra_unidad": "HUANG, A PUERTA CERRADA",
-  "pregunta": "¿Qué pasa *hoy* a las 15:00 y a las 16:00?",
-  "sub": "Huang declara ante el Congreso a las <b>15:00</b>; a las <b>16:00</b>, ISM y empleo.",
+  "kicker": "HYPERLIQUID · ETF",
+  "fuente": "The Block · Crypto Briefing",
+  "cifra": "8",
+  "cifra_unidad": "CRIPTOS EN EL ETF",
+  "pregunta": "¿Quién entra hoy en el *ETF* de Franklin?",
+  "sub": "<b>HYPE</b> se une a bitcoin, ether, XRP, Solana, Dogecoin, Cardano y Stellar.",
   "antes": {
-   "t": "ISM ANTERIOR",
-   "v": "55,5"
+   "t": "ANTES · ACTIVOS",
+   "v": "7"
   },
   "hoy": {
-   "t": "ISM PREVISIÓN",
-   "v": "55,2"
+   "t": "HOY 1 DIC · ACTIVOS",
+   "v": "8"
   },
-  "versus_pie": "HOY A LAS 16:00 (MADRID)",
-  "icono": "clock",
-  "pie_icono": "HUANG · ISM · JOLTS",
-  "frase": "Hoy: Huang 15:00, ISM y empleo 16:00",
-  "t1": "HOY 3 CITAS",
-  "t2": "HUANG · ISM · EMPLEO",
+  "versus_pie": "HYPE ENTRA EN EL ETF EZPZ",
+  "icono": "trophy",
+  "pie_icono": "EZPZ · FRANKLIN TEMPLETON",
+  "frase": "HYPE, la octava cripto del ETF de Franklin",
+  "t1": "HYPE",
+  "t2": "ENTRA EN UN ETF",
   "rows": [
    {
-    "n": "ISM",
-    "s": "PREVISIÓN",
-    "p": "55,2",
+    "n": "ACTIVOS",
+    "s": "ETF EZPZ",
+    "p": "8",
     "c": "",
-    "cc": ""
+    "cc": "v"
    }
   ],
-  "dir": "up"
+  "dir": "up",
+  "veredicto": {
+   "pre1": "¿QUIÉN ENTRA EN",
+   "pre2": "EL ETF FRANKLIN?",
+   "centro": "HYPE",
+   "etq": "NUEVO FICHAJE",
+   "nota_etq": "OCTAVA",
+   "nota": "8/8",
+   "lat": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "barras": {
+   "tit": "¡FICHAJE!",
+   "sub": "HYPE *ENTRA* HOY",
+   "items": [
+    {
+     "n": "ANTES",
+     "s": "activos del ETF",
+     "v": 7,
+     "claro": true
+    },
+    {
+     "n": "HOY",
+     "s": "con HYPE",
+     "v": 7,
+     "extra": 1
+    }
+   ],
+   "nota": "* ETF EZPZ · 1 DIC 2026"
+  },
+  "movil": {
+   "dia": "martes, 1 de diciembre",
+   "hora": "9:41",
+   "notifs": [
+    {
+     "app": "FRANKLIN TEMPLETON",
+     "t": "HYPE ENTRA AL ETF",
+     "s": "El EZPZ suma su octava cripto desde hoy",
+     "rojo": true
+    },
+    {
+     "app": "HYPERLIQUID",
+     "cuando": "hace 2 min",
+     "t": "HYPE en el ETF",
+     "s": "Se une a BTC, ETH, XRP, SOL..."
+    }
+   ],
+   "cierre1": "¿OTRA",
+   "cierre2": "LIGA?"
+  },
+  "ticket": {
+   "tit_rojo": "HYPE ENTRA EN UN ETF",
+   "recibo": "ETF EZPZ",
+   "filas": [
+    [
+     "FONDO",
+     "FRANKLIN CRYPTO"
+    ],
+    [
+     "NUEVO",
+     "HYPERLIQUID"
+    ],
+    [
+     "FECHA",
+     "1 DIC 2026"
+    ],
+    [
+     "REEQUILIBRIO",
+     "TRIMESTRAL"
+    ]
+   ],
+   "gran": "8",
+   "unidad": "CRIPTOS",
+   "gran_sub": "en el índice",
+   "sello": "FICHADO",
+   "banda": "HYPE · OCTAVA CRIPTO",
+   "fs": 100
+  }
  }
 }

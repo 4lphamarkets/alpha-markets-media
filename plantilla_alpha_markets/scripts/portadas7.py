@@ -112,7 +112,7 @@ def barras():
     for k, i in enumerate(it):
         x = 60 + k * (W + g); v = float(i['v']); ex = float(i.get('extra', 0)); hv = int(v / mx * H); he = int(ex / mx * H)
         col = 'linear-gradient(#f2f2f0,#a9aaa6)' if i.get('claro') else 'linear-gradient(#ee957a,#c9552f)'
-        fx = lambda n: str(n).replace('.', ',')
+        fx = lambda n: (str(int(n)) if float(n) == int(n) else str(n)).replace('.', ',')
         top = 1500 - hv - he
         cols += f"<div style='position:absolute;left:{x}px;width:{W}px;top:{top-175}px;text-align:center;font:400 130px Anton;color:#fff'>{fx(v+ex) if ex else fx(v)}{'*' if ex else ''}</div>"
         if ex: cols += f"<div style='position:absolute;left:{x}px;width:{W}px;top:{1500-hv-he}px;height:{he}px;border:6px dashed #f4c542;background:#3a2c14;text-align:center;font:400 64px/{he}px Anton;color:#f4c542;border-bottom:0'>+{fx(ex)}</div>"
