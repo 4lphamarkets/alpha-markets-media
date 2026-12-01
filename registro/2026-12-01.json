@@ -47,8 +47,8 @@
    "detalle": "Historia 9 = BITCOIN 15 MIN (sorteo tarde: 18:00). BTC 60.401 (15:30) -> 60.707 (18:05) +0,51%, máx 61.414 mín 60.280 (6 h). Datos CMC 18:05. Programada 19:00, Metricool id 449750594."
   },
   "19:00": {
-   "estado": "en curso",
-   "detalle": "Historia 10 (estilo poster) 'ACCIONES CRIPTO LIDERAN EL REBOTE': MARA +11%, GLXY +9,6%, COIN +7,7%, MSTR +7,5% (11:00 ET = 17:00 Madrid, CoinDesk 11:01 ET + CryptoTicker/StockTitan premarket MSTR). Programada 20:00, Metricool id 449836665. Vídeo E: candidato ETF Malaysia (Halogen Shariah Bitcoin ETF, Bursa, lista mié 2-dic; CoinDesk 30-nov 10:25 ET + Altcoin Buzz 30-nov)."
+   "estado": "ok",
+   "detalle": "Historia 10 (estilo poster) 'ACCIONES CRIPTO LIDERAN EL REBOTE': MARA +11%, GLXY +9,6%, COIN +7,7%, MSTR +7,5% (11:01 ET, CoinDesk; MSTR/IBIT premarket CryptoTicker+StockTitan). Programada 20:00, Metricool id 449836665. | Vídeo E 'Malasia estrena mañana su primer ETF de bitcoin': Halogen Shariah Bitcoin ETF, Bursa Malaysia, lista mié 2-dic, ≥95% en bitcoin, gestión hasta 0,60%, antes solo cualificados (CoinDesk 30-nov 10:25 ET + Altcoin Buzz 30-nov; hora de cotización no confirmada, no citada). Cita 'semana clave' del 2-dic. Audio 32,3 s, 452 créditos (~66.300 restantes). Vídeo 33,5 s. 7 portadas; subida nº2 candado/icono rojo (la anterior fue movil). Programado IG Reel 449848068 + YT Short 449848088 a las 21:00. Carpeta Escritorio 2026_12_01_malasia_etf_bitcoin_halogen. Nota: huecos 16:00 (historia 7/vídeo D) siguen sin constar. Sin cierre de marca hablado (audio sin 'esto es 4LPHA'): escena final con tarjeta seguir + aviso."
   }
  },
  "noticias": [
@@ -111,6 +111,11 @@
    "titular": "Acciones cripto lideran el rebote (MARA +11%, COIN +7,7%)",
    "hora_pub": "20:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Malasia estrena mañana su primer ETF de bitcoin al contado",
+   "hora_pub": "21:00",
+   "tipo": "video"
   }
  ],
  "hechos_videoA": {
@@ -145,5 +150,11 @@
   "estado": "30 vídeos atemporales más (11-40: 10 cripto + 20 bolsa EEUU) en Desktop/PENDIENTES DE SUBIR",
   "creditos_elevenlabs": "~14.000",
   "nota": "Antonio ya tenía en la carpeta vídeos propios (Satoshi, ETF vs fondo...) que pueden solaparse con 16/17"
+ },
+ "hechos_videoE": {
+  "Halogen Shariah Bitcoin ETF, Bursa Malaysia, lista mié 2-dic": "CoinDesk 30-nov 10:25 ET; Altcoin Buzz 30-nov",
+  "≥95% NAV en bitcoin; gestión hasta 0,60%": "CoinDesk; Altcoin Buzz",
+  "antes solo cualificados (fondo mayorista Halogen desde 2023)": "CoinDesk; Altcoin Buzz",
+  "minoristas vía bróker/CDS": "CoinDesk; Altcoin Buzz"
  }
 }
