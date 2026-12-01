@@ -41,6 +41,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 (estilo gigante) 'ISM INDUSTRIAL 55,4 SUPERA PREVISIÓN': ISM manufacturero nov 55,4 vs 55,0 previsto (Reuters poll), ant. 55,5; nuevos pedidos 56,9; empleo 54,2; precios 70,2 (ant. 75,2); 11º mes de expansión. Fuentes StockAnalysis 1-dic 10:26 ET (leída) + Newsquawk/SeekingAlpha (titulares coincidentes). Programada 18:00, Metricool id 449657361. Sorteo BTC 15 MIN tarde aún pendiente para 18:00 (hueco 9). Nota: huecos 16:00 (historia 7/vídeo D) no constaban en el registro al llegar."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 = BITCOIN 15 MIN (sorteo tarde: 18:00). BTC 60.401 (15:30) -> 60.707 (18:05) +0,51%, máx 61.414 mín 60.280 (6 h). Datos CMC 18:05. Programada 19:00, Metricool id 449750594."
   }
  },
  "noticias": [
@@ -93,6 +97,11 @@
    "titular": "ISM manufacturero 55,4 supera previsión",
    "hora_pub": "18:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "BITCOIN 15 MIN (+0,51% desde las 15:30)",
+   "hora_pub": "19:00",
+   "tipo": "btc15m"
   }
  ],
  "hechos_videoA": {
@@ -104,7 +113,7 @@
  },
  "btc15m": {
   "manana": "11:00",
-  "tarde": "pendiente (sorteo en 15:00-19:00)"
+  "tarde": "18:00"
  },
  "EXTRA_atemporales": {
   "estado": "10 vídeos atemporales producidos y entregados en Desktop/PENDIENTES DE SUBIR (7 portadas cada uno)",
