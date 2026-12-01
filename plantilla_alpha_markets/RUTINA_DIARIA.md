@@ -129,3 +129,5 @@ Estructura mínima: `{"fecha": "...", "modo": "cripto+bolsa|cripto", "huecos": {
 
 ## 9. Resumen final
 A las 21:00 L-V (tras publicar los precios) dejar al dueño un resumen de 5 líneas en el chat: qué salió bien, qué falló, créditos ElevenLabs restantes (objetivo: llegar al 19-dic con <10.000 sobrantes) y cola Metricool de mañana.
+
+> **v32b (1-12-2026):** cola atemporal ampliada a **40 vídeos** en `Escritorio\PENDIENTES DE SUBIR\atemporal_NN_*` (01-10 cripto básicos, 11-20 cripto, 21-40 bolsa EEUU y mercados). Cada carpeta: vídeo, descripción, 7 portadas y `_portada_SUBIR.jpg`. Datos en `scripts/atemporales_data*.py`; se regeneran con `gen_atemporal.py N`. Usar uno cuando un hueco de vídeo no tenga noticia contrastada por ≥2 fuentes; al PUBLICARse en Metricool, borrar su carpeta. Evitar los que solapen con vídeos propios de Antonio ya presentes en la carpeta.

@@ -2,7 +2,9 @@
 import json, os, re, subprocess, sys, shutil
 D = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import atemporales_data as A
+import atemporales_data as A, glob, importlib
+for _f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'atemporales_data_*.py'))):
+    A.V.update(importlib.import_module(os.path.basename(_f)[:-3]).V)
 n = int(sys.argv[1]); v = A.V[n]
 aud = f'/tmp/h/aud/{v["audio"]}.mp3'; tj = json.load(open(f'/tmp/h/aud/t{n}.json'))
 dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', aud], capture_output=True, text=True).stdout)
@@ -29,7 +31,7 @@ scenes.append({"id": f"s{len(scenes)+1}", "a": segs[-1][0], "tag": "4LPHA MARKET
 os.makedirs(f'{D}/tmp', exist_ok=True)
 shutil.copy(aud, f'{D}/tmp/voz.mp3')
 json.dump({"audio": "tmp/voz.mp3", "tag": v['escenas'][0]['tag'], "scenes": scenes}, open(f'{D}/tmp/guion_dinamico.json', 'w'), ensure_ascii=False, indent=1)
-fecha = "1 DIC 2026"
+fecha = "ALPHA MARKETS"
 P = dict(v['p']); P['fecha'] = fecha; P['fuente'] = P.get('fuente', 'Datos públicos'); P['t1'] = P['kicker']; P['t2'] = P['cifra'] + ' ' + P['cifra_unidad']; P['rows'] = [{"n": P['kicker'], "s": "", "p": P['cifra'], "c": "", "cc": "r"}]; P['dir'] = 'down'
 E = dict(slug=v['slug'], titulo_seo=v['titulo'], descripcion=v['desc'] + "\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.", hashtags=v['tags'], palabras_clave=[v['titulo']],
          portada={"t1": P['kicker'], "t2": P['cifra'], "tag": P['kicker'], "sub": P['sub'], "rows": P['rows'], "dir": "down", "iconos": [P['icono']], "estilos": ["gigante", "poster"]}, portada4=P)

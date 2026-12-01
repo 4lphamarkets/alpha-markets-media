@@ -1,0 +1,131 @@
+"""Vídeos atemporales 36-40 (bolsa EEUU), letra F."""
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from atemporales_data import ic, st, co, rain, odo, vs, logo, sc
+
+V = {}
+
+V[36] = dict(slug="atemporal_36_recompra_split_opa", audio="v36", frases=[
+ "Tres palabras que oyes en bolsa y casi nadie explica: *recompra*, *split* y *OPA*.",
+ "Una *recompra* es cuando una empresa compra sus propias acciones, y quedan menos en circulación.",
+ "Un *split* divide cada acción en varias: cada una cuesta menos, pero la empresa vale lo mismo.",
+ "Nvidia hizo uno de *10 por 1* en junio de 2024.",
+ "Y una *OPA* es una oferta pública para comprar las acciones de una empresa, normalmente pagando una *prima*.",
+ "Conocer el vocabulario es el primer paso para no *perderte*."],
+ escenas=[
+  sc([0], "BOLSA SIN MISTERIO", [ic('question', 400), st('RECOMPRA · SPLIT · OPA', 'gold', 78, 930, 0.9)]),
+  sc([1], "RECOMPRA", [ic('down', 380), st('MENOS ACCIONES', 'green', 100, 930, 0.9)]),
+  sc([2], "SPLIT", [vs(dict(label="ANTES", value="1 ACCIÓN", tone="y"), dict(label="DESPUÉS", value="VARIAS", tone="g"), 700, 0.5)]),
+  sc([3], "NVIDIA · 2024", [logo('img/logos/nvidia.png', 360), odo('10', ' x 1', 170, 800, 0.8, '#34F5B0')]),
+  sc([4], "OPA", [ic('doc', 380), st('OFERTA + PRIMA', 'gold', 100, 930, 0.9)]),
+  sc([5], "VOCABULARIO", [ic('eye', 400), st('ENTIENDE EL JUEGO', 'white', 84, 940, 0.9)])],
+ titulo="Recompra de acciones, split y OPA: qué son, explicado fácil",
+ desc="Tres palabras que oyes en bolsa y casi nadie explica 📈\n\nUna recompra es cuando una empresa compra sus propias acciones; un split divide cada acción en varias sin cambiar el valor de la empresa (Nvidia hizo uno de 10 por 1 en junio de 2024); y una OPA es una oferta pública para comprar las acciones de una empresa, normalmente pagando una prima.\n\nContenido educativo, no es consejo financiero. ¿Cuál de las tres no tenías clara? Te leo en comentarios 👇",
+ tags=["bolsa", "recompra", "split", "opa", "acciones", "nvidia", "inversion", "educacionfinanciera", "wallstreet", "4lphamarkets"],
+ p=dict(kicker="BOLSA", cifra="10 x 1", cifra_unidad="SPLIT DE NVIDIA · 2024", pregunta="¿Qué es una *recompra*, un *split* y una *OPA*?", sub="Tres movimientos de bolsa explicados <b>fácil</b>.",
+  antes=dict(t="ANTES DEL SPLIT", v="1 ACCIÓN"), hoy=dict(t="DESPUÉS · 10 x 1", v="10 ACCIONES"), versus_pie="MISMO VALOR, MÁS ACCIONES", icono="question", pie_icono="RECOMPRA · SPLIT · OPA", frase="Tres palabras de bolsa, explicadas fácil",
+  veredicto=dict(pre1="¿QUÉ ES", pre2="UN SPLIT?", centro="DIVIDIR", etq="RESPUESTA", nota_etq="NVIDIA", nota="10x1", lat=["RECOMPRA", "OPA"]),
+  barras=dict(tit="¿CUÁNTAS?", sub="ACCIONES *TRAS EL SPLIT*", items=[dict(n="ANTES", s="1 ACCIÓN", v=1, claro=True), dict(n="DESPUÉS", s="10 x 1", v=10)], nota="* EJEMPLO: SPLIT 10 x 1"),
+  movil=dict(dia="lunes, 10 de junio de 2024", hora="9:41", notifs=[dict(app="BOLSA", t="SPLIT 10 x 1", s="Nvidia empieza a cotizar tras su división", rojo=False), dict(app="EDUCACIÓN", cuando="hace 2 min", t="Recompra, split, OPA", s="Tres conceptos que debes conocer")], cierre1="¿LOS", cierre2="CONOCÍAS?"),
+  ticket=dict(tit_rojo="VOCABULARIO DE BOLSA", recibo="GLOSARIO", filas=[["RECOMPRA", "MENOS ACCIONES"], ["SPLIT", "MÁS ACCIONES"], ["OPA", "OFERTA CON PRIMA"], ["EJEMPLO", "NVIDIA 10x1"]], gran="3", unidad="", gran_sub="conceptos clave", sello="EXPLICADO", banda="BOLSA · EDUCACIÓN", fs=110)))
+
+V[37] = dict(slug="atemporal_37_siete_magnificas_sp500", audio="v37", frases=[
+ "Siete empresas tienen tanto peso en el *S&P 500* que pueden mover el índice entero.",
+ "Son las *Siete Magníficas*: Apple, Microsoft, Alphabet, Amazon, Nvidia, Meta y Tesla.",
+ "El nombre se popularizó en *2023*.",
+ "El S&P 500 pondera por *capitalización*: cuanto más vale una empresa, más pesa en el índice.",
+ "Apple fue la primera en superar el *billón de dólares* de valor, en *2018*.",
+ "Eso es *concentración*: si ellas caen, el índice lo nota; si suben, tira de él.",
+ "Comprar el índice no significa tener *500 apuestas iguales*."],
+ escenas=[
+  sc([0], "S&P 500", [ic('bank', 380), st('7 EMPRESAS MANDAN', 'gold', 92, 930, 0.9)]),
+  sc([1], "LAS 7 MAGNÍFICAS", [odo('7', '', 330, 620, 0.3, '#FFD700'), st('APPLE · MSFT · GOOGL', 'white', 70, 950, 1.0), st('AMZN · NVDA · META · TSLA', 'white', 70, 1060, 1.5)]),
+  sc([2], "AÑO 2023", [ic('doc', 380), st('NOMBRE POPULAR', 'gold', 100, 930, 0.9)]),
+  sc([3], "PESO = VALOR", [ic('scales', 400), st('MÁS VALE, MÁS PESA', 'green', 90, 940, 0.9)]),
+  sc([4], "APPLE · 2018", [ic('trophy', 380), odo('1', ' BILLÓN $', 150, 800, 0.8, '#FFD700')]),
+  sc([5], "CONCENTRACIÓN", [ic('warning', 380), st('SUBEN O CAEN JUNTAS', 'red', 84, 940, 0.9)], 'red'),
+  sc([6], "NO SON 500 IGUALES", [ic('eye', 400), st('MIRA QUÉ LLEVAS', 'white', 90, 940, 0.9)])],
+ titulo="Las Siete Magníficas y el peso de las big tech en el S&P 500",
+ desc="Siete empresas pueden mover un índice entero 🏦\n\nSon las Siete Magníficas: Apple, Microsoft, Alphabet, Amazon, Nvidia, Meta y Tesla. El S&P 500 pondera por capitalización, así que cuanto más vale una empresa, más pesa; Apple fue la primera en superar el billón de dólares de valor, en 2018.\n\nEso es concentración: comprar el índice no significa tener 500 apuestas iguales. Contenido educativo, no es consejo financiero. ¿Sabías lo que llevas dentro de tu fondo indexado? Te leo en comentarios 👇",
+ tags=["sp500", "sietemagnificas", "bigtech", "apple", "microsoft", "nvidia", "bolsa", "inversion", "wallstreet", "4lphamarkets"],
+ p=dict(kicker="S&P 500", cifra="7", cifra_unidad="EMPRESAS QUE MANDAN", pregunta="¿Quiénes son las *Siete Magníficas*?", sub="<b>Apple</b>, <b>Microsoft</b>, <b>Alphabet</b>, <b>Amazon</b>, <b>Nvidia</b>, <b>Meta</b> y <b>Tesla</b>.",
+  antes=dict(t="ÍNDICE", v="500 EMPRESAS"), hoy=dict(t="MÁS PESO", v="7 BIG TECH"), versus_pie="NO PESAN TODAS LO MISMO", icono="bank", pie_icono="SIETE MAGNÍFICAS", frase="Siete empresas mueven el índice",
+  veredicto=dict(pre1="¿QUIÉN PESA", pre2="MÁS EN EL S&P?", centro="BIG TECH", etq="VEREDICTO", nota_etq="NOMBRE", nota="2023", lat=["APPLE", "NVIDIA"]),
+  barras=dict(tit="¿IGUALES?", sub="PESO *EN EL ÍNDICE* (ILUSTRATIVO)", items=[dict(n="UNA PYME", s="S&P 500", v=1, claro=True), dict(n="UNA BIG TECH", s="S&P 500", v=5)], nota="* ILUSTRATIVO · PESO POR CAPITALIZACIÓN"),
+  movil=dict(dia="martes, 2 de agosto de 2018", hora="9:41", notifs=[dict(app="BOLSA", t="APPLE: 1 BILLÓN $", s="Primera empresa en superar esa cifra", rojo=False), dict(app="S&P 500", cuando="hace 2 min", t="Pondera por valor", s="Las grandes pesan más en el índice")], cierre1="¿500 APUESTAS", cierre2="IGUALES?"),
+  ticket=dict(tit_rojo="LAS SIETE MAGNÍFICAS", recibo="S&P 500", filas=[["EMPRESAS", "7"], ["NOMBRE", "AÑO 2023"], ["PESO", "POR VALOR"], ["RIESGO", "CONCENTRACIÓN"]], gran="7", unidad="", gran_sub="empresas, un índice", sello="CONCENTRADO", banda="S&P 500 · BIG TECH", fs=110)))
+
+V[38] = dict(slug="atemporal_38_warren_buffett_estrategia", audio="v38", frases=[
+ "Warren Buffett compró su primera acción con solo *11 años*.",
+ "En *1965* tomó el control de *Berkshire Hathaway*, entonces una textil en apuros.",
+ "Su método: comprar buenos negocios a precio razonable y *aguantar* años.",
+ "En 2008 escribió: «sé *codicioso* cuando otros tienen *miedo*».",
+ "Casi nunca vende: su periodo favorito para mantener una acción es «*para siempre*».",
+ "Vender tiene un coste: *impuestos* y perder un negocio que ya funcionaba.",
+ "*Paciencia*, no predicciones."],
+ escenas=[
+  sc([0], "11 AÑOS", [ic('question', 360), odo('11', ' AÑOS', 190, 760, 0.5, '#FFD700')]),
+  sc([1], "BERKSHIRE · 1965", [ic('bank', 380), st('CONTROL EN 1965', 'gold', 100, 930, 0.9)]),
+  sc([2], "VALOR Y LARGO PLAZO", [ic('scales', 400), st('BUEN NEGOCIO, BUEN PRECIO', 'green', 74, 940, 0.9)]),
+  sc([3], "SÉ CODICIOSO", [ic('up', 380), st('CODICIOSO CON MIEDO AJENO', 'gold', 70, 930, 0.9)]),
+  sc([4], "PARA SIEMPRE", [ic('clock', 400), st('PERIODO IDEAL: PARA SIEMPRE', 'white', 70, 940, 0.9)]),
+  sc([5], "COSTE DE VENDER", [ic('doc', 380), st('IMPUESTOS', 'red', 110, 930, 0.9)], 'red'),
+  sc([6], "PACIENCIA", [ic('trophy', 400), st('PACIENCIA > PREDICCIÓN', 'green', 80, 940, 0.9)], 'green')],
+ titulo="Warren Buffett: su estrategia y por qué casi nunca vende",
+ desc="Warren Buffett compró su primera acción con 11 años 🧠\n\nEn 1965 tomó el control de Berkshire Hathaway y desde entonces ha aplicado la inversión en valor: comprar buenos negocios a precio razonable y aguantar. En 2008 escribió «sé codicioso cuando otros tienen miedo», y casi nunca vende: su periodo favorito para mantener una acción es «para siempre».\n\nContenido educativo, no es consejo financiero. ¿Tú eres de aguantar o de rotar? Te leo en comentarios 👇",
+ tags=["warrenbuffett", "buffett", "berkshirehathaway", "inversionenvalor", "largoplazo", "bolsa", "inversion", "educacionfinanciera", "wallstreet", "4lphamarkets"],
+ p=dict(kicker="WARREN BUFFETT", cifra="1965", cifra_unidad="CONTROL DE BERKSHIRE", pregunta="¿Por qué *Buffett* casi nunca vende?", sub="Valor, <b>largo plazo</b> y <b>paciencia</b>.",
+  antes=dict(t="PRIMERA ACCIÓN", v="11 AÑOS"), hoy=dict(t="BERKSHIRE · CONTROL", v="1965"), versus_pie="DE NIÑO A INVERSOR LEGENDARIO", icono="bank", pie_icono="WARREN BUFFETT", frase="Paciencia, no predicciones",
+  veredicto=dict(pre1="¿VENDER", pre2="O AGUANTAR?", centro="AGUANTAR", etq="VEREDICTO", nota_etq="PERIODO", nota="SIEMPRE", lat=["VALOR", "PACIENCIA"]),
+  barras=dict(tit="¿CUÁNDO?", sub="EDAD *Y AÑO CLAVE*", items=[dict(n="1ª ACCIÓN", s="11 AÑOS", v=11, claro=True), dict(n="BERKSHIRE", s="1965", v=1965)], nota="* NO COMPARABLES · SOLO DATOS CLAVE"),
+  movil=dict(dia="miércoles, 1 de octubre de 2008", hora="9:41", notifs=[dict(app="OPINIÓN", t="BUFFETT: COMPRA", s="«Sé codicioso cuando otros tienen miedo»", rojo=False), dict(app="MERCADOS", cuando="hace 2 min", t="Pánico en bolsa", s="El miedo domina los mercados")], cierre1="¿CODICIOSO O", cierre2="MIEDOSO?"),
+  ticket=dict(tit_rojo="LA ESTRATEGIA BUFFETT", recibo="BERKSHIRE", filas=[["MÉTODO", "VALOR"], ["CONTROL", "1965"], ["HORIZONTE", "LARGO PLAZO"], ["VENDER", "CASI NUNCA"]], gran="1965", unidad="", gran_sub="control de Berkshire", sello="PACIENCIA", banda="BUFFETT · VALOR", fs=110)))
+
+V[39] = dict(slug="atemporal_39_bonos_curva_invertida", audio="v39", frases=[
+ "Hay un gráfico que a Wall Street le *da miedo*: la curva de tipos invertida.",
+ "Cuando el *Tesoro* de EEUU necesita dinero, emite *bonos*: tú le prestas y te paga intereses.",
+ "Normalmente, prestar a *10 años* paga más que prestar a *2 años*.",
+ "Cuando ocurre al revés, la curva se *invierte*.",
+ "Ha precedido a casi todas las recesiones de EEUU desde los años *cincuenta*, con algún falso positivo.",
+ "Pero el aviso puede llegar con *muchos meses* de adelanto.",
+ "Es una señal histórica, no una *garantía*."],
+ escenas=[
+  sc([0], "CURVA INVERTIDA", [ic('warning', 400), st('LA SEÑAL QUE ASUSTA', 'red', 84, 940, 0.9)], 'red'),
+  sc([1], "BONOS DEL TESORO", [ic('bank', 380), st('TÚ PRESTAS, ÉL PAGA', 'gold', 90, 930, 0.9)]),
+  sc([2], "LO NORMAL", [vs(dict(label="2 AÑOS", value="MENOS", tone="y"), dict(label="10 AÑOS", value="MÁS", tone="g"), 700, 0.5)]),
+  sc([3], "INVERTIDA", [vs(dict(label="2 AÑOS", value="MÁS", tone="r"), dict(label="10 AÑOS", value="MENOS", tone="y"), 700, 0.5)], 'red'),
+  sc([4], "HISTÓRICO", [ic('doc', 380), st('CASI TODAS LAS RECESIONES', 'red', 74, 940, 0.9)], 'red'),
+  sc([5], "CON RETRASO", [ic('clock', 400), st('MESES DE ADELANTO', 'gold', 90, 940, 0.9)]),
+  sc([6], "NO ES GARANTÍA", [ic('scales', 400), st('NO ES UNA PROMESA', 'white', 90, 940, 0.9)])],
+ titulo="Bonos del Tesoro y curva de tipos invertida: la señal de recesión",
+ desc="Hay un gráfico que a Wall Street le da miedo 📉\n\nCuando el Tesoro de EEUU necesita dinero, emite bonos. Normalmente prestar a 10 años paga más que a 2; cuando es al revés, la curva se invierte, algo que ha precedido a casi todas las recesiones de EEUU desde los años cincuenta, con algún falso positivo y con muchos meses de adelanto.\n\nEs una señal histórica, no una garantía. Contenido educativo, no es consejo financiero. ¿Le haces caso a este indicador? Te leo en comentarios 👇",
+ tags=["bonos", "tesoro", "curvainvertida", "recesion", "tiposdeinteres", "rentafija", "bolsa", "educacionfinanciera", "economia", "4lphamarkets"],
+ p=dict(kicker="RENTA FIJA", cifra="10 vs 2", cifra_unidad="AÑOS DE BONO · CURVA", pregunta="¿Qué es la *curva invertida*?", sub="Cuando el bono a <b>2 años</b> paga más que el de <b>10</b>.",
+  antes=dict(t="CURVA NORMAL", v="10 A > 2 A"), hoy=dict(t="CURVA INVERTIDA", v="2 A > 10 A"), versus_pie="AL REVÉS DE LO NORMAL", icono="warning", pie_icono="CURVA INVERTIDA", frase="Una señal histórica, no una garantía",
+  veredicto=dict(pre1="¿AVISA DE", pre2="UNA RECESIÓN?", centro="A VECES", etq="VEREDICTO", nota_etq="HISTÓRICO", nota="CASI SIEMPRE", lat=["SEÑAL", "NO GARANTÍA"]),
+  barras=dict(tit="¿QUÉ PAGA MÁS?", sub="RENDIMIENTO *ILUSTRATIVO*", items=[dict(n="NORMAL", s="2 AÑOS", v=3, claro=True), dict(n="NORMAL", s="10 AÑOS", v=4, claro=True), dict(n="INVERTIDA", s="2 AÑOS", v=5), dict(n="INVERTIDA", s="10 AÑOS", v=4)], nota="* ILUSTRATIVO · % DE RENDIMIENTO"),
+  movil=dict(dia="viernes, 15 de marzo", hora="9:41", notifs=[dict(app="RENTA FIJA", t="CURVA INVERTIDA", s="El bono a 2 años rinde más que el de 10", rojo=True), dict(app="ECONOMÍA", cuando="hace 2 min", t="¿Recesión?", s="Históricamente es una señal de alerta")], cierre1="¿SEÑAL O", cierre2="FALSA ALARMA?"),
+  ticket=dict(tit_rojo="CURVA INVERTIDA", recibo="TESORO EEUU", filas=[["NORMAL", "10 A > 2 A"], ["INVERTIDA", "2 A > 10 A"], ["HISTÓRICO", "ANTES DE RECESIONES"], ["GARANTÍA", "NO"]], gran="2>10", unidad="", gran_sub="bono corto paga más", sello="ALERTA", banda="TESORO · RENTA FIJA", fs=110)))
+
+V[40] = dict(slug="atemporal_40_venta_en_corto_gamestop", audio="v40", frases=[
+ "Ganar dinero cuando una acción *cae*: eso es la *venta en corto*.",
+ "Pides prestadas acciones, las vendes y esperas recomprarlas *más baratas* para devolverlas.",
+ "En enero de 2021, usuarios de Reddit empujaron al alza *GameStop*, una acción muy vendida en corto.",
+ "Quienes apostaban a la baja tuvieron que recomprar, y eso la disparó aún más: un *short squeeze*.",
+ "Pasó de unos *20 dólares* a principios de mes a unos *483* el 28 de enero, precio sin ajustar por el split de 2022.",
+ "En corto, la ganancia tiene *límite*; la pérdida, *ninguno*."],
+ escenas=[
+  sc([0], "VENTA EN CORTO", [ic('down', 400), st('GANAR SI CAE', 'red', 110, 930, 0.9)], 'red'),
+  sc([1], "CÓMO FUNCIONA", [ic('scales', 380), st('PRESTAR · VENDER · RECOMPRAR', 'gold', 66, 940, 0.9)]),
+  sc([2], "GAMESTOP · 2021", [ic('rocket', 400), st('REDDIT CONTRA CORTOS', 'gold', 82, 940, 0.9)]),
+  sc([3], "SHORT SQUEEZE", [ic('bomb', 380), st('TODOS RECOMPRAN', 'red', 100, 930, 0.9)], 'red', [{"at": 0.2, "type": "crash", "dur": 1.8, "text": "SQUEEZE"}]),
+  sc([4], "28 ENERO 2021", [vs(dict(label="INICIO DE ENERO", value="~20 $", tone="y"), dict(label="28 ENERO", value="~483 $", tone="g"), 700, 0.5)], 'green'),
+  sc([5], "EL RIESGO", [ic('warning', 400), st('PÉRDIDA SIN TECHO', 'red', 100, 930, 0.9)], 'red')],
+ titulo="Venta en corto y el caso GameStop: qué es un short squeeze",
+ desc="Ganar dinero cuando una acción cae: eso es la venta en corto 📉\n\nPides prestadas acciones, las vendes y esperas recomprarlas más baratas. En enero de 2021, usuarios de Reddit empujaron al alza GameStop, muy vendida en corto, y quienes apostaban a la baja tuvieron que recomprar: un short squeeze que llevó la acción de unos 20 dólares a unos 483 el 28 de enero (precio sin ajustar por el split de 2022).\n\nEn corto, la ganancia tiene límite; la pérdida, ninguno. Contenido educativo, no es consejo financiero. ¿Habrías entrado en GameStop? Te leo en comentarios 👇",
+ tags=["gamestop", "shortsqueeze", "ventaencorto", "reddit", "wallstreetbets", "bolsa", "inversion", "educacionfinanciera", "wallstreet", "4lphamarkets"],
+ p=dict(kicker="GAMESTOP · 2021", cifra="~483 $", cifra_unidad="PICO · 28 ENERO 2021", pregunta="¿Qué es un *short squeeze*?", sub="El caso <b>GameStop</b> y la venta en corto.",
+  antes=dict(t="INICIO ENERO 2021", v="~20 $"), hoy=dict(t="28 ENERO 2021", v="~483 $"), versus_pie="SIN AJUSTAR POR EL SPLIT DE 2022", icono="rocket", pie_icono="GAMESTOP · SQUEEZE", frase="Ganancia limitada, pérdida sin techo",
+  veredicto=dict(pre1="¿QUIÉN GANÓ", pre2="EN GAMESTOP?", centro="REDDIT", etq="2021", nota_etq="PICO", nota="~483$", lat=["CORTOS", "SQUEEZE"]),
+  barras=dict(tit="¿CUÁNTO?", sub="GAMESTOP *ENERO 2021* ($)", items=[dict(n="INICIO", s="ENE 2021", v=20, claro=True), dict(n="PICO", s="28 ENE", v=483)], nota="* APROX. · SIN AJUSTAR POR SPLIT 2022"),
+  movil=dict(dia="jueves, 28 de enero de 2021", hora="9:41", notifs=[dict(app="BOLSA", t="GAMESTOP DISPARADA", s="Los cortos se ven obligados a recomprar", rojo=False), dict(app="REDDIT", cuando="hace 2 min", t="r/wallstreetbets", s="Miles de usuarios compran a la vez")], cierre1="¿SQUEEZE O", cierre2="BURBUJA?"),
+  ticket=dict(tit_rojo="SHORT SQUEEZE", recibo="GAMESTOP", filas=[["FECHA", "ENE 2021"], ["INICIO", "~20 $"], ["PICO 28 ENE", "~483 $"], ["NOTA", "SIN AJUSTAR SPLIT"]], gran="~483", unidad="$", gran_sub="pico el 28 de enero", sello="SQUEEZE", banda="GAMESTOP · 2021", fs=110)))
