@@ -13,6 +13,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo alerta) 'HYPE ENTRA EN UN ETF': Franklin Templeton añade HYPE al Franklin Crypto Index ETF (EZPZ) el 1-dic (8º token). HYPE $68,95 +3,84% (CMC 10:10). Fuentes Cointelegraph (27-nov, leída) + Cryptonews (visto en búsqueda, no se pudo abrir). Programada 10:30, Metricool id 449062112."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 = BITCOIN 15 MIN (sorteo mañana: 11:00). BTC 60.626 (09:00) -> 60.919 (11:05) +0,48%, 24h +2,90%. Datos CMC 11:05. Programada 11:30, Metricool id 449131265."
   }
  },
  "noticias": [
@@ -30,6 +34,11 @@
    "titular": "HYPE entra en el ETF de Franklin Templeton",
    "hora_pub": "10:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BITCOIN 15 MIN (+0,48% desde las 09:00)",
+   "hora_pub": "11:30",
+   "tipo": "btc15m"
   }
  ],
  "hechos_videoA": {
@@ -38,5 +47,9 @@
   "~7 h": "TokenPost (estimación Rep. Meeks)",
   "Senado público jue 3-dic 10:00 ET": "TokenPost, political.org, GSM",
   "ISM 10:00 ET prev 55,2 ant 55,5; JOLTS 7,49M": "Investing.com x2 (consenso)"
+ },
+ "btc15m": {
+  "manana": "11:00",
+  "tarde": "pendiente (sorteo en 15:00-19:00)"
  }
 }
