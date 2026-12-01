@@ -49,6 +49,10 @@
   "19:00": {
    "estado": "ok",
    "detalle": "Historia 10 (estilo poster) 'ACCIONES CRIPTO LIDERAN EL REBOTE': MARA +11%, GLXY +9,6%, COIN +7,7%, MSTR +7,5% (11:01 ET, CoinDesk; MSTR/IBIT premarket CryptoTicker+StockTitan). Programada 20:00, Metricool id 449836665. | Vídeo E 'Malasia estrena mañana su primer ETF de bitcoin': Halogen Shariah Bitcoin ETF, Bursa Malaysia, lista mié 2-dic, ≥95% en bitcoin, gestión hasta 0,60%, antes solo cualificados (CoinDesk 30-nov 10:25 ET + Altcoin Buzz 30-nov; hora de cotización no confirmada, no citada). Cita 'semana clave' del 2-dic. Audio 32,3 s, 452 créditos (~66.300 restantes). Vídeo 33,5 s. 7 portadas; subida nº2 candado/icono rojo (la anterior fue movil). Programado IG Reel 449848068 + YT Short 449848088 a las 21:00. Carpeta Escritorio 2026_12_01_malasia_etf_bitcoin_halogen. Nota: huecos 16:00 (historia 7/vídeo D) siguen sin constar. Sin cierre de marca hablado (audio sin 'esto es 4LPHA'): escena final con tarjeta seguir + aviso."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Historias de precios: Cripto hoy (CMC 21:08; BTC 60.480 +4,12%, F&G 11) programada 21:30, Metricool id 450002489; Wall Street hoy (Investing 21:10; SPX +0,87%, NDX +1,37%) programada 21:31, id 450002514. Mantenimiento cola PENDIENTES: no realizado en esta ejecución (sin comprobar PUBLISHED). Huecos 16:00 sin constar en registro."
   }
  },
  "noticias": [
