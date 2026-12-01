@@ -9,6 +9,10 @@
   "09:00": {
    "estado": "ok (sin vídeo B)",
    "detalle": "Historia 1 programada 09:30 (Metricool id 448992635, estilo noticia): BITCOIN RECUPERA 60K, precios CMC leídos 09:05 (BTC 60.771 +1,73%, ETH 1.706 +2,47%, SOL 73,15 +1,93%; -22% a 30 d). No se usó cifra de 6,2B ETF (sola fuente). Vídeo B pendiente. | Vídeo B OMITIDO (§5b.9): sin noticia fresca con 2 fuentes. Binance hackeo 6,3B es de 29-oct (>1 mes); cifra ETF 6,2B de una sola fuente; CLARITY 49-50 es de mayo; ISM/Huang ya fue vídeo A. Créditos ElevenLabs intactos (~87.900). Candidata para siguientes huecos: Malaysia ETF 2-dic, SEC comité tokenizadas 3-dic."
+  },
+  "10:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (estilo alerta) 'HYPE ENTRA EN UN ETF': Franklin Templeton añade HYPE al Franklin Crypto Index ETF (EZPZ) el 1-dic (8º token). HYPE $68,95 +3,84% (CMC 10:10). Fuentes Cointelegraph (27-nov, leída) + Cryptonews (visto en búsqueda, no se pudo abrir). Programada 10:30, Metricool id 449062112."
   }
  },
  "noticias": [
@@ -20,6 +24,11 @@
   {
    "titular": "Bitcoin recupera 60K",
    "hora_pub": "09:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "HYPE entra en el ETF de Franklin Templeton",
+   "hora_pub": "10:30",
    "tipo": "historia"
   }
  ],
