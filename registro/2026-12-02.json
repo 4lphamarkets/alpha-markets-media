@@ -21,6 +21,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 (estilo poster, tag NOVEDAD) pub 12:30 id 450800880: Fidelity forma el trust Fidelity Hyperliquid Fund en Delaware (19-nov; confirmado a The Block); ETF spot HYPE no confirmado (Fidelity declina comentar; registro estatal distinto de SEC). Existen ETFs HYPE de Grayscale, Bitwise y 21Shares. Fuentes: The Block 2-dic, Cryptowisser. Sin precios en la imagen."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo gigante, tag PETRÓLEO · 1 DIC) pub 13:30 id 450880897: Brent +4,7% a 94,7$ y WTI +4,8% a 86,4$ el 1-dic tras decir la Guardia Revolucionaria iraní que 3 petroleros chocaron con minas en Ormuz (no verificado, indicado en la imagen); futuros Nasdaq-100 -1% hoy (TipRanks 2-dic). Fuentes: The National 1-dic, StockAnalysis/Benzinga 1-dic 14:26 ET, TipRanks 2-dic. Descartadas: IBIT -398M$ (repite tema ETF), Pi Network mínimo (1 fuente)."
   }
  },
  "noticias": [
@@ -57,6 +61,11 @@
   {
    "titular": "Fidelity crea el Fidelity Hyperliquid Fund (trust en Delaware)",
    "hora_pub": "12:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Brent +4,7% por minas en Ormuz (según Irán)",
+   "hora_pub": "13:30",
    "tipo": "historia"
   }
  ],
