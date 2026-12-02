@@ -1,0 +1,61 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "BONO 10 AÑOS",
+ "scenes": [
+  {"id":"s1","a":0,"tag":"BONO 10 AÑOS","mood":"red",
+   "comps":[
+    {"type":"icon","name":"bank","size":380,"y":330,"at":0.1,"enter":"zoom"},
+    {"type":"odo","value":"5","suffix":" %","size":230,"y":800,"at":0.5,"color":"#fff","label":"RENDIMIENTO DEL TESORO A 10 AÑOS"},
+    {"type":"coin","sym":"btc","size":260,"x":830,"y":330,"at":3.8,"mode":"float","enter":"pop"},
+    {"type":"stamp","text":"¿Y MI BITCOIN?","tone":"gold","size":120,"y":1100,"at":4.2,"rot":-4}
+   ],
+   "fx":[{"at":4.3,"type":"zoom","dur":0.5,"amt":0.06}],
+   "segs":[[0.2,5.8,"¿Un *bono del Tesoro* pagando más del #5%#? Pues sí, y le importa a tu *bitcoin*"]]},
+  {"id":"s2","a":5.9,"tag":"CIERRE DE AYER","mood":"red",
+   "comps":[
+    {"type":"icon","name":"up","size":300,"x":300,"y":330,"at":0.1,"enter":"pop","anim":"bob"},
+    {"type":"odo","value":"5,07","suffix":" %","size":230,"y":720,"at":0.4,"color":"#fff","label":"BONO A 10 AÑOS · 1 DIC"},
+    {"type":"stamp","text":"+11 PUNTOS BÁSICOS","tone":"red","size":100,"y":1080,"at":4.0,"rot":-3}
+   ],
+   "segs":[[5.95,12.8,"El *bono a diez años* de EEUU cerró ayer en el #5,07%#, once puntos básicos más"]]},
+  {"id":"s3","a":12.9,"tag":"PETRÓLEO · ISM","mood":"red",
+   "comps":[
+    {"type":"icon","name":"oil","size":340,"x":300,"y":330,"at":0.1,"enter":"drop"},
+    {"type":"odo","value":"95","prefix":"$ ","size":220,"y":760,"at":0.5,"color":"#fff","label":"PETRÓLEO CERCA DE"},
+    {"type":"stamp","text":"MANUFACTURA 55,4","tone":"green","size":100,"y":1080,"at":3.0,"rot":-3},
+    {"type":"icon","name":"boom","size":220,"x":830,"y":400,"at":3.2,"enter":"slam"}
+   ],
+   "segs":[[12.95,18.2,"con el *petróleo* cerca de *95 dólares* y una #manufactura# más fuerte de lo esperado"]]},
+  {"id":"s4","a":18.25,"tag":"FED · 9 DIC","mood":"gold",
+   "comps":[
+    {"type":"icon","name":"bank","size":330,"x":300,"y":330,"at":0.1,"enter":"pop"},
+    {"type":"headline","text":"FED +0,25","size":150,"y":700,"at":0.8},
+    {"type":"stamp","text":"9 DICIEMBRE","tone":"gold","size":130,"y":1020,"at":3.0,"rot":-4},
+    {"type":"icon","name":"clock","size":220,"x":830,"y":420,"at":3.3,"enter":"slam"}
+   ],
+   "segs":[[18.3,24.0,"El mercado da casi por hecha una *subida de tipos* de la *Fed*, de un #cuarto de punto#, el 9 de diciembre"]]},
+  {"id":"s5","a":24.05,"tag":"DÓLAR · BITCOIN","mood":"red",
+   "comps":[
+    {"type":"stamp","text":"DÓLAR EN MÁXIMOS","tone":"red","size":110,"y":340,"at":0.2,"rot":-3},
+    {"type":"coin","sym":"btc","size":240,"x":820,"y":560,"at":2.0,"mode":"float","enter":"pop"},
+    {"type":"candles","trend":"dip","title":"BTC / USD","price0":60500,"price1":60000,"n":34,"dur":3.5,"h":420,"w":900,"y":850,"at":2.4}
+   ],
+   "fx":[{"at":3.8,"type":"shake","dur":0.4,"amp":8}],
+   "segs":[[24.1,31.2,"Con el *dólar* en máximos de 21 meses, activos de riesgo como el *bitcoin*, que ronda los *60.000 dólares*, #lo notan#"]]},
+  {"id":"s6","a":31.25,"tag":"VIERNES","mood":"",
+   "comps":[
+    {"type":"icon","name":"clock","size":380,"y":330,"at":0.1,"enter":"zoom"},
+    {"type":"stamp","text":"VIE 4 DIC · EMPLEO","tone":"gold","size":110,"y":900,"at":0.7,"rot":-4}
+   ],
+   "segs":[[31.3,33.3,"El *viernes* llegan los #empleos#"]]},
+  {"id":"s7","a":33.35,"tag":"4LPHA MARKETS",
+   "comps":[
+    {"type":"coin","sym":"btc","size":300,"y":340,"at":0.1,"mode":"float","enter":"pop"},
+    {"type":"follow","y":760,"at":0.6,"tapAt":3.0},
+    {"type":"disc","y":990,"at":1.2},
+    {"type":"icon","name":"rocket","size":200,"x":850,"y":380,"at":3.3,"enter":"pop","anim":"bob"}
+   ],
+   "fx":[{"at":3.6,"type":"flash","color":"#34F5B0","a":0.3}],
+   "segs":[[33.4,38.6,"Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"]]}
+ ]
+}

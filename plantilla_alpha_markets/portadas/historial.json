@@ -430,5 +430,21 @@
   "concepto": "Portada diseño gigante: ETFs BITCOIN RÉCORD DE SALIDAS",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-02T14:14:19",
+  "slug": "2026_12_02_bono_10_anos_5_por_ciento_fed",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: BONO 10 AÑOS SUPERA EL 5%",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-02T14:14:19",
+  "slug": "2026_12_02_bono_10_anos_5_por_ciento_fed",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: BONO 10 AÑOS SUPERA EL 5%",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

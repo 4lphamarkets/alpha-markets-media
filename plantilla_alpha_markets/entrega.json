@@ -1,51 +1,52 @@
 {
- "slug": "2026_12_02_etf_bitcoin_record_salidas_noviembre",
- "titulo_seo": "Los ETF de bitcoin sufren su peor mes: 6.200 millones de salidas en noviembre",
- "descripcion": "Los ETF de bitcoin sufren su peor mes: 6.200 millones de salidas en noviembre 📉\n\nLos ETF de bitcoin al contado de EEUU registraron en noviembre unas salidas netas de unos 6.200 millones de dólares, el mayor reembolso mensual desde su lanzamiento en enero de 2024, según datos de SoSoValue recogidos por The Block, CoinMarketCap y Cryptonews. IBIT, el fondo de BlackRock, acumuló 5.240 millones de esas salidas. El récord anterior era de 4.510 millones, en junio de 2026.\n\nBitcoin cerró su peor mes desde junio de 2022, con una caída superior al 22%, y ronda los 60.000 $ (CoinMarketCap, 2 de diciembre).\n\n¿Capitulación o simple pausa? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_02_bono_10_anos_5_por_ciento_fed",
+ "titulo_seo": "El bono a 10 años supera el 5%: ¿qué significa para el bitcoin?",
+ "descripcion": "El bono a 10 años supera el 5%: ¿qué significa para el bitcoin? 📈\n\nEl rendimiento del bono del Tesoro de EEUU a 10 años cerró el 1 de diciembre en el 5,07%, 11 puntos básicos más (Rio Times, con datos de Dow Jones/Tradeweb), con el petróleo cerca de 95 $ y un ISM manufacturero de 55,4, por encima de lo previsto. Los mercados dan casi por segura una subida de tipos de 25 puntos básicos en la reunión de la Fed del 8-9 de diciembre (Reuters, CNBC/CME FedWatch) y el dólar ronda máximos de 21 meses. El bitcoin ronda los 60.000 $ (CoinMarketCap).\n\nPróxima cita: informe de empleo de EEUU, el viernes 4 de diciembre.\n\n¿Cómo crees que le afecta a las criptos? Te leo 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
   "bitcoin",
-  "etfbitcoin",
-  "blackrock",
-  "ibit",
+  "fed",
+  "bonos",
+  "tiposdeinteres",
+  "wallstreet",
+  "dolar",
   "btc",
   "criptomonedas",
   "mercadosfinancieros",
   "inversiones",
-  "noticiascripto",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "ETF bitcoin salidas",
-  "IBIT BlackRock",
-  "bitcoin noviembre",
-  "bitcoin 60000",
-  "SoSoValue"
+  "bono 10 años 5%",
+  "Fed subida tipos",
+  "bitcoin Fed",
+  "dólar máximos",
+  "empleo EEUU"
  ],
  "portada": {
-  "t1": "ETFs BITCOIN",
-  "t2": "RÉCORD DE SALIDAS",
-  "tag": "2 DIC · NOVIEMBRE",
-  "sub": "<b>6.200 M$</b> netos, el peor mes desde 2024",
+  "t1": "BONO 10 AÑOS",
+  "t2": "SUPERA EL 5%",
+  "tag": "2 DIC · FED 9 DIC",
+  "sub": "<b>5,07%</b> y la Fed, a punto de subir tipos",
   "rows": [
    {
-    "n": "SALIDAS",
-    "s": "NOVIEMBRE",
-    "p": "6.200 M$",
+    "n": "BONO 10A",
+    "s": "1 DIC",
+    "p": "5,07%",
     "c": "",
     "cc": "r"
    },
    {
-    "n": "IBIT",
-    "s": "BLACKROCK",
-    "p": "5.240 M$",
+    "n": "FED 9 DIC",
+    "s": "SUBIDA",
+    "p": "+0,25",
     "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
   "iconos": [
-   "down",
-   "bank"
+   "bank",
+   "up"
   ],
   "estilos": [
    "alerta",
@@ -54,115 +55,140 @@
  },
  "portada4": {
   "fecha": "2 DIC 2026",
-  "kicker": "ETFs DE BITCOIN",
-  "fuente": "The Block · CoinMarketCap · Cryptonews",
-  "cifra": "6.200 M$",
-  "cifra_unidad": "DE SALIDAS EN NOVIEMBRE",
-  "pregunta": "¿Por qué huyen los *ETF* de bitcoin?",
-  "sub": "<b>6.200 M$</b> netos en noviembre: el mayor reembolso mensual desde enero de 2024.",
+  "kicker": "BONO EEUU A 10 AÑOS",
+  "fuente": "Reuters · CNBC · Dow Jones",
+  "cifra": "5,07%",
+  "cifra_unidad": "RENDIMIENTO DEL BONO A 10 AÑOS",
+  "pregunta": "¿Por qué el bono al *5%* asusta al bitcoin?",
+  "sub": "<b>5,07%</b> el 1 de diciembre; la Fed, a punto de subir tipos el 9.",
   "pct": null,
   "antes": {
-   "t": "JUNIO · RÉCORD ANTERIOR",
-   "v": "4.510 M$"
+   "t": "CIERRE 27 NOV",
+   "v": "4,94%"
   },
   "hoy": {
-   "t": "NOVIEMBRE · NUEVO RÉCORD",
-   "v": "6.200 M$"
+   "t": "CIERRE 1 DIC",
+   "v": "5,07%"
   },
-  "versus_pie": "LAS SALIDAS DE LOS ETF DE BITCOIN, EN RÉCORD",
-  "icono": "down",
-  "pie_icono": "ETFs BITCOIN · SOSOVALUE",
-  "frase": "Los ETF de bitcoin sufren su peor mes: 6.200 M$ de salidas",
-  "t1": "ETFs BITCOIN",
-  "t2": "6.200 M$ DE SALIDAS",
+  "versus_pie": "RENDIMIENTO DEL BONO DE EEUU A 10 AÑOS",
+  "icono": "bank",
+  "pie_icono": "BONO 10 AÑOS · FED 9 DIC",
+  "frase": "El bono a 10 años supera el 5% y la Fed, a punto de subir tipos",
+  "t1": "BONO 10 AÑOS",
+  "t2": "SUPERA EL 5%",
   "rows": [
    {
-    "n": "SALIDAS",
-    "s": "NOVIEMBRE",
-    "p": "6.200 M$",
+    "n": "BONO 10A",
+    "s": "1 DIC",
+    "p": "5,07%",
     "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
-  "veredicto": {
-   "pre1": "¿QUIÉN SE LLEVÓ",
-   "pre2": "MÁS SALIDAS?",
-   "centro": "IBIT",
-   "etq": "5.240 M$",
-   "nota_etq": "",
-   "nota": "NOVIEMBRE",
-   "lat": [
-    "BLACKROCK",
-    "ETFs"
-   ]
-  },
   "barras": {
-   "tit": "¿RÉCORD?",
-   "sub": "Salidas mensuales de los ETF de bitcoin",
+   "tit": "¿QUÉ PASA SI SIGUE SUBIENDO?",
+   "sub": "Rendimiento del bono de EEUU a 10 años (%)",
    "items": [
     {
-     "n": "JUN",
-     "s": "2026 · mm$",
-     "v": 4.51,
+     "n": "27 NOV",
+     "s": "cierre",
+     "v": 4.94,
      "claro": true
     },
     {
-     "n": "NOV",
-     "s": "2026 · mm$ · RÉCORD",
-     "v": 6.2,
+     "n": "1 DIC",
+     "s": "cierre · +11 pb",
+     "v": 5.07,
      "claro": false
     }
    ],
-   "nota": "SoSoValue · The Block"
+   "nota": "Rio Times · Dow Jones"
   },
   "movil": {
    "dia": "miércoles, 2 de diciembre",
-   "hora": "09:12",
+   "hora": "14:15",
    "notifs": [
     {
-     "app": "THE BLOCK",
-     "t": "ETFs BITCOIN: 6.200 M$ DE SALIDAS EN NOVIEMBRE",
-     "s": "Récord mensual desde enero de 2024",
+     "app": "REUTERS",
+     "t": "EL BONO A 10 AÑOS SUPERA EL 5%",
+     "s": "El mercado descuenta una subida de la Fed el 9-dic",
      "rojo": true
     },
     {
      "app": "4LPHA MARKETS",
      "cuando": "ahora",
      "t": "BTC ronda los 60.000 $",
-     "s": "Peor mes desde junio de 2022"
+     "s": "Dólar en máximos de 21 meses"
     }
    ],
-   "cierre1": "¿CAPITULACIÓN",
-   "cierre2": "O PAUSA?"
+   "cierre1": "¿PRESIÓN",
+   "cierre2": "PARA EL BTC?"
   },
   "ticket": {
-   "tit_rojo": "SALIDAS ETF",
-   "recibo": "ETFs BITCOIN EEUU",
+   "tit_rojo": "BONO EEUU",
+   "recibo": "TESORO A 10 AÑOS",
    "filas": [
     [
-     "MES",
-     "NOVIEMBRE 2026"
+     "CIERRE 1 DIC",
+     "5,07%"
     ],
     [
-     "SALIDAS NETAS",
-     "6.200 M$"
+     "CIERRE 27 NOV",
+     "4,94%"
     ],
     [
-     "IBIT",
-     "5.240 M$"
+     "SUBIDA FED 9 DIC",
+     "+0,25 PT"
     ],
     [
-     "RÉCORD ANTERIOR",
-     "4.510 M$"
+     "EMPLEO EEUU",
+     "VIE 4 DIC"
     ]
    ],
-   "gran": "6,2B",
-   "unidad": "$ FUERA",
-   "gran_sub": "en un solo mes",
-   "sello": "RÉCORD",
-   "banda": "SOSOVALUE · THE BLOCK",
+   "gran": "5,07%",
+   "unidad": "BONO 10A",
+   "gran_sub": "máximo desde el 19 nov",
+   "sello": "ALERTA",
+   "banda": "REUTERS · CNBC",
    "fs": 100
+  },
+  "noticia": {
+   "hero": "icono",
+   "titulo": "BONO A 10 AÑOS<br><b>SUPERA EL 5%</b>",
+   "sub": "Y el mercado da por hecha una subida de la Fed el 9 de diciembre",
+   "ticker": "★ 2 DIC · BONO 5,07% · FED 9 DIC ★"
+  },
+  "pase": {
+   "top": "ANTES",
+   "antes": "4,94%",
+   "sello": "SUPERADO",
+   "ahora1": "AHORA",
+   "ahora_hl": "5,07%",
+   "ahora2": "EN EL BONO",
+   "pie": "Cierre 27 nov vs 1 dic",
+   "chip": "BONO 10 AÑOS"
+  },
+  "gigante": {
+   "chip": "BONO EEUU A 10 AÑOS",
+   "num": "5,07%",
+   "t1": "RENDIMIENTO",
+   "t2": "DEL *BONO*",
+   "stats": [
+    [
+     "FED 9 DIC",
+     "+0,25",
+     "subida descontada"
+    ],
+    [
+     "EMPLEO",
+     "VIE 4 DIC",
+     "informe de EEUU"
+    ]
+   ],
+   "pie": "REUTERS · CNBC · RIO TIMES",
+   "color": "#F7931A",
+   "coin": "btc"
   }
  }
 }
