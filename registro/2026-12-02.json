@@ -12,6 +12,11 @@
    "titular": "Huang, acusado de «ceguera deliberada» tras 12 h a puerta cerrada",
    "hora_pub": "09:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Muere Warren Buffett a los 96 años",
+   "hora_pub": "08:25",
+   "tipo": "video"
   }
  ],
  "candidatas": [
@@ -21,5 +26,9 @@
   "Malasia ETF debuta hoy (ya vídeo E)",
   "ADP 14:15 Madrid (est. 80k)",
   "ISM servicios jue 3-dic 16:00 Madrid"
- ]
+ ],
+ "EXTRA_buffett": {
+  "estado": "ok",
+  "detalle": "Vídeo urgente: muere Warren Buffett a los 96 años (ABC, CBC, Fox Business, Yahoo/Infobae; anuncio de Berkshire). Audio 38,5 s, 577 créditos. Fotos aportadas por Antonio (no subidas al repo). IG Reel id 450556278 + YT Short id 450556297 programados 08:25. Portada subida: movil (6). Carpeta Escritorio 2026_12_02_muere_warren_buffett."
+ }
 }

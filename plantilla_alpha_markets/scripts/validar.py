@@ -120,14 +120,14 @@ def timeline(ruta, modo):
                 if t == 'candles' and not (c.get('data') or c.get('gen')): err(f'escena {s["id"]}: candles sin "data" ni "gen"')
                 if t == 'candles' and c.get('gen') and not c.get('data'):
                     aviso(f'escena {s["id"]}: velas generadas ("gen") = solo ilustración; no afirmes niveles de precio con ellas (usa "data" real)')
-                if t == 'logo' and c.get('src') and not os.path.exists(os.path.join(D, c['src'])): err(f'escena {s["id"]}: no existe {c["src"]}')
+                if t in ('logo','photo') and c.get('src') and not os.path.exists(os.path.join(D, c['src'])): err(f'escena {s["id"]}: no existe {c["src"]}')
             if s.get('bg') and not os.path.exists(os.path.join(D, s['bg'])): err(f'escena {s["id"]}: no existe el fondo {s["bg"]}')
         tipos_ult = [c.get('type') for c in (S[-1].get('comps') or [])]
         if 'follow' not in tipos_ult: aviso('la última escena no lleva "follow" (tarjeta @4lphamarkets con botón Seguir)')
         if 'disc' not in tipos_ult and not any('consejo financiero' in str(c.get('text', '')).lower() for s in S for c in s.get('comps', [])):
             aviso('falta el descargo «esto no es consejo financiero» (componente "disc" en la última escena)')
     elif modo == 'dinamico':
-        TIPOS = {'card','stamp','odo','coin','rain','candles','gauge','icon','magnet','vs','bars','dots','ticker','follow','disc','logo','headline','pill','stat'}
+        TIPOS = {'card','stamp','odo','coin','rain','candles','gauge','icon','magnet','vs','bars','dots','ticker','follow','disc','logo','photo','headline','pill','stat'}
         for s in S:
             cs = s.get('comps') or []
             for c in cs:
