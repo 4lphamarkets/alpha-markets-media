@@ -72,6 +72,7 @@ if not sin_prep:
     elif not os.path.exists(os.path.join(D, 'tmp', 'timeline.json')): sys.exit('Indica el guion (python scripts/montar.py ... tmp/guion_*.json) o deja un tmp/timeline.json hecho.')
     else: print('\n(sin guion: se usa el tmp/timeline.json existente)')
 paso('Validar timeline', [PY, os.path.join(SC, 'validar.py'), 'timeline', '--modo', modo])
+if modo == 'dinamico' and guion: paso('Revisar gancho y retención (v33)', [PY, os.path.join(SC, 'retencion.py'), guion], tolerar=True)
 paso('Generar index.html', [PY, os.path.join(SC, 'build.py'), modo])
 
 if accion == 'revisar':

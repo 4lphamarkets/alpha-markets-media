@@ -3,6 +3,8 @@
 Antonio (26-11-2026): los 3 últimos vídeos del modo «analista» eran aburridos (texto que avanza y pantalla quieta). Se vuelve al estilo del vídeo
 `bitcoin_miedo_extremo_video` y se amplía: **dinámico y animado TODO el rato**. El modo `analista` queda archivado (no usar).
 
+> 🆕 **v33 (2-12-2026): leer también `RETENCION_Y_GANCHO.md`** (gancho de los 3 primeros segundos, ritmo, re-gancho y cierre). Reglas duras: fotograma 0 con protagonista + pieza grande (`at` ≤ 0.4), voz desde ≤ 0,3 s, ≥ 3 cambios visuales en 3 s, pieza nueva cada 2 s (límite 3 s), cambio de `mood` rojo↔verde al menos 2 veces, un golpe visual a mitad y una pregunta de debate antes del cierre.
+
 ## Qué lleva SIEMPRE cada vídeo
 - Cabecera: avatar redondo + logo de letras (izquierda) y píldora roja con el tema («MIEDO EXTREMO», «H.R. 8957»…) a la derecha (`tag`/`tagTone` g|y).
 - Fondo vivo: degradado verde-negro, rejilla en movimiento, velas japonesas de fondo, partículas, cámara con zoom suave continuo.
