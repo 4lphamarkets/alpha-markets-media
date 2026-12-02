@@ -1,41 +1,329 @@
-{"audio":"tmp/voz.mp3","tag":"MALASIA · ETF BTC","scenes":[
-{"id":"s1","a":0,"tag":"MAÑANA · 2 DIC","comps":[
- {"type":"rain","sym":"btc","n":24,"at":0.4,"spread":3},
- {"type":"coin","sym":"btc","size":430,"y":330,"at":0.05,"enter":"zoom","mode":"spin"},
- {"type":"stamp","text":"MIÉRCOLES 2 DIC","tone":"gold","size":120,"y":900,"at":2.0,"rot":-4},
- {"type":"icon","name":"clock","size":260,"x":820,"y":380,"at":3.6,"enter":"slam"}],
- "fx":[{"at":2.1,"type":"zoom","dur":0.5,"amt":0.06}],
- "segs":[[0.2,6.0,"Mañana, *miércoles 2 de diciembre*, Malasia estrena su *primer ETF de bitcoin* al contado"]]},
-{"id":"s2","a":6.37,"tag":"HALOGEN ETF","comps":[
- {"type":"icon","name":"doc","size":400,"y":330,"at":0.1,"enter":"left","anim":"wiggle"},
- {"type":"headline","text":"HALOGEN SHARIAH BITCOIN ETF","size":96,"y":820,"at":0.9},
- {"type":"stamp","text":"BOLSA DE MALASIA","tone":"green","size":96,"y":1120,"at":3.0,"rot":-3}],
- "segs":[[6.4,11.3,"Se llama *Halogen Shariah Bitcoin ETF* y cotizará en la *Bolsa de Malasia*"]]},
-{"id":"s3","a":11.73,"tag":"95% EN BITCOIN","comps":[
- {"type":"coin","sym":"btc","size":300,"y":330,"at":0.05,"enter":"pop","mode":"beat"},
- {"type":"odo","value":"95","suffix":"%","size":210,"y":700,"at":0.5,"color":"#34F5B0","label":"MÍNIMO INVERTIDO EN BITCOIN","dur":2.2},
- {"type":"odo","value":"0,60","suffix":"% /AÑO","size":150,"y":1080,"at":3.4,"color":"#fff","label":"COMISIÓN DE GESTIÓN (HASTA)","dur":2.0}],
- "segs":[[11.75,17.8,"Invierte al menos el *95%* en bitcoin y cobra hasta un *0,60%* anual"]]},
-{"id":"s4","a":18.19,"tag":"ANTES","comps":[
- {"type":"icon","name":"lock","size":420,"y":330,"at":0.1,"enter":"slam"},
- {"type":"stamp","text":"SOLO CUALIFICADOS","tone":"red","size":104,"y":900,"at":1.6,"rot":-4},
- {"type":"ticker","text":"ACCESO RESTRINGIDO","y":1230,"at":2.8}],
- "segs":[[18.2,22.5,"Hasta ahora, este fondo solo estaba abierto a *inversores cualificados*"]]},
-{"id":"s5","a":22.83,"tag":"DESDE MAÑANA","tagTone":"g","comps":[
- {"type":"rain","sym":"btc","dir":"up","n":22,"at":0.1,"spread":2},
- {"type":"icon","name":"rocket","size":420,"y":330,"at":0.2,"enter":"zoom","anim":"bob"},
- {"type":"stamp","text":"TODO MINORISTA","tone":"green","size":110,"y":900,"at":1.6,"rot":-3},
- {"type":"pill","text":"DESDE SU BRÓKER","tone":"green","y":1150,"at":2.8}],
- "fx":[{"at":0.2,"type":"pump","dur":1.4}],
- "segs":[[22.85,26.7,"Desde mañana, cualquier *minorista* podrá comprarlo desde su *bróker*"]]},
-{"id":"s6","a":27.09,"tag":"¿ASIA?","comps":[
- {"type":"icon","name":"question","size":460,"y":330,"at":0.1,"enter":"slam","anim":"wiggle"},
- {"type":"stamp","text":"¿PUERTA DE ENTRADA?","tone":"white","size":92,"y":930,"at":1.2,"rot":-3}],
- "fx":[{"at":0.2,"type":"flash","color":"#34F5B0"}],
- "segs":[[27.1,30.5,"¿Será *Asia* la próxima gran puerta de entrada para *bitcoin*?"]]},
-{"id":"s7","a":30.85,"tag":"4LPHA MARKETS","tagTone":"g","comps":[
- {"type":"coin","sym":"btc","size":300,"y":340,"at":0.1,"mode":"float","enter":"pop"},
- {"type":"follow","y":760,"at":0.4,"tapAt":1.0},
- {"type":"disc","y":990,"at":0.6}],
- "segs":[[30.85,32.2,"Te leo en *comentarios*"]]}
-]}
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "HUANG ACUSADO",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "HUANG ACUSADO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/personas/jensen_huang.png",
+     "size": 420,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom",
+     "glow": "rgba(255,70,85,.6)",
+     "ring": "#FF4655"
+    },
+    {
+     "type": "odo",
+     "value": "12",
+     "suffix": " HORAS",
+     "size": 170,
+     "y": 830,
+     "at": 0.5,
+     "color": "#fff"
+    },
+    {
+     "type": "stamp",
+     "text": "PUERTA CERRADA",
+     "tone": "red",
+     "size": 100,
+     "y": 1090,
+     "at": 2.2,
+     "rot": -4
+    },
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 240,
+     "x": 830,
+     "y": 420,
+     "at": 2.6,
+     "enter": "slam"
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.4,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     0.15,
+     5.26,
+     "Unas *doce horas* a puerta cerrada y *Jensen Huang* sale acusado de #«ceguera deliberada»#"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 5.4,
+   "tag": "CÁMARA EEUU",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 420,
+     "y": 330,
+     "at": 0.1,
+     "enter": "zoom",
+     "anim": "pulse"
+    },
+    {
+     "type": "headline",
+     "text": "CEGUERA DELIBERADA",
+     "size": 120,
+     "y": 830,
+     "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "BRIAN MAST · COMITÉ DE EXTERIORES",
+     "tone": "white",
+     "size": 58,
+     "y": 1120,
+     "at": 3.6,
+     "rot": -2
+    },
+    {
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 250,
+     "x": 800,
+     "y": 1210,
+     "at": 5.6,
+     "enter": "pop"
+    }
+   ],
+   "segs": [
+    [
+     5.51,
+     13.7,
+     "El republicano *Brian Mast*, presidente del *Comité de Exteriores*, dice que Huang #ignoró la seguridad nacional# con los chips de *Nvidia*"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 13.85,
+   "tag": "CHINA",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 400,
+     "y": 330,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "«MUY INGENUO»",
+     "tone": "red",
+     "size": 120,
+     "y": 850,
+     "at": 0.9,
+     "rot": -4
+    },
+    {
+     "type": "ticker",
+     "text": "CONGRESISTA · CHINA",
+     "tone": "red",
+     "y": 1180,
+     "at": 1.8
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.9,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ],
+   "segs": [
+    [
+     13.97,
+     17.02,
+     "Y otro congresista le llamó #muy ingenuo# con *China*"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 17.2,
+   "tag": "MERCADOS",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 330,
+     "x": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "drop"
+    },
+    {
+     "type": "stamp",
+     "text": "NASDAQ -1%",
+     "tone": "red",
+     "size": 130,
+     "y": 720,
+     "at": 0.4,
+     "rot": -3
+    },
+    {
+     "type": "candles",
+     "trend": "chop",
+     "title": "BTC / USD",
+     "price0": 60000,
+     "price1": 60000,
+     "n": 34,
+     "dur": 3.5,
+     "h": 420,
+     "w": 900,
+     "y": 950,
+     "at": 3.4
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 260,
+     "x": 820,
+     "y": 330,
+     "at": 3.0,
+     "mode": "float",
+     "enter": "pop"
+    }
+   ],
+   "segs": [
+    [
+     17.33,
+     24.38,
+     "Esta madrugada, los *futuros del Nasdaq* caían casi un #1%# y *bitcoin* seguía alrededor de los *60.000 dólares*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 6.0,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 24.5,
+   "tag": "JUEVES · SENADO",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 400,
+     "y": 330,
+     "at": 0.1,
+     "enter": "left"
+    },
+    {
+     "type": "stamp",
+     "text": "JUEVES 3 DIC",
+     "tone": "gold",
+     "size": 120,
+     "y": 830,
+     "at": 0.9,
+     "rot": -3
+    },
+    {
+     "type": "headline",
+     "text": "EN PÚBLICO",
+     "size": 120,
+     "y": 1030,
+     "at": 2.3
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 200,
+     "x": 850,
+     "y": 400,
+     "at": 2.8,
+     "enter": "pop",
+     "anim": "wiggle"
+    }
+   ],
+   "segs": [
+    [
+     24.65,
+     29.0,
+     "Pero queda lo mejor: el *jueves*, Huang declara *en público* ante el *Senado*"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 29.15,
+   "tag": "4LPHA MARKETS",
+   "tagTone": "g",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 300,
+     "y": 340,
+     "at": 0.1,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 200,
+     "x": 850,
+     "y": 380,
+     "at": 3.3,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     29.27,
+     34.62,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ]
+  }
+ ]
+}

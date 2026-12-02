@@ -1,163 +1,150 @@
 {
- "slug": "2026_12_01_malasia_etf_bitcoin_halogen",
- "titulo_seo": "Malasia estrena mañana su primer ETF de bitcoin al contado",
- "descripcion": "Malasia estrena mañana su primer ETF de bitcoin al contado 🇲🇾\n\nEl miércoles 2 de diciembre empieza a cotizar en la Bolsa de Malasia el Halogen Shariah Bitcoin ETF. Invierte al menos el 95% de su patrimonio en bitcoin y cobra hasta un 0,60% anual de gestión, según CoinDesk y Altcoin Buzz.\n\nHasta ahora, este tipo de fondo solo estaba abierto a inversores cualificados. Desde mañana, cualquier minorista podrá comprarlo desde su cuenta de bróker. Cuenta con el aval de un asesor Shariah, que según CoinDesk cubre la estructura del fondo, no el riesgo de bitcoin.\n\n¿Será Asia la próxima gran puerta de entrada para bitcoin? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_02_huang_ceguera_deliberada_nvidia",
+ "titulo_seo": "Huang, acusado de «ceguera deliberada» tras 12 horas a puerta cerrada",
+ "descripcion": "Huang, acusado de «ceguera deliberada» tras 12 horas a puerta cerrada 🔒\n\nJensen Huang, CEO de Nvidia, declaró unas doce horas a puerta cerrada ante comités de la Cámara de EEUU. Brian Mast, presidente republicano del Comité de Exteriores, le acusó de «willful blindness» (ceguera deliberada) ante la seguridad nacional por los chips de Nvidia, y John Moolenaar, presidente del comité sobre China, dijo que fue «muy ingenuo» con el Partido Comunista Chino, según CNBC, RTE y AFP.\n\nEsta madrugada los futuros del Nasdaq 100 caían casi un 1% y bitcoin se movía en torno a los 60.000 $, según CoinDesk (2 de diciembre, 04:49 UTC).\n\nEl jueves 3 de diciembre Huang comparece en audiencia pública ante el Comité Bancario del Senado.\n\n¿Crees que la audiencia del jueves moverá a Nvidia y a los mercados? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
+  "nvidia",
+  "jensenhuang",
   "bitcoin",
-  "etfbitcoin",
-  "malasia",
-  "criptomonedas",
-  "noticiascripto",
-  "btc",
+  "wallstreet",
+  "nasdaq",
+  "senado",
+  "chinaeeuu",
   "mercadosfinancieros",
   "inversiones",
-  "finanzas",
+  "noticiasfinancieras",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "ETF bitcoin Malasia",
-  "Halogen Shariah Bitcoin ETF",
-  "Bursa Malaysia bitcoin",
-  "ETF bitcoin al contado",
+  "Jensen Huang",
+  "Nvidia Congreso",
+  "ceguera deliberada Huang",
+  "Nasdaq futuros",
   "bitcoin noticias"
  ],
  "portada": {
-  "t1": "MALASIA",
-  "t2": "ESTRENA ETF DE BITCOIN",
-  "tag": "MAÑANA · 2 DIC",
-  "sub": "Primer ETF de <b>bitcoin</b> al contado",
+  "t1": "HUANG",
+  "t2": "CEGUERA DELIBERADA",
+  "tag": "2 DIC · 12 H A PUERTA CERRADA",
+  "sub": "Acusado en el <b>Congreso</b> por los chips de Nvidia",
   "rows": [
    {
-    "n": "EN BITCOIN",
-    "s": "MÍNIMO",
-    "p": "95%",
+    "n": "PUERTA CERRADA",
+    "s": "SESIÓN",
+    "p": "12 h",
     "c": "",
-    "cc": "v"
+    "cc": "r"
+   },
+   {
+    "n": "NASDAQ FUT.",
+    "s": "MADRUGADA",
+    "p": "-1%",
+    "c": "",
+    "cc": "r"
    }
   ],
-  "dir": "up",
+  "dir": "down",
   "iconos": [
-   "rocket",
+   "eye",
    "bank"
   ],
   "estilos": [
-   "gigante",
-   "poster"
+   "alerta",
+   "gigante"
   ]
  },
  "portada4": {
   "fecha": "2 DIC 2026",
-  "kicker": "MALASIA · ETF BITCOIN",
-  "fuente": "CoinDesk · Altcoin Buzz",
-  "cifra": "95%",
-  "cifra_unidad": "EN BITCOIN",
-  "pregunta": "¿Cuál es el primer *ETF* de bitcoin de Malasia?",
-  "sub": "El <b>Halogen Shariah Bitcoin ETF</b> cotiza mañana en la Bolsa de Malasia.",
-  "pct": 95,
-  "pct_texto": "DEL FONDO EN BITCOIN",
-  "pct_pie": "MÍNIMO · HALOGEN ETF",
+  "kicker": "NVIDIA · CONGRESO EEUU",
+  "fuente": "CNBC · RTE · AFP · CoinDesk",
+  "cifra": "12 H",
+  "cifra_unidad": "A PUERTA CERRADA",
+  "pregunta": "¿Qué pasó con *Huang* a puerta cerrada?",
+  "sub": "Acusado de <b>«ceguera deliberada»</b> por el presidente del Comité de Exteriores de la Cámara.",
+  "pct": null,
   "antes": {
-   "t": "ANTES · ACCESO",
-   "v": "CUALIFICADOS"
+   "t": "MARTES · SESIÓN CERRADA",
+   "v": "12 HORAS"
   },
   "hoy": {
-   "t": "MAÑANA 2 DIC · ACCESO",
-   "v": "MINORISTAS"
+   "t": "JUEVES · SENADO",
+   "v": "PÚBLICO"
   },
-  "versus_pie": "ETF DE BITCOIN EN BURSA MALASIA",
-  "icono": "rocket",
-  "pie_icono": "MALASIA · 2 DIC",
-  "frase": "Malasia estrena su primer ETF de bitcoin al contado",
-  "t1": "MALASIA",
-  "t2": "ESTRENA ETF DE BITCOIN",
+  "versus_pie": "HUANG PASA DE PUERTA CERRADA A AUDIENCIA PÚBLICA",
+  "icono": "eye",
+  "pie_icono": "NVIDIA · 2 DIC",
+  "frase": "Huang, acusado de «ceguera deliberada» tras 12 horas a puerta cerrada",
+  "t1": "HUANG",
+  "t2": "CEGUERA DELIBERADA",
   "rows": [
    {
-    "n": "EN BITCOIN",
-    "s": "MÍNIMO",
-    "p": "95%",
+    "n": "SESIÓN CERRADA",
+    "s": "CÁMARA",
+    "p": "12 h",
     "c": "",
-    "cc": "v"
+    "cc": "r"
    }
   ],
-  "dir": "up",
+  "dir": "down",
   "veredicto": {
-   "pre1": "¿QUIÉN ABRE EL",
-   "pre2": "PRIMER ETF BTC?",
-   "centro": "MALASIA",
-   "etq": "PRIMICIA",
-   "nota_etq": "BURSA",
-   "nota": "2 DIC",
+   "pre1": "¿QUIÉN TIENE LA",
+   "pre2": "CULPA DE LOS CHIPS?",
+   "centro": "HUANG",
+   "etq": "ACUSADO",
+   "nota_etq": "",
+   "nota": "HOY",
    "lat": [
-    "BTC",
-    "ETF"
+    "NVDA",
+    "CHINA"
    ]
   },
-  "barras": {
-   "tit": "¡PRIMICIA!",
-   "sub": "MALASIA *ESTRENA* ETF",
-   "items": [
-    {
-     "n": "HOY",
-     "s": "ETF de bitcoin en Malasia",
-     "v": 0,
-     "claro": true
-    },
-    {
-     "n": "MAÑANA",
-     "s": "Halogen Shariah",
-     "v": 1
-    }
-   ],
-   "nota": "* BURSA MALAYSIA · 2 DIC 2026"
-  },
   "movil": {
-   "dia": "martes, 1 de diciembre",
-   "hora": "19:41",
+   "dia": "miércoles, 2 de diciembre",
+   "hora": "07:42",
    "notifs": [
     {
-     "app": "BURSA MALAYSIA",
-     "t": "MAÑANA SE ESTRENA EL ETF",
-     "s": "Halogen Shariah Bitcoin ETF cotiza el 2 de diciembre",
+     "app": "CNBC",
+     "t": "HUANG, ACUSADO DE «WILLFUL BLINDNESS»",
+     "s": "Tras su sesión a puerta cerrada",
      "rojo": true
     },
     {
      "app": "4LPHA MARKETS",
      "cuando": "ahora",
-     "t": "Primer ETF de bitcoin de Malasia",
-     "s": "Abierto a minoristas desde su bróker"
+     "t": "Nasdaq -1% en futuros",
+     "s": "Jueves: Senado"
     }
    ],
-   "cierre1": "¿ASIA",
-   "cierre2": "EN MARCHA?"
+   "cierre1": "¿HUANG",
+   "cierre2": "BAJO PRESIÓN?"
   },
   "ticket": {
-   "tit_rojo": "MALASIA ESTRENA ETF BTC",
-   "recibo": "HALOGEN ETF",
+   "tit_rojo": "HUANG ACUSADO",
+   "recibo": "CÁMARA EEUU",
    "filas": [
     [
-     "FONDO",
-     "HALOGEN SHARIAH"
+     "SESIÓN",
+     "PUERTA CERRADA"
     ],
     [
-     "BOLSA",
-     "BURSA MALAYSIA"
+     "DURACIÓN",
+     "~12 HORAS"
     ],
     [
-     "FECHA",
-     "2 DIC 2026"
+     "ACUSACIÓN",
+     "WILLFUL BLINDNESS"
     ],
     [
-     "GESTIÓN",
-     "HASTA 0,60%"
+     "PRÓXIMO",
+     "SENADO 3 DIC"
     ]
    ],
-   "gran": "95%",
-   "unidad": "EN BITCOIN",
-   "gran_sub": "mínimo del fondo",
-   "sello": "MAÑANA",
-   "banda": "MALASIA · PRIMER ETF BTC",
+   "gran": "12 H",
+   "unidad": "CERRADA",
+   "gran_sub": "sesión de Huang",
+   "sello": "ACUSADO",
+   "banda": "NVIDIA · CONGRESO EEUU",
    "fs": 100
-  },
-  "pct_etq": "EN BITCOIN"
+  }
  }
 }
