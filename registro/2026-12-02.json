@@ -5,6 +5,10 @@
   "06:00": {
    "estado": "ok",
    "detalle": "Vídeo A: 'Huang, acusado de ceguera deliberada tras ~12 h a puerta cerrada' (Mast, presidente HFAC: willful blindness; Moolenaar: muy ingenuo con el PCCh; Senado Banking público jue 3-dic). Futuros Nasdaq casi -1% y BTC ~60.000 (CoinDesk 2-dic 04:49 UTC). Fuentes: CNBC (titular), RTE 2-dic 04:40 UTC, FMT/AFP 2-dic, CoinDesk. Descartado Fed/payrolls (ya vídeo 30-nov) y Malasia ETF (vídeo E 1-dic). Omitidas cifras dudosas (donación 25M$ de un solo resumen). Audio 34,6 s, 582 créditos (~65.700 restantes). Vídeo 35,8 s. 7 portadas; subida nº1 'claro' (el anterior fue candado). Programado 09:00 IG Reel id 450481831 + YT Short id 450481841. Carpeta Escritorio 2026_12_02_huang_ceguera_deliberada_nvidia. Nota: en el portada 'barras' original había una cifra inventada (20 h) y se eliminó; portadas 3 y 6 con solape menor de texto."
+  },
+  "09:00": {
+   "estado": "parcial",
+   "detalle": "Historia 1 ok (estilo noticia): ETFs bitcoin récord salidas nov 6.200 M$ (The Block 2-dic/SoSoValue, CoinMarketCap Academy, Cryptonews). BTC 60.488 -0.47% 24h, -22.52% 30d (CMC 09:05). Metricool story id 450598191 pub 09:30. Vídeo B: en curso."
   }
  },
  "noticias": [
@@ -17,6 +21,11 @@
    "titular": "Muere Warren Buffett a los 96 años",
    "hora_pub": "08:25",
    "tipo": "video"
+  },
+  {
+   "titular": "ETFs bitcoin: récord de salidas en noviembre (6.200 M$)",
+   "hora_pub": "09:30",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
