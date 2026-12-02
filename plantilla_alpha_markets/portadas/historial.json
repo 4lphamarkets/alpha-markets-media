@@ -446,5 +446,21 @@
   "concepto": "Portada diseño gigante: BONO 10 AÑOS SUPERA EL 5%",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-02T16:15:03",
+  "slug": "2026_12_02_trump_media_bonos_bitcoin_aval",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: TRUMP MEDIA PAGA 883M$",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-02T16:15:03",
+  "slug": "2026_12_02_trump_media_bonos_bitcoin_aval",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: TRUMP MEDIA PAGA 883M$",
+  "tipografia": "",
+  "paleta": ""
  }
 ]
