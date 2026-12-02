@@ -37,6 +37,10 @@
   "16:00": {
    "estado": "ok",
    "detalle": "Historia 7 (estilo noticia, tag NOVEDAD) pub 17:00 IG Story id 451131348: Trump Media pagó 883,5M$ de bonos convertibles (30-nov, 8-K/comunicado TMTG, ninguno pendiente) con ~450M$ de financiación garantizada con bitcoin; sin venta de BTC reportada (buscará convertir bitcoin sin gravar). Fuentes: comunicado SEC + CoinDesk/Cointelegraph (vía agregadores). Descartada: subpoena DOJ a Nvidia (sin 2ª fuente; Nvidia ya cubierta en vídeo A). || VÍDEO D (pub 18:30) IG Reel + YT Short id 451145662: 'Trump Media paga 883M$ de bonos con financiación garantizada con bitcoin'. Hechos: 30-nov recompra de 883,5M$ convertibles (0%, vencían may-2028, holders podían exigir reembolso 30-nov); ~450M$ financiación garantizada con BTC, resto de caja; sin ventas reportadas, buscará convertir BTC sin gravar; no revela interés/prestamista/BTC pignorado. Fuentes: comunicado TMTG (SEC 8-K), Yahoo Finance 1-dic, IBTimes 1-dic. Omitidas cifras de BTC en cartera y acción. Audio 34,7 s, 591 créditos (~63.480 restantes). Vídeo 35,9 s. 7 portadas; subida nº3 'gigante' (anteriores: noticia, candado, claro). Carpeta Escritorio 2026_12_02_trump_media_bonos_bitcoin_aval. Portadas 4,5,6,7 con solapes/cortes menores (texto de 4 y movil se pisa)."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 8 = BTC 15 MIN (sorteo tarde: dado -> hueco 17:00). Velas 6h, ref 15:30 (apertura Wall Street): BTC 59.403 -> 59.586 (+0,31%), máx 60.030, mín 59.248, 24h -2,38% (CoinMarketCap 17:06 Madrid). Pub 18:00 IG Story id 451224943."
   }
  },
  "noticias": [
@@ -99,6 +103,11 @@
    "titular": "Trump Media paga 883M$ de bonos con financiación garantizada con bitcoin",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "BITCOIN 15 MIN: +0,31% desde las 15:30",
+   "hora_pub": "18:00",
+   "tipo": "btc15m"
   }
  ],
  "candidatas": [
@@ -116,6 +125,6 @@
  },
  "btc15m": {
   "manana": "11:00",
-  "tarde": "por sortear (17:00 o 15:00/18:00)"
+  "tarde": "17:00"
  }
 }
