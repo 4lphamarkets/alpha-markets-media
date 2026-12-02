@@ -462,5 +462,21 @@
   "concepto": "Portada diseño gigante: TRUMP MEDIA PAGA 883M$",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-02T19:16:33",
+  "slug": "2026_12_02_huang_senado_audiencia_publica_jueves",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: HUANG MAÑANA, EN PÚBLICO",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-02T19:16:33",
+  "slug": "2026_12_02_huang_senado_audiencia_publica_jueves",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: HUANG MAÑANA, EN PÚBLICO",
+  "tipografia": "",
+  "paleta": ""
  }
 ]
