@@ -13,6 +13,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo alerta, tag NOVEDAD) pub 10:30 id 450657107: Malasia debuta hoy con su primer ETF spot de bitcoin en Bursa Malaysia (Halogen Shariah Bitcoin ETF, Halogen Capital, Shariah/Amanie, lotes de 100, MYR y USD). Fuentes: CoinDesk 30-nov, Bitcoin Magazine 30-nov, CryptoSlate, crypto.news. Nota: sin precio de BTC en la historia."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 = BTC 15 MIN (sorteo mañana: hueco 3/11:00). Velas 6h, ref 09:00: BTC 60.112 -> 59.661 (-0,75%), máx 60.434, mín 59.624 (CoinMarketCap 11:05 Madrid). Pub 11:30 IG Story id 450726797."
   }
  },
  "noticias": [
@@ -40,6 +44,11 @@
    "titular": "Malasia debuta con su primer ETF spot de bitcoin",
    "hora_pub": "10:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BITCOIN 15 MIN: -0,75% desde las 09:00",
+   "hora_pub": "11:30",
+   "tipo": "btc15m"
   }
  ],
  "candidatas": [
@@ -53,5 +62,9 @@
  "EXTRA_buffett": {
   "estado": "ok",
   "detalle": "Vídeo urgente: muere Warren Buffett a los 96 años (ABC, CBC, Fox Business, Yahoo/Infobae; anuncio de Berkshire). Audio 38,5 s, 577 créditos. Fotos aportadas por Antonio (no subidas al repo). IG Reel id 450556278 + YT Short id 450556297 programados 08:25. Portada subida: movil (6). Carpeta Escritorio 2026_12_02_muere_warren_buffett."
+ },
+ "btc15m": {
+  "manana": "11:00",
+  "tarde": "por sortear (17:00 o 15:00/18:00)"
  }
 }
