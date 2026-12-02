@@ -2,7 +2,7 @@
 Diseños nuevos v31 (de los 4 ejemplos de Antonio): veredicto (tarjetas+rayos, bloque "veredicto":{pre1,pre2,centro,nota,lat:[a,b]}), barras (¿RÉCORD?, "barras":{tit,sub,items:[{n,s,v,extra,claro}],nota}), movil (notificaciones, "movil":{dia,hora,notifs:[{app,t,s,rojo}],cierre1,cierre2}), ticket (recibo, "ticket":{tit_rojo,recibo,filas:[[a,b]],gran,unidad,gran_sub,sello,banda}). Se generan 7 de los 8 diseños con datos; añadir los 4 bloques nuevos a "portada4" para tener variedad máxima.
 uso: python scripts/portadas4.py [entrega.json] [carpeta_salida=out/entrega]
 Lee de entrega.json el bloque "portada4" y escribe <slug>_portada_1.jpg … _portada_4.jpg (sustituye a las 2 de entrega.py).
-Diseños (1080x1920, JPG 95): 1 anillo (cifra de 0-100 %) · 2 versus (antes → ahora) · 3 claro (pregunta editorial) · 4 candado/icono (fondo rojo)
+Diseños v33: noticia, pase, gigante (ver portadas_tipos.py) + claro, barras, movil, ticket, anillo. (Retirados: candado, versus, veredicto.) Histórico: 1 anillo (cifra de 0-100 %) · 2 versus (antes → ahora) · 3 claro (pregunta editorial) · 4 candado/icono (fondo rojo)
 Si falta un dato para un diseño, se sustituye por uno del generador (gigante, alerta, noticia, tweet) hasta tener 4.
 "portada4": {
   "fecha":"27 NOV 2026", "kicker":"RIESGO CUÁNTICO", "fuente":"Glassnode",
@@ -17,7 +17,7 @@ Si falta un dato para un diseño, se sustituye por uno del generador (gigante, a
 Siempre se mira cada portada (Read) antes de entregar. Títulos cortos: es una miniatura."""
 import json, math, os, pathlib, re, sys, html
 D = pathlib.Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(D / 'historias' / 'estilos'))
+sys.path.insert(0, str(D / 'historias' / 'estilos')); sys.path.insert(0, str(D / 'scripts'))
 import make_story_estilos as ms
 from playwright.sync_api import sync_playwright
 from PIL import Image
@@ -157,8 +157,11 @@ def ticket():
 <div class=tk><div class=tt>{esc(T['recibo'])}</div><div class=ln></div>{fs}<div class=ln></div><div class=g>{esc(T['gran'])}<small>{esc(T.get('unidad',''))}</small></div><div class=gs>{esc(T.get('gran_sub',''))}</div><div class=st>{esc(T.get('sello',''))}</div></div>
 <div class=bd>◆ {esc(T['banda'])} ◆</div>"""
 
+import portadas_tipos as PT
+PT.init(F, LOGO, D, ms, P)
+# v33 (2-12-2026): candado, versus y veredicto quedan RETIRADOS y los sustituyen noticia, pase y gigante (scripts/portadas_tipos.py)
 disenos = []
-for nombre, fn, req in (('claro', claro, ['pregunta']), ('candado', candado, ['cifra']), ('anillo', anillo, ['pct']), ('versus', versus, ['antes', 'hoy']), ('veredicto', veredicto, ['veredicto']), ('barras', barras, ['barras']), ('movil', movil, ['movil']), ('ticket', ticket, ['ticket'])):
+for nombre, fn, req in (('noticia', PT.noticia, ['pregunta']), ('pase', PT.pase, ['antes', 'hoy']), ('gigante', PT.gigante, ['cifra']), ('claro', claro, ['pregunta']), ('barras', barras, ['barras']), ('movil', movil, ['movil']), ('ticket', ticket, ['ticket']), ('anillo', anillo, ['pct'])):
     if all(P.get(k) for k in req): disenos.append((nombre, fn))
 fallback = [e for e in ('gigante', 'alerta', 'noticia', 'tweet', 'poster', 'velas')]
 paginas = []
