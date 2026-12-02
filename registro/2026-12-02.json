@@ -49,6 +49,10 @@
   "19:00": {
    "estado": "ok",
    "detalle": "Historia 10 (estilo poster, tag NOVEDAD) pub 20:00 IG Story id 451400634: Strategy (MSTR) +7,3% a 85,39$ en su primera sesión fuera de MSCI (cierre 1-dic; 79,55$ el 30-nov). Fuentes: Bitcoin.com News 2-dic, Bitcoin Magazine 1-dic. Descartada: American Bitcoin/Hut 8 (sin 2ª fuente fiable). || VÍDEO E (pub 21:00) IG Reel + YT Short id 451412818: 'Mañana a las 16:00 Huang declara en público ante el Senado' (jue 3-dic, 10:00 ET = 16:00 Madrid, Comisión de Banca, Tim Scott, Huang único testigo; ayer ~12 h a puerta cerrada en la Cámara; hoy Tim Teter a puerta cerrada; chips a China no probado). Fuentes: The National 2-dic, Just the News vía TheTechHacker 24-nov, Newsweek vía Nacionale, CNBC 1-dic. Nota: mismo protagonista que vídeo A pero evento distinto (audiencia pública mañana); descartado payrolls vie 4-dic por no tener protagonista (consenso ~90k solo TheStreet). Fórmula gancho: hora+protagonista+puerta cerrada. Audio 35,5 s, 589 créditos (~62.900 restantes). Vídeo 36,7 s. 7 portadas; subida nº1 'noticia' (anterior: gigante). Portadas 3-7 con solapes/cortes menores (claro y ticket y movil con texto pisado). Carpeta Escritorio 2026_12_02_huang_senado_audiencia_publica_jueves."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Precios leídos 21:05 (CMC) y 21:08 (Investing). Cripto hoy pub 21:30 IG Story id 451559817 (BTC 59.678 -1,32%, ETH 1.676, HYPE 67,15, SOL 72,61, BNB 565,55, LIT 2,79, F&G 11 miedo extremo). Wall Street hoy pub 21:31 id 451559837 (SPX 7.417,74 +0,18%, NDX -0,14%, ANT +2,12%, GOOGL -2,51%, NVDA -2,35%). Selftest OK. Resumen: 5 vídeos + 10 historias del día completos; ElevenLabs ~62.900 créditos restantes."
   }
  },
  "noticias": [
@@ -131,6 +135,16 @@
    "titular": "Mañana Huang declara en público ante el Senado (16:00)",
    "hora_pub": "21:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Cripto hoy (precios)",
+   "hora_pub": "21:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Wall Street hoy (precios)",
+   "hora_pub": "21:31",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
