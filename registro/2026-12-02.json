@@ -9,6 +9,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (noticia) pub 09:30 id 450598191: ETFs bitcoin récord salidas nov 6.200 M$ (SoSoValue vía The Block 2-dic, CMC Academy, Cryptonews 1-dic). BTC 60.488 (CMC). VÍDEO B pub 12:00 IG Reel id 450609462 + YT Short id 450609486, misma noticia ampliada. Hechos: 6.200M$ salidas netas nov (mayor mensual desde ene-2024), IBIT 5.240M$, récord anterior 4.510M$ jun-2026, BTC peor mes desde jun-2022 (-22/-23%). Audio 35,4 s, 477 créditos (~64.650 restantes). Vídeo 36,6 s. Portada subida nº2 candado/icono rojo (anteriores: claro, movil). Carpeta Escritorio 2026_12_02_etf_bitcoin_record_salidas_noviembre. Portadas 3,4,6,7 con solapes/cortes menores."
+  },
+  "10:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (estilo alerta, tag NOVEDAD) pub 10:30 id 450657107: Malasia debuta hoy con su primer ETF spot de bitcoin en Bursa Malaysia (Halogen Shariah Bitcoin ETF, Halogen Capital, Shariah/Amanie, lotes de 100, MYR y USD). Fuentes: CoinDesk 30-nov, Bitcoin Magazine 30-nov, CryptoSlate, crypto.news. Nota: sin precio de BTC en la historia."
   }
  },
  "noticias": [
@@ -31,6 +35,11 @@
    "titular": "ETFs bitcoin: récord de salidas en noviembre (6.200 M$)",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Malasia debuta con su primer ETF spot de bitcoin",
+   "hora_pub": "10:30",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
