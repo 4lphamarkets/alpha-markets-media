@@ -45,6 +45,10 @@
   "18:00": {
    "estado": "ok",
    "detalle": "Historia 9 (estilo alerta, tag NOVEDAD) pub 19:00 IG Story id 451317099: la OCC examinará el stablecoin USD1 de World Liberty tras su depeg (mín ~0,94$ el fin de semana) y la deuda de Dolomite; hearing Cámara 1-dic (Gould). WLFI -50% 28-30 nov; deuda WLFI-colateral repagada 1-dic. Fuentes: The Block 2-dic, Bitcoin.com News 2-dic. Descartada: American Bitcoin/Hut 8 (solo agregador)."
+  },
+  "19:00": {
+   "estado": "ok",
+   "detalle": "Historia 10 (estilo poster, tag NOVEDAD) pub 20:00 IG Story id 451400634: Strategy (MSTR) +7,3% a 85,39$ en su primera sesión fuera de MSCI (cierre 1-dic; 79,55$ el 30-nov). Fuentes: Bitcoin.com News 2-dic, Bitcoin Magazine 1-dic. Descartada: American Bitcoin/Hut 8 (sin 2ª fuente fiable). || VÍDEO E (pub 21:00) IG Reel + YT Short id 451412818: 'Mañana a las 16:00 Huang declara en público ante el Senado' (jue 3-dic, 10:00 ET = 16:00 Madrid, Comisión de Banca, Tim Scott, Huang único testigo; ayer ~12 h a puerta cerrada en la Cámara; hoy Tim Teter a puerta cerrada; chips a China no probado). Fuentes: The National 2-dic, Just the News vía TheTechHacker 24-nov, Newsweek vía Nacionale, CNBC 1-dic. Nota: mismo protagonista que vídeo A pero evento distinto (audiencia pública mañana); descartado payrolls vie 4-dic por no tener protagonista (consenso ~90k solo TheStreet). Fórmula gancho: hora+protagonista+puerta cerrada. Audio 35,5 s, 589 créditos (~62.900 restantes). Vídeo 36,7 s. 7 portadas; subida nº1 'noticia' (anterior: gigante). Portadas 3-7 con solapes/cortes menores (claro y ticket y movil con texto pisado). Carpeta Escritorio 2026_12_02_huang_senado_audiencia_publica_jueves."
   }
  },
  "noticias": [
@@ -117,6 +121,16 @@
    "titular": "La OCC examinará el stablecoin USD1 de World Liberty tras su depeg",
    "hora_pub": "19:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Strategy +7% en su primera sesión fuera de MSCI",
+   "hora_pub": "20:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Mañana Huang declara en público ante el Senado (16:00)",
+   "hora_pub": "21:00",
+   "tipo": "video"
   }
  ],
  "candidatas": [
