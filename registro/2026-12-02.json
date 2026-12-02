@@ -25,6 +25,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 5 (estilo gigante, tag PETRÓLEO · 1 DIC) pub 13:30 id 450880897: Brent +4,7% a 94,7$ y WTI +4,8% a 86,4$ el 1-dic tras decir la Guardia Revolucionaria iraní que 3 petroleros chocaron con minas en Ormuz (no verificado, indicado en la imagen); futuros Nasdaq-100 -1% hoy (TipRanks 2-dic). Fuentes: The National 1-dic, StockAnalysis/Benzinga 1-dic 14:26 ET, TipRanks 2-dic. Descartadas: IBIT -398M$ (repite tema ETF), Pi Network mínimo (1 fuente)."
+  },
+  "14:00": {
+   "estado": "ok",
+   "detalle": "Vídeo C (pub 15:30) IG Reel + YT Short id 450970132: 'El bono a 10 años supera el 5%' (cierre 1-dic 5,074% vs 4,939% el 27-nov, +11,5 pb; petróleo ~95$; ISM manuf. 55,4 vs 55; mercado descuenta +25 pb Fed 9-dic (Reuters vía GSM/Dow Jones, CNBC vía KhanList/MarketSpeaker, Rio Times 2-dic); dólar en máx. 21 meses; BTC ~60.000; payrolls vie 4-dic). Omitido ADP y cifras discrepantes (probabilidades Fed). Audio 38,6 s, 582 créditos (~64.070 restantes). Vídeo 39,8 s. 7 portadas; subida nº1 'noticia' (anteriores: claro, candado, movil). Portadas 3,5,6,7 con cortes/solapes menores. Carpeta Escritorio 2026_12_02_bono_10_anos_5_por_ciento_fed."
   }
  },
  "noticias": [
@@ -67,6 +71,11 @@
    "titular": "Brent +4,7% por minas en Ormuz (según Irán)",
    "hora_pub": "13:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "El bono a 10 años supera el 5% y la Fed, a punto de subir tipos",
+   "hora_pub": "15:30",
+   "tipo": "video"
   }
  ],
  "candidatas": [
