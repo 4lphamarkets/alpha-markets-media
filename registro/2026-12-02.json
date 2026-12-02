@@ -29,6 +29,10 @@
   "14:00": {
    "estado": "ok",
    "detalle": "Vídeo C (pub 15:30) IG Reel + YT Short id 450970132: 'El bono a 10 años supera el 5%' (cierre 1-dic 5,074% vs 4,939% el 27-nov, +11,5 pb; petróleo ~95$; ISM manuf. 55,4 vs 55; mercado descuenta +25 pb Fed 9-dic (Reuters vía GSM/Dow Jones, CNBC vía KhanList/MarketSpeaker, Rio Times 2-dic); dólar en máx. 21 meses; BTC ~60.000; payrolls vie 4-dic). Omitido ADP y cifras discrepantes (probabilidades Fed). Audio 38,6 s, 582 créditos (~64.070 restantes). Vídeo 39,8 s. 7 portadas; subida nº1 'noticia' (anteriores: claro, candado, movil). Portadas 3,5,6,7 con cortes/solapes menores. Carpeta Escritorio 2026_12_02_bono_10_anos_5_por_ciento_fed."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 (estilo tweet, tag CAÍDA · 2 DIC) 'BITCOIN BAJO 60K' pub 16:00 id 451048312: BTC 59.519 (-1,51%) y ETH 1.669 (-1,63%) leídos en CMC 15:08; Fed subida 25 pb el 9-dic descontada ~90% (Bitcoin Magazine 2-dic 8:37 ET + Admiral Markets 2-dic 11:32 UTC; rango 88-94%). Descartadas: Binance/NYT (1 fuente), ADP 76k (sin 2ª fuente), ETFs (ya cubierto hoy)."
   }
  },
  "noticias": [
@@ -76,6 +80,11 @@
    "titular": "El bono a 10 años supera el 5% y la Fed, a punto de subir tipos",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Bitcoin bajo 60K; Fed sube tipos el 9-dic (~90%)",
+   "hora_pub": "16:00",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
