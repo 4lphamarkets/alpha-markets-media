@@ -1,0 +1,170 @@
+{
+ "slug": "2026_12_02_etf_bitcoin_record_salidas_noviembre",
+ "titulo_seo": "Los ETF de bitcoin sufren su peor mes: 6.200 millones de salidas en noviembre",
+ "descripcion": "Los ETF de bitcoin sufren su peor mes: 6.200 millones de salidas en noviembre 📉\n\nLos ETF de bitcoin al contado de EEUU registraron en noviembre unas salidas netas de unos 6.200 millones de dólares, el mayor reembolso mensual desde su lanzamiento en enero de 2024, según datos de SoSoValue recogidos por The Block, CoinMarketCap y Cryptonews. IBIT, el fondo de BlackRock, acumuló 5.240 millones de esas salidas. El récord anterior era de 4.510 millones, en junio de 2026.\n\nBitcoin cerró su peor mes desde junio de 2022, con una caída superior al 22%, y ronda los 60.000 $ (CoinMarketCap, 2 de diciembre).\n\n¿Capitulación o simple pausa? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "bitcoin",
+  "etfbitcoin",
+  "blackrock",
+  "ibit",
+  "btc",
+  "criptomonedas",
+  "mercadosfinancieros",
+  "inversiones",
+  "noticiascripto",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "ETF bitcoin salidas",
+  "IBIT BlackRock",
+  "bitcoin noviembre",
+  "bitcoin 60000",
+  "SoSoValue"
+ ],
+ "portada": {
+  "t1": "ETFs BITCOIN",
+  "t2": "RÉCORD DE SALIDAS",
+  "tag": "2 DIC · NOVIEMBRE",
+  "sub": "<b>6.200 M$</b> netos, el peor mes desde 2024",
+  "rows": [
+   {
+    "n": "SALIDAS",
+    "s": "NOVIEMBRE",
+    "p": "6.200 M$",
+    "c": "",
+    "cc": "r"
+   },
+   {
+    "n": "IBIT",
+    "s": "BLACKROCK",
+    "p": "5.240 M$",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "iconos": [
+   "down",
+   "bank"
+  ],
+  "estilos": [
+   "alerta",
+   "gigante"
+  ]
+ },
+ "portada4": {
+  "fecha": "2 DIC 2026",
+  "kicker": "ETFs DE BITCOIN",
+  "fuente": "The Block · CoinMarketCap · Cryptonews",
+  "cifra": "6.200 M$",
+  "cifra_unidad": "DE SALIDAS EN NOVIEMBRE",
+  "pregunta": "¿Por qué huyen los *ETF* de bitcoin?",
+  "sub": "<b>6.200 M$</b> netos en noviembre: el mayor reembolso mensual desde enero de 2024.",
+  "pct": null,
+  "antes": {
+   "t": "JUNIO · RÉCORD ANTERIOR",
+   "v": "4.510 M$"
+  },
+  "hoy": {
+   "t": "NOVIEMBRE · NUEVO RÉCORD",
+   "v": "6.200 M$"
+  },
+  "versus_pie": "LAS SALIDAS DE LOS ETF DE BITCOIN, EN RÉCORD",
+  "icono": "down",
+  "pie_icono": "ETFs BITCOIN · SOSOVALUE",
+  "frase": "Los ETF de bitcoin sufren su peor mes: 6.200 M$ de salidas",
+  "t1": "ETFs BITCOIN",
+  "t2": "6.200 M$ DE SALIDAS",
+  "rows": [
+   {
+    "n": "SALIDAS",
+    "s": "NOVIEMBRE",
+    "p": "6.200 M$",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "veredicto": {
+   "pre1": "¿QUIÉN SE LLEVÓ",
+   "pre2": "MÁS SALIDAS?",
+   "centro": "IBIT",
+   "etq": "5.240 M$",
+   "nota_etq": "",
+   "nota": "NOVIEMBRE",
+   "lat": [
+    "BLACKROCK",
+    "ETFs"
+   ]
+  },
+  "barras": {
+   "tit": "¿RÉCORD?",
+   "sub": "Salidas mensuales de los ETF de bitcoin",
+   "items": [
+    {
+     "n": "JUN",
+     "s": "2026",
+     "v": "4.51B",
+     "extra": "",
+     "claro": false
+    },
+    {
+     "n": "NOV",
+     "s": "2026",
+     "v": "6.2B",
+     "extra": "RÉCORD",
+     "claro": true
+    }
+   ],
+   "nota": "SoSoValue · The Block"
+  },
+  "movil": {
+   "dia": "miércoles, 2 de diciembre",
+   "hora": "09:12",
+   "notifs": [
+    {
+     "app": "THE BLOCK",
+     "t": "ETFs BITCOIN: 6.200 M$ DE SALIDAS EN NOVIEMBRE",
+     "s": "Récord mensual desde enero de 2024",
+     "rojo": true
+    },
+    {
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "BTC ronda los 60.000 $",
+     "s": "Peor mes desde junio de 2022"
+    }
+   ],
+   "cierre1": "¿CAPITULACIÓN",
+   "cierre2": "O PAUSA?"
+  },
+  "ticket": {
+   "tit_rojo": "SALIDAS ETF",
+   "recibo": "ETFs BITCOIN EEUU",
+   "filas": [
+    [
+     "MES",
+     "NOVIEMBRE 2026"
+    ],
+    [
+     "SALIDAS NETAS",
+     "6.200 M$"
+    ],
+    [
+     "IBIT",
+     "5.240 M$"
+    ],
+    [
+     "RÉCORD ANTERIOR",
+     "4.510 M$"
+    ]
+   ],
+   "gran": "6,2B",
+   "unidad": "$ FUERA",
+   "gran_sub": "en un solo mes",
+   "sello": "RÉCORD",
+   "banda": "SOSOVALUE · THE BLOCK",
+   "fs": 100
+  }
+ }
+}

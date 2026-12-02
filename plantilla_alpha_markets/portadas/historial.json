@@ -414,5 +414,21 @@
   "concepto": "Portada diseño gigante: HUANG CEGUERA DELIBERADA",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-02T09:15:06",
+  "slug": "2026_12_02_etf_bitcoin_record_salidas_noviembre",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: ETFs BITCOIN RÉCORD DE SALIDAS",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-02T09:15:06",
+  "slug": "2026_12_02_etf_bitcoin_record_salidas_noviembre",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: ETFs BITCOIN RÉCORD DE SALIDAS",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

@@ -1,0 +1,291 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "ETFs BITCOIN",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "ETFs BITCOIN",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "rain",
+     "sym": "usd",
+     "n": 16,
+     "dir": "up",
+     "at": 0.2,
+     "spread": 3
+    },
+    {
+     "type": "odo",
+     "value": "6.200",
+     "prefix": "$",
+     "suffix": " M",
+     "size": 190,
+     "y": 420,
+     "at": 0.15,
+     "color": "#fff",
+     "dur": 2.2
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 260,
+     "x": 840,
+     "y": 700,
+     "at": 2.6,
+     "enter": "slam"
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 300,
+     "y": 760,
+     "at": 3.0,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "SALIDAS NETAS · NOVIEMBRE",
+     "tone": "red",
+     "size": 70,
+     "y": 1120,
+     "at": 4.4,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "PEOR MES DE LOS ETF",
+     "tone": "white",
+     "size": 80,
+     "y": 1230,
+     "at": 6.6,
+     "rot": 2
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     0.1,
+     2.78,
+     "*6.200 millones* de dólares"
+    ],
+    [
+     2.97,
+     9.34,
+     "Eso sacaron los inversores de los *ETF de bitcoin* en #noviembre#: el peor mes desde que existen"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 9.4,
+   "tag": "IBIT · BLACKROCK",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 330,
+     "y": 330,
+     "at": 0.1,
+     "enter": "left"
+    },
+    {
+     "type": "odo",
+     "value": "5.240",
+     "prefix": "$",
+     "suffix": " M",
+     "size": 170,
+     "y": 760,
+     "at": 0.9,
+     "color": "#FF4655",
+     "label": "SALIERON DE IBIT",
+     "dur": 2.2
+    },
+    {
+     "type": "vs",
+     "a": {
+      "label": "JUNIO",
+      "value": "4.510 M",
+      "sub": "récord anterior",
+      "tone": "g"
+     },
+     "b": {
+      "label": "NOVIEMBRE",
+      "value": "6.200 M",
+      "sub": "nuevo récord",
+      "tone": "r"
+     },
+     "y": 1000,
+     "at": 5.6,
+     "size": 78
+    }
+   ],
+   "segs": [
+    [
+     9.55,
+     15.04,
+     "Casi todo, *5.240 millones*, salió de #IBIT#, el fondo de *BlackRock*"
+    ],
+    [
+     15.21,
+     19.24,
+     "El récord anterior era de *4.510 millones*, en ^junio^"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 19.4,
+   "tag": "BITCOIN",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "crash",
+     "style": "candles",
+     "h": 560,
+     "y": 420,
+     "at": 0.1,
+     "dur": 5.0,
+     "w": 920,
+     "title": "BTC · NOVIEMBRE",
+     "price0": 77850,
+     "price1": 60400
+    },
+    {
+     "type": "stamp",
+     "text": "-22%",
+     "tone": "red",
+     "size": 150,
+     "y": 1050,
+     "at": 3.2,
+     "rot": -4
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 220,
+     "x": 830,
+     "y": 1100,
+     "at": 4.2,
+     "mode": "float",
+     "enter": "down"
+    }
+   ],
+   "fx": [
+    {
+     "at": 2.8,
+     "type": "crash",
+     "dur": 1.6,
+     "text": "PEOR MES"
+    }
+   ],
+   "segs": [
+    [
+     19.45,
+     23.0,
+     "Y bitcoin vivió su *peor mes* desde #junio de 2022#"
+    ],
+    [
+     23.17,
+     27.28,
+     "Cayó más de un *22%* y ronda los *60.000 dólares*"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 27.45,
+   "tag": "¿Y AHORA?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 420,
+     "y": 420,
+     "at": 0.1,
+     "enter": "zoom",
+     "anim": "pulse"
+    },
+    {
+     "type": "headline",
+     "text": "¿CAPITULACIÓN O PAUSA?",
+     "size": 100,
+     "y": 950,
+     "at": 0.5
+    }
+   ],
+   "segs": [
+    [
+     27.51,
+     29.6,
+     "¿*Capitulación* o simple pausa?"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 29.8,
+   "tag": "4LPHA MARKETS",
+   "tagTone": "g",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 300,
+     "y": 340,
+     "at": 0.1,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 200,
+     "x": 850,
+     "y": 380,
+     "at": 3.3,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     29.85,
+     35.34,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ]
+  }
+ ]
+}
