@@ -33,6 +33,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Historia 6 (estilo tweet, tag CAÍDA · 2 DIC) 'BITCOIN BAJO 60K' pub 16:00 id 451048312: BTC 59.519 (-1,51%) y ETH 1.669 (-1,63%) leídos en CMC 15:08; Fed subida 25 pb el 9-dic descontada ~90% (Bitcoin Magazine 2-dic 8:37 ET + Admiral Markets 2-dic 11:32 UTC; rango 88-94%). Descartadas: Binance/NYT (1 fuente), ADP 76k (sin 2ª fuente), ETFs (ya cubierto hoy)."
+  },
+  "16:00": {
+   "estado": "parcial",
+   "detalle": "Historia 7 (estilo noticia, tag NOVEDAD) pub 17:00 IG Story id 451131348: Trump Media pagó 883,5M$ de bonos convertibles (30-nov, 8-K/comunicado TMTG, ninguno pendiente) con ~450M$ de financiación garantizada con bitcoin; sin venta de BTC reportada (buscará convertir bitcoin sin gravar). Fuentes: comunicado SEC + CoinDesk/Cointelegraph (vía agregadores). Descartada: subpoena DOJ a Nvidia (sin 2ª fuente; Nvidia ya cubierta en vídeo A)."
   }
  },
  "noticias": [
@@ -84,6 +88,11 @@
   {
    "titular": "Bitcoin bajo 60K; Fed sube tipos el 9-dic (~90%)",
    "hora_pub": "16:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Trump Media paga 883M$ de bonos con deuda sobre bitcoin",
+   "hora_pub": "17:00",
    "tipo": "historia"
   }
  ],
