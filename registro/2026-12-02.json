@@ -41,6 +41,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 = BTC 15 MIN (sorteo tarde: dado -> hueco 17:00). Velas 6h, ref 15:30 (apertura Wall Street): BTC 59.403 -> 59.586 (+0,31%), máx 60.030, mín 59.248, 24h -2,38% (CoinMarketCap 17:06 Madrid). Pub 18:00 IG Story id 451224943."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (estilo alerta, tag NOVEDAD) pub 19:00 IG Story id 451317099: la OCC examinará el stablecoin USD1 de World Liberty tras su depeg (mín ~0,94$ el fin de semana) y la deuda de Dolomite; hearing Cámara 1-dic (Gould). WLFI -50% 28-30 nov; deuda WLFI-colateral repagada 1-dic. Fuentes: The Block 2-dic, Bitcoin.com News 2-dic. Descartada: American Bitcoin/Hut 8 (solo agregador)."
   }
  },
  "noticias": [
@@ -108,6 +112,11 @@
    "titular": "BITCOIN 15 MIN: +0,31% desde las 15:30",
    "hora_pub": "18:00",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "La OCC examinará el stablecoin USD1 de World Liberty tras su depeg",
+   "hora_pub": "19:00",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
