@@ -17,6 +17,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Historia 3 = BTC 15 MIN (sorteo mañana: hueco 3/11:00). Velas 6h, ref 09:00: BTC 60.112 -> 59.661 (-0,75%), máx 60.434, mín 59.624 (CoinMarketCap 11:05 Madrid). Pub 11:30 IG Story id 450726797."
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 (estilo poster, tag NOVEDAD) pub 12:30 id 450800880: Fidelity forma el trust Fidelity Hyperliquid Fund en Delaware (19-nov; confirmado a The Block); ETF spot HYPE no confirmado (Fidelity declina comentar; registro estatal distinto de SEC). Existen ETFs HYPE de Grayscale, Bitwise y 21Shares. Fuentes: The Block 2-dic, Cryptowisser. Sin precios en la imagen."
   }
  },
  "noticias": [
@@ -49,6 +53,11 @@
    "titular": "BITCOIN 15 MIN: -0,75% desde las 09:00",
    "hora_pub": "11:30",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Fidelity crea el Fidelity Hyperliquid Fund (trust en Delaware)",
+   "hora_pub": "12:30",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
