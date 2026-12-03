@@ -33,6 +33,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Historia 6 (estilo tweet) pub 16:00 IG Story id 452606378: Strategy -15%, Coinbase -13% (>10%), Circle -11% en premarket 3-dic con BTC en mínimos de 2 años (Stocktwits 6:34 ET, Rallies.ai 3-dic; cifras premarket, rangos entre fuentes -14/-15% y -10/-13%). Mismo contexto cuántico que historia 4 pero ángulo bolsa/acciones cripto. BTC15m tarde sorteado: 17:00."
+  },
+  "16:00": {
+   "estado": "parcial",
+   "detalle": "Historia 7 (estilo noticia) pub 17:00 IG Story id 452695441: BTC mínimo 2 años $52,673 (-11,38% 24h, CMC 16:06), peor caída diaria desde FTX (Crypto Briefing 3-dic), 2.000M$ liquidados 95% largos (The Block/CoinGlass), ETH -11%; actualización de la historia 4 con nuevas cifras. Vídeo D (pub 18:30): en curso, tema Fed hike 9-dic + bono 10a >5% (CoinDesk 3-dic, Investing/gsm 2-dic, CNBC 2-dic)."
   }
  },
  "noticias": [
@@ -79,6 +83,11 @@
   {
    "titular": "Strategy -15% y Coinbase -13% en premarket",
    "hora_pub": "16:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "BTC mínimo 2 años, peor caída desde FTX",
+   "hora_pub": "17:00",
    "tipo": "historia"
   }
  ],
