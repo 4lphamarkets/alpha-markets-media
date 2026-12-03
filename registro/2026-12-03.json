@@ -41,6 +41,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 = BTC 15 MIN (tarde, sorteado 17:00): BTC $52,727 (15:30) -> $54,893 (17:07) +4,11%, máx 6h $54,893, mín $50,903 (CMC 17:06). Pub 18:00 IG Story id 452796562."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (estilo poster, forzado por variedad: velas ya usada en hueco 8) pub 19:00 IG Story id 452891004: ApeChain hackeada, exploit del yield nativo infló 1 APE a ~268M APE, ~138M APE sacados por el puente LayerZero (~9,9M$, Blockaid); APE -18% 24h; ~130M APE congelados y cadena pausada (Cointelegraph 3-dic 02:15 UTC, Crypto Briefing, MLM onchain, Cryptonews). Nota: acento del título salió verde por el bug de 'dir' en poster; chips en rojo."
   }
  },
  "noticias": [
@@ -103,6 +107,11 @@
    "titular": "BTC 15 MIN: +4,11% desde las 15:30 ($54,893)",
    "hora_pub": "18:00",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "ApeChain hackeada: 1 APE → 268M APE, 9,9M$ robados, APE -18%",
+   "hora_pub": "19:00",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
