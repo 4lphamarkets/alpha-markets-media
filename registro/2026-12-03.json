@@ -29,6 +29,10 @@
   "14:00": {
    "estado": "ok",
    "detalle": "Vídeo C (noticia): 'Jensen Huang declara hoy 16:00 ante el Senado (Comité de Banca), primera vez en público'. Hechos: audiencia jue 3-dic 10:00 ET = 16:00 Madrid (Cryptobriefing 29-nov, NationalNewsDesk/KATU 30-nov, IBTimes 30-nov); investigan si chips Nvidia llegaron a China vía intermediarios; Megaspeed (cliente, Singapur) y Alice Huang (exejecutiva, presuntos vínculos inteligencia china; no se ha probado delito de Huang); Huang renunció en nov y Nvidia lo readmitió 23-nov (IBTimes); NVDA -3% el 2-dic (Euronews/AP, FXStreet). Fórmula gancho: hora+protagonista. Audio 38,3 s, 624 créditos (~61.200 restantes). Vídeo 39,5 s. Programado 15:30 IG Reel id 452537427 + YT Short id 452537465. 7 portadas; subida IG nº4 'claro editorial', YT nº3 'gigante' (la anterior de Binance fue 'pase'). Portadas 2,5,6 con cortes/solapes menores (no usadas). Carpeta Escritorio 2026_12_03_huang_senado_audiencia_publica. Nota: a las 13:43 otro proceso publicó vídeo extra 'bitcoin desplome NSA/Fed' (ids 452479471/452479494) fuera de calendario."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 (estilo tweet) pub 16:00 IG Story id 452606378: Strategy -15%, Coinbase -13% (>10%), Circle -11% en premarket 3-dic con BTC en mínimos de 2 años (Stocktwits 6:34 ET, Rallies.ai 3-dic; cifras premarket, rangos entre fuentes -14/-15% y -10/-13%). Mismo contexto cuántico que historia 4 pero ángulo bolsa/acciones cripto. BTC15m tarde sorteado: 17:00."
   }
  },
  "noticias": [
@@ -71,6 +75,11 @@
    "titular": "Huang declara hoy 16:00 ante el Senado (vídeo)",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Strategy -15% y Coinbase -13% en premarket",
+   "hora_pub": "16:00",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
@@ -83,6 +92,6 @@
  ],
  "btc15m": {
   "manana": "11:00",
-  "tarde": "por sortear (15:00-18:00)"
+  "tarde": "17:00"
  }
 }
