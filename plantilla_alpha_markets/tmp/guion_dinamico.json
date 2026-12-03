@@ -1,55 +1,58 @@
-{
- "audio": "tmp/voz.mp3",
- "tag": "TRUMP MEDIA",
- "scenes": [
-  {"id":"s1","a":0,"tag":"TRUMP MEDIA","mood":"gold",
-   "comps":[
-    {"type":"icon","name":"bank","size":340,"x":300,"y":330,"at":0.1,"enter":"zoom"},
-    {"type":"odo","value":"883,5","prefix":"$ ","suffix":" M","size":210,"y":760,"at":0.5,"color":"#fff","label":"BONOS CONVERTIBLES A DEVOLVER"},
-    {"type":"coin","sym":"btc","size":260,"x":830,"y":380,"at":5.0,"mode":"float","enter":"pop"},
-    {"type":"stamp","text":"CON BITCOIN DE AVAL","tone":"gold","size":100,"y":1080,"at":5.2,"rot":-4}
-   ],
-   "fx":[{"at":5.3,"type":"zoom","dur":0.5,"amt":0.06}],
-   "segs":[[0.3,6.9,"*Trump Media* debía #883 millones# de dólares... y lo pagó con *bitcoin* de garantía"]]},
-  {"id":"s2","a":7.0,"tag":"30 NOVIEMBRE","mood":"",
-   "comps":[
-    {"type":"icon","name":"clock","size":330,"x":300,"y":330,"at":0.1,"enter":"pop"},
-    {"type":"stamp","text":"30 NOVIEMBRE","tone":"gold","size":130,"y":720,"at":0.5,"rot":-4},
-    {"type":"icon","name":"doc","size":260,"x":830,"y":420,"at":2.6,"enter":"slam"},
-    {"type":"stamp","text":"TODOS RECOMPRADOS","tone":"green","size":100,"y":1060,"at":5.2,"rot":-3}
-   ],
-   "segs":[[7.28,14.5,"El *30 de noviembre* sus tenedores de bonos podían #exigir el reembolso# y la empresa los *recompró todos*"]]},
-  {"id":"s3","a":14.6,"tag":"450 M$","mood":"red",
-   "comps":[
-    {"type":"coin","sym":"btc","size":300,"x":300,"y":330,"at":0.1,"mode":"spin","enter":"pop"},
-    {"type":"odo","value":"450","prefix":"~$ ","suffix":" M","size":220,"y":760,"at":0.4,"color":"#fff","label":"FINANCIACIÓN GARANTIZADA CON BTC"},
-    {"type":"icon","name":"lock","size":240,"x":830,"y":420,"at":2.6,"enter":"slam"}
-   ],
-   "segs":[[14.65,19.7,"Pidió unos *450 millones* con *bitcoin de aval* y puso el resto de su #caja#"]]},
-  {"id":"s4","a":19.8,"tag":"SIN VENTAS","mood":"green",
-   "comps":[
-    {"type":"icon","name":"money","size":320,"x":300,"y":330,"at":0.1,"enter":"pop","anim":"bob"},
-    {"type":"stamp","text":"SIN VENTAS REPORTADAS","tone":"green","size":78,"y":720,"at":0.6,"rot":-3},
-    {"type":"coin","sym":"btc","size":240,"x":830,"y":400,"at":2.4,"mode":"float","enter":"pop"},
-    {"type":"stamp","text":"CONVERTIRÁ EL LIBRE","tone":"gold","size":80,"y":1050,"at":3.0,"rot":-4}
-   ],
-   "segs":[[19.85,24.4,"*No reporta ventas*, pero buscará convertir en #efectivo# el bitcoin libre"]]},
-  {"id":"s5","a":24.5,"tag":"LA LETRA PEQUEÑA","mood":"red",
-   "comps":[
-    {"type":"icon","name":"question","size":340,"x":300,"y":330,"at":0.1,"enter":"zoom","anim":"wiggle"},
-    {"type":"headline","text":"¿INTERÉS?","size":170,"y":700,"at":0.5},
-    {"type":"stamp","text":"NO REVELA CUÁNTO BTC","tone":"red","size":100,"y":1040,"at":2.8,"rot":-4},
-    {"type":"icon","name":"eye","size":220,"x":830,"y":420,"at":3.0,"enter":"slam"}
-   ],
-   "segs":[[24.5,29.2,"Eso sí: no revela el #interés# ni *cuánto bitcoin* ha dejado en garantía"]]},
-  {"id":"s6","a":29.25,"tag":"4LPHA MARKETS",
-   "comps":[
-    {"type":"coin","sym":"btc","size":300,"y":340,"at":0.1,"mode":"float","enter":"pop"},
-    {"type":"follow","y":760,"at":0.6,"tapAt":3.0},
-    {"type":"disc","y":990,"at":1.2},
-    {"type":"icon","name":"rocket","size":200,"x":850,"y":380,"at":3.3,"enter":"pop","anim":"bob"}
-   ],
-   "fx":[{"at":3.6,"type":"flash","color":"#34F5B0","a":0.3}],
-   "segs":[[29.35,34.8,"Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"]]}
- ]
-}
+{"audio":"tmp/voz.mp3","tag":"HACKEO BINANCE","scenes":[
+{"id":"s1","a":0,"tag":"HACKEO BINANCE","mood":"red","comps":[
+ {"type":"logo","src":"img/logos/binance.svg","size":300,"y":300,"at":0.05,"enter":"zoom"},
+ {"type":"odo","value":"6.300","prefix":"$","suffix":"M","size":210,"y":700,"at":0.3,"color":"#ff4d5a","label":"ROBADOS"},
+ {"type":"stamp","text":"HACKEO","tone":"red","size":150,"y":1080,"at":2.6,"rot":-5}],
+ "fx":[{"at":0.4,"type":"zoom","dur":0.4,"amt":0.06},{"at":2.6,"type":"shake","dur":0.4,"amp":10}],
+ "segs":[[0.16,4.3,"*Binance* perdió #6.300 millones# de dólares en un hackeo"]]},
+{"id":"s2","a":4.35,"tag":"FONDO SAFU","mood":"red","comps":[
+ {"type":"icon","name":"shield","size":400,"y":330,"at":0.1,"enter":"pop","anim":"wiggle"},
+ {"type":"stamp","text":"FONDO A LA MITAD","tone":"red","size":100,"y":880,"at":1.0,"rot":-4}],
+ "segs":[[4.4,6.96,"y su *fondo de emergencia* sigue a la #mitad#"]]},
+{"id":"s3","a":7.0,"tag":"29 OCTUBRE","mood":"red","comps":[
+ {"type":"icon","name":"clock","size":360,"y":330,"at":0.1,"enter":"pop","anim":"wiggle"},
+ {"type":"stamp","text":"29 OCT","tone":"gold","size":190,"y":820,"at":0.8,"rot":-4},
+ {"type":"icon","name":"trophy","size":240,"x":840,"y":430,"at":2.4,"enter":"slam","anim":"bob"}],
+ "segs":[[7.01,10.9,"Fue el *29 de octubre*: el mayor robo #cripto# registrado"]]},
+{"id":"s4","a":10.95,"tag":"COREA DEL NORTE","mood":"red","comps":[
+ {"type":"icon","name":"skull","size":400,"y":330,"at":0.1,"enter":"slam","anim":"shake"},
+ {"type":"stamp","text":"COREA DEL NORTE","tone":"red","size":100,"y":880,"at":0.8,"rot":3}],
+ "fx":[{"at":0.1,"type":"glitch","dur":0.5}],
+ "segs":[[11.0,12.88,"atribuido a #Corea del Norte#"]]},
+{"id":"s5","a":12.93,"tag":"RETIROS PAUSADOS","mood":"red","comps":[
+ {"type":"icon","name":"lock","size":380,"y":330,"at":0.1,"enter":"slam","anim":"shake"},
+ {"type":"stamp","text":"RETIROS PAUSADOS","tone":"red","size":100,"y":860,"at":0.9,"rot":-3},
+ {"type":"stamp","text":"HASTA EL 26 NOV","tone":"white","size":90,"y":1060,"at":2.9,"rot":3}],
+ "segs":[[12.95,17.2,"Frenó los retiros casi un mes, hasta el *26 de noviembre*"]]},
+{"id":"s6","a":17.25,"tag":"CONGELADOS","mood":"green","comps":[
+ {"type":"odo","value":"3.000","prefix":"$","suffix":"M","size":210,"y":380,"at":0.1,"color":"#34F5B0","label":"CONGELADOS (2.700-3.000)"},
+ {"type":"icon","name":"shield","size":300,"y":820,"at":1.2,"enter":"pop","anim":"bob"}],
+ "fx":[{"at":0.2,"type":"flash","color":"#34F5B0","a":0.25}],
+ "segs":[[17.26,20.9,"Se *congelaron* entre *2.700 y 3.000 millones*"]]},
+{"id":"s7","a":20.95,"tag":"PERO OJO","mood":"red","comps":[
+ {"type":"icon","name":"warning","size":400,"y":330,"at":0.1,"enter":"slam","anim":"pulse"},
+ {"type":"stamp","text":"PERO OJO","tone":"gold","size":170,"y":860,"at":0.5,"rot":-4}],
+ "fx":[{"at":0.2,"type":"zoom","dur":0.5,"amt":0.07},{"at":0.2,"type":"shake","dur":0.4,"amp":12}],
+ "segs":[[21.0,23.4,"Pero #ojo#: el fondo *SAFU*"]]},
+{"id":"s8","a":23.45,"tag":"SAFU 50%","mood":"red","comps":[
+ {"type":"vs","a":{"label":"OBJETIVO","value":"1.000M","tone":"green"},"b":{"label":"HOY","value":"500M","tone":"red"},"y":360,"at":0.1},
+ {"type":"icon","name":"clock","size":300,"y":860,"at":2.3,"enter":"pop","anim":"wiggle"},
+ {"type":"stamp","text":"SIN FECHA","tone":"red","size":120,"y":1160,"at":2.6,"rot":-4}],
+ "segs":[[23.5,27.6,"debía tener *1.000*, tiene #500#, y no hay #fecha# para rellenarlo"]]},
+{"id":"s9","a":27.65,"tag":"RICHARD TENG","mood":"gold","comps":[
+ {"type":"icon","name":"doc","size":340,"y":330,"at":0.1,"enter":"left","anim":"bob"},
+ {"type":"headline","text":"PIDIÓ PERDÓN","size":130,"y":780,"at":0.5},
+ {"type":"stamp","text":"«NO DEBIÓ OCURRIR»","tone":"white","size":84,"y":1060,"at":2.0,"rot":-3}],
+ "segs":[[27.7,31.5,"El codirector *Richard Teng* pidió perdón: «no debió ocurrir»"]]},
+{"id":"s10","a":31.6,"tag":"¿TE FIARÍAS?","mood":"red","comps":[
+ {"type":"icon","name":"question","size":420,"y":330,"at":0.1,"enter":"pop","anim":"wiggle"},
+ {"type":"stamp","text":"¿TU DINERO EN UN EXCHANGE?","tone":"gold","size":58,"y":900,"at":0.8,"rot":-3}],
+ "segs":[[31.9,34.66,"¿Te fiarías de dejar tu *dinero* en un #exchange#?"]]},
+{"id":"s11","a":34.7,"tag":"4LPHA MARKETS","tagTone":"g","comps":[
+ {"type":"coin","sym":"btc","size":320,"y":340,"at":0.1,"mode":"float","enter":"pop"},
+ {"type":"follow","y":760,"at":0.6,"tapAt":3.4},
+ {"type":"disc","y":990,"at":1.2},
+ {"type":"rain","sym":"btc","n":14,"dir":"up","at":2.6,"spread":2},
+ {"type":"stamp","text":"SÍGUEME","tone":"green","size":100,"y":1190,"at":3.0,"rot":-4}],
+ "segs":[[34.72,40.1,"Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"]]}
+]}

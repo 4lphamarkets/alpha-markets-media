@@ -1,52 +1,52 @@
 {
- "slug": "2026_12_02_bono_10_anos_5_por_ciento_fed",
- "titulo_seo": "El bono a 10 años supera el 5%: ¿qué significa para el bitcoin?",
- "descripcion": "El bono a 10 años supera el 5%: ¿qué significa para el bitcoin? 📈\n\nEl rendimiento del bono del Tesoro de EEUU a 10 años cerró el 1 de diciembre en el 5,07%, 11 puntos básicos más (Rio Times, con datos de Dow Jones/Tradeweb), con el petróleo cerca de 95 $ y un ISM manufacturero de 55,4, por encima de lo previsto. Los mercados dan casi por segura una subida de tipos de 25 puntos básicos en la reunión de la Fed del 8-9 de diciembre (Reuters, CNBC/CME FedWatch) y el dólar ronda máximos de 21 meses. El bitcoin ronda los 60.000 $ (CoinMarketCap).\n\nPróxima cita: informe de empleo de EEUU, el viernes 4 de diciembre.\n\n¿Cómo crees que le afecta a las criptos? Te leo 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_03_binance_hackeo_safu_mitad",
+ "titulo_seo": "Binance perdió 6.300 M$ en un hackeo y su fondo SAFU sigue a la mitad",
+ "descripcion": "¿Te fiarías de dejar tu dinero en un exchange? 🔐\n\nBinance sufrió el 29 de octubre un hackeo de 6.300 millones de dólares, atribuido a Corea del Norte (grupo TraderTraitor) por analistas e investigadores de EEUU. Pausó los retiros hasta el 26 de noviembre y se congelaron entre 2.700 y 3.000 millones de lo robado. Su fondo de emergencia SAFU tiene 500 millones, la mitad de su objetivo de 1.000 millones, y no hay fecha para reponerlo. El codirector Richard Teng pidió perdón: «el hackeo no debería haber ocurrido» (CoinDesk, 2 de diciembre; Cointelegraph).\n\nCuéntame qué opinas 👇 Mándaselo a quien tenga sus cripto en un exchange.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
+  "binance",
+  "hackeo",
   "bitcoin",
-  "fed",
-  "bonos",
-  "tiposdeinteres",
-  "wallstreet",
-  "dolar",
-  "btc",
   "criptomonedas",
+  "coreadelnorte",
+  "seguridadcripto",
+  "exchange",
+  "cripto",
   "mercadosfinancieros",
   "inversiones",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "bono 10 años 5%",
-  "Fed subida tipos",
-  "bitcoin Fed",
-  "dólar máximos",
-  "empleo EEUU"
+  "Binance hackeo",
+  "SAFU",
+  "Corea del Norte cripto",
+  "Richard Teng",
+  "seguridad exchange"
  ],
  "portada": {
-  "t1": "BONO 10 AÑOS",
-  "t2": "SUPERA EL 5%",
-  "tag": "2 DIC · FED 9 DIC",
-  "sub": "<b>5,07%</b> y la Fed, a punto de subir tipos",
+  "t1": "BINANCE",
+  "t2": "6.300M$ ROBADOS",
+  "tag": "3 DIC · HACKEO",
+  "sub": "Su fondo SAFU sigue a la <b>mitad</b>",
   "rows": [
    {
-    "n": "BONO 10A",
-    "s": "1 DIC",
-    "p": "5,07%",
+    "n": "ROBADO",
+    "s": "29 OCT",
+    "p": "6.300M",
     "c": "",
     "cc": "r"
    },
    {
-    "n": "FED 9 DIC",
-    "s": "SUBIDA",
-    "p": "+0,25",
+    "n": "SAFU",
+    "s": "HOY",
+    "p": "500M",
     "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
   "iconos": [
-   "bank",
-   "up"
+   "skull",
+   "shield"
   ],
   "estilos": [
    "alerta",
@@ -54,140 +54,142 @@
   ]
  },
  "portada4": {
-  "fecha": "2 DIC 2026",
-  "kicker": "BONO EEUU A 10 AÑOS",
-  "fuente": "Reuters · CNBC · Dow Jones",
-  "cifra": "5,07%",
-  "cifra_unidad": "RENDIMIENTO DEL BONO A 10 AÑOS",
-  "pregunta": "¿Por qué el bono al *5%* asusta al bitcoin?",
-  "sub": "<b>5,07%</b> el 1 de diciembre; la Fed, a punto de subir tipos el 9.",
-  "pct": null,
+  "fecha": "3 DIC 2026",
+  "kicker": "BINANCE · HACKEO",
+  "fuente": "CoinDesk · Cointelegraph",
+  "cifra": "6.300M$",
+  "cifra_unidad": "ROBADOS A BINANCE",
+  "pregunta": "¿Te fiarías de dejar tu dinero en un *exchange*?",
+  "sub": "<b>6.300M$</b> robados el 29 de octubre; su fondo SAFU sigue a la mitad.",
+  "pct": 50,
+  "pct_texto": "DEL FONDO SAFU",
+  "pct_pie": "500M$ DE 1.000M$ · SIN FECHA PARA REPONERLO",
   "antes": {
-   "t": "CIERRE 27 NOV",
-   "v": "4,94%"
+   "t": "SAFU · OBJETIVO",
+   "v": "1.000M$"
   },
   "hoy": {
-   "t": "CIERRE 1 DIC",
-   "v": "5,07%"
+   "t": "SAFU · HOY",
+   "v": "500M$"
   },
-  "versus_pie": "RENDIMIENTO DEL BONO DE EEUU A 10 AÑOS",
-  "icono": "bank",
-  "pie_icono": "BONO 10 AÑOS · FED 9 DIC",
-  "frase": "El bono a 10 años supera el 5% y la Fed, a punto de subir tipos",
-  "t1": "BONO 10 AÑOS",
-  "t2": "SUPERA EL 5%",
+  "versus_pie": "FONDO DE EMERGENCIA DE BINANCE",
+  "icono": "skull",
+  "pie_icono": "HACKEO BINANCE · 29 OCT",
+  "frase": "Binance perdió 6.300M$ en un hackeo y su fondo SAFU sigue a la mitad",
+  "t1": "BINANCE",
+  "t2": "6.300M$ ROBADOS",
   "rows": [
    {
-    "n": "BONO 10A",
-    "s": "1 DIC",
-    "p": "5,07%",
+    "n": "ROBADO",
+    "s": "29 OCT",
+    "p": "6.300M",
     "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
   "barras": {
-   "tit": "¿QUÉ PASA SI SIGUE SUBIENDO?",
-   "sub": "Rendimiento del bono de EEUU a 10 años (%)",
+   "tit": "¿CUÁNTO FALTA PARA REPONER EL SAFU?",
+   "sub": "Fondo de emergencia de Binance (M$)",
    "items": [
     {
-     "n": "27 NOV",
-     "s": "cierre",
-     "v": 4.94,
+     "n": "OBJETIVO",
+     "s": "fondo SAFU",
+     "v": 1000,
      "claro": true
     },
     {
-     "n": "1 DIC",
-     "s": "cierre · +11 pb",
-     "v": 5.07,
+     "n": "HOY",
+     "s": "sin fecha para reponer",
+     "v": 500,
      "claro": false
     }
    ],
-   "nota": "Rio Times · Dow Jones"
+   "nota": "CoinDesk · 2 dic"
   },
   "movil": {
-   "dia": "miércoles, 2 de diciembre",
-   "hora": "14:15",
+   "dia": "jueves, 3 de diciembre",
+   "hora": "09:00",
    "notifs": [
     {
-     "app": "REUTERS",
-     "t": "EL BONO A 10 AÑOS SUPERA EL 5%",
-     "s": "El mercado descuenta una subida de la Fed el 9-dic",
+     "app": "COINDESK",
+     "t": "BINANCE PIDE PERDÓN POR EL HACKEO DE 6.300M$",
+     "s": "El fondo SAFU sigue en 500M$, sin fecha para reponerlo",
      "rojo": true
     },
     {
      "app": "4LPHA MARKETS",
      "cuando": "ahora",
-     "t": "BTC ronda los 60.000 $",
-     "s": "Dólar en máximos de 21 meses"
+     "t": "Retiros pausados hasta el 26 nov",
+     "s": "Congelados entre 2.700 y 3.000M$"
     }
    ],
-   "cierre1": "¿PRESIÓN",
-   "cierre2": "PARA EL BTC?"
+   "cierre1": "¿TE FIARÍAS DE",
+   "cierre2": "UN EXCHANGE?"
   },
   "ticket": {
-   "tit_rojo": "BONO EEUU",
-   "recibo": "TESORO A 10 AÑOS",
+   "tit_rojo": "BINANCE",
+   "recibo": "HACKEO 29 OCT",
    "filas": [
     [
-     "CIERRE 1 DIC",
-     "5,07%"
+     "ROBADO",
+     "6.300M$"
     ],
     [
-     "CIERRE 27 NOV",
-     "4,94%"
+     "CONGELADO",
+     "2.700-3.000M$"
     ],
     [
-     "SUBIDA FED 9 DIC",
-     "+0,25 PT"
+     "SAFU OBJETIVO",
+     "1.000M$"
     ],
     [
-     "EMPLEO EEUU",
-     "VIE 4 DIC"
+     "SAFU HOY",
+     "500M$"
     ]
    ],
-   "gran": "5,07%",
-   "unidad": "BONO 10A",
-   "gran_sub": "máximo desde el 19 nov",
-   "sello": "ALERTA",
-   "banda": "REUTERS · CNBC",
+   "gran": "6.300M$",
+   "unidad": "ROBADOS",
+   "gran_sub": "atribuido a Corea del Norte",
+   "sello": "HACKEO",
+   "banda": "COINDESK · COINTELEGRAPH",
    "fs": 100
   },
   "noticia": {
    "hero": "icono",
-   "titulo": "BONO A 10 AÑOS<br><b>SUPERA EL 5%</b>",
-   "sub": "Y el mercado da por hecha una subida de la Fed el 9 de diciembre",
-   "ticker": "★ 2 DIC · BONO 5,07% · FED 9 DIC ★"
+   "titulo": "BINANCE PIERDE<br><b>6.300M$</b><br>EN UN HACKEO",
+   "sub": "Su fondo de emergencia SAFU sigue a la mitad",
+   "ticker": "★ 3 DIC · BINANCE · SAFU 500M$ DE 1.000M$ ★"
   },
   "pase": {
-   "top": "ANTES",
-   "antes": "4,94%",
-   "sello": "SUPERADO",
+   "top": "OBJETIVO SAFU",
+   "antes": "1.000M$",
+   "sello": "A MEDIAS",
    "ahora1": "AHORA",
-   "ahora_hl": "5,07%",
-   "ahora2": "EN EL BONO",
-   "pie": "Cierre 27 nov vs 1 dic",
-   "chip": "BONO 10 AÑOS"
+   "ahora_hl": "500M$",
+   "ahora2": "EN EL FONDO",
+   "pie": "Sin fecha para reponerlo",
+   "chip": "BINANCE · HACKEO"
   },
   "gigante": {
-   "chip": "BONO EEUU A 10 AÑOS",
-   "num": "5,07%",
-   "t1": "RENDIMIENTO",
-   "t2": "DEL *BONO*",
+   "chip": "BINANCE · HACKEO 29 OCT",
+   "num": "6.300M$",
+   "t1": "ROBADOS A",
+   "t2": "*BINANCE*",
    "stats": [
     [
-     "FED 9 DIC",
-     "+0,25",
-     "subida descontada"
+     "FONDO SAFU",
+     "500M$",
+     "objetivo 1.000M$"
     ],
     [
-     "EMPLEO",
-     "VIE 4 DIC",
-     "informe de EEUU"
+     "CONGELADO",
+     "2.700-3.000M$",
+     "por las autoridades"
     ]
    ],
-   "pie": "REUTERS · CNBC · RIO TIMES",
-   "color": "#F7931A",
+   "pie": "COINDESK · COINTELEGRAPH",
+   "color": "#ff4d5a",
    "coin": "btc"
   }
  }
