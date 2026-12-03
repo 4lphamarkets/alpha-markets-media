@@ -9,6 +9,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (estilo noticia, tag HOY 16:00) pub 09:30 IG Story id 452149722: Huang declara en público hoy 16:00 Madrid ante Comisión de Banca del Senado (Euronews/AP 3-dic 08:45 CET; FXStreet 3-dic); NVDA -3% y Nasdaq -0,4% el 2-dic; ~12 h a puerta cerrada en la Cámara; Teter contradice parcialmente a Huang. Nota: Euronews dice 'jueves 4 dic' pero el 3-dic 2026 es jueves (hearing hoy). || VÍDEO B (pub 12:00): sin noticia fresca que pase §5b con 2 fuentes (Kalshi/FalconX sin novedad datada, cripto del día sin protagonista claro) -> regla v32: atemporal_09_liquidaciones_apalancamiento (IG Reel id 452150666 + YT Short id 452150685, portada _SUBIR). Sin gasto de ElevenLabs. Carpeta atemporal_09 en PENDIENTES DE SUBIR: borrar cuando salga PUBLISHED. Nvidia/Senado queda para vídeo C (14:00)."
+  },
+  "10:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (estilo alerta) pub 10:30 IG Story id 452209826: California (AG Bonta) demanda a Kalshi por apuestas deportivas ilegales, 2-dic, Sacramento; ~4.000M$/semana en deportes, 2.500$/infracción, ~12 estados (The Block, Bloomberg, NBC, ESPN, UPI)."
   }
  },
  "noticias": [
@@ -26,12 +30,18 @@
    "titular": "Atemporal: liquidaciones y apalancamiento",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "California demanda a Kalshi",
+   "hora_pub": "10:30",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
   "Nvidia: Teter contradice a Huang + Senado 16:00 (CBS/CNBC/CoinDesk)",
   "FalconX capital raise (CoinDesk 2-dic)",
-  "California demanda a Kalshi",
-  "Dólar y liquidez (CoinDesk 3-dic)"
+  "Dólar y liquidez (CoinDesk 3-dic)",
+  "Japan's Next Technology vende 1.300 BTC en 8 días (CoinDesk 3-dic)",
+  "BTC bajo 58K por temor cuántico y subida de tipos (archyde)"
  ]
 }
