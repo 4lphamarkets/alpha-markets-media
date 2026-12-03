@@ -17,6 +17,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Historia 3 = BTC 15 MIN (dado: mañana=11:00; la de la tarde se sortea en el hueco 15:00-18:00 salvo que ya se haya hecho). BTC $56,079 (09:00) -> $53,476 (11:05) -4,64%, máx 6h $59,250, mín $53,476; caída fuerte desde ~$58.5k en las últimas 2 h (CoinMarketCap 11:05). Pub 11:30 IG Story id 452281321."
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 (estilo alerta, NOTICIA CRÍTICA) pub 12:30 IG Story id 452364822: BTC cae 11% a ~$52.6K (mín. 27 meses), ETH -7.7% $1,528 (mín. 6 meses), liquidaciones $1.76B (92% largos). Causa: aviso 2-dic NSA/CISA/Casa Blanca + 8 tecnológicas sobre acelerar cripto post-cuántica (CoinDesk 3-dic, Blockonomi 3-dic); sin evidencia de ataque real. Candidata para vídeo C/D."
   }
  },
  "noticias": [
@@ -44,6 +48,11 @@
    "titular": "BTC 15 MIN: -4,64% desde las 09:00 ($53,476)",
    "hora_pub": "11:30",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "BTC -11% a 53K por miedo cuántico, liquidaciones 1.76B",
+   "hora_pub": "12:30",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
