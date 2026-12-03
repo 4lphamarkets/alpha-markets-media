@@ -21,6 +21,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 (estilo alerta, NOTICIA CRÍTICA) pub 12:30 IG Story id 452364822: BTC cae 11% a ~$52.6K (mín. 27 meses), ETH -7.7% $1,528 (mín. 6 meses), liquidaciones $1.76B (92% largos). Causa: aviso 2-dic NSA/CISA/Casa Blanca + 8 tecnológicas sobre acelerar cripto post-cuántica (CoinDesk 3-dic, Blockonomi 3-dic); sin evidencia de ataque real. Candidata para vídeo C/D."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo gigante) pub 13:30 IG Story id 452446287: Next Technology Holding (Nasdaq, Japón) vendió 1.300 BTC en 8 días (500 el 21-nov ~29M$; 800 el 29-nov ~47M$ a 59.249$ medio; ~76M$ en USDT) para financiar IA; quedan 4.534 BTC; puede seguir vendiendo (CoinDesk 3-dic, SEC 8-K, Coinspectator). Descartada: Strategy -9,8% premarket (mismo tema cuántico que historia 4)."
   }
  },
  "noticias": [
@@ -52,6 +56,11 @@
   {
    "titular": "BTC -11% a 53K por miedo cuántico, liquidaciones 1.76B",
    "hora_pub": "12:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Next Technology vende 1.300 BTC para pagar IA",
+   "hora_pub": "13:30",
    "tipo": "historia"
   }
  ],
