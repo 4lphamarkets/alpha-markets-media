@@ -37,6 +37,10 @@
   "16:00": {
    "estado": "ok",
    "detalle": "Historia 7 (estilo noticia) pub 17:00 IG Story id 452695441: BTC mínimo 2 años $52,673 (-11,38% 24h, CMC 16:06), peor caída diaria desde FTX (Crypto Briefing), 2.000M$ liquidados 95% largos (The Block/CoinGlass), ETH -11%; actualización de la historia 4. || VÍDEO D (pub 18:30): sin noticia nueva no duplicada (caída BTC/NSA/Fed ya salió a las 13:43 en vídeo extra; Huang=C; Binance=A) -> regla v32: atemporal_26_mercado_alcista_vs_bajista, IG Reel id 452697282 + YT Short id 452697323, portada _SUBIR. Sin gasto ElevenLabs. Carpeta atemporal_26 en PENDIENTES DE SUBIR: borrar cuando salga PUBLISHED. Para E (19:00): payrolls viernes 4-dic / Fed 9-dic, evitando repetir el vídeo de las 13:43."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 8 = BTC 15 MIN (tarde, sorteado 17:00): BTC $52,727 (15:30) -> $54,893 (17:07) +4,11%, máx 6h $54,893, mín $50,903 (CMC 17:06). Pub 18:00 IG Story id 452796562."
   }
  },
  "noticias": [
@@ -94,6 +98,11 @@
    "titular": "Atemporal: mercado alcista vs bajista",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "BTC 15 MIN: +4,11% desde las 15:30 ($54,893)",
+   "hora_pub": "18:00",
+   "tipo": "btc15m"
   }
  ],
  "candidatas": [
