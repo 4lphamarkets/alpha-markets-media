@@ -494,5 +494,21 @@
   "concepto": "Portada diseño gigante: BINANCE 6.300M$ ROBADOS",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-03T14:16:10",
+  "slug": "2026_12_03_huang_senado_audiencia_publica",
+  "arquetipo": "est_poster",
+  "concepto": "Portada diseño poster: JENSEN HUANG HOY 16:00 EN EL SENADO",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-03T14:16:10",
+  "slug": "2026_12_03_huang_senado_audiencia_publica",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: JENSEN HUANG HOY 16:00 EN EL SENADO",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

@@ -1,196 +1,144 @@
 {
- "slug": "2026_12_03_binance_hackeo_safu_mitad",
- "titulo_seo": "Binance perdió 6.300 M$ en un hackeo y su fondo SAFU sigue a la mitad",
- "descripcion": "¿Te fiarías de dejar tu dinero en un exchange? 🔐\n\nBinance sufrió el 29 de octubre un hackeo de 6.300 millones de dólares, atribuido a Corea del Norte (grupo TraderTraitor) por analistas e investigadores de EEUU. Pausó los retiros hasta el 26 de noviembre y se congelaron entre 2.700 y 3.000 millones de lo robado. Su fondo de emergencia SAFU tiene 500 millones, la mitad de su objetivo de 1.000 millones, y no hay fecha para reponerlo. El codirector Richard Teng pidió perdón: «el hackeo no debería haber ocurrido» (CoinDesk, 2 de diciembre; Cointelegraph).\n\nCuéntame qué opinas 👇 Mándaselo a quien tenga sus cripto en un exchange.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_03_huang_senado_audiencia_publica",
+ "titulo_seo": "Jensen Huang declara hoy a las 16:00 ante el Senado: qué se juega Nvidia",
+ "descripcion": "Hoy a las 16:00 (hora de Madrid), Jensen Huang declara en público ante el Senado de EEUU 🏛️\n\nEs su primera comparecencia pública: el Comité de Banca del Senado quiere saber si chips de Nvidia llegaron a China a través de intermediarios. En el foco, Megaspeed, cliente de Nvidia con sede en Singapur, y Alice Huang, su exejecutiva, con presuntos vínculos con la inteligencia china. Ojo: no se ha probado que Huang cometiera ningún delito. Renunció este mes y Nvidia lo readmitió el 23 de noviembre. Ayer la acción ya cayó cerca de un 3 %.\n\n¿Se queda en susto o habrá consecuencias para Nvidia? Te leo en comentarios 👇 Mándaselo a quien siga Nvidia.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
-  "binance",
-  "hackeo",
-  "bitcoin",
-  "criptomonedas",
-  "coreadelnorte",
-  "seguridadcripto",
-  "exchange",
-  "cripto",
+  "nvidia",
+  "jensenhuang",
+  "nvda",
+  "senado",
+  "china",
+  "chips",
+  "wallstreet",
+  "acciones",
   "mercadosfinancieros",
   "inversiones",
+  "bolsa",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "Binance hackeo",
-  "SAFU",
-  "Corea del Norte cripto",
-  "Richard Teng",
-  "seguridad exchange"
+  "Jensen Huang Senado",
+  "Nvidia audiencia",
+  "Megaspeed",
+  "Nvidia China chips",
+  "NVDA"
  ],
  "portada": {
-  "t1": "BINANCE",
-  "t2": "6.300M$ ROBADOS",
-  "tag": "3 DIC · HACKEO",
-  "sub": "Su fondo SAFU sigue a la <b>mitad</b>",
+  "t1": "JENSEN HUANG",
+  "t2": "HOY 16:00 EN EL SENADO",
+  "tag": "3 DIC · EN PÚBLICO",
+  "sub": "Primera comparecencia <b>pública</b> ante el Senado",
   "rows": [
    {
-    "n": "ROBADO",
-    "s": "29 OCT",
-    "p": "6.300M",
-    "c": "",
-    "cc": "r"
-   },
-   {
-    "n": "SAFU",
-    "s": "HOY",
-    "p": "500M",
+    "n": "NVDA",
+    "s": "AYER",
+    "p": "−3 %",
     "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
   "iconos": [
-   "skull",
-   "shield"
+   "bank",
+   "eye"
   ],
   "estilos": [
-   "alerta",
-   "gigante"
+   "poster",
+   "alerta"
   ]
  },
  "portada4": {
   "fecha": "3 DIC 2026",
-  "kicker": "BINANCE · HACKEO",
-  "fuente": "CoinDesk · Cointelegraph",
-  "cifra": "6.300M$",
-  "cifra_unidad": "ROBADOS A BINANCE",
-  "pregunta": "¿Te fiarías de dejar tu dinero en un *exchange*?",
-  "sub": "<b>6.300M$</b> robados el 29 de octubre; su fondo SAFU sigue a la mitad.",
-  "pct": 50,
-  "pct_texto": "DEL FONDO SAFU",
-  "pct_pie": "500M$ DE 1.000M$ · SIN FECHA PARA REPONERLO",
+  "kicker": "NVIDIA · SENADO",
+  "fuente": "National News Desk · IBTimes · Cryptobriefing",
+  "cifra": "16:00",
+  "cifra_unidad": "HOY · HUANG ANTE EL SENADO",
+  "pregunta": "¿Qué dirá *Huang* ante el Senado?",
+  "sub": "Primera comparecencia <b>pública</b>: ¿llegaron chips de Nvidia a China?",
+  "pct": null,
   "antes": {
-   "t": "SAFU · OBJETIVO",
-   "v": "1.000M$"
+   "t": "1-2 DIC · A PUERTA CERRADA",
+   "v": "CÁMARA"
   },
   "hoy": {
-   "t": "SAFU · HOY",
-   "v": "500M$"
+   "t": "HOY 16:00 · EN PÚBLICO",
+   "v": "SENADO"
   },
-  "versus_pie": "FONDO DE EMERGENCIA DE BINANCE",
-  "icono": "skull",
-  "pie_icono": "HACKEO BINANCE · 29 OCT",
-  "frase": "Binance perdió 6.300M$ en un hackeo y su fondo SAFU sigue a la mitad",
-  "t1": "BINANCE",
-  "t2": "6.300M$ ROBADOS",
+  "versus_pie": "HUANG, DE LA PUERTA CERRADA AL DIRECTO",
+  "icono": "bank",
+  "pie_icono": "NVIDIA · COMITÉ DE BANCA",
+  "frase": "Huang declara hoy a las 16:00 ante el Senado",
+  "t1": "JENSEN HUANG",
+  "t2": "HOY 16:00 · SENADO",
   "rows": [
    {
-    "n": "ROBADO",
-    "s": "29 OCT",
-    "p": "6.300M",
+    "n": "NVDA",
+    "s": "AYER",
+    "p": "−3 %",
     "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
-  "barras": {
-   "tit": "¿CUÁNTO FALTA PARA REPONER EL SAFU?",
-   "sub": "Fondo de emergencia de Binance (M$)",
-   "items": [
-    {
-     "n": "OBJETIVO",
-     "s": "fondo SAFU",
-     "v": 1000,
-     "claro": true
-    },
-    {
-     "n": "HOY",
-     "s": "sin fecha para reponer",
-     "v": 500,
-     "claro": false
-    }
-   ],
-   "nota": "CoinDesk · 2 dic"
+  "veredicto": {
+   "pre1": "¿SUSTO O",
+   "pre2": "CONSECUENCIAS?",
+   "centro": "NVDA",
+   "etq": "−3 % AYER",
+   "nota_etq": "",
+   "nota": "AUDIENCIA HOY 16:00",
+   "lat": [
+    "HUANG",
+    "SENADO"
+   ]
   },
   "movil": {
    "dia": "jueves, 3 de diciembre",
-   "hora": "09:00",
+   "hora": "09:40",
    "notifs": [
     {
-     "app": "COINDESK",
-     "t": "BINANCE PIDE PERDÓN POR EL HACKEO DE 6.300M$",
-     "s": "El fondo SAFU sigue en 500M$, sin fecha para reponerlo",
+     "app": "AGENDA",
+     "t": "16:00 · HUANG DECLARA ANTE EL SENADO",
+     "s": "Comité de Banca · audiencia pública",
      "rojo": true
     },
     {
      "app": "4LPHA MARKETS",
      "cuando": "ahora",
-     "t": "Retiros pausados hasta el 26 nov",
-     "s": "Congelados entre 2.700 y 3.000M$"
+     "t": "NVDA cayó cerca de un 3 % ayer",
+     "s": "Audiencia hoy a las 16:00 (Madrid)"
     }
    ],
-   "cierre1": "¿TE FIARÍAS DE",
-   "cierre2": "UN EXCHANGE?"
+   "cierre1": "¿SUSTO",
+   "cierre2": "O CONSECUENCIAS?"
   },
   "ticket": {
-   "tit_rojo": "BINANCE",
-   "recibo": "HACKEO 29 OCT",
+   "tit_rojo": "AUDIENCIA",
+   "recibo": "SENADO DE EEUU",
    "filas": [
     [
-     "ROBADO",
-     "6.300M$"
+     "FECHA",
+     "JUEVES 3 DIC"
     ],
     [
-     "CONGELADO",
-     "2.700-3.000M$"
+     "HORA",
+     "16:00 MADRID"
     ],
     [
-     "SAFU OBJETIVO",
-     "1.000M$"
+     "COMITÉ",
+     "BANCA"
     ],
     [
-     "SAFU HOY",
-     "500M$"
+     "TESTIGO",
+     "JENSEN HUANG"
     ]
    ],
-   "gran": "6.300M$",
-   "unidad": "ROBADOS",
-   "gran_sub": "atribuido a Corea del Norte",
-   "sello": "HACKEO",
-   "banda": "COINDESK · COINTELEGRAPH",
+   "gran": "16:00",
+   "unidad": "HORA DE MADRID",
+   "gran_sub": "primera vez en público",
+   "sello": "PÚBLICA",
+   "banda": "NATIONAL NEWS DESK · CRYPTOBRIEFING",
    "fs": 100
-  },
-  "noticia": {
-   "hero": "icono",
-   "titulo": "BINANCE PIERDE<br><b>6.300M$</b><br>EN UN HACKEO",
-   "sub": "Su fondo de emergencia SAFU sigue a la mitad",
-   "ticker": "★ 3 DIC · BINANCE · SAFU 500M$ DE 1.000M$ ★"
-  },
-  "pase": {
-   "top": "OBJETIVO SAFU",
-   "antes": "1.000M$",
-   "sello": "A MEDIAS",
-   "ahora1": "AHORA",
-   "ahora_hl": "500M$",
-   "ahora2": "EN EL FONDO",
-   "pie": "Sin fecha para reponerlo",
-   "chip": "BINANCE · HACKEO"
-  },
-  "gigante": {
-   "chip": "BINANCE · HACKEO 29 OCT",
-   "num": "6.300M$",
-   "t1": "ROBADOS A",
-   "t2": "*BINANCE*",
-   "stats": [
-    [
-     "FONDO SAFU",
-     "500M$",
-     "objetivo 1.000M$"
-    ],
-    [
-     "CONGELADO",
-     "2.700-3.000M$",
-     "por las autoridades"
-    ]
-   ],
-   "pie": "COINDESK · COINTELEGRAPH",
-   "color": "#ff4d5a",
-   "coin": "btc"
   }
  }
 }
