@@ -47,8 +47,8 @@
    "detalle": "Historia 9 (estilo poster, forzado por variedad: velas ya usada en hueco 8) pub 19:00 IG Story id 452891004: ApeChain hackeada, exploit del yield nativo infló 1 APE a ~268M APE, ~138M APE sacados por el puente LayerZero (~9,9M$, Blockaid); APE -18% 24h; ~130M APE congelados y cadena pausada (Cointelegraph 3-dic 02:15 UTC, Crypto Briefing, MLM onchain, Cryptonews). Nota: acento del título salió verde por el bug de 'dir' en poster; chips en rojo."
   },
   "19:00": {
-   "estado": "parcial",
-   "detalle": "Historia 10 (estilo gigante) pub 20:00 IG Story id 452989477: Huang ante el Senado admite que 'se contrabandearon ordenadores con nuestros chips' a China (niega desviarlos a sabiendas); Warren pide trocear Nvidia, Warnock su dimisión; NVDA -3% antes de audiencia, ~-1% a 11:30 ET, -9% desde 23-nov (The National 3-dic, Korea Times 4-dic KST, Yahoo Finance). Vídeo E: en curso (payrolls vie 4-dic 14:30 Madrid / Fed 9-dic)."
+   "estado": "ok",
+   "detalle": "Historia 10 (estilo gigante) pub 20:00 IG Story id 452989477: Huang ante el Senado admite que 'se contrabandearon ordenadores con nuestros chips' a China (niega desviarlos a sabiendas); Warren pide trocear Nvidia, Warnock su dimisión; NVDA -3% antes de audiencia, ~-1% a 11:30 ET, -9% desde 23-nov (The National 3-dic, Korea Times 4-dic KST, Yahoo Finance). || VÍDEO E (pub 21:00): 'Bitcoin mínimos de 2 años y mañana 14:30 el empleo de EEUU' (payrolls vie 4-dic 8:30 ET=14:30 Madrid; consenso 80-90K [Axios 30-nov 80K, Swissinfo/Bloomberg Economics 29-nov 90K], paro 4,1% ambas; octubre 165K más del doble de lo previsto [Axios, RegardsOfWallStreet]; Fed decide mié 9-dic, subida 0,25 casi descontada [Axios, Swissinfo, MarketScreener 3-dic]; BTC mínimos 2 años [Yahoo, CoinDesk, Bloomberg]). Fórmula gancho: miedo con cifra+reloj. Audio 37,3 s, 560 créditos (~60.700 restantes). Vídeo 38,5 s. IG Reel id 453002766 + YT Short id 453002808. 7 portadas; subida nº5 'móvil' (anterior C: claro editorial/gigante). Portada 6 ticket con solape en pie (no usada), portada 2 'SUPERADO' confuso (no usada). Carpeta Escritorio 2026_12_03_empleo_eeuu_viernes_fed. Pendiente 21:00: precios Cripto 21:30 / Wall Street 21:31 (otro hueco)."
   }
  },
  "noticias": [
@@ -121,6 +121,11 @@
    "titular": "Huang admite contrabando de chips ante el Senado",
    "hora_pub": "20:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Bitcoin en mínimos y mañana el empleo de EEUU (vídeo)",
+   "hora_pub": "21:00",
+   "tipo": "video"
   }
  ],
  "candidatas": [
