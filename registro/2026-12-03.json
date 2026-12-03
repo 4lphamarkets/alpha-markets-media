@@ -25,6 +25,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 5 (estilo gigante) pub 13:30 IG Story id 452446287: Next Technology Holding (Nasdaq, Japón) vendió 1.300 BTC en 8 días (500 el 21-nov ~29M$; 800 el 29-nov ~47M$ a 59.249$ medio; ~76M$ en USDT) para financiar IA; quedan 4.534 BTC; puede seguir vendiendo (CoinDesk 3-dic, SEC 8-K, Coinspectator). Descartada: Strategy -9,8% premarket (mismo tema cuántico que historia 4)."
+  },
+  "14:00": {
+   "estado": "ok",
+   "detalle": "Vídeo C (noticia): 'Jensen Huang declara hoy 16:00 ante el Senado (Comité de Banca), primera vez en público'. Hechos: audiencia jue 3-dic 10:00 ET = 16:00 Madrid (Cryptobriefing 29-nov, NationalNewsDesk/KATU 30-nov, IBTimes 30-nov); investigan si chips Nvidia llegaron a China vía intermediarios; Megaspeed (cliente, Singapur) y Alice Huang (exejecutiva, presuntos vínculos inteligencia china; no se ha probado delito de Huang); Huang renunció en nov y Nvidia lo readmitió 23-nov (IBTimes); NVDA -3% el 2-dic (Euronews/AP, FXStreet). Fórmula gancho: hora+protagonista. Audio 38,3 s, 624 créditos (~61.200 restantes). Vídeo 39,5 s. Programado 15:30 IG Reel id 452537427 + YT Short id 452537465. 7 portadas; subida IG nº4 'claro editorial', YT nº3 'gigante' (la anterior de Binance fue 'pase'). Portadas 2,5,6 con cortes/solapes menores (no usadas). Carpeta Escritorio 2026_12_03_huang_senado_audiencia_publica. Nota: a las 13:43 otro proceso publicó vídeo extra 'bitcoin desplome NSA/Fed' (ids 452479471/452479494) fuera de calendario."
   }
  },
  "noticias": [
@@ -62,6 +66,11 @@
    "titular": "Next Technology vende 1.300 BTC para pagar IA",
    "hora_pub": "13:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Huang declara hoy 16:00 ante el Senado (vídeo)",
+   "hora_pub": "15:30",
+   "tipo": "video"
   }
  ],
  "candidatas": [
