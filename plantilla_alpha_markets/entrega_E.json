@@ -1,0 +1,144 @@
+{
+ "slug": "2026_12_03_empleo_eeuu_viernes_fed",
+ "titulo_seo": "Bitcoin en mínimos y mañana llega el empleo de EEUU: ¿peor para el bitcoin?",
+ "descripcion": "¿Peor para el bitcoin? Mañana a las 14:30 (hora de Madrid) llega el informe de empleo de EEUU 📊\n\nBitcoin tocó hoy mínimos de dos años y mañana viernes 4 de diciembre sale el dato de empleo. Los analistas esperan entre 80.000 y 90.000 nuevos empleos y un paro del 4,1 %. En octubre salieron 165.000, más del doble de lo previsto. Y el miércoles 9 decide la Fed, con una subida de un cuarto de punto casi descontada por el mercado.\n\n¿Datos fuertes y tipos altos serán peor para el bitcoin, o ya está en el precio? Te leo en comentarios 👇 Mándaselo a quien siga el bitcoin.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "bitcoin",
+  "btc",
+  "empleo",
+  "payrolls",
+  "fed",
+  "tiposdeinteres",
+  "wallstreet",
+  "criptomonedas",
+  "mercadosfinancieros",
+  "inversiones",
+  "bolsa",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "informe de empleo EEUU",
+  "payrolls",
+  "bitcoin mínimos",
+  "Fed subida tipos",
+  "9 diciembre"
+ ],
+ "portada": {
+  "t1": "EMPLEO EEUU",
+  "t2": "MAÑANA 14:30",
+  "tag": "VIE 4 DIC",
+  "sub": "Bitcoin en <b>mínimos</b> y la Fed decide el 9",
+  "rows": [
+   {
+    "n": "EMPLEOS",
+    "s": "PREVISIÓN",
+    "p": "80-90K",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "iconos": [
+   "clock",
+   "bank"
+  ],
+  "estilos": [
+   "poster",
+   "alerta"
+  ]
+ },
+ "portada4": {
+  "fecha": "3 DIC 2026",
+  "kicker": "EMPLEO EEUU · FED",
+  "fuente": "Axios · Swissinfo · MarketScreener",
+  "cifra": "14:30",
+  "cifra_unidad": "MAÑANA · EMPLEO EEUU",
+  "pregunta": "¿Peor para el *bitcoin*?",
+  "sub": "Mañana, <b>14:30</b>: empleo de EEUU con bitcoin en mínimos de 2 años",
+  "pct": null,
+  "antes": {
+   "t": "OCTUBRE · REAL",
+   "v": "165K"
+  },
+  "hoy": {
+   "t": "NOVIEMBRE · PREVISIÓN",
+   "v": "80-90K"
+  },
+  "versus_pie": "EMPLEOS EN EEUU: OCTUBRE VS PREVISIÓN",
+  "icono": "clock",
+  "pie_icono": "EMPLEO EEUU · VIE 4 DIC",
+  "frase": "Mañana a las 14:30, el empleo de EEUU con bitcoin en mínimos",
+  "t1": "EMPLEO EEUU",
+  "t2": "MAÑANA 14:30",
+  "rows": [
+   {
+    "n": "EMPLEOS",
+    "s": "PREVISIÓN",
+    "p": "80-90K",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "veredicto": {
+   "pre1": "¿PEOR PARA",
+   "pre2": "EL BITCOIN?",
+   "centro": "BTC",
+   "etq": "MÍN. 2 AÑOS",
+   "nota_etq": "",
+   "nota": "EMPLEO MAÑANA 14:30",
+   "lat": [
+    "EMPLEO",
+    "FED 9 DIC"
+   ]
+  },
+  "movil": {
+   "dia": "jueves, 3 de diciembre",
+   "hora": "21:00",
+   "notifs": [
+    {
+     "app": "AGENDA",
+     "t": "MAÑANA 14:30 · EMPLEO DE EEUU",
+     "s": "Previsión: 80.000-90.000 empleos",
+     "rojo": true
+    },
+    {
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "Bitcoin tocó mínimos de 2 años",
+     "s": "La Fed decide el miércoles 9"
+    }
+   ],
+   "cierre1": "¿YA ESTÁ",
+   "cierre2": "EN EL PRECIO?"
+  },
+  "ticket": {
+   "tit_rojo": "EMPLEO EEUU",
+   "recibo": "INFORME DE EMPLEO",
+   "filas": [
+    [
+     "FECHA",
+     "VIERNES 4 DIC"
+    ],
+    [
+     "HORA",
+     "14:30 MADRID"
+    ],
+    [
+     "PREVISIÓN",
+     "80-90 MIL"
+    ],
+    [
+     "PARO",
+     "4,1 %"
+    ]
+   ],
+   "gran": "14:30",
+   "unidad": "MADRID",
+   "gran_sub": "mañana",
+   "sello": "MAÑANA",
+   "banda": "AXIOS · SWISSINFO",
+   "fs": 80
+  }
+ }
+}

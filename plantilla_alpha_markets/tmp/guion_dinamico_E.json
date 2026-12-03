@@ -1,0 +1,395 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "EMPLEO EEUU · MAÑANA",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "MAÑANA 14:30",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "odo",
+     "value": "14:30",
+     "size": 230,
+     "y": 760,
+     "at": 0.3,
+     "color": "#fff",
+     "label": "MAÑANA VIE 4 DIC · EMPLEO EEUU"
+    },
+    {
+     "type": "stamp",
+     "text": "MÍNIMOS DE 2 AÑOS",
+     "tone": "red",
+     "size": 100,
+     "y": 1090,
+     "at": 1.8,
+     "rot": -4
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 230,
+     "x": 850,
+     "y": 420,
+     "at": 3.4,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "VIE 4 DIC",
+     "tone": "gold",
+     "size": 100,
+     "y": 1240,
+     "at": 4.6,
+     "rot": 3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    },
+    {
+     "at": 2.0,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ],
+   "segs": [
+    [
+     0.3,
+     6.5,
+     "*Bitcoin* tocó hoy #mínimos de dos años#, y mañana a las *14:30* llega el empleo de EEUU."
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 6.6,
+   "tag": "EMPLEO EEUU",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 360,
+     "y": 330,
+     "at": 0.1,
+     "enter": "zoom"
+    },
+    {
+     "type": "headline",
+     "text": "INFORME DE EMPLEO",
+     "size": 120,
+     "y": 800,
+     "at": 0.7
+    }
+   ],
+   "segs": [
+    [
+     6.65,
+     9.2,
+     "Es el *informe de empleo* de Estados Unidos."
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 9.25,
+   "tag": "LO QUE SE ESPERA",
+   "mood": "",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "80.000 - 90.000",
+     "tone": "gold",
+     "size": 120,
+     "y": 340,
+     "at": 0.2,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 260,
+     "x": 830,
+     "y": 600,
+     "at": 1.5,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "odo",
+     "value": "4,1",
+     "suffix": " %",
+     "size": 230,
+     "y": 800,
+     "at": 4.4,
+     "color": "#fff",
+     "label": "PARO ESPERADO"
+    }
+   ],
+   "segs": [
+    [
+     9.3,
+     15.35,
+     "Los analistas esperan entre *80.000 y 90.000* empleos y un paro del *4,1%*."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 15.4,
+   "tag": "OJO · OCTUBRE",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 300,
+     "x": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "slam"
+    },
+    {
+     "type": "odo",
+     "value": "165.000",
+     "size": 200,
+     "y": 720,
+     "at": 1.6,
+     "color": "#fff",
+     "label": "EMPLEOS EN OCTUBRE"
+    },
+    {
+     "type": "stamp",
+     "text": "MÁS DEL DOBLE",
+     "tone": "green",
+     "size": 110,
+     "y": 1080,
+     "at": 3.7,
+     "rot": -4
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    },
+    {
+     "at": 3.8,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     15.45,
+     20.6,
+     "Pero *ojo*: en octubre salieron *165.000*, #más del doble# de lo previsto."
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 20.65,
+   "tag": "FED · 9 DIC",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 330,
+     "x": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "MIÉ 9 DICIEMBRE",
+     "tone": "gold",
+     "size": 110,
+     "y": 720,
+     "at": 0.8,
+     "rot": -3
+    },
+    {
+     "type": "headline",
+     "text": "FED +0,25",
+     "size": 150,
+     "y": 1000,
+     "at": 3.6
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 220,
+     "x": 830,
+     "y": 420,
+     "at": 3.9,
+     "enter": "slam"
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.8,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     20.7,
+     26.45,
+     "Y el *miércoles 9* la *Fed* decide, y el mercado da casi por hecha una *subida* de un #cuarto de punto#."
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 26.5,
+   "tag": "¿Y EL BITCOIN?",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "dip",
+     "title": "BTC / USD",
+     "price0": 56000,
+     "price1": 52700,
+     "n": 34,
+     "dur": 3.0,
+     "h": 420,
+     "w": 900,
+     "y": 340,
+     "at": 0.2
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 240,
+     "x": 830,
+     "y": 900,
+     "at": 2.0,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 300,
+     "x": 300,
+     "y": 900,
+     "at": 3.2,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "¿YA ESTÁ EN EL PRECIO?",
+     "tone": "gold",
+     "size": 80,
+     "y": 1210,
+     "at": 4.4,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.3,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ],
+   "segs": [
+    [
+     26.55,
+     31.95,
+     "Datos fuertes, tipos altos... ¿será #peor# para el *bitcoin*? ¿O ya está en el *precio*?"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 32,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 300,
+     "y": 340,
+     "at": 0.1,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 200,
+     "x": 850,
+     "y": 380,
+     "at": 3.3,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.05
+    },
+    {
+     "at": 2.2,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.2
+    },
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     32.05,
+     37.4,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ]
+  }
+ ]
+}
