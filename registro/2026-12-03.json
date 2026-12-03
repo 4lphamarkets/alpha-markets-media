@@ -13,6 +13,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo alerta) pub 10:30 IG Story id 452209826: California (AG Bonta) demanda a Kalshi por apuestas deportivas ilegales, 2-dic, Sacramento; ~4.000M$/semana en deportes, 2.500$/infracción, ~12 estados (The Block, Bloomberg, NBC, ESPN, UPI)."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 = BTC 15 MIN (dado: mañana=11:00; la de la tarde se sortea en el hueco 15:00-18:00 salvo que ya se haya hecho). BTC $56,079 (09:00) -> $53,476 (11:05) -4,64%, máx 6h $59,250, mín $53,476; caída fuerte desde ~$58.5k en las últimas 2 h (CoinMarketCap 11:05). Pub 11:30 IG Story id 452281321."
   }
  },
  "noticias": [
@@ -35,6 +39,11 @@
    "titular": "California demanda a Kalshi",
    "hora_pub": "10:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BTC 15 MIN: -4,64% desde las 09:00 ($53,476)",
+   "hora_pub": "11:30",
+   "tipo": "btc15m"
   }
  ],
  "candidatas": [
@@ -42,6 +51,11 @@
   "FalconX capital raise (CoinDesk 2-dic)",
   "Dólar y liquidez (CoinDesk 3-dic)",
   "Japan's Next Technology vende 1.300 BTC en 8 días (CoinDesk 3-dic)",
-  "BTC bajo 58K por temor cuántico y subida de tipos (archyde)"
- ]
+  "BTC bajo 58K por temor cuántico y subida de tipos (archyde)",
+  "CAÍDA BTC a $53.5k (11:05) -9% en 24h aprox: buscar causa para historia crítica 12:00 y vídeo C/D"
+ ],
+ "btc15m": {
+  "manana": "11:00",
+  "tarde": "por sortear (15:00-18:00)"
+ }
 }
