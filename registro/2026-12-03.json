@@ -49,6 +49,10 @@
   "19:00": {
    "estado": "ok",
    "detalle": "Historia 10 (estilo gigante) pub 20:00 IG Story id 452989477: Huang ante el Senado admite que 'se contrabandearon ordenadores con nuestros chips' a China (niega desviarlos a sabiendas); Warren pide trocear Nvidia, Warnock su dimisión; NVDA -3% antes de audiencia, ~-1% a 11:30 ET, -9% desde 23-nov (The National 3-dic, Korea Times 4-dic KST, Yahoo Finance). || VÍDEO E (pub 21:00): 'Bitcoin mínimos de 2 años y mañana 14:30 el empleo de EEUU' (payrolls vie 4-dic 8:30 ET=14:30 Madrid; consenso 80-90K [Axios 30-nov 80K, Swissinfo/Bloomberg Economics 29-nov 90K], paro 4,1% ambas; octubre 165K más del doble de lo previsto [Axios, RegardsOfWallStreet]; Fed decide mié 9-dic, subida 0,25 casi descontada [Axios, Swissinfo, MarketScreener 3-dic]; BTC mínimos 2 años [Yahoo, CoinDesk, Bloomberg]). Fórmula gancho: miedo con cifra+reloj. Audio 37,3 s, 560 créditos (~60.700 restantes). Vídeo 38,5 s. IG Reel id 453002766 + YT Short id 453002808. 7 portadas; subida nº5 'móvil' (anterior C: claro editorial/gigante). Portada 6 ticket con solape en pie (no usada), portada 2 'SUPERADO' confuso (no usada). Carpeta Escritorio 2026_12_03_empleo_eeuu_viernes_fed. Pendiente 21:00: precios Cripto 21:30 / Wall Street 21:31 (otro hueco)."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Precios leídos 21:06-21:07 (CMC / Investing). Cripto hoy IG Story id 453139331 prog 21:30 (BTC $51,270 -14,10%, F&G 6); Wall Street hoy IG Story id 453139349 prog 21:31 (SPX -0,11%, NDX +0,13%, ANT +7,26%). Vídeo E ya programado 21:00 en hueco 19:00. Mantenimiento cola PENDIENTES (borrado de carpetas PUBLISHED) no realizado en esta ejecución."
   }
  },
  "noticias": [
@@ -126,6 +130,16 @@
    "titular": "Bitcoin en mínimos y mañana el empleo de EEUU (vídeo)",
    "hora_pub": "21:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Cripto hoy",
+   "hora_pub": "21:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Wall Street hoy",
+   "hora_pub": "21:31",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
