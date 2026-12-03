@@ -1,0 +1,23 @@
+{
+ "fecha": "2026-12-03",
+ "modo": "cripto+bolsa",
+ "huecos": {
+  "06:00": {
+   "estado": "ok",
+   "detalle": "Vídeo A: 'Binance perdió 6.300M$ en un hackeo y su fondo SAFU sigue a la mitad'. Hechos: hackeo 29-oct 6.300M$ atribuido a Corea del Norte/TraderTraitor (CoinDesk 2-dic, Cointelegraph 30-oct, PANews/NewsBytes 2-dic); retiros restaurados 26-nov; congelados 2.700-3.000M$; SAFU 500M$ de objetivo 1.000M$ sin fecha; Teng (codirector) pidió perdón. Fórmula gancho: cifra+consecuencia. Audio 40,1 s, 597 créditos (~62.300 restantes). Vídeo 41,2 s (audio >40 s, renderizado con --max 45). Programado 09:00 IG Reel + YT Short id 452025652. 7 portadas; subida nº2 'pase' (anterior: noticia). Portadas 1,3,6,7 con cortes/solapes menores, 4 con etiqueta 'EXPUESTO 50%' heredada. Carpeta Escritorio 2026_12_03_binance_hackeo_safu_mitad. Candidatas pendientes: Nvidia general counsel (Teter) contradice a Huang + audiencia Senado 16:00 (CBS, CNBC, CoinDesk 3-dic) → vídeo C; FalconX capital raise; California vs Kalshi; dólar/liquidez."
+  }
+ },
+ "noticias": [
+  {
+   "titular": "Binance pierde 6.300M$ en un hackeo y su fondo SAFU sigue a la mitad",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ],
+ "candidatas": [
+  "Nvidia: Teter contradice a Huang + Senado 16:00 (CBS/CNBC/CoinDesk)",
+  "FalconX capital raise (CoinDesk 2-dic)",
+  "California demanda a Kalshi",
+  "Dólar y liquidez (CoinDesk 3-dic)"
+ ]
+}

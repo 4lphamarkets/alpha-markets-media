@@ -478,5 +478,21 @@
   "concepto": "Portada diseño gigante: HUANG MAÑANA, EN PÚBLICO",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-03T06:14:33",
+  "slug": "2026_12_03_binance_hackeo_safu_mitad",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: BINANCE 6.300M$ ROBADOS",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-03T06:14:33",
+  "slug": "2026_12_03_binance_hackeo_safu_mitad",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: BINANCE 6.300M$ ROBADOS",
+  "tipografia": "",
+  "paleta": ""
  }
 ]
