@@ -1,0 +1,441 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "NVIDIA · 10-Q",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "NVIDIA · 10-Q",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop"
+    },
+    {
+     "type": "odo",
+     "value": "-7",
+     "suffix": "%",
+     "size": 250,
+     "y": 700,
+     "at": 0.3,
+     "color": "#ff4d5a",
+     "label": "NVDA · HOY"
+    },
+    {
+     "type": "stamp",
+     "text": "ENTREGA: HOY",
+     "tone": "gold",
+     "size": 84,
+     "y": 1080,
+     "at": 2.7,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     0.1,
+     4.4,
+     "*Nvidia* cae cerca de un #7%# por un papel que tenía que entregar *hoy*."
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    },
+    {
+     "at": 1.6,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    },
+    {
+     "at": 3.0,
+     "type": "flash",
+     "color": "#ff4d5a",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 4.5,
+   "tag": "SEMAFOR · 10-Q",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 380,
+     "x": 420,
+     "y": 330,
+     "at": 0.1,
+     "enter": "left",
+     "anim": "wiggle"
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 230,
+     "x": 860,
+     "y": 420,
+     "at": 1.0,
+     "enter": "spin"
+    },
+    {
+     "type": "stamp",
+     "text": "VENCÍA ESTE VIERNES",
+     "tone": "red",
+     "size": 78,
+     "y": 820,
+     "at": 1.8,
+     "rot": -3
+    },
+    {
+     "type": "ticker",
+     "text": "SEMAFOR · INFORME TRIMESTRAL",
+     "y": 1230,
+     "at": 3.4
+    },
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 200,
+     "x": 200,
+     "y": 1000,
+     "at": 2.6,
+     "enter": "pop"
+    }
+   ],
+   "segs": [
+    [
+     4.6,
+     9.7,
+     "Según *Semafor*, retrasaría su informe trimestral, el *10-Q*, que vencía este *viernes*."
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.2
+    },
+    {
+     "at": 2.5,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.07
+    },
+    {
+     "at": 4.2,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 9.8,
+   "tag": "MOTIVO: ¿?",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 420,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "MOTIVO DESCONOCIDO",
+     "tone": "red",
+     "size": 80,
+     "y": 900,
+     "at": 0.8,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     9.85,
+     12.15,
+     "Y el *motivo*, por ahora, #se desconoce#."
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 12.2,
+   "tag": "YA LO APLAZÓ",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 340,
+     "x": 330,
+     "y": 340,
+     "at": 0.1,
+     "enter": "down"
+    },
+    {
+     "type": "stamp",
+     "text": "YA APLAZADO",
+     "tone": "gold",
+     "size": 90,
+     "y": 790,
+     "at": 0.7,
+     "rot": -3
+    },
+    {
+     "type": "card",
+     "text": "Lo habitual: *el mismo día* que los resultados",
+     "size": 58,
+     "y": 1000,
+     "at": 2.7,
+     "tone": "g"
+    }
+   ],
+   "segs": [
+    [
+     12.27,
+     17.2,
+     "Pero *ojo*: ya lo había #aplazado# tras presentar resultados, algo *inusual* en Nvidia."
+    ]
+   ],
+   "mood": "gold",
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.07
+    },
+    {
+     "at": 2.6,
+     "type": "flash",
+     "color": "#ffd24a",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 17.3,
+   "tag": "SENADO · JUEVES",
+   "comps": [
+    {
+     "type": "photo",
+     "src": "img/personas/jensen_huang.png",
+     "size": 560,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "ring": "#34F5B0",
+     "pos": "50% 20%"
+    },
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 250,
+     "x": 860,
+     "y": 420,
+     "at": 1.2,
+     "enter": "right"
+    },
+    {
+     "type": "stamp",
+     "text": "SENADO · JUE 3 DIC",
+     "tone": "gold",
+     "size": 80,
+     "y": 960,
+     "at": 2.0,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     17.35,
+     20.95,
+     "Y llega un día después de que *Jensen Huang* declarase ante el *Senado*."
+    ]
+   ],
+   "mood": "gold",
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 21.1,
+   "tag": "NASDAQ",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "-1,6",
+     "suffix": "%",
+     "size": 230,
+     "y": 330,
+     "at": 0.1,
+     "color": "#ff4d5a",
+     "label": "NASDAQ · APERTURA"
+    },
+    {
+     "type": "vs",
+     "a": {
+      "label": "CIERRE JUEVES",
+      "value": "24.773",
+      "sub": "NASDAQ COMPOSITE",
+      "tone": "green"
+     },
+     "b": {
+      "label": "APERTURA HOY",
+      "value": "24.380",
+      "sub": "NASDAQ COMPOSITE",
+      "tone": "red"
+     },
+     "y": 740,
+     "at": 0.9
+    }
+   ],
+   "segs": [
+    [
+     21.15,
+     24.0,
+     "El *Nasdaq* abrió cayendo un #1,6%#."
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 1.2,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 24.1,
+   "tag": "¿ALARMA?",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 330,
+     "y": 340,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿TRÁMITE O ALARMA?",
+     "tone": "gold",
+     "size": 84,
+     "y": 800,
+     "at": 0.7,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     24.15,
+     26.45,
+     "¿Simple *trámite* o señal de #alarma#?"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 26.55,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "usd",
+     "size": 280,
+     "y": 340,
+     "at": 0.1,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 200,
+     "x": 850,
+     "y": 380,
+     "at": 3.3,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     26.6,
+     31.7,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 1.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.05
+    },
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ]
+  }
+ ]
+}

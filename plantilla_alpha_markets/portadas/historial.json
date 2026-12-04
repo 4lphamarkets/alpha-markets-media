@@ -574,5 +574,21 @@
   "concepto": "Portada diseño periodico: EMPLEO EEUU -6.000 EMPLEOS",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-04T16:18:05",
+  "slug": "2026_12_04_nvidia_retrasa_10q_semafor",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: NVIDIA CAE ~7%",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-04T16:18:05",
+  "slug": "2026_12_04_nvidia_retrasa_10q_semafor",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: NVIDIA CAE ~7%",
+  "tipografia": "",
+  "paleta": ""
  }
 ]
