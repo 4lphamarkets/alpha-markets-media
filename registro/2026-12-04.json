@@ -21,6 +21,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 (estilo gigante, sin stickers) pub 12:30 IG Story id 453931257: previa payrolls hoy 14:30 Madrid: ~90K empleos esperados (Reuters 86-90K), paro 4,1%, Fed 8-9 dic con subida de tipos casi descontada (~92% CME FedWatch vía TipRanks; Reuters), futuros Nasdaq100 ~-2%, S&P ~-1% (TipRanks/Reuters vía WABX). Descartadas por no verificables hoy: Nike Moody's, Victoria's Secret, Tesla-SpaceX."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo alerta, sin pegatina/logo: no hay logo TSLA en recursos) pub 13:30 IG Story id 454010162: junta de accionistas Tesla jue 3-dic; la presidenta Robyn Denholm dijo que hay progreso pero 'no hemos alcanzado un acuerdo' con SpaceX y no se puede garantizar; accionistas aprueban pago de Musk en voto consultivo no vinculante; CNBC apunta a anunciar acuerdo antes de Navidad, sin confirmar por las empresas (CNBC, Yahoo Finance, The Information, BigGo 3-4 dic). Omitida cifra +14% TSLA (1 fuente)."
   }
  },
  "noticias": [
@@ -52,6 +56,11 @@
   {
    "titular": "Payrolls hoy 14:30: ~90K empleos, paro 4,1%, Fed subida ~92%",
    "hora_pub": "12:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Tesla: sin acuerdo con SpaceX; voto consultivo aprueba pago de Musk",
+   "hora_pub": "13:30",
    "tipo": "historia"
   }
  ],
