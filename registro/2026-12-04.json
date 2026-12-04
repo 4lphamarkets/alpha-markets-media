@@ -41,6 +41,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 (estilo gigante, sin stickers) pub 18:00 IG Story id 454354156: selloff IA 4-dic tras informe WSJ de OpenAI y retraso 10-Q de Nvidia (Semafor): CoreWeave -12,05%, Arm -9,94%, ETF semis iShares -6,37% a las 10:03 ET (StockTitan); CoreWeave -11,2% a las 9:48 ET, peor día desde 24-nov (Unusual Whales). Sin BTC15M por la tarde (regla nueva). Descartadas Oracle/CoreWeave 'respaldan a OpenAI' (artículos de abril, no de hoy)."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (estilo noticia/alerta, sin pegatina) pub 19:00 IG Story id 454441908: Bill Gates envía carta abierta al Congreso (IA superará a las personas en la mayoría de tareas; plan 100 días, 7 medidas) - Yahoo Finance 4-dic 00:02 PST + Fox News live 4-dic; MSFT $452,18 -3,20% a las 18:06 Madrid (Investing.com, navegador). Sin causalidad afirmada. Descartada ciberseguridad/NSA (noticia del 3-dic)."
   }
  },
  "noticias": [
@@ -102,6 +106,11 @@
   {
    "titular": "IA en caída: CoreWeave -12%, Arm -10%, semis -6,4%",
    "hora_pub": "18:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Carta de Bill Gates al Congreso sobre IA; MSFT -3,2%",
+   "hora_pub": "19:00",
    "tipo": "historia"
   }
  ],
