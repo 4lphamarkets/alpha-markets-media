@@ -7,7 +7,7 @@ uso: python3 historias/estilos/make_story_estilos.py datos.json salida.png [--es
   --estilo auto (por defecto): elige el diseño por el nº de hueco del día (--hueco K, 1-10) usando ORDEN, que alterna estilos
                  de familias opuestas (oscuro/claro, texto/gráfico, tipografía serif/mono/display) → NUNCA dos parecidos seguidos.
   --lista: imprime los diseños.
-Estilos v30 (los únicos activos): noticia, alerta, velas, poster, gigante, tweet."""
+Estilos v34 (los únicos activos): noticia, alerta, velas, gigante, tweet (poster eliminado 04-12-2026)."""
 import json, os, re, sys, html, base64, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]          # plantilla_alpha_markets
 E = html.escape
@@ -473,8 +473,9 @@ def tweet(d):
 <div class=bsrc style="bottom:170px">{fuente(d)}</div>"""
 
 FN.update(noticia=noticia, alerta=alerta, poster=poster, gigante=gigante, tweet=tweet)
-ESTILOS = ['noticia', 'alerta', 'velas', 'poster', 'gigante', 'tweet']
-ORDEN = ['noticia', 'alerta', 'velas', 'poster', 'gigante', 'tweet']       # hueco K -> ORDEN[(K-1)%6]; 10 huecos => 7-10 repiten (nunca dos seguidas)
+# v34 (04-12-2026, orden de Antonio): diseño POSTER (icono-pegatina gigante con rayos: balanza, ojo...) ELIMINADO, parece infantil; portadas serias y visuales
+ESTILOS = ['noticia', 'alerta', 'velas', 'gigante', 'tweet']
+ORDEN = ['noticia', 'alerta', 'velas', 'gigante', 'tweet']       # hueco K -> ORDEN[(K-1)%5]; nunca dos seguidas iguales
 HERO = {'alerta': [(790, 280, 230, 10)], 'gigante': [(800, 215, 200, 12)]}
 def render_velas(d, out):
     import sys as _s

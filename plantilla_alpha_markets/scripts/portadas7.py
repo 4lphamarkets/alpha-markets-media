@@ -163,7 +163,7 @@ PT.init(F, LOGO, D, ms, P)
 disenos = []
 for nombre, fn, req in (('noticia', PT.noticia, ['pregunta']), ('pase', PT.pase, ['antes', 'hoy']), ('gigante', PT.gigante, ['cifra']), ('claro', claro, ['pregunta']), ('barras', barras, ['barras']), ('movil', movil, ['movil']), ('ticket', ticket, ['ticket']), ('anillo', anillo, ['pct'])):
     if all(P.get(k) for k in req): disenos.append((nombre, fn))
-fallback = [e for e in ('gigante', 'alerta', 'noticia', 'tweet', 'poster', 'velas')]
+fallback = [e for e in ('gigante', 'alerta', 'noticia', 'tweet', 'velas')]
 paginas = []
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1920})
