@@ -37,6 +37,10 @@
   "16:00": {
    "estado": "ok",
    "detalle": "Historia 7 (estilo alerta, sin pegatina) pub 17:00 IG Story id 454264181: Nvidia cae ~7% tras informar Semafor (fuentes) que retrasaría su 10-Q; Reuters/MarketScreener apertura: Nasdaq Comp -1,6%, S&P -0,7%; Investing.com y Seeking Alpha confirman Semafor y -6,5/-7%. Motivo del retraso desconocido (Nvidia sin comentario). Omitido: 'investigación de la junta/CEO interina' (solo 1 fuente, dudosa). Descartado Bill Gates carta (sin verificar).  || VÍDEO D (pub 18:30): 'Nvidia cae ~7%: ¿retrasa su 10-Q? (Semafor)'. Hechos: Semafor (vía Seeking Alpha/TradingView, Investing.com 4-dic) NVDA retrasaría 10-Q con vencimiento 4-dic, motivo desconocido; ya lo había retenido tras resultados, inusual (MarketWatch/Dow Jones 18-nov vía Longbridge; Yahoo 4-dic); Huang declaró jue 3-dic Senado Banca (Yahoo, Fox Business); Nasdaq Comp -1,6% apertura 24.379,66 (-393,4) (Reuters vía MarketScreener 4-dic 09:34 EST). Omitidos detalles personales de Huang y 'investigación SEC' (1 fuente). Fórmula: protagonista+tensión. Audio 31,7 s, 546 créditos (~58.350 restantes). Vídeo 32,9 s. Programado 18:30 IG Reel + YT Short id 454280712. Portada subida nº8 propia (logo oficial Nvidia + -7%), distinta de la del reel anterior (gigante); portadas 1-7 del generador sin logo; 2 con sello SUPERADO erróneo, 3=7 duplicadas, 6 solape; no usadas. Carpeta Escritorio 2026_12_04_nvidia_retrasa_10q_semafor. Candidatas restantes: Tesla-SpaceX (sin confirmar), Gates/Microsoft (sin verificar)."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 8 (estilo gigante, sin stickers) pub 18:00 IG Story id 454354156: selloff IA 4-dic tras informe WSJ de OpenAI y retraso 10-Q de Nvidia (Semafor): CoreWeave -12,05%, Arm -9,94%, ETF semis iShares -6,37% a las 10:03 ET (StockTitan); CoreWeave -11,2% a las 9:48 ET, peor día desde 24-nov (Unusual Whales). Sin BTC15M por la tarde (regla nueva). Descartadas Oracle/CoreWeave 'respaldan a OpenAI' (artículos de abril, no de hoy)."
   }
  },
  "noticias": [
@@ -94,6 +98,11 @@
    "titular": "Nvidia cae ~7%: retrasaría su 10-Q (Semafor)",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "IA en caída: CoreWeave -12%, Arm -10%, semis -6,4%",
+   "hora_pub": "18:00",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
