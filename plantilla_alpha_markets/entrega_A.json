@@ -1,0 +1,157 @@
+{
+ "slug": "2026_12_04_bitcoin_2009_despierta_aviso_cuantico",
+ "titulo_seo": "Bitcoin de 2009 se despierta tras 17 años: ¿prudencia o pánico?",
+ "descripcion": "¿Prudencia o pánico? Bitcoin minados en 2009 se despiertan tras 17 años 😴\n\nEl jueves 3 de diciembre se movieron recompensas de minería de 50 bitcoin cada una, de los primeros mineros de la red, tras 17 años sin tocarse. Fue poco después de que agencias de seguridad de EEUU pidieran actualizar el cifrado ante el riesgo cuántico. Galaxy Research apunta que no encajan con el patrón atribuido a Satoshi y, según The Block y Kairos Research, no hay evidencia de venta: parece un traslado de monedas a direcciones más seguras. Aun así, el mercado se asustó y bitcoin llegó a caer casi un 14 % ese día (AFP).\n\n¿Es prudencia o es pánico? Te leo en comentarios 👇 Mándaselo a quien siga bitcoin.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "bitcoin",
+  "btc",
+  "satoshi",
+  "criptomonedas",
+  "computacioncuantica",
+  "cripto",
+  "mercadosfinancieros",
+  "inversiones",
+  "blockchain",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "bitcoin 2009 se mueve",
+  "bitcoin cuántico",
+  "carteras dormidas bitcoin",
+  "Satoshi",
+  "Galaxy Research"
+ ],
+ "portada": {
+  "t1": "BITCOIN DE 2009",
+  "t2": "SE MUEVE TRAS 17 AÑOS",
+  "tag": "4 DIC · CUÁNTICO",
+  "sub": "Recompensas de <b>50 BTC</b> de los primeros mineros",
+  "rows": [
+   {
+    "n": "BTC",
+    "s": "JUE 3 DIC",
+    "p": "−14 %",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "iconos": [
+   "eye",
+   "lock"
+  ],
+  "estilos": [
+   "poster",
+   "alerta"
+  ]
+ },
+ "portada4": {
+  "fecha": "4 DIC 2026",
+  "kicker": "BITCOIN · 2009",
+  "fuente": "The Block · Galaxy Research · AFP",
+  "cifra": "17",
+  "cifra_unidad": "AÑOS DORMIDOS",
+  "pregunta": "¿Se *despierta* el bitcoin de 2009?",
+  "sub": "Recompensas de <b>50 BTC</b> de 2009-2010 se mueven tras el aviso cuántico de EEUU",
+  "pct": null,
+  "antes": {
+   "t": "2009 · MINADOS",
+   "v": "17 AÑOS"
+  },
+  "hoy": {
+   "t": "3 DIC · SE MUEVEN",
+   "v": "50 BTC"
+  },
+  "versus_pie": "DE CARTERAS DORMIDAS A ¿MUDANZA?",
+  "icono": "eye",
+  "pie_icono": "BITCOIN · AVISO CUÁNTICO",
+  "frase": "Bitcoin minados en 2009 se mueven tras 17 años",
+  "t1": "BITCOIN",
+  "t2": "17 AÑOS DESPUÉS",
+  "rows": [
+   {
+    "n": "BTC",
+    "s": "JUE 3 DIC",
+    "p": "−14 %",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "noticia": {
+   "hero": "icono",
+   "titulo": "BITCOIN DE <b>2009</b><br>SE MUEVE",
+   "sub": "Tras 17 años dormido · sin evidencia de venta",
+   "ticker": "★ AVISO CUÁNTICO · 3 DIC ★"
+  },
+  "gigante": {
+   "chip": "BITCOIN · 2009",
+   "num": "17",
+   "t1": "AÑOS DORMIDO",
+   "t2": "Y SE MUEVE",
+   "stats": [
+    [
+     "RECOMPENSA",
+     "50 BTC",
+     "CADA UNA"
+    ],
+    [
+     "VENTAS",
+     "0",
+     "SIN EVIDENCIA"
+    ]
+   ],
+   "pie": "THE BLOCK · GALAXY RESEARCH",
+   "color": "#F7931A",
+   "coin": "btc"
+  },
+  "movil": {
+   "dia": "jueves, 3 de diciembre",
+   "hora": "17:10",
+   "notifs": [
+    {
+     "app": "WHALE ALERT",
+     "t": "50 BTC dormidos desde 2009 se mueven",
+     "s": "Unos 17 años sin actividad",
+     "rojo": true
+    },
+    {
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "Sin evidencia de venta",
+     "s": "Galaxy: no encaja con el patrón de Satoshi"
+    }
+   ],
+   "cierre1": "¿PRUDENCIA",
+   "cierre2": "O PÁNICO?"
+  },
+  "ticket": {
+   "tit_rojo": "DESPERTAR",
+   "recibo": "CARTERAS DE 2009",
+   "filas": [
+    [
+     "MINADOS",
+     "DIC 2009 - ENE 2010"
+    ],
+    [
+     "RECOMPENSA",
+     "50 BTC"
+    ],
+    [
+     "INACTIVAS",
+     "~17 AÑOS"
+    ],
+    [
+     "MOVIDAS",
+     "JUE 3 DIC"
+    ]
+   ],
+   "gran": "17",
+   "unidad": "AÑOS DORMIDOS",
+   "gran_sub": "sin evidencia de venta",
+   "sello": "SE MUEVEN",
+   "banda": "THE BLOCK · GALAXY RESEARCH",
+   "fs": 100
+  }
+ }
+}
