@@ -542,5 +542,21 @@
   "concepto": "Portada diseño alerta: BITCOIN DE 2009 SE MUEVE TRAS 17 AÑOS",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-04T09:16:10",
+  "slug": "2026_12_04_anthropic_nasdaq_100_21_dic",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: ANTHROPIC ENTRA EN EL NASDAQ 100",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-04T09:16:10",
+  "slug": "2026_12_04_anthropic_nasdaq_100_21_dic",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: ANTHROPIC ENTRA EN EL NASDAQ 100",
+  "tipografia": "",
+  "paleta": ""
  }
 ]
