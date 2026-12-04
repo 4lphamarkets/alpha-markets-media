@@ -526,5 +526,21 @@
   "concepto": "Portada diseño alerta: EMPLEO EEUU MAÑANA 14:30",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-04T06:15:11",
+  "slug": "2026_12_04_bitcoin_2009_despierta_aviso_cuantico",
+  "arquetipo": "est_poster",
+  "concepto": "Portada diseño poster: BITCOIN DE 2009 SE MUEVE TRAS 17 AÑOS",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-04T06:15:11",
+  "slug": "2026_12_04_bitcoin_2009_despierta_aviso_cuantico",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: BITCOIN DE 2009 SE MUEVE TRAS 17 AÑOS",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

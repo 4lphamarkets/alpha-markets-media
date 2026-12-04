@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-04",
+ "modo": "cripto+bolsa",
+ "huecos": {
+  "06:00": {
+   "estado": "ok",
+   "detalle": "Vídeo A: 'Bitcoin minados en 2009 se despiertan tras 17 años (aviso cuántico)'. Hechos: recompensas de 50 BTC minadas dic-2009/ene-2010 movidas el jue 3-dic tras 17 años (The Block vía Bitbo: Whale Alert, Kairos, Lookonchain; Galaxy Research vía DigitalToday 4-dic: 16 recompensas P2PK→P2WSH, no encajan con patrón Patoshi, sin evidencia de venta); BTC cayó casi 14% el jueves (AFP/Business Recorder 4-dic). Cifras totales de BTC movidos discrepan entre fuentes (800/650+799/1.600) -> omitidas. Fórmula gancho: cifra+tensión. Audio 38,2 s, 611 créditos (~60.000 restantes). Vídeo 39,4 s. Programado 09:00 IG Reel + YT Short id 453607870. 7 portadas; subida nº1 'noticia' (anterior E: móvil). Portadas 3/7 (gigante fallback con -14%), 2 (sello SUPERADO erróneo) y 6 (solapes) con defectos menores, no usadas. Carpeta Escritorio 2026_12_04_bitcoin_2009_despierta_aviso_cuantico. Semana clave vie 4-dic (payrolls) ya cubierta por vídeo E del 3-dic. Candidatas: payrolls hoy 14:30 (Unusual Whales: 80K prev., paro 4,1%, Polymarket 94% subida Fed 9-dic); Strategy/precio realizado BTC; paro semanal 181K mínimo desde 1969 (KuCoin)."
+  }
+ },
+ "noticias": [
+  {
+   "titular": "Bitcoin de 2009 se despierta tras 17 años (aviso cuántico)",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ],
+ "candidatas": [
+  "Payrolls hoy 14:30 Madrid (80K prev., paro 4,1%, Fed 9-dic 94% subida)",
+  "Strategy: BTC bajo coste medio 75.400$, pérdida ~19.000M$ (Le Private Banker 3-dic) - ya cubierto 2-dic",
+  "Peticiones de paro 181K, mínimo desde 1969 (KuCoin 4-dic, 1 fuente)",
+  "JPMorgan ve rebote BTC/oro por cierre de cortos (1 fuente)"
+ ],
+ "btc15m": {}
+}

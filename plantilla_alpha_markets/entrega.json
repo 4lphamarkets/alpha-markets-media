@@ -1,46 +1,44 @@
 {
- "slug": "2026_12_03_huang_senado_audiencia_publica",
- "titulo_seo": "Jensen Huang declara hoy a las 16:00 ante el Senado: qué se juega Nvidia",
- "descripcion": "Hoy a las 16:00 (hora de Madrid), Jensen Huang declara en público ante el Senado de EEUU 🏛️\n\nEs su primera comparecencia pública: el Comité de Banca del Senado quiere saber si chips de Nvidia llegaron a China a través de intermediarios. En el foco, Megaspeed, cliente de Nvidia con sede en Singapur, y Alice Huang, su exejecutiva, con presuntos vínculos con la inteligencia china. Ojo: no se ha probado que Huang cometiera ningún delito. Renunció este mes y Nvidia lo readmitió el 23 de noviembre. Ayer la acción ya cayó cerca de un 3 %.\n\n¿Se queda en susto o habrá consecuencias para Nvidia? Te leo en comentarios 👇 Mándaselo a quien siga Nvidia.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_04_bitcoin_2009_despierta_aviso_cuantico",
+ "titulo_seo": "Bitcoin de 2009 se despierta tras 17 años: ¿prudencia o pánico?",
+ "descripcion": "¿Prudencia o pánico? Bitcoin minados en 2009 se despiertan tras 17 años 😴\n\nEl jueves 3 de diciembre se movieron recompensas de minería de 50 bitcoin cada una, de los primeros mineros de la red, tras 17 años sin tocarse. Fue poco después de que agencias de seguridad de EEUU pidieran actualizar el cifrado ante el riesgo cuántico. Galaxy Research apunta que no encajan con el patrón atribuido a Satoshi y, según The Block y Kairos Research, no hay evidencia de venta: parece un traslado de monedas a direcciones más seguras. Aun así, el mercado se asustó y bitcoin llegó a caer casi un 14 % ese día (AFP).\n\n¿Es prudencia o es pánico? Te leo en comentarios 👇 Mándaselo a quien siga bitcoin.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
-  "nvidia",
-  "jensenhuang",
-  "nvda",
-  "senado",
-  "china",
-  "chips",
-  "wallstreet",
-  "acciones",
+  "bitcoin",
+  "btc",
+  "satoshi",
+  "criptomonedas",
+  "computacioncuantica",
+  "cripto",
   "mercadosfinancieros",
   "inversiones",
-  "bolsa",
+  "blockchain",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "Jensen Huang Senado",
-  "Nvidia audiencia",
-  "Megaspeed",
-  "Nvidia China chips",
-  "NVDA"
+  "bitcoin 2009 se mueve",
+  "bitcoin cuántico",
+  "carteras dormidas bitcoin",
+  "Satoshi",
+  "Galaxy Research"
  ],
  "portada": {
-  "t1": "JENSEN HUANG",
-  "t2": "HOY 16:00 EN EL SENADO",
-  "tag": "3 DIC · EN PÚBLICO",
-  "sub": "Primera comparecencia <b>pública</b> ante el Senado",
+  "t1": "BITCOIN DE 2009",
+  "t2": "SE MUEVE TRAS 17 AÑOS",
+  "tag": "4 DIC · CUÁNTICO",
+  "sub": "Recompensas de <b>50 BTC</b> de los primeros mineros",
   "rows": [
    {
-    "n": "NVDA",
-    "s": "AYER",
-    "p": "−3 %",
+    "n": "BTC",
+    "s": "JUE 3 DIC",
+    "p": "−14 %",
     "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
   "iconos": [
-   "bank",
-   "eye"
+   "eye",
+   "lock"
   ],
   "estilos": [
    "poster",
@@ -48,96 +46,111 @@
   ]
  },
  "portada4": {
-  "fecha": "3 DIC 2026",
-  "kicker": "NVIDIA · SENADO",
-  "fuente": "National News Desk · IBTimes · Cryptobriefing",
-  "cifra": "16:00",
-  "cifra_unidad": "HOY · HUANG ANTE EL SENADO",
-  "pregunta": "¿Qué dirá *Huang* ante el Senado?",
-  "sub": "Primera comparecencia <b>pública</b>: ¿llegaron chips de Nvidia a China?",
+  "fecha": "4 DIC 2026",
+  "kicker": "BITCOIN · 2009",
+  "fuente": "The Block · Galaxy Research · AFP",
+  "cifra": "17",
+  "cifra_unidad": "AÑOS DORMIDOS",
+  "pregunta": "¿Se *despierta* el bitcoin de 2009?",
+  "sub": "Recompensas de <b>50 BTC</b> de 2009-2010 se mueven tras el aviso cuántico de EEUU",
   "pct": null,
   "antes": {
-   "t": "1-2 DIC · A PUERTA CERRADA",
-   "v": "CÁMARA"
+   "t": "2009 · MINADOS",
+   "v": "17 AÑOS"
   },
   "hoy": {
-   "t": "HOY 16:00 · EN PÚBLICO",
-   "v": "SENADO"
+   "t": "3 DIC · SE MUEVEN",
+   "v": "50 BTC"
   },
-  "versus_pie": "HUANG, DE LA PUERTA CERRADA AL DIRECTO",
-  "icono": "bank",
-  "pie_icono": "NVIDIA · COMITÉ DE BANCA",
-  "frase": "Huang declara hoy a las 16:00 ante el Senado",
-  "t1": "JENSEN HUANG",
-  "t2": "HOY 16:00 · SENADO",
+  "versus_pie": "DE CARTERAS DORMIDAS A ¿MUDANZA?",
+  "icono": "eye",
+  "pie_icono": "BITCOIN · AVISO CUÁNTICO",
+  "frase": "Bitcoin minados en 2009 se mueven tras 17 años",
+  "t1": "BITCOIN",
+  "t2": "17 AÑOS DESPUÉS",
   "rows": [
    {
-    "n": "NVDA",
-    "s": "AYER",
-    "p": "−3 %",
+    "n": "BTC",
+    "s": "JUE 3 DIC",
+    "p": "−14 %",
     "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
-  "veredicto": {
-   "pre1": "¿SUSTO O",
-   "pre2": "CONSECUENCIAS?",
-   "centro": "NVDA",
-   "etq": "−3 % AYER",
-   "nota_etq": "",
-   "nota": "AUDIENCIA HOY 16:00",
-   "lat": [
-    "HUANG",
-    "SENADO"
-   ]
+  "noticia": {
+   "hero": "icono",
+   "titulo": "BITCOIN DE <b>2009</b><br>SE MUEVE",
+   "sub": "Tras 17 años dormido · sin evidencia de venta",
+   "ticker": "★ AVISO CUÁNTICO · 3 DIC ★"
+  },
+  "gigante": {
+   "chip": "BITCOIN · 2009",
+   "num": "17",
+   "t1": "AÑOS DORMIDO",
+   "t2": "Y SE MUEVE",
+   "stats": [
+    [
+     "RECOMPENSA",
+     "50 BTC",
+     "CADA UNA"
+    ],
+    [
+     "VENTAS",
+     "0",
+     "SIN EVIDENCIA"
+    ]
+   ],
+   "pie": "THE BLOCK · GALAXY RESEARCH",
+   "color": "#F7931A",
+   "coin": "btc"
   },
   "movil": {
    "dia": "jueves, 3 de diciembre",
-   "hora": "09:40",
+   "hora": "17:10",
    "notifs": [
     {
-     "app": "AGENDA",
-     "t": "16:00 · HUANG DECLARA ANTE EL SENADO",
-     "s": "Comité de Banca · audiencia pública",
+     "app": "WHALE ALERT",
+     "t": "50 BTC dormidos desde 2009 se mueven",
+     "s": "Unos 17 años sin actividad",
      "rojo": true
     },
     {
      "app": "4LPHA MARKETS",
      "cuando": "ahora",
-     "t": "NVDA cayó cerca de un 3 % ayer",
-     "s": "Audiencia hoy a las 16:00 (Madrid)"
+     "t": "Sin evidencia de venta",
+     "s": "Galaxy: no encaja con el patrón de Satoshi"
     }
    ],
-   "cierre1": "¿SUSTO",
-   "cierre2": "O CONSECUENCIAS?"
+   "cierre1": "¿PRUDENCIA",
+   "cierre2": "O PÁNICO?"
   },
   "ticket": {
-   "tit_rojo": "AUDIENCIA",
-   "recibo": "SENADO DE EEUU",
+   "tit_rojo": "DESPERTAR",
+   "recibo": "CARTERAS DE 2009",
    "filas": [
     [
-     "FECHA",
-     "JUEVES 3 DIC"
+     "MINADOS",
+     "DIC 2009 - ENE 2010"
     ],
     [
-     "HORA",
-     "16:00 MADRID"
+     "RECOMPENSA",
+     "50 BTC"
     ],
     [
-     "COMITÉ",
-     "BANCA"
+     "INACTIVAS",
+     "~17 AÑOS"
     ],
     [
-     "TESTIGO",
-     "JENSEN HUANG"
+     "MOVIDAS",
+     "JUE 3 DIC"
     ]
    ],
-   "gran": "16:00",
-   "unidad": "HORA DE MADRID",
-   "gran_sub": "primera vez en público",
-   "sello": "PÚBLICA",
-   "banda": "NATIONAL NEWS DESK · CRYPTOBRIEFING",
+   "gran": "17",
+   "unidad": "AÑOS DORMIDOS",
+   "gran_sub": "sin evidencia de venta",
+   "sello": "SE MUEVEN",
+   "banda": "THE BLOCK · GALAXY RESEARCH",
    "fs": 100
   }
  }
