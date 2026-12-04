@@ -33,6 +33,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Historia 6 (estilo noticia, logo NVDA) pub 16:00 IG Story id 454174640: preapertura 4-dic tras informe OpenAI (WSJ): NVDA -4,3%, AMD -6,3%, Intel -5,8%, Broadcom -4,5% (Reuters vía Yahoo Finance 2:37 PST, datos 10:55 Madrid; TipRanks/CNBC/mlq confirman caída de chips). Descartado icono flecha genérico."
+  },
+  "16:00": {
+   "estado": "parcial",
+   "detalle": "Historia 7 (estilo alerta, sin pegatina) pub 17:00 IG Story id 454264181: Nvidia cae ~7% tras informar Semafor (fuentes) que retrasaría su 10-Q; Reuters/MarketScreener apertura: Nasdaq Comp -1,6%, S&P -0,7%; Investing.com y Seeking Alpha confirman Semafor y -6,5/-7%. Motivo del retraso desconocido (Nvidia sin comentario). Omitido: 'investigación de la junta/CEO interina' (solo 1 fuente, dudosa). Descartado Bill Gates carta (sin verificar). Vídeo D (18:30): en curso."
   }
  },
  "noticias": [
@@ -79,6 +83,11 @@
   {
    "titular": "Chips en rojo en preapertura: NVDA -4,3%, AMD -6,3%",
    "hora_pub": "16:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Nvidia cae ~7%: Semafor dice que retrasaría su 10-Q",
+   "hora_pub": "17:00",
    "tipo": "historia"
   }
  ],
