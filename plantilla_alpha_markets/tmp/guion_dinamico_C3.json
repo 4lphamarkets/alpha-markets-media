@@ -1,0 +1,43 @@
+{"audio":"tmp/voz.mp3","tag":"EMPLEO EEUU","scenes":[
+{"id":"s1","a":0,"tag":"EMPLEO NOVIEMBRE","mood":"red","comps":[
+ {"type":"odo","value":"-6.000","size":260,"y":340,"at":0.1,"color":"#ff4d5a","label":"EMPLEOS EN NOVIEMBRE · EEUU"},
+ {"type":"icon","name":"down","size":260,"x":830,"y":700,"at":0.3,"enter":"slam"},
+ {"type":"stamp","text":"SE ESPERABAN 90.000","tone":"gold","size":84,"y":1000,"at":3.3,"rot":-3}],
+ "fx":[{"at":0.2,"type":"zoom","dur":0.4,"amt":0.06},{"at":1.5,"type":"shake","dur":0.4,"amp":8},{"at":3.4,"type":"flash","color":"#ff4d5a","a":0.25}],
+ "segs":[[0.1,5.35,"*Estados Unidos* ha perdido #6.000 empleos# en noviembre, y se esperaban *90.000*."]]},
+{"id":"s2","a":5.4,"tag":"PARO 4,0%","mood":"","comps":[
+ {"type":"odo","value":"4,0","suffix":" %","size":260,"y":340,"at":0.1,"color":"#fff","label":"TASA DE PARO"},
+ {"type":"icon","name":"doc","size":240,"x":830,"y":760,"at":0.4,"enter":"pop"},
+ {"type":"stamp","text":"PERO LOS EMPLEOS CAEN","tone":"red","size":80,"y":1050,"at":2.3,"rot":3}],
+ "segs":[[5.44,9.28,"El paro baja al *4,0%*, pero los empleos #caen#."]]},
+{"id":"s3","a":9.3,"tag":"OJO · OCTUBRE","mood":"green","comps":[
+ {"type":"icon","name":"warning","size":280,"x":300,"y":330,"at":0.1,"enter":"slam"},
+ {"type":"odo","value":"165.000","size":220,"y":700,"at":0.5,"color":"#fff","label":"EMPLEOS ANUNCIADOS EN OCTUBRE"},
+ {"type":"stamp","text":"OCTUBRE","tone":"green","size":110,"y":1060,"at":2.6,"rot":-4}],
+ "fx":[{"at":0.1,"type":"flash","color":"#34F5B0","a":0.3}],
+ "segs":[[9.32,13.3,"Y *ojo*: en octubre se anunciaron *165.000*."]]},
+{"id":"s4","a":13.32,"tag":"FED · 9 DIC","mood":"gold","comps":[
+ {"type":"icon","name":"bank","size":320,"x":300,"y":330,"at":0.1,"enter":"pop"},
+ {"type":"stamp","text":"MIÉ 9 DICIEMBRE","tone":"gold","size":110,"y":700,"at":1.0,"rot":-3},
+ {"type":"headline","text":"FED: SUBIDA","size":140,"y":1000,"at":3.2},
+ {"type":"icon","name":"up","size":220,"x":830,"y":420,"at":3.6,"enter":"slam"}],
+ "fx":[{"at":3.4,"type":"zoom","dur":0.5,"amt":0.06}],
+ "segs":[[13.32,19.06,"Mientras, la *Fed* decide el *miércoles 9*, y el mercado da casi por hecha una #subida# de tipos."]]},
+{"id":"s5","a":19.1,"tag":"WALL STREET","mood":"red","comps":[
+ {"type":"candles","trend":"chop","title":"WALL STREET","n":34,"dur":2.8,"h":380,"w":900,"y":340,"at":0.1},
+ {"type":"odo","value":"15:30","size":200,"y":820,"at":0.8,"color":"#fff","label":"APERTURA HOY · HORA DE MADRID"},
+ {"type":"icon","name":"clock","size":200,"x":850,"y":1080,"at":2.0,"enter":"pop","anim":"wiggle"}],
+ "segs":[[19.12,22.28,"*Wall Street* abre hoy a las *15:30* con esa duda."]]},
+{"id":"s6","a":22.3,"tag":"¿Y LA BOLSA?","mood":"","comps":[
+ {"type":"icon","name":"question","size":320,"x":300,"y":330,"at":0.1,"enter":"slam"},
+ {"type":"stamp","text":"¿AGUANTARÁ LA BOLSA?","tone":"gold","size":84,"y":760,"at":0.9,"rot":-3}],
+ "fx":[{"at":0.2,"type":"shake","dur":0.4,"amp":8}],
+ "segs":[[22.32,25.78,"¿Empleo débil y tipos al alza: aguantará la *bolsa*?"]]},
+{"id":"s7","a":25.8,"tag":"4LPHA MARKETS","comps":[
+ {"type":"coin","sym":"usd","size":280,"y":340,"at":0.1,"mode":"float","enter":"pop"},
+ {"type":"follow","y":760,"at":0.6,"tapAt":3.0},
+ {"type":"disc","y":990,"at":1.2},
+ {"type":"icon","name":"rocket","size":200,"x":850,"y":380,"at":3.3,"enter":"pop","anim":"bob"}],
+ "fx":[{"at":1.2,"type":"zoom","dur":0.5,"amt":0.05},{"at":3.6,"type":"flash","color":"#34F5B0","a":0.3}],
+ "segs":[[25.8,31.3,"Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"]]}
+]}

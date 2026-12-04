@@ -558,5 +558,21 @@
   "concepto": "Portada diseño alerta: ANTHROPIC ENTRA EN EL NASDAQ 100",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-04T14:45:55",
+  "slug": "2026_12_04_empleo_eeuu_pierde_6000_fed_9_dic",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: EMPLEO EEUU -6.000 EMPLEOS",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-04T14:45:55",
+  "slug": "2026_12_04_empleo_eeuu_pierde_6000_fed_9_dic",
+  "arquetipo": "est_periodico",
+  "concepto": "Portada diseño periodico: EMPLEO EEUU -6.000 EMPLEOS",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

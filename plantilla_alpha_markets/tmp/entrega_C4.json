@@ -1,0 +1,159 @@
+{
+ "slug": "2026_12_04_empleo_eeuu_pierde_6000_fed_9_dic",
+ "titulo_seo": "EEUU pierde 6.000 empleos en noviembre: ¿y la Fed sube tipos el 9?",
+ "descripcion": "Estados Unidos perdió 6.000 empleos en noviembre, cuando se esperaban unos 90.000.\n\nEl informe de empleo publicado hoy viernes 4 de diciembre muestra una caída de 6.000 puestos de trabajo (previsión: entre 80.000 y 93.000), con un paro del 4,0 %. En octubre se anunciaron 165.000 empleos. El miércoles 9 decide la Fed y el mercado da casi por hecha una subida de tipos. Wall Street abre hoy a las 15:30 (hora de Madrid).\n\n¿Empleo débil y tipos al alza: aguantará la bolsa? Te leo en comentarios. Mándaselo a quien siga la bolsa de EEUU.\n\nSígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: CNBC, Unusual Whales, The Circuitry (4-12-2026).\n\nEsto no es consejo financiero.",
+ "hashtags": [
+  "wallstreet",
+  "bolsa",
+  "empleo",
+  "payrolls",
+  "fed",
+  "tiposdeinteres",
+  "economia",
+  "nasdaq",
+  "sp500",
+  "mercadosfinancieros",
+  "inversiones",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "informe de empleo EEUU",
+  "payrolls noviembre",
+  "Fed subida tipos",
+  "Wall Street apertura",
+  "paro 4,0%"
+ ],
+ "portada": {
+  "t1": "EMPLEO EEUU",
+  "t2": "-6.000 EMPLEOS",
+  "tag": "VIE 4 DIC",
+  "sub": "Se esperaban <b>90.000</b> · Fed decide el 9",
+  "rows": [
+   {
+    "n": "EMPLEOS NOV",
+    "s": "REAL",
+    "p": "-6.000",
+    "c": "",
+    "cc": "r"
+   },
+   {
+    "n": "PREVISIÓN",
+    "s": "ESPERADO",
+    "p": "+90.000",
+    "c": "",
+    "cc": "v"
+   }
+  ],
+  "dir": "down",
+  "estilos": [
+   "gigante",
+   "periodico"
+  ],
+  "sin_icono": true
+ },
+ "portada4": {
+  "fecha": "4 DIC 2026",
+  "kicker": "EMPLEO EEUU · NOVIEMBRE",
+  "fuente": "CNBC · Unusual Whales",
+  "cifra": "-6.000",
+  "cifra_unidad": "EMPLEOS EN NOVIEMBRE",
+  "pregunta": "¿Aguantará la *bolsa*?",
+  "sub": "EEUU perdió <b>6.000 empleos</b> cuando se esperaban 90.000",
+  "pct": null,
+  "antes": {
+   "t": "PREVISIÓN",
+   "v": "+90.000"
+  },
+  "hoy": {
+   "t": "REAL · NOVIEMBRE",
+   "v": "-6.000"
+  },
+  "versus_pie": "EMPLEOS EN EEUU: PREVISIÓN VS REAL",
+  "icono": "down",
+  "pie_icono": "EMPLEO EEUU · VIE 4 DIC",
+  "frase": "EEUU pierde 6.000 empleos cuando se esperaban 90.000",
+  "t1": "EMPLEO EEUU",
+  "t2": "-6.000 EMPLEOS",
+  "rows": [
+   {
+    "n": "EMPLEOS",
+    "s": "NOVIEMBRE",
+    "p": "-6.000",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "noticia": {
+   "titular": "EEUU PIERDE 6.000 EMPLEOS",
+   "sub": "Se esperaban 90.000 · Fed decide el 9",
+   "cinta": "ÚLTIMA HORA · EMPLEO EEUU"
+  },
+  "pase": {
+   "antes": "PREVISIÓN: +90.000",
+   "ahora": "-6.000"
+  },
+  "gigante": {
+   "cifra": "-6.000",
+   "unidad": "EMPLEOS EN NOVIEMBRE",
+   "cajas": [
+    [
+     "PREVISIÓN",
+     "+90.000"
+    ],
+    [
+     "PARO",
+     "4,0 %"
+    ]
+   ]
+  },
+  "movil": {
+   "dia": "viernes, 4 de diciembre",
+   "hora": "14:30",
+   "notifs": [
+    {
+     "app": "EMPLEO EEUU",
+     "t": "NOVIEMBRE: -6.000 EMPLEOS",
+     "s": "Previsión: 80.000-93.000. Paro: 4,0 %",
+     "rojo": true
+    },
+    {
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "Wall Street abre a las 15:30",
+     "s": "La Fed decide el miércoles 9"
+    }
+   ],
+   "cierre1": "¿AGUANTARÁ",
+   "cierre2": "LA BOLSA?"
+  },
+  "ticket": {
+   "tit_rojo": "EMPLEO EEUU",
+   "recibo": "INFORME DE EMPLEO",
+   "filas": [
+    [
+     "MES",
+     "NOVIEMBRE"
+    ],
+    [
+     "PREVISIÓN",
+     "+90.000"
+    ],
+    [
+     "REAL",
+     "-6.000"
+    ],
+    [
+     "PARO",
+     "4,0 %"
+    ]
+   ],
+   "gran": "-6.000",
+   "unidad": "EMPLEOS",
+   "gran_sub": "noviembre",
+   "sello": "HOY",
+   "banda": "CNBC · UNUSUAL WHALES",
+   "fs": 80
+  }
+ }
+}

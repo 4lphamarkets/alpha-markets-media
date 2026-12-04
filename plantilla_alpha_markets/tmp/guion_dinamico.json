@@ -1,59 +1,368 @@
-{"audio":"tmp/voz.mp3","tag":"ANTHROPIC · NASDAQ 100","scenes":[
-{"id":"s1","a":0,"tag":"21 DIC · NASDAQ 100","mood":"green","comps":[
- {"type":"logo","src":"img/logos/anthropic.svg","size":430,"y":320,"at":0.05},
- {"type":"stamp","text":"21 DIC","tone":"gold","size":200,"y":900,"at":0.3,"rot":-4},
- {"type":"icon","name":"trophy","size":260,"x":860,"y":330,"at":2.6,"enter":"slam"},
- {"type":"stamp","text":"NASDAQ 100","tone":"green","size":96,"y":1150,"at":3.4,"rot":3}],
- "segs":[[0.08,5.52,"*Anthropic* entra en el *Nasdaq 100* el #21 de diciembre#, un mes después de salir a bolsa"]],
- "fx":[{"at":0.1,"type":"flash","color":"#34F5B0"},{"at":2.5,"type":"zoom","dur":0.4,"amt":0.06}]},
-{"id":"s2","a":5.55,"tag":"VÍA RÁPIDA","comps":[
- {"type":"icon","name":"bolt","size":440,"y":330,"at":0.1,"enter":"slam"},
- {"type":"stamp","text":"VÍA RÁPIDA","tone":"gold","size":140,"y":900,"at":0.6,"rot":-3},
- {"type":"stamp","text":"SOLO GIGANTES","tone":"white","size":80,"y":1130,"at":2.4,"rot":3}],
- "segs":[[5.56,9.6,"Nasdaq ha creado una *vía rápida* solo para gigantes recién llegados"]]},
-{"id":"s3","a":9.62,"tag":"FONDOS","comps":[
- {"type":"icon","name":"scales","size":400,"y":330,"at":0.1,"anim":"bob"},
- {"type":"stamp","text":"QQQ","tone":"green","size":200,"y":880,"at":0.5,"rot":-4}],
- "segs":[[9.64,12.74,"Los fondos que replican el índice, como *QQQ*"]]},
-{"id":"s4","a":12.76,"tag":"JPMORGAN","mood":"green","comps":[
- {"type":"odo","value":"12.000","prefix":"+","suffix":" M$","size":250,"y":360,"at":0.1,"color":"#34F5B0","dur":2.2},
- {"type":"rain","sym":"usd","n":12,"dir":"up","at":1.2,"spread":2},
- {"type":"stamp","text":"COMPRA OBLIGADA","tone":"gold","size":110,"y":900,"at":2.4,"rot":-3},
- {"type":"stamp","text":"SEGÚN JPMORGAN","tone":"white","size":76,"y":1130,"at":4.0,"rot":3}],
- "segs":[[12.76,18.16,"tendrán que comprar más de *12.000 millones de dólares* según *JPMorgan*"]],
- "fx":[{"at":0.2,"type":"pump","dur":1.2}]},
-{"id":"s5","a":18.2,"tag":"CONTRASTE","mood":"red","comps":[
- {"type":"icon","name":"warning","size":420,"y":330,"at":0.1,"anim":"pulse"},
- {"type":"stamp","text":"CONTRASTE","tone":"red","size":150,"y":880,"at":0.5,"rot":-4}],
- "segs":[[18.21,20.56,"Pero ojo, aquí viene el #contraste#"]],
- "fx":[{"at":0.1,"type":"glitch","dur":0.5}]},
-{"id":"s6","a":20.6,"tag":"OPENAI","mood":"red","comps":[
- {"type":"stamp","text":"OPENAI","tone":"red","size":190,"y":330,"at":0.1,"rot":-3},
- {"type":"icon","name":"down","size":260,"x":850,"y":560,"at":1.2,"enter":"slam"},
- {"type":"odo","value":"20","prefix":"−","suffix":" %","size":250,"y":860,"at":2.2,"color":"#FF4655","dur":1.6},
- {"type":"stamp","text":"BAJO SU OBJETIVO","tone":"red","size":84,"y":1170,"at":4.2,"rot":3}],
- "segs":[[20.6,26.8,"Hoy el *Wall Street Journal* dice que *OpenAI* se queda un #20 %# por debajo de su objetivo de ingresos"]],
- "fx":[{"at":2.2,"type":"shake","dur":0.5,"amp":8}]},
-{"id":"s7","a":26.85,"tag":"ANTHROPIC","mood":"green","comps":[
- {"type":"logo","src":"img/logos/anthropic.svg","size":300,"y":330,"at":0.1},
- {"type":"odo","value":"121","prefix":"$","size":280,"y":820,"at":0.4,"color":"#34F5B0","dur":1.8},
- {"type":"stamp","text":"CIERRE 3 DIC","tone":"white","size":70,"y":1130,"at":2.0,"rot":3}],
- "segs":[[26.88,30.08,"Mientras *Anthropic* cerró ayer a *121 dólares*"]]},
-{"id":"s8","a":30.12,"tag":"+46 % SOBRE IPO","mood":"green","comps":[
- {"type":"candles","trend":"pump","style":"candles","title":"ANTHROPIC · IPO 83$ → 121$","price0":83,"price1":121,"n":30,"dur":2.4,"h":420,"y":330,"at":0.1},
- {"type":"odo","value":"46","prefix":"+","suffix":" %","size":230,"y":900,"at":0.6,"color":"#34F5B0","dur":1.6}],
- "segs":[[30.16,33.12,"un *46 %* sobre su precio de salida"]],
- "fx":[{"at":0.5,"type":"pump","dur":1.0}]},
-{"id":"s9","a":33.2,"tag":"¿Y AHORA?","comps":[
- {"type":"icon","name":"question","size":420,"y":330,"at":0.1,"anim":"pulse"},
- {"type":"headline","text":"¿COMPRA FORZADA O PREMIO?","size":96,"y":850,"at":0.6}],
- "segs":[[33.36,36.4,"¿Compra *forzada* o premio al líder de la *IA*?"]],
- "fx":[{"at":0.1,"type":"zoom","dur":0.4,"amt":0.06}]},
-{"id":"s10","a":36.5,"tag":"SÍGUEME","comps":[
- {"type":"logo","src":"img/logos/anthropic.svg","size":280,"y":340,"at":0.1},
- {"type":"follow","y":760,"at":0.6,"tapAt":3.4},
- {"type":"disc","y":990,"at":1.2},
- {"type":"stamp","text":"SÍGUEME","tone":"green","size":100,"y":1190,"at":3.0,"rot":-4},
- {"type":"rain","sym":"usd","n":10,"dir":"up","at":4.0,"spread":2}],
- "segs":[[36.64,42.16,"Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"]]}
-]}
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "EMPLEO EEUU",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "EMPLEO NOVIEMBRE",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "-6.000",
+     "size": 260,
+     "y": 340,
+     "at": 0.1,
+     "color": "#ff4d5a",
+     "label": "EMPLEOS EN NOVIEMBRE · EEUU"
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 260,
+     "x": 830,
+     "y": 700,
+     "at": 0.3,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "SE ESPERABAN 90.000",
+     "tone": "gold",
+     "size": 84,
+     "y": 1000,
+     "at": 3.3,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    },
+    {
+     "at": 1.5,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    },
+    {
+     "at": 3.4,
+     "type": "flash",
+     "color": "#ff4d5a",
+     "a": 0.25
+    }
+   ],
+   "segs": [
+    [
+     0.1,
+     5.35,
+     "*Estados Unidos* ha perdido #6.000 empleos# en noviembre, y se esperaban *90.000*."
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 5.4,
+   "tag": "PARO 4,0%",
+   "mood": "",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "4,0",
+     "suffix": " %",
+     "size": 260,
+     "y": 340,
+     "at": 0.1,
+     "color": "#fff",
+     "label": "TASA DE PARO"
+    },
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 240,
+     "x": 830,
+     "y": 760,
+     "at": 0.4,
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "PERO LOS EMPLEOS CAEN",
+     "tone": "red",
+     "size": 80,
+     "y": 1050,
+     "at": 2.3,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     5.44,
+     9.28,
+     "El paro baja al *4,0%*, pero los empleos #caen#."
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 9.3,
+   "tag": "OJO · OCTUBRE",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 280,
+     "x": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "slam"
+    },
+    {
+     "type": "odo",
+     "value": "165.000",
+     "size": 220,
+     "y": 700,
+     "at": 0.5,
+     "color": "#fff",
+     "label": "EMPLEOS ANUNCIADOS EN OCTUBRE"
+    },
+    {
+     "type": "stamp",
+     "text": "OCTUBRE",
+     "tone": "green",
+     "size": 110,
+     "y": 1060,
+     "at": 2.6,
+     "rot": -4
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     9.32,
+     13.3,
+     "Y *ojo*: en octubre se anunciaron *165.000*."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 13.32,
+   "tag": "FED · 9 DIC",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 320,
+     "x": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "MIÉ 9 DICIEMBRE",
+     "tone": "gold",
+     "size": 110,
+     "y": 700,
+     "at": 1.0,
+     "rot": -3
+    },
+    {
+     "type": "headline",
+     "text": "FED: SUBIDA",
+     "size": 140,
+     "y": 1000,
+     "at": 3.2
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 220,
+     "x": 830,
+     "y": 420,
+     "at": 3.6,
+     "enter": "slam"
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.4,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     13.32,
+     19.06,
+     "Mientras, la *Fed* decide el *miércoles 9*, y el mercado da casi por hecha una #subida# de tipos."
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 19.1,
+   "tag": "WALL STREET",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "vs",
+     "a": {
+      "label": "ESPERADO",
+      "value": "+90.000",
+      "sub": "EMPLEOS",
+      "tone": "green"
+     },
+     "b": {
+      "label": "REAL",
+      "value": "-6.000",
+      "sub": "EMPLEOS",
+      "tone": "red"
+     },
+     "y": 340,
+     "at": 0.1
+    },
+    {
+     "type": "odo",
+     "value": "15:30",
+     "size": 200,
+     "y": 820,
+     "at": 0.8,
+     "color": "#fff",
+     "label": "APERTURA HOY · HORA DE MADRID"
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 200,
+     "x": 850,
+     "y": 1080,
+     "at": 2.0,
+     "enter": "pop",
+     "anim": "wiggle"
+    }
+   ],
+   "segs": [
+    [
+     19.12,
+     22.28,
+     "*Wall Street* abre hoy a las *15:30* con esa duda."
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 22.3,
+   "tag": "¿Y LA BOLSA?",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 320,
+     "x": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "¿AGUANTARÁ LA BOLSA?",
+     "tone": "gold",
+     "size": 84,
+     "y": 760,
+     "at": 0.9,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ],
+   "segs": [
+    [
+     22.32,
+     25.78,
+     "¿Empleo débil y tipos al alza: aguantará la *bolsa*?"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 25.8,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "usd",
+     "size": 280,
+     "y": 340,
+     "at": 0.1,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 200,
+     "x": 850,
+     "y": 380,
+     "at": 3.3,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.05
+    },
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     25.8,
+     31.3,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ]
+  }
+ ]
+}
