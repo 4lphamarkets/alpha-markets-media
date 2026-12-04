@@ -9,6 +9,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (estilo noticia, tag ÚLTIMA HORA) pub 09:30 IG Story id 453728686: OpenAI cierra nov. con ~50.000M$ ingresos anualizados, ~20% bajo objetivo interno (WSJ vía CNBC/TradingView/Oninvest/PhilStockWorld 3-4 dic); futuros Nasdaq100 ~-2%, S&P ~-1%, NVDA ~-3% post-mercado, Kospi -4,7%. Vídeo B (12:00): en curso. || VÍDEO B (pub 12:00): 'Anthropic entra en el Nasdaq 100 el 21-dic: ¿compra forzada o premio?' (reemplaza texto 'en curso'). Hechos: Nasdaq anunció jue 3-dic noche la entrada de ANT al Nasdaq-100 antes de apertura lun 21-dic por fast entry (Nasdaq vía StockAnalysis 3-dic; TrendingTopics 4-dic; Oninvest/Bloomberg 4-dic); JPMorgan >12.000M$ de compras de fondos (12,7 según StockAnalysis); ANT cerró 121,04$ (+8,3%) el 3-dic, +46% sobre IPO 83$; OpenAI ~50.000M$ anualizados ~20% bajo objetivo (WSJ vía CNBC/TradingView/Oninvest 4-dic). Fórmula: primicia+contraste. Audio 42,08 s, 667 créditos (~59.300 restantes). Vídeo 43,3 s (--max 45). Programado 12:00 IG Reel + YT Short id 453737824. 7 portadas; subida nº4 'claro' (anterior A: noticia). Portada sin logo oficial (el generador no admite logos). Carpeta Escritorio 2026_12_04_anthropic_nasdaq_100_21_dic. Candidatas restantes: payrolls hoy 14:30; paro semanal 181K."
+  },
+  "10:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (estilo noticia, logo NVDA) pub 10:30 IG Story id 453788794: Jensen Huang declaró el jue 3-dic ante el Comité Bancario del Senado (exportaciones chips/China; dice que Nvidia cumple la ley); NVDA -1% jueves (Yahoo Finance 3-dic; RCP/HotHardware confirman audiencia); futuros Nasdaq100 -2,11%, S&P -1,05% (FinScans/FXStreet 4-dic). Omitidos detalles personales no contrastados. BTC15M elegida para hueco 11:00."
   }
  },
  "noticias": [
@@ -26,6 +30,11 @@
    "titular": "Anthropic entra en el Nasdaq 100 el 21-dic",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Huang declara ante el Senado; NVDA -1%, futuros Nasdaq -2,1%",
+   "hora_pub": "10:30",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
@@ -34,5 +43,7 @@
   "Peticiones de paro 181K, mínimo desde 1969 (KuCoin 4-dic, 1 fuente)",
   "JPMorgan ve rebote BTC/oro por cierre de cortos (1 fuente)"
  ],
- "btc15m": {}
+ "btc15m": {
+  "manana": "11:00"
+ }
 }
