@@ -17,6 +17,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Historia 3 BTC 15 MIN pub 11:30 IG Story id 453857629. BTC $50,362 a las 11:06 vs $50,517 a las 09:00 (-0.31%), 24h -5.92%, máx6h 52,534 mín 50,094 (CoinMarketCap)."
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 (estilo gigante, sin stickers) pub 12:30 IG Story id 453931257: previa payrolls hoy 14:30 Madrid: ~90K empleos esperados (Reuters 86-90K), paro 4,1%, Fed 8-9 dic con subida de tipos casi descontada (~92% CME FedWatch vía TipRanks; Reuters), futuros Nasdaq100 ~-2%, S&P ~-1% (TipRanks/Reuters vía WABX). Descartadas por no verificables hoy: Nike Moody's, Victoria's Secret, Tesla-SpaceX."
   }
  },
  "noticias": [
@@ -44,6 +48,11 @@
    "titular": "BTC 15 MIN: 50.362$ (-0,31% desde 09:00)",
    "hora_pub": "11:30",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Payrolls hoy 14:30: ~90K empleos, paro 4,1%, Fed subida ~92%",
+   "hora_pub": "12:30",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
