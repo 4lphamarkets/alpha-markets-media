@@ -25,6 +25,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 5 (estilo alerta, sin pegatina/logo: no hay logo TSLA en recursos) pub 13:30 IG Story id 454010162: junta de accionistas Tesla jue 3-dic; la presidenta Robyn Denholm dijo que hay progreso pero 'no hemos alcanzado un acuerdo' con SpaceX y no se puede garantizar; accionistas aprueban pago de Musk en voto consultivo no vinculante; CNBC apunta a anunciar acuerdo antes de Navidad, sin confirmar por las empresas (CNBC, Yahoo Finance, The Information, BigGo 3-4 dic). Omitida cifra +14% TSLA (1 fuente)."
+  },
+  "14:00": {
+   "estado": "ok",
+   "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short id 454146156): 'EEUU pierde 6.000 empleos en noviembre (previsión ~90K); paro 4,0%; Fed 9-dic'. Hechos: payrolls nov -6.000 vs 80-93K esperados, paro 4,0% (CNBC titular 4-dic, Unusual Whales Data Desk, The Circuitry/BLS, mlq.ai); octubre 165.000 (Fox Business); Fed 9-dic subida casi descontada (Polymarket ~93%, Unusual Whales); Wall Street abre 15:30 Madrid. Omitida reacción de mercado post-dato y revisiones (no verificadas). Fórmula: cifra+contraste (esperado vs real). Audio 31,1 s, 456 créditos (~58.860 restantes). Vídeo 32,3 s. 7 portadas; subida nº3 'gigante' (anterior B: claro; A: noticia). Defectos no usados: p2 sello SUPERADO erróneo, p6 solape cifra/banda, p1 flecha genérica. Carpeta Escritorio 2026_12_04_empleo_eeuu_pierde_6000_fed_9_dic. Esperé al dato de las 14:30 antes de generar audio."
   }
  },
  "noticias": [
@@ -62,6 +66,11 @@
    "titular": "Tesla: sin acuerdo con SpaceX; voto consultivo aprueba pago de Musk",
    "hora_pub": "13:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "EEUU pierde 6.000 empleos en noviembre; Fed 9-dic",
+   "hora_pub": "15:30",
+   "tipo": "video"
   }
  ],
  "candidatas": [
