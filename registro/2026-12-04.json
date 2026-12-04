@@ -7,8 +7,8 @@
    "detalle": "Vídeo A: 'Bitcoin minados en 2009 se despiertan tras 17 años (aviso cuántico)'. Hechos: recompensas de 50 BTC minadas dic-2009/ene-2010 movidas el jue 3-dic tras 17 años (The Block vía Bitbo: Whale Alert, Kairos, Lookonchain; Galaxy Research vía DigitalToday 4-dic: 16 recompensas P2PK→P2WSH, no encajan con patrón Patoshi, sin evidencia de venta); BTC cayó casi 14% el jueves (AFP/Business Recorder 4-dic). Cifras totales de BTC movidos discrepan entre fuentes (800/650+799/1.600) -> omitidas. Fórmula gancho: cifra+tensión. Audio 38,2 s, 611 créditos (~60.000 restantes). Vídeo 39,4 s. Programado 09:00 IG Reel + YT Short id 453607870. 7 portadas; subida nº1 'noticia' (anterior E: móvil). Portadas 3/7 (gigante fallback con -14%), 2 (sello SUPERADO erróneo) y 6 (solapes) con defectos menores, no usadas. Carpeta Escritorio 2026_12_04_bitcoin_2009_despierta_aviso_cuantico. Semana clave vie 4-dic (payrolls) ya cubierta por vídeo E del 3-dic. Candidatas: payrolls hoy 14:30 (Unusual Whales: 80K prev., paro 4,1%, Polymarket 94% subida Fed 9-dic); Strategy/precio realizado BTC; paro semanal 181K mínimo desde 1969 (KuCoin)."
   },
   "09:00": {
-   "estado": "parcial",
-   "detalle": "Historia 1 (estilo noticia, tag ÚLTIMA HORA) pub 09:30 IG Story id 453728686: OpenAI cierra nov. con ~50.000M$ ingresos anualizados, ~20% bajo objetivo interno (WSJ vía CNBC/TradingView/Oninvest/PhilStockWorld 3-4 dic); futuros Nasdaq100 ~-2%, S&P ~-1%, NVDA ~-3% post-mercado, Kospi -4,7%. Vídeo B (12:00): en curso."
+   "estado": "ok",
+   "detalle": "Historia 1 (estilo noticia, tag ÚLTIMA HORA) pub 09:30 IG Story id 453728686: OpenAI cierra nov. con ~50.000M$ ingresos anualizados, ~20% bajo objetivo interno (WSJ vía CNBC/TradingView/Oninvest/PhilStockWorld 3-4 dic); futuros Nasdaq100 ~-2%, S&P ~-1%, NVDA ~-3% post-mercado, Kospi -4,7%. Vídeo B (12:00): en curso. || VÍDEO B (pub 12:00): 'Anthropic entra en el Nasdaq 100 el 21-dic: ¿compra forzada o premio?' (reemplaza texto 'en curso'). Hechos: Nasdaq anunció jue 3-dic noche la entrada de ANT al Nasdaq-100 antes de apertura lun 21-dic por fast entry (Nasdaq vía StockAnalysis 3-dic; TrendingTopics 4-dic; Oninvest/Bloomberg 4-dic); JPMorgan >12.000M$ de compras de fondos (12,7 según StockAnalysis); ANT cerró 121,04$ (+8,3%) el 3-dic, +46% sobre IPO 83$; OpenAI ~50.000M$ anualizados ~20% bajo objetivo (WSJ vía CNBC/TradingView/Oninvest 4-dic). Fórmula: primicia+contraste. Audio 42,08 s, 667 créditos (~59.300 restantes). Vídeo 43,3 s (--max 45). Programado 12:00 IG Reel + YT Short id 453737824. 7 portadas; subida nº4 'claro' (anterior A: noticia). Portada sin logo oficial (el generador no admite logos). Carpeta Escritorio 2026_12_04_anthropic_nasdaq_100_21_dic. Candidatas restantes: payrolls hoy 14:30; paro semanal 181K."
   }
  },
  "noticias": [
@@ -21,6 +21,11 @@
    "titular": "OpenAI falla sus ingresos (WSJ); futuros Nasdaq -2%",
    "hora_pub": "09:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Anthropic entra en el Nasdaq 100 el 21-dic",
+   "hora_pub": "12:00",
+   "tipo": "video"
   }
  ],
  "candidatas": [
