@@ -29,6 +29,10 @@
   "14:00": {
    "estado": "ok",
    "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short id 454146156): 'EEUU pierde 6.000 empleos en noviembre (previsión ~90K); paro 4,0%; Fed 9-dic'. Hechos: payrolls nov -6.000 vs 80-93K esperados, paro 4,0% (CNBC titular 4-dic, Unusual Whales Data Desk, The Circuitry/BLS, mlq.ai); octubre 165.000 (Fox Business); Fed 9-dic subida casi descontada (Polymarket ~93%, Unusual Whales); Wall Street abre 15:30 Madrid. Omitida reacción de mercado post-dato y revisiones (no verificadas). Fórmula: cifra+contraste (esperado vs real). Audio 31,1 s, 456 créditos (~58.860 restantes). Vídeo 32,3 s. 7 portadas; subida nº3 'gigante' (anterior B: claro; A: noticia). Defectos no usados: p2 sello SUPERADO erróneo, p6 solape cifra/banda, p1 flecha genérica. Carpeta Escritorio 2026_12_04_empleo_eeuu_pierde_6000_fed_9_dic. Esperé al dato de las 14:30 antes de generar audio."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 (estilo noticia, logo NVDA) pub 16:00 IG Story id 454174640: preapertura 4-dic tras informe OpenAI (WSJ): NVDA -4,3%, AMD -6,3%, Intel -5,8%, Broadcom -4,5% (Reuters vía Yahoo Finance 2:37 PST, datos 10:55 Madrid; TipRanks/CNBC/mlq confirman caída de chips). Descartado icono flecha genérico."
   }
  },
  "noticias": [
@@ -71,6 +75,11 @@
    "titular": "EEUU pierde 6.000 empleos en noviembre; Fed 9-dic",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Chips en rojo en preapertura: NVDA -4,3%, AMD -6,3%",
+   "hora_pub": "16:00",
+   "tipo": "historia"
   }
  ],
  "candidatas": [
