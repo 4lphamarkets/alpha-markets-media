@@ -45,6 +45,10 @@
   "18:00": {
    "estado": "ok",
    "detalle": "Historia 9 (estilo noticia/alerta, sin pegatina) pub 19:00 IG Story id 454441908: Bill Gates envía carta abierta al Congreso (IA superará a las personas en la mayoría de tareas; plan 100 días, 7 medidas) - Yahoo Finance 4-dic 00:02 PST + Fox News live 4-dic; MSFT $452,18 -3,20% a las 18:06 Madrid (Investing.com, navegador). Sin causalidad afirmada. Descartada ciberseguridad/NSA (noticia del 3-dic)."
+  },
+  "19:00": {
+   "estado": "ok",
+   "detalle": "Historia 10 (estilo noticia, logo NVDA) pub 20:00 IG Story id 454520355: Wall Street partida en dos 4-dic ~19:05 Madrid: Dow -0,32%, S&P -1,47%, Nasdaq -2,40%, NVDA -8,14% (Investing.com navegador); AP/Korea Times: Dow resiste y mayoría de acciones sube, Nvidia/AMD/Broadcom -8%; Yahoo Finance/TipRanks confirman. || VÍDEO E (pub 21:00): 'Broadcom cae casi 9% y presenta resultados el mié 9 dic (±10% opciones; Fed el mismo día)'. Hechos: AVGO 313,93$ -8,76% a 19:10 Madrid (Investing.com); resultados 9-dic EPS est. 3,83$, ingresos 34.880M$ (+93,6% interanual), movimiento implícito ±10,06% (TipRanks 4-dic; CMC Markets 4-dic: EPS 3,82, 34,9bn, ~10%); Fed decide mié 9-dic 14:00 ET, subida 25pb casi descontada (Fool 3-dic, Reuters 4-dic, CMC Markets); chips IA lideran caída del Nasdaq tras informe WSJ OpenAI (AP/Korea Times, Yahoo, TipRanks); NVDA -8,1% AMD -8,9% Nasdaq -2,4% (Investing.com 19:05). Omitido: hora de presentación (solo 1 fuente) y guía IA 115.000M (1 fuente). Fórmula: protagonista+cifra+tensión. Audio 37,6 s, 576 créditos (~57.740 restantes). Vídeo 38,8 s. Programado 21:00 IG Reel + YT Short id 454532100. 8 portadas (7 generador + nº8 propia con logo oficial Broadcom, subida; distinta de la anterior de Nvidia). Logo Broadcom (Wikimedia Commons) guardado en img/logos/broadcom*.png. Carpeta Escritorio 2026_12_04_broadcom_resultados_9_dic_fed. Candidatas: Tesla-SpaceX (sin confirmar), CPI 10-dic."
   }
  },
  "noticias": [
@@ -112,6 +116,16 @@
    "titular": "Carta de Bill Gates al Congreso sobre IA; MSFT -3,2%",
    "hora_pub": "19:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Wall Street partida en dos: Dow -0,3%, Nasdaq -2,4%, NVDA -8%",
+   "hora_pub": "20:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Broadcom cae casi 9% y presenta resultados el 9-dic (Fed el mismo día)",
+   "hora_pub": "21:00",
+   "tipo": "video"
   }
  ],
  "candidatas": [
