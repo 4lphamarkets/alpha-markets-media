@@ -13,6 +13,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo noticia, logo NVDA) pub 10:30 IG Story id 453788794: Jensen Huang declaró el jue 3-dic ante el Comité Bancario del Senado (exportaciones chips/China; dice que Nvidia cumple la ley); NVDA -1% jueves (Yahoo Finance 3-dic; RCP/HotHardware confirman audiencia); futuros Nasdaq100 -2,11%, S&P -1,05% (FinScans/FXStreet 4-dic). Omitidos detalles personales no contrastados. BTC15M elegida para hueco 11:00."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 BTC 15 MIN pub 11:30 IG Story id 453857629. BTC $50,362 a las 11:06 vs $50,517 a las 09:00 (-0.31%), 24h -5.92%, máx6h 52,534 mín 50,094 (CoinMarketCap)."
   }
  },
  "noticias": [
@@ -35,6 +39,11 @@
    "titular": "Huang declara ante el Senado; NVDA -1%, futuros Nasdaq -2,1%",
    "hora_pub": "10:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BTC 15 MIN: 50.362$ (-0,31% desde 09:00)",
+   "hora_pub": "11:30",
+   "tipo": "btc15m"
   }
  ],
  "candidatas": [
