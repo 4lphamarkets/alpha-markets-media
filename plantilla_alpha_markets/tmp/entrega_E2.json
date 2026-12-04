@@ -1,0 +1,155 @@
+{
+ "slug": "2026_12_04_broadcom_resultados_9_dic_fed",
+ "titulo_seo": "Broadcom cae casi un 9% y presenta resultados el miércoles 9 de diciembre",
+ "descripcion": "¿Calmarán las cuentas de Broadcom a la IA, o la hundirán más? Broadcom cae casi un 9% hoy y el miércoles 9 de diciembre presenta resultados 📉\n\nLas opciones apuntan a un movimiento de alrededor del 10%, al alza o a la baja (TipRanks, CMC Markets). El consenso espera unos 34.900 millones de dólares de ingresos, casi el doble que hace un año, y un beneficio de unos 3,83 dólares por acción.\n\nEl mismo miércoles 9 decide la Fed, con una subida de tipos de 25 puntos básicos casi descontada (Reuters). Hoy, tras el informe del Wall Street Journal sobre los ingresos de OpenAI, los chips de IA lideran la caída del Nasdaq: Nvidia -8,1%, AMD -8,9%, Nasdaq Composite -2,4% (Investing.com, 19:05 hora de Madrid).\n\n¿Calmarán o hundirán? Te leo en comentarios 👇 Mándaselo a quien siga la IA en bolsa.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "broadcom",
+  "avgo",
+  "wallstreet",
+  "nasdaq",
+  "bolsa",
+  "inteligenciaartificial",
+  "fed",
+  "nvidia",
+  "chips",
+  "mercadosfinancieros",
+  "inversiones",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "Broadcom resultados",
+  "Broadcom 9 diciembre",
+  "Broadcom cae",
+  "Fed 9 diciembre",
+  "chips IA caen"
+ ],
+ "portada": {
+  "t1": "BROADCOM",
+  "t2": "CAE CASI 9%",
+  "tag": "MIÉ 9 DIC",
+  "sub": "Resultados el <b>miércoles 9</b>: ±10% en juego",
+  "rows": [
+   {
+    "n": "AVGO",
+    "s": "HOY",
+    "p": "",
+    "c": "-8,8 %",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "estilos": [
+   "gigante",
+   "alerta"
+  ]
+ },
+ "portada4": {
+  "fecha": "4 DIC 2026",
+  "kicker": "BROADCOM · AVGO",
+  "fuente": "TipRanks · CMC Markets · Reuters",
+  "cifra": "±10%",
+  "cifra_unidad": "MOVIMIENTO ESPERADO",
+  "pregunta": "¿*Calma* o más caídas para la IA?",
+  "sub": "Broadcom cae casi un <b>9%</b> hoy y presenta resultados el <b>miércoles 9</b>, el mismo día que decide la Fed",
+  "pct": null,
+  "antes": {
+   "t": "AVGO · CIERRE JUE",
+   "v": "344 $"
+  },
+  "hoy": {
+   "t": "AVGO · HOY 19:10",
+   "v": "314 $"
+  },
+  "versus_pie": "BROADCOM -8,8 % · RESULTADOS MIÉ 9 DIC",
+  "icono": "warning",
+  "pie_icono": "BROADCOM · RESULTADOS 9 DIC",
+  "frase": "Broadcom cae casi un 9% antes de sus resultados",
+  "t1": "BROADCOM",
+  "t2": "CAE CASI 9%",
+  "rows": [
+   {
+    "n": "AVGO",
+    "s": "HOY",
+    "p": "$314",
+    "c": "-8,8 %",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "noticia": {
+   "hero": "icono",
+   "titulo": "BROADCOM<br>PRESENTA <b>RESULTADOS</b>",
+   "sub": "Miércoles 9 dic · ±10 % esperado",
+   "ticker": "★ AVGO -8,8% HOY · FED EL MISMO DÍA ★"
+  },
+  "gigante": {
+   "chip": "BROADCOM · AVGO",
+   "num": "±10%",
+   "t1": "MOVIMIENTO QUE",
+   "t2": "APUNTAN LAS OPCIONES",
+   "stats": [
+    [
+     "AVGO HOY",
+     "-8,8 %",
+     "19:10 MADRID"
+    ],
+    [
+     "RESULTADOS",
+     "MIÉ 9 DIC",
+     "+ FED"
+    ]
+   ],
+   "pie": "TIPRANKS · CMC MARKETS",
+   "color": "#FF4D5A",
+   "coin": "btc"
+  },
+  "movil": {
+   "dia": "viernes, 4 de diciembre",
+   "hora": "19:10",
+   "notifs": [
+    {
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "AVGO cae casi un 9% hoy",
+     "s": "Resultados el miércoles 9 · ±10% esperado",
+     "rojo": true
+    },
+    {
+     "app": "FED",
+     "t": "Decisión de tipos el miércoles 9",
+     "s": "Subida de 25 pb casi descontada"
+    }
+   ],
+   "cierre1": "¿CALMA",
+   "cierre2": "O CAÍDAS?"
+  },
+  "ticket": {
+   "tit_rojo": "BROADCOM",
+   "recibo": "BROADCOM · AVGO",
+   "filas": [
+    [
+     "RESULTADOS",
+     "MIÉ 9 DIC"
+    ],
+    [
+     "INGRESOS ESP.",
+     "34.900 M$"
+    ],
+    [
+     "EPS ESP.",
+     "3,83 $"
+    ],
+    [
+     "AVGO HOY",
+     "-8,8 %"
+    ]
+   ],
+   "gran": "±10%",
+   "unidad": "MOVIMIENTO ESPERADO",
+   "gran_sub": "según las opciones",
+   "sello": "MIÉ 9 DIC",
+   "banda": "BROADCOM · AVGO",
+   "fs": 90
+  }
+ }
+}

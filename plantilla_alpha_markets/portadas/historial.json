@@ -590,5 +590,21 @@
   "concepto": "Portada diseño gigante: NVIDIA CAE ~7%",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-04T19:14:34",
+  "slug": "2026_12_04_broadcom_resultados_9_dic_fed",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: BROADCOM CAE CASI 9%",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-04T19:14:34",
+  "slug": "2026_12_04_broadcom_resultados_9_dic_fed",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: BROADCOM CAE CASI 9%",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

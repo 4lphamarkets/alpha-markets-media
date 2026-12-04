@@ -1,0 +1,422 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "BROADCOM · 9 DIC",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "BROADCOM · AVGO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "-8,8",
+     "size": 260,
+     "y": 340,
+     "at": 0.1,
+     "color": "#ff4d5a",
+     "label": "BROADCOM HOY · AVGO",
+     "suffix": " %"
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 260,
+     "x": 830,
+     "y": 720,
+     "at": 0.3,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "RESULTADOS MIÉ 9 DIC",
+     "tone": "gold",
+     "size": 84,
+     "y": 1020,
+     "at": 2.0,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 200,
+     "x": 300,
+     "y": 760,
+     "at": 3.8,
+     "enter": "pop",
+     "anim": "wiggle"
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    },
+    {
+     "at": 1.5,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ],
+   "segs": [
+    [
+     0.16,
+     5.6,
+     "*Broadcom* cae casi un #9%# hoy, y el miércoles 9 presenta resultados:"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 5.65,
+   "tag": "±10 % EN JUEGO",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "±10",
+     "size": 260,
+     "y": 340,
+     "at": 0.1,
+     "color": "#fff",
+     "label": "MOVIMIENTO QUE APUNTAN LAS OPCIONES",
+     "suffix": " %"
+    },
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 240,
+     "x": 830,
+     "y": 760,
+     "at": 0.6,
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "AL ALZA O A LA BAJA",
+     "tone": "white",
+     "size": 84,
+     "y": 1040,
+     "at": 2.4,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 200,
+     "x": 280,
+     "y": 760,
+     "at": 3.9,
+     "enter": "slam"
+    }
+   ],
+   "fx": [
+    {
+     "at": 2.4,
+     "type": "flash",
+     "color": "#ffd24d",
+     "a": 0.25
+    }
+   ],
+   "segs": [
+    [
+     5.68,
+     10.98,
+     "las *opciones* apuntan a un movimiento de alrededor del *10%*, al alza o a la baja."
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 11.0,
+   "tag": "INGRESOS",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "34.900",
+     "size": 240,
+     "y": 340,
+     "at": 0.1,
+     "color": "#fff",
+     "label": "INGRESOS ESPERADOS · MILLONES $",
+     "prefix": "$"
+    },
+    {
+     "type": "icon",
+     "name": "money",
+     "size": 240,
+     "x": 830,
+     "y": 740,
+     "at": 0.5,
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "CASI EL DOBLE QUE HACE UN AÑO",
+     "tone": "green",
+     "size": 70,
+     "y": 1040,
+     "at": 2.6,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 200,
+     "x": 280,
+     "y": 780,
+     "at": 4.2,
+     "enter": "slam"
+    }
+   ],
+   "fx": [
+    {
+     "at": 4.3,
+     "type": "pump",
+     "dur": 1.2
+    }
+   ],
+   "segs": [
+    [
+     11.0,
+     16.96,
+     "Se esperan unos *34.900 millones* de ingresos, casi el *doble* que hace un año."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 17.0,
+   "tag": "FED · MIÉ 9 DIC",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 320,
+     "x": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "MIÉ 9 DIC · FED",
+     "tone": "gold",
+     "size": 100,
+     "y": 700,
+     "at": 1.0,
+     "rot": -3
+    },
+    {
+     "type": "headline",
+     "text": "SUBIDA DE TIPOS",
+     "size": 130,
+     "y": 1000,
+     "at": 2.7
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 220,
+     "x": 830,
+     "y": 420,
+     "at": 4.0,
+     "enter": "slam"
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#ff4d5a",
+     "a": 0.3
+    },
+    {
+     "at": 2.9,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     17.0,
+     22.64,
+     "Pero #ojo#: ese mismo miércoles decide la *Fed*, con una subida de tipos casi descontada."
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 22.7,
+   "tag": "CHIPS DE IA",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "vs",
+     "a": {
+      "label": "NVIDIA",
+      "value": "-8,1%",
+      "sub": "HOY",
+      "tone": "red"
+     },
+     "b": {
+      "label": "AMD",
+      "value": "-8,9%",
+      "sub": "HOY",
+      "tone": "red"
+     },
+     "y": 340,
+     "at": 0.1
+    },
+    {
+     "type": "stamp",
+     "text": "NASDAQ -2,4 %",
+     "tone": "red",
+     "size": 100,
+     "y": 840,
+     "at": 1.8,
+     "rot": 3
+    },
+    {
+     "type": "icon",
+     "name": "siren",
+     "size": 220,
+     "x": 830,
+     "y": 1080,
+     "at": 3.4,
+     "enter": "pop",
+     "anim": "shake"
+    },
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 200,
+     "x": 280,
+     "y": 1080,
+     "at": 4.8,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "at": 2.2,
+     "type": "crash",
+     "dur": 2.2,
+     "text": "CAÍDA IA"
+    }
+   ],
+   "segs": [
+    [
+     22.7,
+     28.9,
+     "Y hoy, tras el informe sobre *OpenAI*, los chips de *IA* lideran la caída del #Nasdaq#."
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 28.95,
+   "tag": "¿Y AHORA?",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 320,
+     "x": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "¿CALMA O MÁS CAÍDAS?",
+     "tone": "gold",
+     "size": 80,
+     "y": 780,
+     "at": 1.0,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ],
+   "segs": [
+    [
+     28.95,
+     32.15,
+     "¿Calmarán sus cuentas a la *IA*, o la hundirán más?"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 32.2,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "usd",
+     "size": 280,
+     "y": 340,
+     "at": 0.1,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 200,
+     "x": 850,
+     "y": 380,
+     "at": 3.3,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.05
+    },
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     32.2,
+     37.68,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ]
+  }
+ ]
+}

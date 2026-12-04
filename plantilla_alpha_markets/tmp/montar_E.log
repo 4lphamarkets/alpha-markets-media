@@ -1,0 +1,81 @@
+MONTAR · video · modo dinamico
+
+[1] Comprobar entorno
+== ENTORNO ==
+  ! AVISO : sherpa-onnx no instalado (solo hace falta para transcribir con scripts/transcribir.py: pip install sherpa-onnx)
+  ✔ sin errores (revisa los avisos)
+    (0.5 s)
+
+[2] Preparar timeline (prep_dinamico.py)
+timeline.json OK · fin 38.8 · 7 escenas · 20 subtítulos
+    (0.4 s)
+
+[3] Validar timeline
+== TIMELINE (dinamico) · 7 escenas · 20 subtítulos · 38.8 s ==
+  ✔ todo correcto
+    (0.1 s)
+
+[4] Revisar gancho y retención (v33)
+== RETENCIÓN Y GANCHO ==
+  ✔ gancho y ritmo correctos
+    (0.0 s)
+
+[5] Generar index.html
+index.html ok · template_dinamico.html
+    (0.0 s)
+
+[6] Fotogramas de revisión (14)
+    (8.8 s)
+    hoja de contacto: out/hoja_contacto.jpg  (ábrela y busca texto cortado, solapes o piezas fuera de la zona segura)
+
+[7] Render del vídeo (PNG sin pérdida → H.264 CRF 12)
+workers: 4 · 38.80 s · 1164 fotogramas
+  render 0 %  (1/1164 fotogramas)
+  render 10 %  (117/1164 fotogramas)
+  render 20 %  (233/1164 fotogramas)
+  render 30 %  (350/1164 fotogramas)
+  render 40 %  (466/1164 fotogramas)
+  render 50 %  (582/1164 fotogramas)
+  render 60 %  (699/1164 fotogramas)
+  render 70 %  (815/1164 fotogramas)
+  render 80 %  (932/1164 fotogramas)
+  render 90 %  (1048/1164 fotogramas)
+  render 100 %  (1164/1164 fotogramas)
+listo tmp/video.mp4 1164 frames
+    (336.0 s)
+
+(insertos.json vacío: sin insertos; recuerda que cada vídeo lleva 1-2 momentos dibujados, ver LEEME)
+
+[8] Eventos de sonido
+111 eventos
+    (1.2 s)
+
+[9] Efectos de sonido
+control de saturación: 87 efectos pedidos -> 33 se conservan (tope 46)
+ok 33 sonidos colocados
+    (1.3 s)
+
+[10] Mezcla final (voz + efectos, -16 LUFS)
+medido: -17.6 LUFS, pico -3.6 dBTP → objetivo -16 LUFS
+exportado out/video_final.mp4
+    (4.7 s)
+
+[11] Control de calidad
+QA video_final.mp4: 1080x1920 · 30 fps · duración 38.8 s · -16.0 LUFS
+  ✔ listo para entregar
+    (2.6 s)
+
+✔ TERMINADO en 356 s
+      0.5 s  Comprobar entorno
+      0.4 s  Preparar timeline (prep_dinamico.py)
+      0.1 s  Validar timeline
+      0.0 s  Revisar gancho y retención (v33)
+      0.0 s  Generar index.html
+      8.8 s  Fotogramas de revisión (14)
+    336.0 s  Render del vídeo (PNG sin pérdida → H.264 CRF 12)
+      1.2 s  Eventos de sonido
+      1.3 s  Efectos de sonido
+      4.7 s  Mezcla final (voz + efectos, -16 LUFS)
+      2.6 s  Control de calidad
+
+Siguiente paso: escribir entrega.json y  python scripts/entrega.py out/video_final.mp4

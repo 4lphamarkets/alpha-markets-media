@@ -1,46 +1,43 @@
 {
- "slug": "2026_12_04_anthropic_nasdaq_100_21_dic",
- "titulo_seo": "Anthropic entra en el Nasdaq 100: ¿compra forzada o premio?",
- "descripcion": "¿Compra forzada o premio al líder de la IA? Anthropic entra en el Nasdaq 100 el 21 de diciembre 📈\n\nNasdaq anunció el jueves 3 de diciembre que Anthropic (ANT) se incorpora al Nasdaq 100 antes de la apertura del lunes 21 de diciembre, una vía rápida para gigantes recién llegados a bolsa. JPMorgan estima que los fondos que replican el índice, como QQQ, tendrán que comprar más de 12.000 millones de dólares en acciones. Anthropic cerró el jueves a 121 dólares, un 46 % por encima de su precio de salida (83 $).\n\nEl contraste: según el Wall Street Journal, OpenAI cerró noviembre con unos 50.000 millones de dólares de ingresos anualizados, cerca de un 20 % por debajo de su objetivo interno, y los futuros del Nasdaq cayeron.\n\n¿Compra forzada o premio? Te leo en comentarios 👇 Mándaselo a quien siga la IA en bolsa.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_04_broadcom_resultados_9_dic_fed",
+ "titulo_seo": "Broadcom cae casi un 9% y presenta resultados el miércoles 9 de diciembre",
+ "descripcion": "¿Calmarán las cuentas de Broadcom a la IA, o la hundirán más? Broadcom cae casi un 9% hoy y el miércoles 9 de diciembre presenta resultados 📉\n\nLas opciones apuntan a un movimiento de alrededor del 10%, al alza o a la baja (TipRanks, CMC Markets). El consenso espera unos 34.900 millones de dólares de ingresos, casi el doble que hace un año, y un beneficio de unos 3,83 dólares por acción.\n\nEl mismo miércoles 9 decide la Fed, con una subida de tipos de 25 puntos básicos casi descontada (Reuters). Hoy, tras el informe del Wall Street Journal sobre los ingresos de OpenAI, los chips de IA lideran la caída del Nasdaq: Nvidia -8,1%, AMD -8,9%, Nasdaq Composite -2,4% (Investing.com, 19:05 hora de Madrid).\n\n¿Calmarán o hundirán? Te leo en comentarios 👇 Mándaselo a quien siga la IA en bolsa.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
-  "anthropic",
-  "nasdaq100",
+  "broadcom",
+  "avgo",
   "wallstreet",
+  "nasdaq",
   "bolsa",
   "inteligenciaartificial",
-  "openai",
-  "qqq",
-  "jpmorgan",
+  "fed",
+  "nvidia",
+  "chips",
   "mercadosfinancieros",
   "inversiones",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "bitcoin 2009 se mueve",
-  "bitcoin cuántico",
-  "carteras dormidas bitcoin",
-  "Satoshi",
-  "Galaxy Research"
+  "Broadcom resultados",
+  "Broadcom 9 diciembre",
+  "Broadcom cae",
+  "Fed 9 diciembre",
+  "chips IA caen"
  ],
  "portada": {
-  "t1": "ANTHROPIC",
-  "t2": "ENTRA EN EL NASDAQ 100",
-  "tag": "21 DIC",
-  "sub": "Fondos como QQQ comprarán <b>+12.000M$</b>",
+  "t1": "BROADCOM",
+  "t2": "CAE CASI 9%",
+  "tag": "MIÉ 9 DIC",
+  "sub": "Resultados el <b>miércoles 9</b>: ±10% en juego",
   "rows": [
    {
-    "n": "ANT",
-    "s": "CIERRE 3 DIC",
-    "p": "$121",
-    "c": "+46 % vs IPO",
-    "cc": "v"
+    "n": "AVGO",
+    "s": "HOY",
+    "p": "",
+    "c": "-8,8 %",
+    "cc": "r"
    }
   ],
-  "dir": "up",
-  "iconos": [
-   "trophy",
-   "rocket"
-  ],
+  "dir": "down",
   "estilos": [
    "gigante",
    "alerta"
@@ -48,110 +45,110 @@
  },
  "portada4": {
   "fecha": "4 DIC 2026",
-  "kicker": "ANTHROPIC · NASDAQ 100",
-  "fuente": "Nasdaq · JPMorgan · WSJ",
-  "cifra": "12.000M$",
-  "cifra_unidad": "COMPRA FORZADA",
-  "pregunta": "¿Compra *forzada* o premio a la IA?",
-  "sub": "Anthropic entra en el <b>Nasdaq 100</b> el 21 dic y los fondos como QQQ deberán comprar más de <b>12.000M$</b>",
+  "kicker": "BROADCOM · AVGO",
+  "fuente": "TipRanks · CMC Markets · Reuters",
+  "cifra": "±10%",
+  "cifra_unidad": "MOVIMIENTO ESPERADO",
+  "pregunta": "¿*Calma* o más caídas para la IA?",
+  "sub": "Broadcom cae casi un <b>9%</b> hoy y presenta resultados el <b>miércoles 9</b>, el mismo día que decide la Fed",
   "pct": null,
   "antes": {
-   "t": "PRECIO IPO",
-   "v": "83 $"
+   "t": "AVGO · CIERRE JUE",
+   "v": "344 $"
   },
   "hoy": {
-   "t": "CIERRE 3 DIC",
-   "v": "121 $"
+   "t": "AVGO · HOY 19:10",
+   "v": "314 $"
   },
-  "versus_pie": "+46 % DESDE LA SALIDA A BOLSA",
-  "icono": "trophy",
-  "pie_icono": "NASDAQ 100 · 21 DIC",
-  "frase": "Anthropic entra en el Nasdaq 100 el 21 de diciembre",
-  "t1": "ANTHROPIC",
-  "t2": "AL NASDAQ 100",
+  "versus_pie": "BROADCOM -8,8 % · RESULTADOS MIÉ 9 DIC",
+  "icono": "warning",
+  "pie_icono": "BROADCOM · RESULTADOS 9 DIC",
+  "frase": "Broadcom cae casi un 9% antes de sus resultados",
+  "t1": "BROADCOM",
+  "t2": "CAE CASI 9%",
   "rows": [
    {
-    "n": "ANT",
-    "s": "CIERRE 3 DIC",
-    "p": "$121",
-    "c": "+46 %",
-    "cc": "v"
+    "n": "AVGO",
+    "s": "HOY",
+    "p": "$314",
+    "c": "-8,8 %",
+    "cc": "r"
    }
   ],
-  "dir": "up",
+  "dir": "down",
   "noticia": {
    "hero": "icono",
-   "titulo": "ANTHROPIC<br>ENTRA EN EL <b>NASDAQ 100</b>",
-   "sub": "21 dic · fondos deberán comprar +12.000M$",
-   "ticker": "★ VÍA RÁPIDA · 21 DIC ★"
+   "titulo": "BROADCOM<br>PRESENTA <b>RESULTADOS</b>",
+   "sub": "Miércoles 9 dic · ±10 % esperado",
+   "ticker": "★ AVGO -8,8% HOY · FED EL MISMO DÍA ★"
   },
   "gigante": {
-   "chip": "ANTHROPIC · ANT",
-   "num": "12.000M$",
-   "t1": "DE COMPRA",
-   "t2": "FORZADA",
+   "chip": "BROADCOM · AVGO",
+   "num": "±10%",
+   "t1": "MOVIMIENTO QUE",
+   "t2": "APUNTAN LAS OPCIONES",
    "stats": [
     [
-     "CIERRE 3 DIC",
-     "121 $",
-     "+46 % VS IPO"
+     "AVGO HOY",
+     "-8,8 %",
+     "19:10 MADRID"
     ],
     [
-     "ENTRADA",
-     "21 DIC",
-     "NASDAQ 100"
+     "RESULTADOS",
+     "MIÉ 9 DIC",
+     "+ FED"
     ]
    ],
-   "pie": "NASDAQ · JPMORGAN",
-   "color": "#34F5B0",
+   "pie": "TIPRANKS · CMC MARKETS",
+   "color": "#FF4D5A",
    "coin": "btc"
   },
   "movil": {
-   "dia": "jueves, 3 de diciembre",
-   "hora": "21:59",
+   "dia": "viernes, 4 de diciembre",
+   "hora": "19:10",
    "notifs": [
-    {
-     "app": "NASDAQ",
-     "t": "Anthropic entrará en el Nasdaq 100",
-     "s": "Antes de la apertura del 21 de diciembre",
-     "rojo": false
-    },
     {
      "app": "4LPHA MARKETS",
      "cuando": "ahora",
-     "t": "Fondos como QQQ deberán comprar",
-     "s": "JPMorgan: más de 12.000M$"
+     "t": "AVGO cae casi un 9% hoy",
+     "s": "Resultados el miércoles 9 · ±10% esperado",
+     "rojo": true
+    },
+    {
+     "app": "FED",
+     "t": "Decisión de tipos el miércoles 9",
+     "s": "Subida de 25 pb casi descontada"
     }
    ],
-   "cierre1": "¿COMPRA FORZADA",
-   "cierre2": "O PREMIO?"
+   "cierre1": "¿CALMA",
+   "cierre2": "O CAÍDAS?"
   },
   "ticket": {
-   "tit_rojo": "NASDAQ 100",
-   "recibo": "ANTHROPIC · ANT",
+   "tit_rojo": "BROADCOM",
+   "recibo": "BROADCOM · AVGO",
    "filas": [
     [
-     "ANUNCIO",
-     "JUE 3 DIC"
+     "RESULTADOS",
+     "MIÉ 9 DIC"
     ],
     [
-     "ENTRADA",
-     "LUN 21 DIC"
+     "INGRESOS ESP.",
+     "34.900 M$"
     ],
     [
-     "PRECIO IPO",
-     "83 $"
+     "EPS ESP.",
+     "3,83 $"
     ],
     [
-     "CIERRE 3 DIC",
-     "121 $"
+     "AVGO HOY",
+     "-8,8 %"
     ]
    ],
-   "gran": "12.000M$",
-   "unidad": "DE COMPRA FORZADA",
-   "gran_sub": "según JPMorgan",
-   "sello": "ENTRA",
-   "banda": "NASDAQ · JPMORGAN",
+   "gran": "±10%",
+   "unidad": "MOVIMIENTO ESPERADO",
+   "gran_sub": "según las opciones",
+   "sello": "MIÉ 9 DIC",
+   "banda": "BROADCOM · AVGO",
    "fs": 90
   }
  }
