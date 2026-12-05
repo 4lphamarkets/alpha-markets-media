@@ -5,6 +5,10 @@
   "07:00": {
    "estado": "ok",
    "detalle": "Vídeo W1 (pub 09:00 IG Reel id 455095355 + YT Short id 455095369): 'Nvidia reconoce debilidades materiales en sus controles financieros'. Hechos: NT 10-Q presentado vie 4-dic tras cierre; debilidades materiales, alta dirección 'no fijó el tono adecuado', consejo investiga desde 8-nov relación de Huang con exejecutiva de Megaspeed, no hay errores en cuentas publicadas pero no fiarse de conclusión previa ni opinión de PwC sobre controles, nuevo plazo mié 9-dic (TechCrunch 4-dic 17:29 PST, StockAnalysis 4-dic 17:48 ET, BigGo; cierre NVDA -7,8% a 138,81$ Yahoo Finance). Omitido: acusaciones de espionaje (solo TechCrunch). Fórmula: protagonista+tensión. Audio 41,6 s, 705 créditos (~57.000 restantes). Vídeo 42,8 s (--max 45). Portada única propia (foto Huang de recursos + logo oficial Nvidia, -7,8%), distinta de la de Broadcom del 4-dic. Carpeta Escritorio 2026_12_05_nvidia_controles_financieros_huang."
+  },
+  "09:00": {
+   "estado": "ok",
+   "detalle": "Historia 1 (estilo alerta, tag PREVIA) pub 10:00 IG Story id 455157820: Semana clave, mié 9-dic: Fed decide tipos (subida 25pb casi descontada: Reuters/Fool/CMC Markets 3-4 dic), Broadcom resultados 9-dic (±10% opciones: TipRanks/CMC Markets 4-dic), Nvidia nuevo plazo 10-Q 9-dic (TechCrunch/StockAnalysis 4-dic). Nvidia ya cubierta en vídeo W1; descartadas OpenAI financiación (noticia del 1-dic) y Oracle (sin fuente de hoy)."
   }
  },
  "noticias": [
@@ -12,6 +16,11 @@
    "titular": "Nvidia admite debilidades materiales en controles (10-Q)",
    "hora_pub": "09:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Semana clave mié 9-dic: Fed, Broadcom, Nvidia 10-Q",
+   "hora_pub": "10:00",
+   "tipo": "historia"
   }
  ]
 }
