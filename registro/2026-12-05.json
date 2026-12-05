@@ -21,6 +21,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Vídeo W3 (pub 18:30 IG Reel + YT Short id 455431565): 'EEUU pierde 6.000 empleos y la Fed sigue lista para subir tipos'. Hechos: nóminas nov -6.000 vs +90.000 previsto, paro 4,0% (Yahoo Finance 4-dic 6:32 PST, Unusual Whales, Boston Report); S&P 500 -1,5% vie (Boston Report, UW SPY -1,5%); mercado espera subida 25pb Fed mié 9-dic y menos subidas en 2027 (Yahoo, Spokesman); economistas divididos (Slok vs Rosner, Yahoo). Omitido: revisión octubre (solo Yahoo). Fórmula: contraste/consenso roto. Audio 36,7 s, 593 créditos (~55.700 restantes). Vídeo 37,9 s. Portada propia crema con gráfica real previsto vs real (sin logo Fed oficial: sin acceso a descarga), distinta de la roja de Oracle. Carpeta Escritorio 2026_12_05_empleo_eeuu_fed_subida."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 (estilo noticia) pub 18:00 IG Story id 455532966: 'Chips de IA caen casi 8%' vie 4-dic: AMD -8,0%, Broadcom -7,8%, Nvidia -7,8% (mayor losa del S&P), Nasdaq -2,4% (24.186,78), S&P -1,5% (AP 4-dic, Yahoo Finance, Portfolio Terminal). Omitido CoreWeave -12,2% (solo AP)."
   }
  },
  "noticias": [
@@ -48,6 +52,11 @@
    "titular": "EEUU pierde 6.000 empleos y la Fed sigue lista para subir",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Chips de IA caen casi 8%; Nasdaq -2,4%",
+   "hora_pub": "18:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
