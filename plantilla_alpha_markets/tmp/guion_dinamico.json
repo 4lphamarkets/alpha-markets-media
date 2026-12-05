@@ -1,42 +1,45 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "NVIDIA · SEC",
+ "tag": "ORACLE · OPENAI",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "NVIDIA · SEC",
+   "tag": "ORACLE · ORCL",
    "comps": [
     {
      "type": "logo",
-     "src": "img/logos/nvidia.png",
+     "src": "img/logos/oracle.svg",
      "size": 300,
      "y": 330,
      "at": 0.05,
      "enter": "pop"
     },
     {
-     "type": "headline",
-     "text": "DEBILIDADES MATERIALES",
-     "size": 105,
+     "type": "odo",
+     "value": "-9,5",
+     "suffix": "%",
+     "size": 250,
      "y": 700,
-     "at": 0.3
+     "at": 0.3,
+     "color": "#ff4d5a",
+     "label": "ORCL · VIERNES"
     },
     {
      "type": "stamp",
-     "text": "CONTROLES FINANCIEROS",
+     "text": "MÍNIMOS DE 3 AÑOS",
      "tone": "red",
      "size": 78,
-     "y": 1060,
-     "at": 2.6,
+     "y": 1100,
+     "at": 3.0,
      "rot": -3
     }
    ],
    "segs": [
     [
-     0.15,
-     4.2,
-     "*Nvidia* reconoce #debilidades materiales# en sus controles financieros."
+     0.1,
+     5.1,
+     "*Oracle* se hunde casi un #9,5%# y toca *mínimos de tres años*."
     ]
    ],
    "mood": "red",
@@ -48,23 +51,175 @@
      "amt": 0.06
     },
     {
-     "at": 1.8,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 8
+     "at": 1.0,
+     "type": "crash",
+     "dur": 2.0,
+     "text": "ORACLE"
     },
     {
      "at": 3.0,
-     "type": "flash",
-     "color": "#ff4d5a",
-     "a": 0.25
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
     }
    ]
   },
   {
    "id": "s2",
-   "a": 4.3,
-   "tag": "AVISO A LA SEC",
+   "a": 5.2,
+   "tag": "OPENAI · WSJ",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/openai.svg",
+     "size": 280,
+     "x": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "left"
+    },
+    {
+     "type": "odo",
+     "value": "50.000",
+     "prefix": "",
+     "suffix": " M$",
+     "size": 125,
+     "x": 700,
+     "y": 420,
+     "at": 2.0,
+     "color": "#FFC93C",
+     "label": "INGRESOS ANUALIZADOS"
+    },
+    {
+     "type": "stamp",
+     "text": "INFORME DEL WSJ",
+     "tone": "gold",
+     "size": 80,
+     "y": 900,
+     "at": 0.8,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "-20% VS OBJETIVO",
+     "tone": "red",
+     "size": 84,
+     "y": 1100,
+     "at": 4.2,
+     "rot": 3
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 230,
+     "x": 830,
+     "y": 1230,
+     "at": 5.0,
+     "enter": "slam"
+    },
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 200,
+     "x": 300,
+     "y": 1100,
+     "at": 2.6,
+     "enter": "pop"
+    }
+   ],
+   "segs": [
+    [
+     5.25,
+     11.5,
+     "Un informe del *Wall Street Journal*: *OpenAI* cerró noviembre con unos *50.000 millones* anualizados,"
+    ],
+    [
+     11.55,
+     15.2,
+     "casi un #20%# menos de su objetivo."
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 2.0,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.3
+    },
+    {
+     "at": 7.2,
+     "type": "flash",
+     "color": "#ff4d5a",
+     "a": 0.35
+    },
+    {
+     "at": 4.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    },
+    {
+     "at": 4.2,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 10
+    },
+    {
+     "at": 4.3,
+     "type": "flash",
+     "color": "#ff4d5a",
+     "a": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 15.25,
+   "tag": "CRECIMIENTO PLANO",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "chop",
+     "style": "line",
+     "title": "OPENAI · INGRESOS",
+     "h": 520,
+     "w": 900,
+     "y": 420,
+     "at": 0.1,
+     "dur": 2.6
+    },
+    {
+     "type": "stamp",
+     "text": "CASI PLANO DESDE SEPTIEMBRE",
+     "tone": "red",
+     "size": 62,
+     "y": 1060,
+     "at": 1.6,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     15.3,
+     18.2,
+     "Y su crecimiento está *casi plano* desde *septiembre*."
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 18.25,
+   "tag": "EL CONTRATO",
    "comps": [
     {
      "type": "icon",
@@ -78,48 +233,56 @@
     },
     {
      "type": "odo",
-     "value": "-7,8",
-     "suffix": "%",
-     "size": 230,
-     "x": 790,
+     "value": "300.000",
+     "suffix": " M$",
+     "size": 125,
+     "x": 700,
      "y": 420,
-     "at": 3.0,
-     "color": "#ff4d5a",
-     "label": "NVDA · VIERNES"
+     "at": 2.0,
+     "color": "#FFC93C",
+     "label": "CONTRATO CON OPENAI"
     },
     {
      "type": "stamp",
-     "text": "VIERNES 4 DIC",
-     "tone": "gold",
-     "size": 84,
-     "y": 900,
-     "at": 1.4,
+     "text": "FINANCIADO CON DEUDA",
+     "tone": "red",
+     "size": 72,
+     "y": 960,
+     "at": 5.0,
      "rot": -3
     },
     {
-     "type": "ticker",
-     "text": "PRESENTACIÓN TARDÍA · 10-Q",
-     "y": 1230,
-     "at": 2.2
+     "type": "icon",
+     "name": "bomb",
+     "size": 220,
+     "x": 820,
+     "y": 1100,
+     "at": 5.6,
+     "enter": "slam"
     }
    ],
    "segs": [
     [
-     4.35,
-     9.85,
-     "Lo admite en un *aviso a la SEC* este *viernes*, el día que se hundió un #7,8%#."
+     18.3,
+     23.4,
+     "El problema: *Oracle* tiene un contrato de unos *300.000 millones* con OpenAI,"
+    ],
+    [
+     23.45,
+     25.55,
+     "y lo financia con #deuda#."
     ]
    ],
    "mood": "red",
    "fx": [
     {
-     "at": 3.0,
+     "at": 2.0,
      "type": "flash",
-     "color": "#ff4d5a",
-     "a": 0.4
+     "color": "#FFC93C",
+     "a": 0.3
     },
     {
-     "at": 3.0,
+     "at": 5.0,
      "type": "shake",
      "dur": 0.5,
      "amp": 10
@@ -127,57 +290,110 @@
    ]
   },
   {
-   "id": "s3",
-   "a": 9.95,
-   "tag": "¿LA DIRECTIVA?",
+   "id": "s5",
+   "a": 25.6,
+   "tag": "PERO OJO",
    "comps": [
-    {
-     "type": "icon",
-     "name": "warning",
-     "size": 400,
-     "y": 330,
-     "at": 0.1,
-     "enter": "slam",
-     "anim": "wiggle"
-    },
     {
      "type": "stamp",
      "text": "PERO OJO",
      "tone": "gold",
-     "size": 110,
-     "y": 800,
-     "at": 0.7,
+     "size": 130,
+     "y": 420,
+     "at": 0.1,
      "rot": -4
     },
     {
+     "type": "icon",
+     "name": "shield",
+     "size": 330,
+     "y": 700,
+     "at": 0.9,
+     "enter": "zoom"
+    },
+    {
      "type": "stamp",
-     "text": "TONO DE LA ALTA DIRECCIÓN",
-     "tone": "red",
-     "size": 72,
-     "y": 1040,
-     "at": 3.6,
+     "text": "NADA CANCELADO",
+     "tone": "green",
+     "size": 84,
+     "y": 1100,
+     "at": 2.0,
      "rot": -3
     }
    ],
    "segs": [
     [
-     10.0,
-     13.4,
-     "Pero ojo: la causa apunta a su propia *directiva*."
-    ],
+     25.65,
+     29.3,
+     "Pero ojo: *OpenAI* no ha cancelado ni reducido nada."
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    },
+    {
+     "at": 2.0,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 29.35,
+   "tag": "CONTAGIO IA",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "-11",
+     "suffix": "%",
+     "size": 250,
+     "y": 330,
+     "at": 0.4,
+     "color": "#ff4d5a",
+     "label": "CADA UNA"
+    },
+    {
+     "type": "candles",
+     "trend": "crash",
+     "style": "candles",
+     "title": "COREWEAVE · NEBIUS · IREN",
+     "h": 420,
+     "w": 900,
+     "y": 760,
+     "at": 0.6,
+     "dur": 3.0
+    },
+    {
+     "type": "stamp",
+     "text": "COREWEAVE · NEBIUS · IREN",
+     "tone": "red",
+     "size": 58,
+     "y": 1230,
+     "at": 2.0,
+     "rot": -2
+    }
+   ],
+   "segs": [
     [
-     13.45,
-     16.4,
-     "Dice que la alta dirección *no marcó el tono adecuado*."
+     29.4,
+     34.7,
+     "Aun así, arrastró a *CoreWeave*, *Nebius* e *IREN*: más de un #11%# cada una."
     ]
    ],
    "mood": "red",
    "fx": [
     {
-     "at": 0.6,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.07
+     "at": 0.5,
+     "type": "crash",
+     "dur": 2.0,
+     "text": "CAÍDA"
     },
     {
      "at": 3.5,
@@ -188,201 +404,8 @@
    ]
   },
   {
-   "id": "s4",
-   "a": 16.5,
-   "tag": "INVESTIGACIÓN · 8 NOV",
-   "comps": [
-    {
-     "type": "photo",
-     "src": "img/personas/jensen_huang.png",
-     "size": 560,
-     "y": 330,
-     "at": 0.1,
-     "enter": "pop",
-     "ring": "#ff4d5a",
-     "pos": "50% 20%"
-    },
-    {
-     "type": "stamp",
-     "text": "INVESTIGA EL CONSEJO",
-     "tone": "red",
-     "size": 84,
-     "y": 960,
-     "at": 2.4,
-     "rot": -3
-    },
-    {
-     "type": "icon",
-     "name": "eye",
-     "size": 210,
-     "x": 860,
-     "y": 1100,
-     "at": 3.6,
-     "enter": "pop"
-    }
-   ],
-   "segs": [
-    [
-     16.55,
-     22.4,
-     "El consejo investiga desde el *8 de noviembre* la relación de *Jensen Huang* con una exejecutiva de *Megaspeed*."
-    ]
-   ],
-   "mood": "red",
-   "fx": [
-    {
-     "at": 0.1,
-     "type": "flash",
-     "color": "#ff4d5a",
-     "a": 0.2
-    },
-    {
-     "at": 3.0,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
-    }
-   ]
-  },
-  {
-   "id": "s5",
-   "a": 22.5,
-   "tag": "CUENTAS · AUDITOR",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "shield",
-     "size": 340,
-     "x": 330,
-     "y": 330,
-     "at": 0.1,
-     "enter": "zoom"
-    },
-    {
-     "type": "stamp",
-     "text": "SIN ERRORES EN CUENTAS",
-     "tone": "green",
-     "size": 70,
-     "y": 820,
-     "at": 1.2,
-     "rot": -3
-    },
-    {
-     "type": "stamp",
-     "text": "PwC: CONTROLES, NO FIABLE",
-     "tone": "red",
-     "size": 66,
-     "y": 1010,
-     "at": 4.0,
-     "rot": 2
-    },
-    {
-     "type": "icon",
-     "name": "lock",
-     "size": 210,
-     "x": 560,
-     "y": 1150,
-     "at": 4.4,
-     "enter": "slam"
-    }
-   ],
-   "segs": [
-    [
-     22.55,
-     26.0,
-     "Asegura que *no hay errores* en sus cuentas,"
-    ],
-    [
-     26.05,
-     29.85,
-     "pero ya no se puede confiar en la opinión de su auditor, *PwC*, sobre esos controles."
-    ]
-   ],
-   "mood": "",
-   "fx": [
-    {
-     "at": 0.1,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.2
-    },
-    {
-     "at": 4.0,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 8
-    },
-    {
-     "at": 6.5,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
-    }
-   ]
-  },
-  {
-   "id": "s6",
-   "a": 29.95,
-   "tag": "PLAZO · 9 DIC",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "clock",
-     "size": 330,
-     "x": 300,
-     "y": 330,
-     "at": 0.1,
-     "enter": "spin"
-    },
-    {
-     "type": "odo",
-     "value": "9",
-     "suffix": " DIC",
-     "size": 220,
-     "x": 730,
-     "y": 400,
-     "at": 0.5,
-     "color": "#FFC93C"
-    },
-    {
-     "type": "icon",
-     "name": "bank",
-     "size": 280,
-     "x": 800,
-     "y": 1000,
-     "at": 2.6,
-     "enter": "pop"
-    },
-    {
-     "type": "stamp",
-     "text": "MISMO DÍA: FED",
-     "tone": "gold",
-     "size": 84,
-     "y": 820,
-     "at": 2.0,
-     "rot": -3
-    }
-   ],
-   "segs": [
-    [
-     30.0,
-     33.85,
-     "Nuevo plazo: el *miércoles 9*, el día que decide la *Fed*."
-    ]
-   ],
-   "mood": "gold",
-   "fx": [
-    {
-     "at": 2.0,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
-    }
-   ]
-  },
-  {
    "id": "s7",
-   "a": 33.95,
+   "a": 34.75,
    "tag": "¿Y AHORA?",
    "comps": [
     {
@@ -396,7 +419,7 @@
     },
     {
      "type": "stamp",
-     "text": "¿PROBLEMA DE FONDO?",
+     "text": "¿LA IA PASA FACTURA?",
      "tone": "white",
      "size": 80,
      "y": 900,
@@ -406,9 +429,9 @@
    ],
    "segs": [
     [
-     33.95,
-     36.35,
-     "¿Susto *pasajero* o #problema de fondo#?"
+     34.8,
+     38.4,
+     "¿Es un *susto pasajero*, o la IA empieza a #pasar factura#?"
     ]
    ],
    "mood": "",
@@ -423,13 +446,13 @@
   },
   {
    "id": "s8",
-   "a": 36.4,
+   "a": 38.45,
    "tag": "4LPHA MARKETS",
    "comps": [
     {
      "type": "logo",
-     "src": "img/logos/nvidia.png",
-     "size": 220,
+     "src": "img/logos/oracle.svg",
+     "size": 200,
      "y": 340,
      "at": 0.1,
      "enter": "pop"
@@ -448,13 +471,12 @@
    ],
    "segs": [
     [
-     36.4,
-     41.8,
+     38.5,
+     43.9,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
    ],
    "mood": "",
-   "tagTone": "g",
    "fx": [
     {
      "at": 2.0,
@@ -467,8 +489,15 @@
      "type": "zoom",
      "dur": 0.4,
      "amt": 0.05
+    },
+    {
+     "at": 4.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.2
     }
-   ]
+   ],
+   "tagTone": "g"
   }
  ]
 }
