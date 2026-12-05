@@ -1,45 +1,43 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "ORACLE · OPENAI",
+ "tag": "EMPLEO EEUU · FED",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "ORACLE · ORCL",
+   "tag": "EMPLEO EEUU",
    "comps": [
     {
-     "type": "logo",
-     "src": "img/logos/oracle.svg",
-     "size": 300,
-     "y": 330,
-     "at": 0.05,
-     "enter": "pop"
-    },
-    {
      "type": "odo",
-     "value": "-9,5",
-     "suffix": "%",
-     "size": 250,
-     "y": 700,
+     "value": "-6.000",
+     "suffix": " EMPLEOS",
+     "size": 170,
+     "y": 520,
      "at": 0.3,
      "color": "#ff4d5a",
-     "label": "ORCL · VIERNES"
+     "label": "NÓMINAS · NOVIEMBRE"
     },
     {
      "type": "stamp",
-     "text": "MÍNIMOS DE 3 AÑOS",
+     "text": "EEUU PIERDE EMPLEO",
      "tone": "red",
-     "size": 78,
-     "y": 1100,
-     "at": 3.0,
+     "size": 84,
+     "y": 1000,
+     "at": 1.6,
      "rot": -3
+    },
+    {
+     "type": "pill",
+     "text": "VIERNES 4 DIC",
+     "y": 1180,
+     "at": 0.8
     }
    ],
    "segs": [
     [
      0.1,
-     5.1,
-     "*Oracle* se hunde casi un #9,5%# y toca *mínimos de tres años*."
+     3.1,
+     "*Estados Unidos* perdió #6.000 empleos#"
     ]
    ],
    "mood": "red",
@@ -51,13 +49,104 @@
      "amt": 0.06
     },
     {
-     "at": 1.0,
+     "at": 1.4,
      "type": "crash",
-     "dur": 2.0,
-     "text": "ORACLE"
+     "dur": 1.6,
+     "text": "-6.000"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 3.12,
+   "tag": "FED · MIÉRCOLES",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 380,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop"
     },
     {
-     "at": 3.0,
+     "type": "stamp",
+     "text": "FED · MIÉRCOLES 9 DIC",
+     "tone": "gold",
+     "size": 72,
+     "y": 900,
+     "at": 1.2,
+     "rot": -2
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 220,
+     "x": 830,
+     "y": 1150,
+     "at": 2.6,
+     "enter": "slam"
+    }
+   ],
+   "segs": [
+    [
+     3.15,
+     7.15,
+     "¿Y la *Fed* sube tipos el *miércoles*?"
+    ]
+   ],
+   "mood": "",
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 7.2,
+   "tag": "PREVISTO VS REAL",
+   "comps": [
+    {
+     "type": "vs",
+     "a": {
+      "label": "PREVISTO",
+      "value": "+90.000",
+      "sub": "analistas",
+      "tone": "g"
+     },
+     "b": {
+      "label": "REAL",
+      "value": "-6.000",
+      "sub": "noviembre",
+      "tone": "r"
+     },
+     "y": 520,
+     "at": 0.3,
+     "size": 90
+    },
+    {
+     "type": "ticker",
+     "text": "MUY POR DEBAJO",
+     "tone": "r",
+     "y": 1250,
+     "at": 1.8
+    }
+   ],
+   "segs": [
+    [
+     7.22,
+     9.7,
+     "Se esperaban *90.000* más"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 1.6,
      "type": "shake",
      "dur": 0.4,
      "amp": 8
@@ -65,151 +154,197 @@
    ]
   },
   {
-   "id": "s2",
-   "a": 5.2,
-   "tag": "OPENAI · WSJ",
+   "id": "s4",
+   "a": 9.75,
+   "tag": "PARO 4%",
    "comps": [
     {
-     "type": "logo",
-     "src": "img/logos/openai.svg",
-     "size": 280,
-     "x": 300,
-     "y": 330,
-     "at": 0.1,
-     "enter": "left"
-    },
-    {
      "type": "odo",
-     "value": "50.000",
-     "prefix": "",
-     "suffix": " M$",
-     "size": 125,
-     "x": 700,
-     "y": 420,
-     "at": 2.0,
-     "color": "#FFC93C",
-     "label": "INGRESOS ANUALIZADOS"
+     "value": "4,0",
+     "suffix": "%",
+     "size": 260,
+     "y": 520,
+     "at": 0.2,
+     "color": "#34F5B0",
+     "label": "TASA DE PARO"
     },
     {
      "type": "stamp",
-     "text": "INFORME DEL WSJ",
-     "tone": "gold",
-     "size": 80,
-     "y": 900,
-     "at": 0.8,
-     "rot": -3
-    },
-    {
-     "type": "stamp",
-     "text": "-20% VS OBJETIVO",
-     "tone": "red",
+     "text": "EL PARO BAJA",
+     "tone": "green",
      "size": 84,
-     "y": 1100,
-     "at": 4.2,
-     "rot": 3
-    },
-    {
-     "type": "icon",
-     "name": "down",
-     "size": 230,
-     "x": 830,
-     "y": 1230,
-     "at": 5.0,
-     "enter": "slam"
-    },
-    {
-     "type": "icon",
-     "name": "warning",
-     "size": 200,
-     "x": 300,
-     "y": 1100,
-     "at": 2.6,
-     "enter": "pop"
+     "y": 1000,
+     "at": 1.4,
+     "rot": 2
     }
    ],
    "segs": [
     [
-     5.25,
-     11.5,
-     "Un informe del *Wall Street Journal*: *OpenAI* cerró noviembre con unos *50.000 millones* anualizados,"
-    ],
+     9.78,
+     12.7,
+     "El *paro*, eso sí, bajó al *4%*"
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 1.4,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 12.72,
+   "tag": "S&P 500",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "crash",
+     "style": "candles",
+     "title": "S&P 500 · VIERNES",
+     "h": 520,
+     "w": 900,
+     "y": 420,
+     "at": 0.1,
+     "dur": 2.4,
+     "price0": 7406,
+     "price1": 7295
+    },
+    {
+     "type": "odo",
+     "value": "-1,5",
+     "suffix": "%",
+     "size": 200,
+     "y": 1000,
+     "at": 1.0,
+     "color": "#ff4d5a",
+     "label": "S&P 500"
+    }
+   ],
+   "segs": [
     [
-     11.55,
-     15.2,
-     "casi un #20%# menos de su objetivo."
+     12.75,
+     16.15,
+     "El *S&P 500* cayó un #1,5%#"
     ]
    ],
    "mood": "red",
    "fx": [
     {
-     "at": 2.0,
-     "type": "flash",
-     "color": "#FFC93C",
-     "a": 0.3
-    },
-    {
-     "at": 7.2,
-     "type": "flash",
-     "color": "#ff4d5a",
-     "a": 0.35
-    },
-    {
-     "at": 4.2,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.06
-    },
-    {
-     "at": 4.2,
+     "at": 1.2,
      "type": "shake",
      "dur": 0.5,
      "amp": 10
     },
     {
-     "at": 4.3,
+     "at": 1.2,
      "type": "flash",
      "color": "#ff4d5a",
-     "a": 0.35
+     "a": 0.3
     }
    ]
   },
   {
-   "id": "s3",
-   "a": 15.25,
-   "tag": "CRECIMIENTO PLANO",
+   "id": "s6",
+   "a": 16.2,
+   "tag": "PERO OJO",
    "comps": [
     {
-     "type": "candles",
-     "trend": "chop",
-     "style": "line",
-     "title": "OPENAI · INGRESOS",
-     "h": 520,
-     "w": 900,
-     "y": 420,
+     "type": "stamp",
+     "text": "PERO OJO",
+     "tone": "gold",
+     "size": 110,
+     "y": 340,
      "at": 0.1,
-     "dur": 2.6
+     "rot": -3
     },
     {
-     "type": "stamp",
-     "text": "CASI PLANO DESDE SEPTIEMBRE",
-     "tone": "red",
-     "size": 62,
-     "y": 1060,
-     "at": 1.6,
-     "rot": -2
+     "type": "odo",
+     "value": "25",
+     "suffix": " PB",
+     "size": 240,
+     "y": 650,
+     "at": 0.5,
+     "color": "#FFC93C",
+     "label": "SUBIDA ESPERADA"
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 230,
+     "x": 830,
+     "y": 1150,
+     "at": 2.2,
+     "enter": "pop"
     }
    ],
    "segs": [
     [
-     15.3,
-     18.2,
-     "Y su crecimiento está *casi plano* desde *septiembre*."
+     16.22,
+     19.6,
+     "*Pero ojo:* se espera subida de *25 puntos*"
     ]
    ],
-   "mood": "red",
+   "mood": "",
    "fx": [
     {
      "at": 0.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    },
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 19.65,
+   "tag": "MENOS SUBIDAS",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 420,
+     "y": 330,
+     "at": 0.1,
+     "enter": "drop"
+    },
+    {
+     "type": "stamp",
+     "text": "MENOS APUESTAS EN 2027",
+     "tone": "white",
+     "size": 66,
+     "y": 900,
+     "at": 1.2,
+     "rot": -2
+    },
+    {
+     "type": "ticker",
+     "text": "MENOS SUBIDAS EN 2027",
+     "tone": "g",
+     "y": 1250,
+     "at": 2.4
+    }
+   ],
+   "segs": [
+    [
+     19.7,
+     23.8,
+     "con *menos apuestas* de más subidas en #2027#"
+    ]
+   ],
+   "mood": "",
+   "fx": [
+    {
+     "at": 1.8,
      "type": "zoom",
      "dur": 0.4,
      "amt": 0.05
@@ -217,195 +352,77 @@
    ]
   },
   {
-   "id": "s4",
-   "a": 18.25,
-   "tag": "EL CONTRATO",
+   "id": "s8",
+   "a": 23.85,
+   "tag": "ECONOMISTAS DIVIDIDOS",
    "comps": [
     {
      "type": "icon",
-     "name": "doc",
-     "size": 330,
-     "x": 300,
+     "name": "scales",
+     "size": 400,
      "y": 330,
      "at": 0.1,
-     "enter": "left",
+     "enter": "drop",
      "anim": "wiggle"
     },
     {
-     "type": "odo",
-     "value": "300.000",
-     "suffix": " M$",
-     "size": 125,
-     "x": 700,
-     "y": 420,
-     "at": 2.0,
-     "color": "#FFC93C",
-     "label": "CONTRATO CON OPENAI"
-    },
-    {
      "type": "stamp",
-     "text": "FINANCIADO CON DEUDA",
-     "tone": "red",
-     "size": 72,
-     "y": 960,
-     "at": 5.0,
+     "text": "ECONOMISTAS DIVIDIDOS",
+     "tone": "gold",
+     "size": 76,
+     "y": 900,
+     "at": 1.0,
      "rot": -3
     },
     {
+     "type": "ticker",
+     "text": "¿SUBIR YA NO SE JUSTIFICA?",
+     "tone": "r",
+     "y": 1250,
+     "at": 2.6
+    },
+    {
      "type": "icon",
-     "name": "bomb",
-     "size": 220,
-     "x": 820,
-     "y": 1100,
-     "at": 5.6,
+     "name": "down",
+     "size": 200,
+     "x": 250,
+     "y": 1150,
+     "at": 3.4,
      "enter": "slam"
     }
    ],
    "segs": [
     [
-     18.3,
-     23.4,
-     "El problema: *Oracle* tiene un contrato de unos *300.000 millones* con OpenAI,"
-    ],
-    [
-     23.45,
-     25.55,
-     "y lo financia con #deuda#."
+     23.88,
+     29.25,
+     "Unos dicen que subir *ya no se justifica*; otros, que seguirá"
     ]
    ],
-   "mood": "red",
+   "mood": "",
    "fx": [
     {
-     "at": 2.0,
-     "type": "flash",
-     "color": "#FFC93C",
-     "a": 0.3
-    },
-    {
-     "at": 5.0,
-     "type": "shake",
-     "dur": 0.5,
-     "amp": 10
-    }
-   ]
-  },
-  {
-   "id": "s5",
-   "a": 25.6,
-   "tag": "PERO OJO",
-   "comps": [
-    {
-     "type": "stamp",
-     "text": "PERO OJO",
-     "tone": "gold",
-     "size": 130,
-     "y": 420,
-     "at": 0.1,
-     "rot": -4
-    },
-    {
-     "type": "icon",
-     "name": "shield",
-     "size": 330,
-     "y": 700,
-     "at": 0.9,
-     "enter": "zoom"
-    },
-    {
-     "type": "stamp",
-     "text": "NADA CANCELADO",
-     "tone": "green",
-     "size": 84,
-     "y": 1100,
-     "at": 2.0,
-     "rot": -3
-    }
-   ],
-   "segs": [
-    [
-     25.65,
-     29.3,
-     "Pero ojo: *OpenAI* no ha cancelado ni reducido nada."
-    ]
-   ],
-   "mood": "green",
-   "fx": [
-    {
-     "at": 0.1,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.3
-    },
-    {
-     "at": 2.0,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.06
-    }
-   ]
-  },
-  {
-   "id": "s6",
-   "a": 29.35,
-   "tag": "CONTAGIO IA",
-   "comps": [
-    {
-     "type": "odo",
-     "value": "-11",
-     "suffix": "%",
-     "size": 250,
-     "y": 330,
-     "at": 0.4,
-     "color": "#ff4d5a",
-     "label": "CADA UNA"
-    },
-    {
-     "type": "candles",
-     "trend": "crash",
-     "style": "candles",
-     "title": "COREWEAVE · NEBIUS · IREN",
-     "h": 420,
-     "w": 900,
-     "y": 760,
-     "at": 0.6,
-     "dur": 3.0
-    },
-    {
-     "type": "stamp",
-     "text": "COREWEAVE · NEBIUS · IREN",
-     "tone": "red",
-     "size": 58,
-     "y": 1230,
-     "at": 2.0,
-     "rot": -2
-    }
-   ],
-   "segs": [
-    [
-     29.4,
-     34.7,
-     "Aun así, arrastró a *CoreWeave*, *Nebius* e *IREN*: más de un #11%# cada una."
-    ]
-   ],
-   "mood": "red",
-   "fx": [
-    {
-     "at": 0.5,
-     "type": "crash",
-     "dur": 2.0,
-     "text": "CAÍDA"
-    },
-    {
-     "at": 3.5,
+     "at": 1.0,
      "type": "shake",
      "dur": 0.4,
      "amp": 8
+    },
+    {
+     "at": 3.8,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.25
+    },
+    {
+     "at": 4.6,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
     }
    ]
   },
   {
-   "id": "s7",
-   "a": 34.75,
+   "id": "s9",
+   "a": 29.3,
    "tag": "¿Y AHORA?",
    "comps": [
     {
@@ -419,19 +436,19 @@
     },
     {
      "type": "stamp",
-     "text": "¿LA IA PASA FACTURA?",
+     "text": "¿SUBIRÁ LA FED?",
      "tone": "white",
-     "size": 80,
+     "size": 88,
      "y": 900,
-     "at": 1.0,
+     "at": 0.8,
      "rot": -3
     }
    ],
    "segs": [
     [
-     34.8,
-     38.4,
-     "¿Es un *susto pasajero*, o la IA empieza a #pasar factura#?"
+     29.32,
+     31.55,
+     "¿Subirá la *Fed* con el *empleo cayendo*?"
     ]
    ],
    "mood": "",
@@ -445,34 +462,26 @@
    ]
   },
   {
-   "id": "s8",
-   "a": 38.45,
+   "id": "s10",
+   "a": 31.6,
    "tag": "4LPHA MARKETS",
    "comps": [
     {
-     "type": "logo",
-     "src": "img/logos/oracle.svg",
-     "size": 200,
-     "y": 340,
-     "at": 0.1,
-     "enter": "pop"
-    },
-    {
      "type": "follow",
-     "y": 700,
-     "at": 0.6,
-     "tapAt": 3.4
+     "y": 560,
+     "at": 0.4,
+     "tapAt": 3.6
     },
     {
      "type": "disc",
-     "y": 930,
-     "at": 1.2
+     "y": 800,
+     "at": 1.0
     }
    ],
    "segs": [
     [
-     38.5,
-     43.9,
+     31.62,
+     36.9,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
    ],
@@ -485,13 +494,13 @@
      "a": 0.2
     },
     {
-     "at": 3.4,
+     "at": 3.6,
      "type": "zoom",
      "dur": 0.4,
      "amt": 0.05
     },
     {
-     "at": 4.6,
+     "at": 5.0,
      "type": "flash",
      "color": "#34F5B0",
      "a": 0.2
