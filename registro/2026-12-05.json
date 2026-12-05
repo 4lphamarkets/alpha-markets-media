@@ -9,6 +9,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (estilo alerta, tag PREVIA) pub 10:00 IG Story id 455157820: Semana clave, mié 9-dic: Fed decide tipos (subida 25pb casi descontada: Reuters/Fool/CMC Markets 3-4 dic), Broadcom resultados 9-dic (±10% opciones: TipRanks/CMC Markets 4-dic), Nvidia nuevo plazo 10-Q 9-dic (TechCrunch/StockAnalysis 4-dic). Nvidia ya cubierta en vídeo W1; descartadas OpenAI financiación (noticia del 1-dic) y Oracle (sin fuente de hoy)."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W2 (pub 12:00 IG Reel + YT Short id 455242922): 'Oracle -9,5% mínimos 3 años por ingresos de OpenAI'. Hechos: Reuters/Investing 4-dic (ORCL -9,5%, >3 años mínimo, CoreWeave/Nebius/IREN >-11%), Motley Fool 4-dic (WSJ: OpenAI ~50.000 M$ anualizados, ~20% bajo objetivo Q4, plano desde sept; contrato ~300.000 M$/5 años, deuda; sin cancelaciones). Omitido CDS récord (solo agregador). Audio 43,8 s, 727 créditos (~56.300 restantes). Portada propia logos Oracle+OpenAI, -9,5% (sin foto). Carpeta Escritorio 2026_12_05_oracle_openai_minimos_3_anos."
   }
  },
  "noticias": [
@@ -21,6 +25,11 @@
    "titular": "Semana clave mié 9-dic: Fed, Broadcom, Nvidia 10-Q",
    "hora_pub": "10:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Oracle -9,5% por ingresos de OpenAI",
+   "hora_pub": "12:00",
+   "tipo": "video"
   }
  ]
 }
