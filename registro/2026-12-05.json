@@ -25,6 +25,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 3 (estilo noticia) pub 18:00 IG Story id 455532966: 'Chips de IA caen casi 8%' vie 4-dic: AMD -8,0%, Broadcom -7,8%, Nvidia -7,8% (mayor losa del S&P), Nasdaq -2,4% (24.186,78), S&P -1,5% (AP 4-dic, Yahoo Finance, Portfolio Terminal). Omitido CoreWeave -12,2% (solo AP)."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Historias de precios (excepción cripto + bolsa): Cripto hoy pub 22:00 IG Story id 455770819 (CMC 21:37: BTC 43.126$ -10,25%, ETH 1.316$ -14,28%, HYPE 59,25$ -6,31%, SOL 56,47$ -7,73%, BNB 423,93$ -10,92%, LIT 2,09$ -6,75%, F&G 2). Wall Street hoy pub 22:01 IG Story id 455770856 (Investing, cierre vie 4-dic: SPX 7.297,07 -1,47%, NDX 24.186,78 -2,37%, ANT 126 +4,1%, SPCX 132,01 -4,85%, AMZN 254,52 -1,65%, GOOGL 285,39 -2,17%, AAPL 345,87 -0,28%, NVDA 138,81 -7,81%, MSFT 450 -3,66%). Sin errores."
   }
  },
  "noticias": [
