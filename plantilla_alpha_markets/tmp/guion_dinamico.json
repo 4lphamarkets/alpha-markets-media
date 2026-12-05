@@ -1,41 +1,45 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "EMPLEO EEUU",
+ "tag": "NVIDIA · SEC",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "EMPLEO NOVIEMBRE",
-   "mood": "red",
+   "tag": "NVIDIA · SEC",
    "comps": [
     {
-     "type": "odo",
-     "value": "-6.000",
-     "size": 260,
-     "y": 340,
-     "at": 0.1,
-     "color": "#ff4d5a",
-     "label": "EMPLEOS EN NOVIEMBRE · EEUU"
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 300,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop"
     },
     {
-     "type": "icon",
-     "name": "down",
-     "size": 260,
-     "x": 830,
+     "type": "headline",
+     "text": "DEBILIDADES MATERIALES",
+     "size": 105,
      "y": 700,
-     "at": 0.3,
-     "enter": "slam"
+     "at": 0.3
     },
     {
      "type": "stamp",
-     "text": "SE ESPERABAN 90.000",
-     "tone": "gold",
-     "size": 84,
-     "y": 1000,
-     "at": 3.3,
+     "text": "CONTROLES FINANCIEROS",
+     "tone": "red",
+     "size": 78,
+     "y": 1060,
+     "at": 2.6,
      "rot": -3
     }
    ],
+   "segs": [
+    [
+     0.15,
+     4.2,
+     "*Nvidia* reconoce #debilidades materiales# en sus controles financieros."
+    ]
+   ],
+   "mood": "red",
    "fx": [
     {
      "at": 0.2,
@@ -44,324 +48,426 @@
      "amt": 0.06
     },
     {
-     "at": 1.5,
+     "at": 1.8,
      "type": "shake",
      "dur": 0.4,
      "amp": 8
     },
     {
-     "at": 3.4,
+     "at": 3.0,
      "type": "flash",
      "color": "#ff4d5a",
      "a": 0.25
     }
-   ],
-   "segs": [
-    [
-     0.1,
-     5.35,
-     "*Estados Unidos* ha perdido #6.000 empleos# en noviembre, y se esperaban *90.000*."
-    ]
    ]
   },
   {
    "id": "s2",
-   "a": 5.4,
-   "tag": "PARO 4,0%",
-   "mood": "",
+   "a": 4.3,
+   "tag": "AVISO A LA SEC",
    "comps": [
-    {
-     "type": "odo",
-     "value": "4,0",
-     "suffix": " %",
-     "size": 260,
-     "y": 340,
-     "at": 0.1,
-     "color": "#fff",
-     "label": "TASA DE PARO"
-    },
     {
      "type": "icon",
      "name": "doc",
-     "size": 240,
-     "x": 830,
-     "y": 760,
-     "at": 0.4,
-     "enter": "pop"
+     "size": 330,
+     "x": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "left",
+     "anim": "wiggle"
+    },
+    {
+     "type": "odo",
+     "value": "-7,8",
+     "suffix": "%",
+     "size": 230,
+     "x": 790,
+     "y": 420,
+     "at": 3.0,
+     "color": "#ff4d5a",
+     "label": "NVDA · VIERNES"
     },
     {
      "type": "stamp",
-     "text": "PERO LOS EMPLEOS CAEN",
-     "tone": "red",
-     "size": 80,
-     "y": 1050,
-     "at": 2.3,
-     "rot": 3
+     "text": "VIERNES 4 DIC",
+     "tone": "gold",
+     "size": 84,
+     "y": 900,
+     "at": 1.4,
+     "rot": -3
+    },
+    {
+     "type": "ticker",
+     "text": "PRESENTACIÓN TARDÍA · 10-Q",
+     "y": 1230,
+     "at": 2.2
     }
    ],
    "segs": [
     [
-     5.44,
-     9.28,
-     "El paro baja al *4,0%*, pero los empleos #caen#."
+     4.35,
+     9.85,
+     "Lo admite en un *aviso a la SEC* este *viernes*, el día que se hundió un #7,8%#."
     ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 3.0,
+     "type": "flash",
+     "color": "#ff4d5a",
+     "a": 0.4
+    },
+    {
+     "at": 3.0,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 10
+    }
    ]
   },
   {
    "id": "s3",
-   "a": 9.3,
-   "tag": "OJO · OCTUBRE",
-   "mood": "green",
+   "a": 9.95,
+   "tag": "¿LA DIRECTIVA?",
    "comps": [
     {
      "type": "icon",
      "name": "warning",
-     "size": 280,
-     "x": 300,
+     "size": 400,
      "y": 330,
      "at": 0.1,
-     "enter": "slam"
-    },
-    {
-     "type": "odo",
-     "value": "165.000",
-     "size": 220,
-     "y": 700,
-     "at": 0.5,
-     "color": "#fff",
-     "label": "EMPLEOS ANUNCIADOS EN OCTUBRE"
+     "enter": "slam",
+     "anim": "wiggle"
     },
     {
      "type": "stamp",
-     "text": "OCTUBRE",
-     "tone": "green",
+     "text": "PERO OJO",
+     "tone": "gold",
      "size": 110,
-     "y": 1060,
-     "at": 2.6,
+     "y": 800,
+     "at": 0.7,
      "rot": -4
-    }
-   ],
-   "fx": [
+    },
     {
-     "at": 0.1,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.3
+     "type": "stamp",
+     "text": "TONO DE LA ALTA DIRECCIÓN",
+     "tone": "red",
+     "size": 72,
+     "y": 1040,
+     "at": 3.6,
+     "rot": -3
     }
    ],
    "segs": [
     [
-     9.32,
-     13.3,
-     "Y *ojo*: en octubre se anunciaron *165.000*."
+     10.0,
+     13.4,
+     "Pero ojo: la causa apunta a su propia *directiva*."
+    ],
+    [
+     13.45,
+     16.4,
+     "Dice que la alta dirección *no marcó el tono adecuado*."
     ]
-   ]
-  },
-  {
-   "id": "s4",
-   "a": 13.32,
-   "tag": "FED · 9 DIC",
-   "mood": "gold",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "bank",
-     "size": 320,
-     "x": 300,
-     "y": 330,
-     "at": 0.1,
-     "enter": "pop"
-    },
-    {
-     "type": "stamp",
-     "text": "MIÉ 9 DICIEMBRE",
-     "tone": "gold",
-     "size": 110,
-     "y": 700,
-     "at": 1.0,
-     "rot": -3
-    },
-    {
-     "type": "headline",
-     "text": "FED: SUBIDA",
-     "size": 140,
-     "y": 1000,
-     "at": 3.2
-    },
-    {
-     "type": "icon",
-     "name": "up",
-     "size": 220,
-     "x": 830,
-     "y": 420,
-     "at": 3.6,
-     "enter": "slam"
-    }
    ],
+   "mood": "red",
    "fx": [
     {
-     "at": 3.4,
+     "at": 0.6,
      "type": "zoom",
      "dur": 0.5,
-     "amt": 0.06
-    }
-   ],
-   "segs": [
-    [
-     13.32,
-     19.06,
-     "Mientras, la *Fed* decide el *miércoles 9*, y el mercado da casi por hecha una #subida# de tipos."
-    ]
-   ]
-  },
-  {
-   "id": "s5",
-   "a": 19.1,
-   "tag": "WALL STREET",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "vs",
-     "a": {
-      "label": "ESPERADO",
-      "value": "+90.000",
-      "sub": "EMPLEOS",
-      "tone": "green"
-     },
-     "b": {
-      "label": "REAL",
-      "value": "-6.000",
-      "sub": "EMPLEOS",
-      "tone": "red"
-     },
-     "y": 340,
-     "at": 0.1
+     "amt": 0.07
     },
     {
-     "type": "odo",
-     "value": "15:30",
-     "size": 200,
-     "y": 820,
-     "at": 0.8,
-     "color": "#fff",
-     "label": "APERTURA HOY · HORA DE MADRID"
-    },
-    {
-     "type": "icon",
-     "name": "clock",
-     "size": 200,
-     "x": 850,
-     "y": 1080,
-     "at": 2.0,
-     "enter": "pop",
-     "anim": "wiggle"
-    }
-   ],
-   "segs": [
-    [
-     19.12,
-     22.28,
-     "*Wall Street* abre hoy a las *15:30* con esa duda."
-    ]
-   ]
-  },
-  {
-   "id": "s6",
-   "a": 22.3,
-   "tag": "¿Y LA BOLSA?",
-   "mood": "",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "question",
-     "size": 320,
-     "x": 300,
-     "y": 330,
-     "at": 0.1,
-     "enter": "slam"
-    },
-    {
-     "type": "stamp",
-     "text": "¿AGUANTARÁ LA BOLSA?",
-     "tone": "gold",
-     "size": 84,
-     "y": 760,
-     "at": 0.9,
-     "rot": -3
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.2,
+     "at": 3.5,
      "type": "shake",
      "dur": 0.4,
      "amp": 8
     }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 16.5,
+   "tag": "INVESTIGACIÓN · 8 NOV",
+   "comps": [
+    {
+     "type": "photo",
+     "src": "img/personas/jensen_huang.png",
+     "size": 560,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "ring": "#ff4d5a",
+     "pos": "50% 20%"
+    },
+    {
+     "type": "stamp",
+     "text": "INVESTIGA EL CONSEJO",
+     "tone": "red",
+     "size": 84,
+     "y": 960,
+     "at": 2.4,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 210,
+     "x": 860,
+     "y": 1100,
+     "at": 3.6,
+     "enter": "pop"
+    }
    ],
    "segs": [
     [
-     22.32,
-     25.78,
-     "¿Empleo débil y tipos al alza: aguantará la *bolsa*?"
+     16.55,
+     22.4,
+     "El consejo investiga desde el *8 de noviembre* la relación de *Jensen Huang* con una exejecutiva de *Megaspeed*."
     ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#ff4d5a",
+     "a": 0.2
+    },
+    {
+     "at": 3.0,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 22.5,
+   "tag": "CUENTAS · AUDITOR",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "shield",
+     "size": 340,
+     "x": 330,
+     "y": 330,
+     "at": 0.1,
+     "enter": "zoom"
+    },
+    {
+     "type": "stamp",
+     "text": "SIN ERRORES EN CUENTAS",
+     "tone": "green",
+     "size": 70,
+     "y": 820,
+     "at": 1.2,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "PwC: CONTROLES, NO FIABLE",
+     "tone": "red",
+     "size": 66,
+     "y": 1010,
+     "at": 4.0,
+     "rot": 2
+    },
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 210,
+     "x": 560,
+     "y": 1150,
+     "at": 4.4,
+     "enter": "slam"
+    }
+   ],
+   "segs": [
+    [
+     22.55,
+     26.0,
+     "Asegura que *no hay errores* en sus cuentas,"
+    ],
+    [
+     26.05,
+     29.85,
+     "pero ya no se puede confiar en la opinión de su auditor, *PwC*, sobre esos controles."
+    ]
+   ],
+   "mood": "",
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.2
+    },
+    {
+     "at": 4.0,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    },
+    {
+     "at": 6.5,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 29.95,
+   "tag": "PLAZO · 9 DIC",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 330,
+     "x": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "spin"
+    },
+    {
+     "type": "odo",
+     "value": "9",
+     "suffix": " DIC",
+     "size": 220,
+     "x": 730,
+     "y": 400,
+     "at": 0.5,
+     "color": "#FFC93C"
+    },
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 280,
+     "x": 800,
+     "y": 1000,
+     "at": 2.6,
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "MISMO DÍA: FED",
+     "tone": "gold",
+     "size": 84,
+     "y": 820,
+     "at": 2.0,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     30.0,
+     33.85,
+     "Nuevo plazo: el *miércoles 9*, el día que decide la *Fed*."
+    ]
+   ],
+   "mood": "gold",
+   "fx": [
+    {
+     "at": 2.0,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
    ]
   },
   {
    "id": "s7",
-   "a": 25.8,
-   "tag": "4LPHA MARKETS",
+   "a": 33.95,
+   "tag": "¿Y AHORA?",
    "comps": [
     {
-     "type": "coin",
-     "sym": "usd",
-     "size": 280,
-     "y": 340,
-     "at": 0.1,
-     "mode": "float",
-     "enter": "pop"
-    },
-    {
-     "type": "follow",
-     "y": 760,
-     "at": 0.6,
-     "tapAt": 3.0
-    },
-    {
-     "type": "disc",
-     "y": 990,
-     "at": 1.2
-    },
-    {
      "type": "icon",
-     "name": "rocket",
-     "size": 200,
-     "x": 850,
-     "y": 380,
-     "at": 3.3,
-     "enter": "pop",
-     "anim": "bob"
-    }
-   ],
-   "fx": [
-    {
-     "at": 1.2,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.05
+     "name": "question",
+     "size": 420,
+     "y": 330,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "wiggle"
     },
     {
-     "at": 3.6,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.3
+     "type": "stamp",
+     "text": "¿PROBLEMA DE FONDO?",
+     "tone": "white",
+     "size": 80,
+     "y": 900,
+     "at": 1.0,
+     "rot": -3
     }
    ],
    "segs": [
     [
-     25.8,
-     31.3,
+     33.95,
+     36.35,
+     "¿Susto *pasajero* o #problema de fondo#?"
+    ]
+   ],
+   "mood": "",
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#ffffff",
+     "a": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 36.4,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 220,
+     "y": 340,
+     "at": 0.1,
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.6,
+     "tapAt": 3.4
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 1.2
+    }
+   ],
+   "segs": [
+    [
+     36.4,
+     41.8,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
+   ],
+   "mood": "",
+   "tagTone": "g",
+   "fx": [
+    {
+     "at": 2.0,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.2
+    },
+    {
+     "at": 3.4,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
    ]
   }
  ]
