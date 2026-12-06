@@ -5,6 +5,10 @@
   "07:00": {
    "estado": "ok",
    "detalle": "Vídeo W1 (pub 09:00 IG Reel + YT Short id 456100777): 'Musk pierde 36.000 M$; Tesla y SpaceX sin acuerdo'. Hechos: Denholm en junta jue 3-dic 'no hemos llegado a un acuerdo y no podemos garantizarlo' (Yahoo Finance 3-dic, UPI/Drive Tesla); CNBC 3-dic: fusión en acciones antes de Navidad; vie 4-dic TSLA -3% a 410,59$, SPCX -5% a 131,54$, Musk -36/37.000 M$ (Forbes 4-dic). Omitido: 19,8% y mayoría de acciones (fuente única), lockup 8-dic (blogs). Audio 37,8 s, 573 créditos (~55.100 restantes). Portada propia logos Tesla+SpaceX (simple-icons) 'SIN ACUERDO', sin foto. Carpeta Escritorio 2026_12_06_tesla_spacex_sin_acuerdo."
+  },
+  "09:00": {
+   "estado": "ok",
+   "detalle": "Historia 1 (estilo noticia, pub 10:00, Metricool id 456156205): 'Anthropic récord +4,1% (126$), 7ª subida seguida, adelantó a Meta en valor el jueves'. Hechos: ANT cierre vie 4-dic 126,00$ +4,10%, 7ª subida seguida, Nasdaq -2,4%, Nvidia -8% (Motley Fool 5-dic); jueves ANT 121,04$ +8,3% ~1,62B$ vs Meta 627,51$ -2,9% ~1,60B$ (OfficeChai 4-dic); récord ~1,6B$ (Forbes ME). Solo bolsa EEUU."
   }
  },
  "noticias": [
@@ -12,6 +16,12 @@
    "titular": "Musk -36.000 M$: Tesla y SpaceX sin acuerdo de fusión",
    "hora_pub": "09:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Anthropic récord +4,1%, 7ª subida seguida; adelantó a Meta",
+   "hora_pub": "10:00",
+   "tipo": "historia",
+   "estilo": "noticia"
   }
  ]
 }
