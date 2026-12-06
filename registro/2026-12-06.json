@@ -9,6 +9,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (estilo noticia, pub 10:00, Metricool id 456156205): 'Anthropic récord +4,1% (126$), 7ª subida seguida, adelantó a Meta en valor el jueves'. Hechos: ANT cierre vie 4-dic 126,00$ +4,10%, 7ª subida seguida, Nasdaq -2,4%, Nvidia -8% (Motley Fool 5-dic); jueves ANT 121,04$ +8,3% ~1,62B$ vs Meta 627,51$ -2,9% ~1,60B$ (OfficeChai 4-dic); récord ~1,6B$ (Forbes ME). Solo bolsa EEUU."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W2 (pub 12:00 IG Reel id 456241243 + YT Short id 456241265): 'Micron podrá recomprar hasta 35.160 M$ desde el mié 9-dic'. Hechos: consejo amplió autorización a 35.160 M$ el 8-oct (Motley Fool 17-nov; TradingKey/Longbridge 2-dic); ley CHIPS limitaba recompras 2 primeros años, desde 9-dic límites por flujo de caja; FY2026 recompró 650 M$ (2,5 M acc.), FY2025 cero; cierre 1-dic 731,58$, -31% vs 30-sep (~1.065$); CFO Mark Murphy 'return 100% of excess cash' (Fool); resultados 17-dic. Omitido: SpaceX lockup. Descartado Huang audiencia clasificada por fecha contradictoria (9 vs 10 dic) y exceso de Nvidia. Audio 43,3 s acelerado x1,1 a 39,4 s, 671 créditos (~54.400 restantes). Portada propia crema con logo Micron + 35.160 M$ (distinta a la del W1). Carpeta Escritorio 2026_12_06_micron_recompra_35160 (1 portada)."
   }
  },
  "noticias": [
@@ -22,6 +26,11 @@
    "hora_pub": "10:00",
    "tipo": "historia",
    "estilo": "noticia"
+  },
+  {
+   "titular": "Micron podrá recomprar hasta 35.160 M$ desde el 9-dic",
+   "hora_pub": "12:00",
+   "tipo": "video"
   }
  ]
 }
