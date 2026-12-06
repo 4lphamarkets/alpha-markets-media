@@ -25,6 +25,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 3 (estilo gigante, pub 18:00, Metricool id 456539870): 'Broadcom reporta mié 9-dic tras cierre; guía 34.800 M$ ingresos y 21.700 M$ chips IA (+236%)'. Fuentes: Broadcom IR/Business Wire (fecha 9-dic, vía Finviz) y Motley Fool 2-dic (guía). Descartada cifra de subida de tipos Fed (fuente única). Sin icono."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Historia 'Cripto hoy' (pub 22:00, Metricool id 456788497). Datos CoinMarketCap leídos 21:04 Madrid: BTC $46,654 +7,91%, ETH $1,452 +10,43%, HYPE $62,58 +4,90%, SOL $62,00 +10,18%, BNB $461,57 +9,09%, LIT $2,15 +1,83%, Fear&Greed 3/100. Wall Street hoy omitida (domingo, sin sesión)."
   }
  },
  "noticias": [
@@ -60,6 +64,12 @@
    "hora_pub": "18:00",
    "tipo": "historia",
    "estilo": "gigante"
+  },
+  {
+   "titular": "Cripto hoy (precios)",
+   "hora_pub": "22:00",
+   "tipo": "historia",
+   "estilo": "precios"
   }
  ]
 }
