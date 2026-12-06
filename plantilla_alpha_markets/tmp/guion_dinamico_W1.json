@@ -1,0 +1,519 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "TESLA · SPACEX",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "MUSK -36.000 M$",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/tesla.png",
+     "size": 360,
+     "x": 270,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop"
+    },
+    {
+     "type": "logo",
+     "src": "img/logos/spacex.png",
+     "size": 360,
+     "x": 810,
+     "y": 300,
+     "at": 0.15,
+     "enter": "pop"
+    },
+    {
+     "type": "odo",
+     "value": "-36.000",
+     "suffix": " M$",
+     "size": 170,
+     "y": 800,
+     "at": 0.3,
+     "color": "#ff4d5a",
+     "label": "FORTUNA DE MUSK · VIERNES"
+    },
+    {
+     "type": "pill",
+     "text": "VIERNES 4 DIC",
+     "y": 1160,
+     "at": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 200,
+     "x": 800,
+     "y": 1100,
+     "at": 2.8,
+     "enter": "drop"
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    },
+    {
+     "at": 2.2,
+     "type": "crash",
+     "dur": 1.8,
+     "text": "-36.000 M$"
+    }
+   ],
+   "segs": [
+    [
+     0.1,
+     4.8,
+     "*Elon Musk* pierde más de #36.000 millones# de dólares en un solo día"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 4.85,
+   "tag": "SIN ACUERDO",
+   "mood": "",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/tesla.png",
+     "size": 320,
+     "x": 270,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop"
+    },
+    {
+     "type": "logo",
+     "src": "img/logos/spacex.png",
+     "size": 320,
+     "x": 810,
+     "y": 330,
+     "at": 0.3,
+     "enter": "pop"
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 260,
+     "x": 540,
+     "y": 380,
+     "at": 0.8,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "SIN ACUERDO",
+     "tone": "red",
+     "size": 120,
+     "y": 850,
+     "at": 1.8,
+     "rot": -4
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.8,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 9
+    }
+   ],
+   "segs": [
+    [
+     4.9,
+     9.4,
+     "¿La causa? La presidenta de *Tesla* dijo que #no hay acuerdo# con *SpaceX*"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 9.5,
+   "tag": "JUNTA · JUEVES",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 380,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "ROBYN DENHOLM",
+     "tone": "gold",
+     "size": 92,
+     "y": 860,
+     "at": 0.7,
+     "rot": -3
+    },
+    {
+     "type": "pill",
+     "text": "JUNTA TESLA · JUEVES 3 DIC",
+     "y": 1120,
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     9.52,
+     12.0,
+     "*Robyn Denholm*, en la junta del jueves"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 12.05,
+   "tag": "NO HAY GARANTÍA",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 360,
+     "y": 330,
+     "at": 0.1,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "NO PODEMOS GARANTIZARLO",
+     "tone": "red",
+     "size": 74,
+     "y": 850,
+     "at": 1.2,
+     "rot": -3
+    },
+    {
+     "type": "ticker",
+     "text": "HAY PROGRESO, PERO NO HAY ACUERDO",
+     "tone": "r",
+     "y": 1230,
+     "at": 2.2
+    },
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 200,
+     "x": 780,
+     "y": 1130,
+     "at": 3.4,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.3,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 10
+    },
+    {
+     "at": 1.3,
+     "type": "flash",
+     "color": "#ff4d5a",
+     "a": 0.3
+    },
+    {
+     "at": 3.4,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ],
+   "segs": [
+    [
+     12.08,
+     16.8,
+     "«Hay progreso, pero #no hay acuerdo# y no podemos *garantizarlo*»"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 16.85,
+   "tag": "ANTES DE NAVIDAD",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 360,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "CNBC: ANTES DE NAVIDAD",
+     "tone": "green",
+     "size": 80,
+     "y": 850,
+     "at": 1.3,
+     "rot": 2
+    },
+    {
+     "type": "pill",
+     "text": "FUSIÓN TOTAL EN ACCIONES",
+     "y": 1120,
+     "at": 2.4
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 220,
+     "x": 780,
+     "y": 1250,
+     "at": 3.0,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.3,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    },
+    {
+     "at": 3.0,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ],
+   "segs": [
+    [
+     16.88,
+     21.3,
+     "Y eso que *CNBC* contaba que querían anunciar la fusión *antes de Navidad*"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 21.35,
+   "tag": "TESLA -3% · SPACEX -5%",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "vs",
+     "a": {
+      "label": "TESLA",
+      "value": "-3%",
+      "sub": "410,59 $",
+      "tone": "r"
+     },
+     "b": {
+      "label": "SPACEX",
+      "value": "-5%",
+      "sub": "131,54 $",
+      "tone": "r"
+     },
+     "y": 420,
+     "at": 0.3,
+     "size": 100
+    },
+    {
+     "type": "candles",
+     "trend": "crash",
+     "style": "candles",
+     "title": "TESLA · VIERNES",
+     "h": 380,
+     "w": 900,
+     "y": 900,
+     "at": 1.0,
+     "dur": 3.5,
+     "price0": 423,
+     "price1": 410.59
+    },
+    {
+     "type": "pill",
+     "text": "FORBES: MUSK -36.000 M$",
+     "y": 1340,
+     "at": 3.4
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.5,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 10
+    },
+    {
+     "at": 1.5,
+     "type": "flash",
+     "color": "#ff4d5a",
+     "a": 0.3
+    },
+    {
+     "at": 4.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ],
+   "segs": [
+    [
+     21.38,
+     27.1,
+     "Resultado del viernes: *Tesla* cae un #3%# y *SpaceX*, casi un #5%#"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 27.15,
+   "tag": "PERO OJO",
+   "mood": "",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "PERO OJO",
+     "tone": "gold",
+     "size": 120,
+     "y": 340,
+     "at": 0.1,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 360,
+     "y": 620,
+     "at": 0.6,
+     "enter": "slam"
+    },
+    {
+     "type": "ticker",
+     "text": "SIN FECHA NI GARANTÍA",
+     "tone": "r",
+     "y": 1150,
+     "at": 1.3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    },
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     27.18,
+     29.4,
+     "Y *ojo*: #no hay fecha# ni garantía"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 29.45,
+   "tag": "¿Y AHORA?",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 420,
+     "y": 330,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿FUSIÓN O HUMO?",
+     "tone": "white",
+     "size": 96,
+     "y": 900,
+     "at": 0.8,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#ffffff",
+     "a": 0.2
+    }
+   ],
+   "segs": [
+    [
+     29.5,
+     32.7,
+     "¿Se *fusionarán* antes de Navidad o era todo #humo#?"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "a": 32.75,
+   "tag": "4LPHA MARKETS",
+   "tagTone": "g",
+   "mood": "",
+   "comps": [
+    {
+     "type": "follow",
+     "y": 560,
+     "at": 0.4,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 800,
+     "at": 1.0
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.5,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.2
+    },
+    {
+     "at": 3.4,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ],
+   "segs": [
+    [
+     32.78,
+     37.8,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ]
+  }
+ ]
+}

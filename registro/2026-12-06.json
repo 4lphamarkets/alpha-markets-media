@@ -1,0 +1,17 @@
+{
+ "fecha": "2026-12-06",
+ "modo": "bolsa EEUU (domingo, sin sesión)",
+ "huecos": {
+  "07:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W1 (pub 09:00 IG Reel + YT Short id 456100777): 'Musk pierde 36.000 M$; Tesla y SpaceX sin acuerdo'. Hechos: Denholm en junta jue 3-dic 'no hemos llegado a un acuerdo y no podemos garantizarlo' (Yahoo Finance 3-dic, UPI/Drive Tesla); CNBC 3-dic: fusión en acciones antes de Navidad; vie 4-dic TSLA -3% a 410,59$, SPCX -5% a 131,54$, Musk -36/37.000 M$ (Forbes 4-dic). Omitido: 19,8% y mayoría de acciones (fuente única), lockup 8-dic (blogs). Audio 37,8 s, 573 créditos (~55.100 restantes). Portada propia logos Tesla+SpaceX (simple-icons) 'SIN ACUERDO', sin foto. Carpeta Escritorio 2026_12_06_tesla_spacex_sin_acuerdo."
+  }
+ },
+ "noticias": [
+  {
+   "titular": "Musk -36.000 M$: Tesla y SpaceX sin acuerdo de fusión",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ]
+}
