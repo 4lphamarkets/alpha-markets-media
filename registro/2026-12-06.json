@@ -13,6 +13,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Vídeo W2 (pub 12:00 IG Reel id 456241243 + YT Short id 456241265): 'Micron podrá recomprar hasta 35.160 M$ desde el mié 9-dic'. Hechos: consejo amplió autorización a 35.160 M$ el 8-oct (Motley Fool 17-nov; TradingKey/Longbridge 2-dic); ley CHIPS limitaba recompras 2 primeros años, desde 9-dic límites por flujo de caja; FY2026 recompró 650 M$ (2,5 M acc.), FY2025 cero; cierre 1-dic 731,58$, -31% vs 30-sep (~1.065$); CFO Mark Murphy 'return 100% of excess cash' (Fool); resultados 17-dic. Omitido: SpaceX lockup. Descartado Huang audiencia clasificada por fecha contradictoria (9 vs 10 dic) y exceso de Nvidia. Audio 43,3 s acelerado x1,1 a 39,4 s, 671 créditos (~54.400 restantes). Portada propia crema con logo Micron + 35.160 M$ (distinta a la del W1). Carpeta Escritorio 2026_12_06_micron_recompra_35160 (1 portada)."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (estilo alerta, pub 14:00, Metricool id 456320127): 'Adobe y Costco, resultados esta semana'. Hechos: Adobe Q4 FY2026 mié 9-dic tras cierre (comunicado Business Wire 30-nov/Finviz; BPA consenso 5,11$ vs 4,55$, Nasdaq/StockTitan); Costco Q1 FY2027 jue 10-dic, llamada 17:00 ET (IR Costco; BPA consenso ~4,9$ 4,89-4,91 TipRanks/Nasdaq); Fed decisión mié 9-dic 14:00 ET = 20:00 Madrid (Investing.com). Descartada Nvidia 10-Q (ya publicada 5-dic). Sin icono (regla portadas)."
   }
  },
  "noticias": [
@@ -31,6 +35,12 @@
    "titular": "Micron podrá recomprar hasta 35.160 M$ desde el 9-dic",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Adobe (mié 9) y Costco (jue 10) presentan resultados; Fed el 9",
+   "hora_pub": "14:00",
+   "tipo": "historia",
+   "estilo": "alerta"
   }
  ]
 }
