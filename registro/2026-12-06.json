@@ -21,6 +21,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Vídeo W3 (pub 18:30 IG Reel + YT Short, Metricool id 456438884): 'El jueves 10 Huang declara a puerta cerrada ante el Comité de Inteligencia; NVDA -7,8%'. Hechos: audiencia clasificada HPSCI jue 10-dic anunciada vie 4-dic (CNBC, AP/Arkansas Advocate); NVDA cierre vie 4-dic 138,81$ -7,81% (Motley Fool, Yahoo Finance 6-dic); Huang interrogado ~11 h a puerta cerrada el 1-dic (Al Jazeera) y Senado público jue 3-dic (Yahoo); dimitió en nov y el consejo lo repuso a los 11 días (Al Jazeera). Omitidas cuotas Kalshi (36/44/54% inconsistentes). Audio 43,4 s, 693 créditos (~54.400 restantes); vídeo 44,6 s (--max 45). Portada subida: propia foto Huang (recursos) + logo Nvidia, distinta a la de Micron. Carpeta Escritorio 2026_12_06_huang_puerta_cerrada_jueves (7 archivos)."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 (estilo gigante, pub 18:00, Metricool id 456539870): 'Broadcom reporta mié 9-dic tras cierre; guía 34.800 M$ ingresos y 21.700 M$ chips IA (+236%)'. Fuentes: Broadcom IR/Business Wire (fecha 9-dic, vía Finviz) y Motley Fool 2-dic (guía). Descartada cifra de subida de tipos Fed (fuente única). Sin icono."
   }
  },
  "noticias": [
@@ -50,6 +54,12 @@
    "titular": "Huang declara a puerta cerrada el jue 10-dic; NVDA -7,8%",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Broadcom reporta el 9-dic: guía 34.800 M$, chips IA +236%",
+   "hora_pub": "18:00",
+   "tipo": "historia",
+   "estilo": "gigante"
   }
  ]
 }
