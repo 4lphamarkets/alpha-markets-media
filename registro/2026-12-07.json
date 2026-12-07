@@ -13,6 +13,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo alerta, pub 10:30, Metricool 457401258): 'DOJ: sin pruebas contra Huang/Nvidia'. Hechos: fiscal general Blanche en ABC/NBC/CBS dom 6-dic: sin evidencia de delito de Nvidia ni Huang, pesquisas sobre desvío de chips a China siguen (Bloomberg vía Spokesman 6-dic, BusinessToday 7-dic); NVDA -7,81% cierre vie 4-dic; futuros Nasdaq100 -0,85% lun 7-dic (Investing.com). Imagen revisada, sin logo (estilo alerta no admite). Descartada: Amodei pausa IA (reiteración de sep-2026, no fresca). Candidatas: Fed mié 9-dic (suba 25pb esperada), Broadcom/Adobe 9-dic, CPI jue 10-dic, Toll Brothers tras cierre, SiTime -70% vie (sin causa)."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 = BTC 15 MIN (única del día; pub 11:30, Metricool 457471988). BTC $47.837 a las 09:00 -> $47.937 a las 11:04 (+0,21%); máx 6h $48.651, mín $47.118, 24h +7,57%. Datos CoinMarketCap 11:04 Madrid."
   }
  },
  "noticias": [
@@ -35,6 +39,15 @@
    "titular": "DOJ: sin pruebas contra Nvidia ni Huang; NVDA -7,81%",
    "hora_pub": "10:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BITCOIN 15 MIN: +0,21% desde las 09:00",
+   "hora_pub": "11:30",
+   "tipo": "btc15m"
   }
- ]
+ ],
+ "btc15m": {
+  "manana": "11:00",
+  "tarde": null
+ }
 }
