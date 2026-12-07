@@ -37,6 +37,10 @@
   "16:00": {
    "estado": "ok",
    "detalle": "Historia 7 (estilo gigante, pub 17:00, Metricool 457895481): 'Anthropic entra en el Nasdaq-100 el lun 21-dic; ANT $126,00 +4,1% (cierre vie 4-dic); JPMorgan estima ~12.700 M$ de compra pasiva'. Fuentes: Nasdaq vía CNBC/AIWeekly/BusinessToday (3-4 dic). Aviso: noticia ya cubierta en vídeo del 4-dic; sin logo (estilo gigante; la variante 'noticia' inventaba una gráfica engañosa). Vídeo D (pub 18:30 IG Reel + YT Short, Metricool 457910973): 'Tesla -10% premercado: Tesla y SpaceX rompen las conversaciones de fusión'. Hechos: comunicado de Tesla a la SEC (8-K) lun 7-dic: comités especiales sin acuerdo en términos incl. valoración (Fox Business 7:14 EST, Electrek 7-dic); TSLA premercado >9% / ~10% (Fox, Electrek); Musk CEO de ambas y apartado de la negociación por conflicto (Fox); cierre vie TSLA 410,65$ (Fox, Electrek); seguirán juntas en Terafab, chips en Texas (Fox). Omitido: SPCX (cifras contradictorias), 150.000 M$ perdidos (fuente única). Audio 36,8 s, 608 créditos (~51.500 restantes); vídeo 38 s. Portada subida: nº3 gigante verde con logos Tesla+SpaceX añadidos (la nº1 noticia era igual a la del vídeo C). Carpeta Escritorio 2026_12_07_tesla_spacex_fin_fusion (10 archivos). Candidatas sin usar: Broadcom mié 9-dic (ya vídeo 4-dic), Fed mié 9-dic, CPI jue 10-dic, Costco 10-dic, Toll Brothers."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 8 (estilo alerta, pub 18:00, Metricool 457991312): 'NVIDIA cae 7%: retrasa su 10-Q (NT 10-Q 4-dic) y admite debilidades materiales en controles internos; NVDA -7,1%, Nasdaq -1,3%, S&P -0,7% a los ~30 min de la apertura lun 7-dic'. Fuentes: Reuters (investing.com/Business Recorder), Yahoo Finance/24-7 Wall St 5-dic, SCMP. Sin logo (estilo alerta). Sin BTC 15 MIN por la tarde (regla v. 4-dic). Candidatas: Fed mié 9-dic, Adobe/Broadcom 9-dic, CPI jue 10-dic, Huang comité Inteligencia 10-dic."
   }
  },
  "noticias": [
@@ -94,6 +98,11 @@
    "titular": "Tesla -10% premercado: rompe la fusión con SpaceX",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Nvidia cae 7%: retrasa 10-Q y admite debilidades en controles internos",
+   "hora_pub": "18:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
