@@ -1,0 +1,457 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "ADOBE · NUEVO CEO",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "ADOBE · NUEVO CEO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/adobe.png",
+     "size": 400,
+     "y": 300,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "odo",
+     "value": "35",
+     "prefix": "-",
+     "suffix": " %",
+     "size": 230,
+     "y": 820,
+     "at": 0.2,
+     "color": "#FF4655",
+     "label": "EN BOLSA EN 2026",
+     "dur": 2.0
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 240,
+     "x": 840,
+     "y": 380,
+     "at": 2.6,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "DEBUTA EL MIÉRCOLES",
+     "tone": "gold",
+     "size": 84,
+     "y": 1180,
+     "at": 3.8,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     0.1,
+     3.3,
+     "*Adobe* pierde #más de un 35 %# en bolsa este año"
+    ],
+    [
+     3.4,
+     6.3,
+     "¡Y el *miércoles* debuta su nuevo ^CEO^!"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 6.5,
+   "tag": "NUEVO CEO",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "headline",
+     "text": "NUEVO CEO",
+     "size": 120,
+     "y": 330,
+     "at": 0.1
+    },
+    {
+     "type": "vs",
+     "a": {
+      "label": "HASTA 30 NOV",
+      "value": "NARAYEN",
+      "sub": "CEO",
+      "tone": "r"
+     },
+     "b": {
+      "label": "DESDE 1 DIC",
+      "value": "CHAKRAVARTHY",
+      "sub": "CEO",
+      "tone": "g"
+     },
+     "y": 760,
+     "at": 1.3,
+     "size": 44
+    },
+    {
+     "type": "stamp",
+     "text": "NARAYEN: PRESIDENTE EJECUTIVO",
+     "tone": "white",
+     "size": 58,
+     "y": 1190,
+     "at": 3.9,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     6.6,
+     9.2,
+     "*Anil Chakravarthy* manda desde el ^1 de diciembre^"
+    ],
+    [
+     9.4,
+     12.3,
+     "*Narayen* pasa a presidente ejecutivo"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 12.5,
+   "tag": "MIÉRCOLES 9 DIC",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 380,
+     "y": 310,
+     "at": 0.05,
+     "enter": "spin",
+     "anim": "pulse"
+    },
+    {
+     "type": "odo",
+     "value": "23:00",
+     "size": 200,
+     "y": 840,
+     "at": 0.5,
+     "color": "#fff",
+     "label": "RESULTADOS · HORA DE MADRID",
+     "dur": 1.8
+    },
+    {
+     "type": "stamp",
+     "text": "TRAS EL CIERRE",
+     "tone": "green",
+     "size": 84,
+     "y": 1170,
+     "at": 2.6,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     12.6,
+     16.4,
+     "Resultados el ^miércoles^, tras el cierre, a las *23:00* en España"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 16.7,
+   "tag": "PREVISIÓN ADOBE",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "money",
+     "size": 330,
+     "y": 300,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "vs",
+     "a": {
+      "label": "INGRESOS MÍN.",
+      "value": "6.800 M",
+      "sub": "previsión Adobe",
+      "tone": "g"
+     },
+     "b": {
+      "label": "INGRESOS MÁX.",
+      "value": "6.850 M",
+      "sub": "previsión Adobe",
+      "tone": "g"
+     },
+     "y": 760,
+     "at": 0.9,
+     "size": 70
+    },
+    {
+     "type": "stamp",
+     "text": "4º TRIMESTRE FISCAL",
+     "tone": "gold",
+     "size": 70,
+     "y": 1160,
+     "at": 3.4,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     16.9,
+     22.3,
+     "La propia Adobe prevé entre *6.800 y 6.850 millones* de ingresos"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 22.4,
+   "tag": "MIEDO A LA IA",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "down",
+     "style": "candles",
+     "title": "ADBE · NOVIEMBRE",
+     "h": 520,
+     "w": 920,
+     "y": 300,
+     "at": 0.1,
+     "dur": 3.5,
+     "price0": 250.2,
+     "price1": 226.43
+    },
+    {
+     "type": "odo",
+     "value": "9,5",
+     "prefix": "-",
+     "suffix": " %",
+     "size": 210,
+     "y": 900,
+     "at": 0.8,
+     "color": "#FF4655",
+     "label": "ADOBE EN NOVIEMBRE",
+     "dur": 2.0
+    },
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 210,
+     "x": 860,
+     "y": 860,
+     "at": 2.3,
+     "enter": "slam",
+     "anim": "shake"
+    },
+    {
+     "type": "stamp",
+     "text": "¿LA IA SE COME SU NEGOCIO?",
+     "tone": "red",
+     "size": 64,
+     "y": 1250,
+     "at": 4.0,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "shake",
+     "dur": 0.6,
+     "amp": 14
+    },
+    {
+     "at": 4.3,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     22.5,
+     25.3,
+     "Pero ojo: *noviembre* cayó un #9,5 %#"
+    ],
+    [
+     25.4,
+     29.1,
+     "por el miedo a que la *inteligencia artificial* se coma su negocio"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 29.3,
+   "tag": "AÚN SIN 2027",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 380,
+     "y": 310,
+     "at": 0.05,
+     "enter": "zoom",
+     "anim": "pulse"
+    },
+    {
+     "type": "headline",
+     "text": "SIN OBJETIVOS 2027",
+     "size": 96,
+     "y": 880,
+     "at": 0.9
+    },
+    {
+     "type": "stamp",
+     "text": "AÚN NO LOS HA DADO",
+     "tone": "gold",
+     "size": 80,
+     "y": 1180,
+     "at": 1.8,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.5,
+     "type": "flash",
+     "color": "#FFC53D",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     29.4,
+     30.4,
+     "Y no acaba ahí:"
+    ],
+    [
+     30.55,
+     33.2,
+     "aún *no ha dado objetivos* para ^2027^"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 33.4,
+   "tag": "¿Y AHORA?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 420,
+     "y": 330,
+     "at": 0.1,
+     "enter": "zoom",
+     "anim": "pulse"
+    },
+    {
+     "type": "logo",
+     "src": "img/logos/adobe.png",
+     "size": 260,
+     "y": 820,
+     "at": 0.6,
+     "enter": "pop"
+    },
+    {
+     "type": "headline",
+     "text": "¿VÍCTIMA DE LA IA?",
+     "size": 90,
+     "y": 1130,
+     "at": 1.0
+    }
+   ],
+   "segs": [
+    [
+     33.5,
+     36.1,
+     "¿Víctima de la *IA* o #castigo exagerado#?"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 36.3,
+   "tag": "4LPHA MARKETS",
+   "tagTone": "g",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 170,
+     "x": 180,
+     "y": 420,
+     "at": 1.8,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1180,
+     "at": 2.6,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     36.4,
+     41.7,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    },
+    {
+     "at": 1.9,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ]
+  }
+ ]
+}

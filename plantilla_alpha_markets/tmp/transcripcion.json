@@ -1,42 +1,47 @@
 [
  {
-  "a": 0,
-  "b": 4.42,
-  "texto": "Envidia cae cerca de un 7% por un papel que tenía que entregar hoy."
+  "a": 0.01,
+  "b": 6.32,
+  "texto": ""
  },
  {
-  "a": 4.59,
-  "b": 9.68,
-  "texto": "Según Semafor, retrasaría su informe trimestral, el 10-Q que vencía este viernes."
+  "a": 6.55,
+  "b": 12.28,
+  "texto": ""
  },
  {
-  "a": 9.85,
-  "b": 12.1,
-  "texto": "y el motivo, por ahora, se desconoce."
+  "a": 12.59,
+  "b": 16.5,
+  "texto": ""
  },
  {
-  "a": 12.27,
-  "b": 17.14,
-  "texto": "Pero ojo, ya lo había aplazado tras presentar resultados, algo inusual en envidia."
+  "a": 16.87,
+  "b": 22.32,
+  "texto": ""
  },
  {
-  "a": 17.35,
-  "b": 20.9,
-  "texto": "y llega un día después de que Jensen Huang declarase ante el Senado."
+  "a": 22.49,
+  "b": 29.16,
+  "texto": ""
  },
  {
-  "a": 21.15,
-  "b": 23.96,
-  "texto": "El Nasdaq abrió cayendo un 1,6%."
+  "a": 29.35,
+  "b": 30.38,
+  "texto": ""
  },
  {
-  "a": 24.15,
-  "b": 26.38,
-  "texto": "simple trámite o señal de alarma."
+  "a": 30.55,
+  "b": 33.24,
+  "texto": ""
  },
  {
-  "a": 26.59,
-  "b": 31.64,
-  "texto": "Sígueme para no perderte nada de los mercados financieros. Esto es AlphaMarkets."
+  "a": 33.47,
+  "b": 36.14,
+  "texto": ""
+ },
+ {
+  "a": 36.43,
+  "b": 41.68,
+  "texto": ""
  }
 ]

@@ -606,5 +606,21 @@
   "concepto": "Portada diseño alerta: BROADCOM CAE CASI 9%",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-07T14:14:31",
+  "slug": "2026_12_07_adobe_nuevo_ceo_resultados_9_dic",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: ADOBE -35% EN 2026",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-07T14:14:31",
+  "slug": "2026_12_07_adobe_nuevo_ceo_resultados_9_dic",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: ADOBE -35% EN 2026",
+  "tipografia": "",
+  "paleta": ""
  }
 ]
