@@ -41,6 +41,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 (estilo alerta, pub 18:00, Metricool 457991312): 'NVIDIA cae 7%: retrasa su 10-Q (NT 10-Q 4-dic) y admite debilidades materiales en controles internos; NVDA -7,1%, Nasdaq -1,3%, S&P -0,7% a los ~30 min de la apertura lun 7-dic'. Fuentes: Reuters (investing.com/Business Recorder), Yahoo Finance/24-7 Wall St 5-dic, SCMP. Sin logo (estilo alerta). Sin BTC 15 MIN por la tarde (regla v. 4-dic). Candidatas: Fed mié 9-dic, Adobe/Broadcom 9-dic, CPI jue 10-dic, Huang comité Inteligencia 10-dic."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (estilo noticia, pub 19:00, Metricool 458087276): 'NASDAQ -1,5% a mediasesión lun 7-dic; TSLA -10,6%, MU -8%, NVDA -5%; S&P -1%, Dow -0,5%'. Fuentes: AP (Korea Times/NVDaily, 11:22 ET), Upstox/Business Recorder. Omitido Fed (fuentes contradictorias recorte/subida). Logos NVDA+TSLA. Candidatas: Fed mié 9-dic, CPI jue 10-dic, Adobe/Broadcom 9-dic."
   }
  },
  "noticias": [
@@ -102,6 +106,11 @@
   {
    "titular": "Nvidia cae 7%: retrasa 10-Q y admite debilidades en controles internos",
    "hora_pub": "18:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Nasdaq -1,5%: Tesla -10,6%, Micron -8%, Nvidia -5%",
+   "hora_pub": "19:00",
    "tipo": "historia"
   }
  ],
