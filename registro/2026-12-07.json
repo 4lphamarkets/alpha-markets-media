@@ -9,6 +9,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (estilo noticia, pub 09:30, Metricool 457340785): 'La SEC denuncia a Freedom Holding y a su CEO Turlov; FRHC -25% vie 4-dic; deuda con clientes ~4.000M$ (400M$ en 2020)'. Fuentes: SEC LR-26699 (4-dic), StockAnalysis, WealthManagement; cierre -25,4% Raspberry Trades. Sin logo oficial disponible (red bloqueada): insignia tipográfica FRHC. Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 457351856): mismo tema, gancho CEO+cifra, 'ojo' a mitad, cierre en pregunta. Hechos: SEC (denuncia SDNY 4-dic, relief: multas, devolución, veto Turlov), StockAnalysis (empresa lo niega, irá a juicio; FRHC -27% a las 12:56 ET), WealthManagement. Audio 40,1 s, 563 créditos (~52.700 restantes); vídeo 41,2 s (--max 45). Portada subida: nº4 claro editorial (distinta a la de A, oscura con logos). Carpeta Escritorio 2026_12_07_sec_freedom_holding_fraude_ceo (9 archivos). Candidatas sin usar: Fed mié 9-dic 20:00 Madrid (95,6% subida 25pb; ya cubierta en vídeos previos), Microsoft -3,7% por exposición a OpenAI (11% Azure, fuente única), Broadcom/Adobe 9-dic, CPI jue 10-dic."
+  },
+  "10:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (estilo alerta, pub 10:30, Metricool 457401258): 'DOJ: sin pruebas contra Huang/Nvidia'. Hechos: fiscal general Blanche en ABC/NBC/CBS dom 6-dic: sin evidencia de delito de Nvidia ni Huang, pesquisas sobre desvío de chips a China siguen (Bloomberg vía Spokesman 6-dic, BusinessToday 7-dic); NVDA -7,81% cierre vie 4-dic; futuros Nasdaq100 -0,85% lun 7-dic (Investing.com). Imagen revisada, sin logo (estilo alerta no admite). Descartada: Amodei pausa IA (reiteración de sep-2026, no fresca). Candidatas: Fed mié 9-dic (suba 25pb esperada), Broadcom/Adobe 9-dic, CPI jue 10-dic, Toll Brothers tras cierre, SiTime -70% vie (sin causa)."
   }
  },
  "noticias": [
@@ -26,6 +30,11 @@
    "titular": "La SEC acusa de fraude al CEO de Freedom Holding: 4.000 M$",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "DOJ: sin pruebas contra Nvidia ni Huang; NVDA -7,81%",
+   "hora_pub": "10:30",
+   "tipo": "historia"
   }
  ]
 }
