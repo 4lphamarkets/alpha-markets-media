@@ -29,6 +29,10 @@
   "14:00": {
    "estado": "ok",
    "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool 457721991): 'Adobe -35% en 2026; su nuevo CEO Anil Chakravarthy debuta con resultados el mié 9-dic (23:00 Madrid)'. Hechos: Adobe 8-K SEC (CEO desde 1-dic, Narayen presidente ejecutivo), TradingKey 6-dic y Admiral Markets (resultados mié 9-dic tras cierre, call 17:00 ET=23:00 Madrid; guía 4T ingresos 6.800-6.850 M$, BPA 6,30-6,35; noviembre -9,51%; -35% YTD aprox; sin objetivos FY2027). Descartado: -38% YTD (solo una fuente, se dijo 'más de 35%'); 'peor noviembre desde 2008' y opciones ±11% (fuente única). Logo Adobe dibujado (path simple-icons antiguo) por red bloqueada. Audio 41,8 s, 617 créditos (~52.100 restantes); vídeo 43 s (--max 45). Portada subida: nº1 'noticia' con logo Adobe (distinta a la claro editorial del B). Carpeta Escritorio 2026_12_07_adobe_nuevo_ceo_resultados_9_dic (9 archivos). Fix: prep_dinamico.py (IndexError al partir subtítulo) y portadas_tipos.py (hero logo:). Candidatas sin usar: Fed mié 9-dic, Broadcom mié 9-dic, CPI jue 10-dic, Costco 10-dic."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 (estilo noticia, pub 16:00, Metricool 457801219): 'Tesla -8,5% premarket: Tesla y SpaceX no logran acordar condiciones/valoración para fusionarse; SPCX +1,2%, NVDA -4,7%, futuros Nasdaq100 -0,76% (7:15 ET)'. Fuente: Reuters lun 7-dic (MarketScreener, 05:56 EST) + contexto Tesla chair 4-dic (247WallSt, Deccan). Logos TSLA/SPCX oficiales del repo (añadidos a plantilla-historias/assets/icons). Sin cripto. Candidatas: Nvidia retrasa 10-Q y salida de directivos sin controles internos efectivos (Reuters), Eli Lilly retatrutide +1,8%, Cheniere entra en S&P 500 el 21-dic, Fed mié 9-dic, CPI jue."
   }
  },
  "noticias": [
@@ -71,6 +75,11 @@
    "titular": "Adobe -35% en 2026; nuevo CEO debuta con resultados el 9-dic",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Tesla -8,5% premarket tras no acordar fusión con SpaceX",
+   "hora_pub": "16:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
