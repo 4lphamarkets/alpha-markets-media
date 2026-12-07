@@ -49,6 +49,10 @@
   "19:00": {
    "estado": "ok",
    "detalle": "Historia 10 (estilo gigante, pub 20:00, Metricool 458189203): 'Broadcom reporta mié 9-dic tras el cierre; chips IA ~22.000M$ est. Morningstar; consenso 34.900M$ Mott Capital'. Vídeo E (pub 21:00 IG Reel + YT Short, Metricool 458200783): 'Mañana arranca la Fed de Warsh: ¿subir tipos con EEUU perdiendo 6.000 empleos?'. Hechos: FOMC 8-9 dic, decisión mié 9 14:00 ET=20:00 Madrid, Warsh prensa 14:30 ET=20:30 (Yahoo/Reuters 3-dic, StockTitan 7-dic); nóminas nov -6.000, paro 4,0% (Fox Business, StockAnalysis, Stateline 4-dic); 93 economistas Reuters esperan +0,25 de 3,75-4% a 4-4,25% (Yahoo 3-dic, StockTitan 7-dic). Omitido 'segunda subida tras pérdida de empleo desde 1994' (fuente única). Audio 33 s, 556 créditos (~50.900 restantes). Portada subida nº4 claro editorial (el anterior D fue gigante verde); sin foto de Warsh ni logo Fed disponibles, icono banco en otras. Carpeta Escritorio 2026_12_07_fed_warsh_subida_empleo. Candidatas sin usar: CPI jue 10-dic, Costco 10-dic, Micron (Bernstein, fuente única), Samsung/Modexus (fuente única)."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Historias de precios: Cripto hoy (pub 21:30, Metricool 458374170; BTC $47.582 +2,20%, ETH +0,55%, HYPE -7,25%, SOL -4,02%, BNB -2,41%, LIT -10,81%, F&G 3 miedo extremo; CMC 21:20) y Wall Street hoy (pub 21:31, Metricool 458374209; SPX -1,17%, NDX -1,74%, ANT -7,05%, SPCX -1,85%, AMZN +0,21%, GOOGL +1,2%, AAPL +0,75%, NVDA -6,13%, MSFT +1,05%; Investing 21:22). Imágenes revisadas."
   }
  },
  "noticias": [
@@ -126,6 +130,16 @@
    "titular": "Mañana arranca la Fed de Warsh: ¿subir tipos con -6.000 empleos?",
    "hora_pub": "21:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Cripto hoy",
+   "hora_pub": "21:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Wall Street hoy",
+   "hora_pub": "21:31",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
