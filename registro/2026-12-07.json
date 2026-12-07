@@ -5,12 +5,26 @@
   "06:00": {
    "estado": "ok",
    "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 457213968): 'OpenAI factura 50.000 M$ anualizados, -20% vs su previsión; NVDA -7,8%; Anthropic +4,1% récord'. Hechos: WSJ 3-dic, OpenAI cierra nov ~50.000 M$ anualizados, plano 2 meses, ~20% bajo previsión (TheStreet 4-dic, Yahoo Finance vía BusinessToday, CNBC/Bloomberg/SeekingAlpha titulares 4-dic); NVDA cierre vie 4-dic 138,81$ -7,81% (Motley Fool/Yahoo, TheStreet week-ahead 7,8%); ANT cierre vie 4-dic 126,00$ +4,10%, récord, 7ª subida seguida (Motley Fool 5-dic, TheStreet). Omitido Oracle (fuente única). Audio 32,3 s, 470 créditos (~53.300 restantes). Portada propia oscura con logos OpenAI+Anthropic, distinta a la del W3 (foto Huang). Carpeta Escritorio 2026_12_07_openai_ingresos_nvidia_anthropic (3 archivos, 1 portada). Candidatas sin usar: Fed mié 9-dic 14:00 ET; Broadcom/Adobe 9-dic; CPI jue 10-dic; Costco 10-dic."
+  },
+  "09:00": {
+   "estado": "ok",
+   "detalle": "Historia 1 (estilo noticia, pub 09:30, Metricool 457340785): 'La SEC denuncia a Freedom Holding y a su CEO Turlov; FRHC -25% vie 4-dic; deuda con clientes ~4.000M$ (400M$ en 2020)'. Fuentes: SEC LR-26699 (4-dic), StockAnalysis, WealthManagement; cierre -25,4% Raspberry Trades. Sin logo oficial disponible (red bloqueada): insignia tipográfica FRHC. Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 457351856): mismo tema, gancho CEO+cifra, 'ojo' a mitad, cierre en pregunta. Hechos: SEC (denuncia SDNY 4-dic, relief: multas, devolución, veto Turlov), StockAnalysis (empresa lo niega, irá a juicio; FRHC -27% a las 12:56 ET), WealthManagement. Audio 40,1 s, 563 créditos (~52.700 restantes); vídeo 41,2 s (--max 45). Portada subida: nº4 claro editorial (distinta a la de A, oscura con logos). Carpeta Escritorio 2026_12_07_sec_freedom_holding_fraude_ceo (9 archivos). Candidatas sin usar: Fed mié 9-dic 20:00 Madrid (95,6% subida 25pb; ya cubierta en vídeos previos), Microsoft -3,7% por exposición a OpenAI (11% Azure, fuente única), Broadcom/Adobe 9-dic, CPI jue 10-dic."
   }
  },
  "noticias": [
   {
    "titular": "OpenAI -20% vs previsión de ingresos; NVDA -7,8%; Anthropic récord",
    "hora_pub": "09:00",
+   "tipo": "video"
+  },
+  {
+   "titular": "La SEC denuncia a Freedom Holding y su CEO; FRHC -25%",
+   "hora_pub": "09:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "La SEC acusa de fraude al CEO de Freedom Holding: 4.000 M$",
+   "hora_pub": "12:00",
    "tipo": "video"
   }
  ]
