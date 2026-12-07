@@ -1,39 +1,38 @@
 {
- "slug": "2026_12_07_adobe_nuevo_ceo_resultados_9_dic",
- "titulo_seo": "Adobe pierde un 35 % y su nuevo CEO debuta el miércoles: ¿víctima de la IA?",
- "descripcion": "¿Víctima de la IA o castigo exagerado? Adobe pierde más de un 35 % en bolsa en 2026 y el miércoles 9 de diciembre presenta resultados por primera vez con su nuevo CEO.\n\nAnil Chakravarthy es CEO desde el 1 de diciembre y Shantanu Narayen pasa a presidente ejecutivo. Adobe publica el cuarto trimestre fiscal tras el cierre del miércoles (23:00 hora de Madrid) y prevé unos ingresos de entre 6.800 y 6.850 millones de dólares. En noviembre cayó un 9,5 % por el miedo a que la inteligencia artificial erosione su negocio, y todavía no ha dado objetivos para 2027.\n\n¿Víctima de la IA o castigo exagerado? Te leo en comentarios 👇 Mándaselo a quien siga la bolsa de EEUU.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: Adobe (comunicado SEC 8-K), TradingKey, Admiral Markets (6-12-2026).\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_07_tesla_spacex_fin_fusion",
+ "titulo_seo": "Tesla se hunde un 10 % tras romper la fusión con SpaceX: ¿solo era cuestión de precio?",
+ "descripcion": "¿Fusión imposible o solo una cuestión de precio? Tesla cae cerca de un 10 % en el premercado tras anunciar que ha puesto fin a las conversaciones para fusionarse con SpaceX.\n\nSegún el documento presentado hoy lunes 7 de diciembre ante la SEC, los comités especiales de ambas empresas no lograron acordar los términos, incluida la valoración. Elon Musk es consejero delegado de las dos y se apartó de la negociación por conflicto de intereses. Tesla cerró el viernes a 410,65 dólares. Las dos compañías seguirán colaborando en Terafab, su proyecto conjunto de fabricación de chips en Texas.\n\n¿Fusión imposible o solo cuestión de precio? Te leo en comentarios 👇 Mándaselo a quien siga la bolsa de EEUU.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: Tesla (comunicado a la SEC), Fox Business, Electrek (7-12-2026).\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
-  "adobe",
-  "adbe",
+  "tesla",
+  "tsla",
+  "spacex",
+  "elonmusk",
   "wallstreet",
   "bolsa",
   "nasdaq",
-  "ia",
-  "inteligenciaartificial",
-  "resultados",
-  "ceo",
+  "fusion",
   "acciones",
   "mercadosfinancieros",
   "inversiones",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "Adobe resultados",
-  "Anil Chakravarthy",
-  "nuevo CEO Adobe",
-  "ADBE",
-  "9 diciembre"
+  "Tesla SpaceX fusión",
+  "TSLA premercado",
+  "Elon Musk",
+  "Terafab",
+  "7 diciembre"
  ],
  "portada": {
-  "t1": "ADOBE",
-  "t2": "-35% EN 2026",
-  "tag": "MIÉ 9 DIC",
-  "sub": "Debuta su <b>nuevo CEO</b> con resultados",
+  "t1": "TESLA",
+  "t2": "-10% SIN FUSIÓN",
+  "tag": "LUN 7 DIC",
+  "sub": "Se acaba la fusión con <b>SpaceX</b>",
   "rows": [
    {
-    "n": "ADOBE 2026",
-    "s": "EN BOLSA",
-    "p": "-35%",
+    "n": "TESLA",
+    "s": "PREMERCADO",
+    "p": "-10%",
     "c": "",
     "cc": "r"
    }
@@ -49,120 +48,120 @@
  },
  "portada4": {
   "fecha": "7 DIC 2026",
-  "kicker": "ADOBE · ADBE",
-  "fuente": "Adobe · TradingKey · Admiral Markets",
-  "cifra": "-35%",
-  "cifra_unidad": "ADOBE EN BOLSA EN 2026",
-  "pregunta": "¿Víctima de la *IA*?",
-  "sub": "Debuta su <b>nuevo CEO</b> el miércoles 9 con resultados",
+  "kicker": "TESLA · SPACEX",
+  "fuente": "Tesla (SEC) · Fox Business · Electrek",
+  "cifra": "-10%",
+  "cifra_unidad": "TESLA EN PREMERCADO",
+  "pregunta": "¿Solo era cuestión de *precio*?",
+  "sub": "Tesla y SpaceX <b>rompen</b> las conversaciones de fusión",
   "pct": null,
   "antes": {
-   "t": "CEO HASTA 30 NOV",
-   "v": "NARAYEN"
+   "t": "CIERRE VIE 4 DIC",
+   "v": "$410,65"
   },
   "hoy": {
-   "t": "CEO DESDE 1 DIC",
-   "v": "CHAKRAVARTHY"
+   "t": "PREMERCADO LUN 7",
+   "v": "-10%"
   },
-  "versus_pie": "RELEVO EN ADOBE ANTES DE RESULTADOS",
+  "versus_pie": "TESLA TRAS ROMPER CON SPACEX",
   "icono": "down",
-  "pie_icono": "ADOBE · RESULTADOS MIÉ 9 DIC",
-  "frase": "Adobe pierde un 35 % y su nuevo CEO debuta el miércoles",
-  "t1": "ADOBE",
-  "t2": "-35% EN 2026",
+  "pie_icono": "TESLA · SPACEX · LUN 7 DIC",
+  "frase": "Tesla cae un 10 % al romper la fusión con SpaceX",
+  "t1": "TESLA",
+  "t2": "-10% EN PREMERCADO",
   "rows": [
    {
-    "n": "ADOBE 2026",
-    "s": "EN BOLSA",
-    "p": "-35%",
+    "n": "TESLA",
+    "s": "PREMERCADO",
+    "p": "-10%",
     "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
   "noticia": {
-   "hero": "logo:adobe",
-   "titulo": "ADOBE<br>ESTRENA <b>CEO</b>",
-   "sub": "Resultados el miércoles 9 dic · -35% en 2026",
-   "ticker": "★ NOVIEMBRE -9,5 % ★"
+   "hero": "logo:tesla",
+   "titulo": "TESLA <b>ROMPE</b><br>CON SPACEX",
+   "sub": "Sin acuerdo en la valoración · lunes 7 dic",
+   "ticker": "★ TSLA CAE CERCA DE UN 10 % ★"
   },
   "pase": {
-   "top": "CEO HASTA EL 30 NOV",
-   "antes": "NARAYEN",
-   "sello": "RELEVO",
-   "ahora1": "DESDE EL 1 DIC MANDA",
-   "ahora_hl": "CHAKRAVARTHY",
-   "ahora2": "CEO DE ADOBE",
-   "pie": "DEBUTA CON RESULTADOS EL MIÉ 9 DIC",
-   "chip": "ADOBE"
+   "top": "TESLA + SPACEX",
+   "antes": "FUSIÓN",
+   "sello": "CANCELADA",
+   "ahora1": "LOS COMITÉS NO SE PUSIERON DE ACUERDO EN",
+   "ahora_hl": "LA VALORACIÓN",
+   "ahora2": "COMUNICADO A LA SEC",
+   "pie": "SIGUEN JUNTAS EN TERAFAB",
+   "chip": "TESLA"
   },
   "gigante": {
-   "chip": "ADOBE · ADBE",
-   "num": "-35%",
-   "t1": "ADOBE EN BOLSA",
-   "t2": "EN LO QUE VA DE 2026",
+   "chip": "TESLA · TSLA",
+   "num": "-10%",
+   "t1": "TESLA EN PREMERCADO",
+   "t2": "TRAS ROMPER CON SPACEX",
    "stats": [
     [
-     "NOVIEMBRE",
-     "-9,5 %",
-     "PEOR DEL AÑO"
+     "CIERRE VIERNES",
+     "$410,65",
+     "TSLA"
     ],
     [
-     "RESULTADOS",
-     "MIÉ 9 DIC",
-     "23:00 MADRID"
+     "MOTIVO",
+     "VALORACIÓN",
+     "SIN ACUERDO"
     ]
    ],
-   "pie": "TRADINGKEY · ADMIRAL MARKETS",
+   "pie": "TESLA (SEC) · FOX BUSINESS · ELECTREK",
    "color": "#FF4D5A",
-   "coin": "logo:adobe"
+   "coin": "logo:tesla"
   },
   "movil": {
    "dia": "lunes, 7 de diciembre",
-   "hora": "15:30",
+   "hora": "13:30",
    "notifs": [
     {
-     "app": "AGENDA",
-     "t": "MIÉ 9 DIC · 23:00 · RESULTADOS DE ADOBE",
-     "s": "Primer informe con Anil Chakravarthy como CEO",
+     "app": "TESLA · SEC",
+     "t": "FIN DE LAS CONVERSACIONES CON SPACEX",
+     "s": "Sin acuerdo en los términos, incluida la valoración",
      "rojo": true
     },
     {
      "app": "4LPHA MARKETS",
      "cuando": "ahora",
-     "t": "Adobe cayó un 9,5 % en noviembre",
-     "s": "Acumula más de -35 % en 2026"
+     "t": "Tesla cae cerca de un 10 % en premercado",
+     "s": "Musk, CEO de ambas, se apartó de la negociación"
     }
    ],
-   "cierre1": "¿VÍCTIMA",
-   "cierre2": "DE LA IA?"
+   "cierre1": "¿SOLO CUESTIÓN",
+   "cierre2": "DE PRECIO?"
   },
   "ticket": {
-   "tit_rojo": "ADOBE · ADBE",
-   "recibo": "RESULTADOS 4T FISCAL",
+   "tit_rojo": "TESLA · SPACEX",
+   "recibo": "FIN DE LA FUSIÓN",
    "filas": [
     [
      "FECHA",
-     "MIÉ 9 DIC"
+     "LUN 7 DIC"
     ],
     [
-     "HORA",
-     "23:00 MADRID"
+     "DOCUMENTO",
+     "COMUNICADO SEC"
     ],
     [
-     "INGRESOS",
-     "6.800-6.850 M$"
+     "MOTIVO",
+     "VALORACIÓN"
     ],
     [
-     "BPA PREVISTO",
-     "6,30-6,35 $"
+     "TSLA VIE",
+     "$410,65"
     ]
    ],
-   "gran": "-35%",
-   "unidad": "EN 2026",
-   "gran_sub": "ADOBE EN BOLSA",
-   "sello": "NUEVO CEO",
-   "banda": "ADOBE · TRADINGKEY",
+   "gran": "-10%",
+   "unidad": "TESLA PREMERCADO",
+   "gran_sub": "lunes 7 dic",
+   "sello": "HOY",
+   "banda": "FOX BUSINESS · ELECTREK",
    "fs": 80
   }
  }
