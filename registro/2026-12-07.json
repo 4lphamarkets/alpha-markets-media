@@ -21,6 +21,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 (estilo gigante, pub 12:30, Metricool 457546926): 'Trump exige recorte «gigante» de la Fed; mercado ~95% subida 0,25pp el mié 9-dic'. Fuentes: Al Jazeera 6-dic, Yahoo Finance, NBC News, Seoul Economic Daily 7-dic, Tldr/BigGo (prob. 95%). Omitida inflación (fuentes ambiguas). Candidatas: salida 23h trading Nasdaq/NYSE Arca (arrancó dom 6-dic), Toll Brothers resultados lun, Broadcom/Adobe 9-dic, CPI jue."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo noticia, pub 13:30, Metricool 457622808): 'IA encuentra fallos en la criptografía de internet: Anthropic y OpenAI'. Hechos: comunicado conjunto Anthropic 5-dic (debilidades en matemáticas subyacentes, no amenaza inmediata, informado al gobierno EEUU, migración propia a poscuántica en 1S 2027), TechCrunch 5-dic, Axios 5-dic, FreeMalaysiaToday/BleepingComputer 7-dic; cierres vie 4-dic ANT $126,00 +4,1% y NVDA $138,81 -7,8% (del registro 06:00). Sin cripto en la pieza. Logos OpenAI+Anthropic. Candidatas: Broadcom/Adobe 9-dic, Fed mié 9-dic, CPI jue, Toll Brothers."
   }
  },
  "noticias": [
@@ -52,6 +56,11 @@
   {
    "titular": "Trump pide recorte gigante; Fed subiría 0,25pp el 9-dic",
    "hora_pub": "12:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Anthropic y OpenAI hallan fallos en la criptografía de internet; migran en 1S 2027",
+   "hora_pub": "13:30",
    "tipo": "historia"
   }
  ],
