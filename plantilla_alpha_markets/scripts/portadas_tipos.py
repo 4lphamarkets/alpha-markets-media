@@ -36,6 +36,8 @@ def noticia():
         h = f'<div class=fl>{FLAGS[hero[8:]]()}</div>'
     elif hero.startswith('persona:') and _persona(hero[8:]):
         h = f'<div class=fl style="left:130px;top:290px;width:820px;height:500px;transform:rotate(-2deg)"><img src="{_persona(hero[8:])}" style="width:100%;height:100%;object-fit:cover;object-position:50% 25%"></div>'
+    elif hero.startswith('logo:') and os.path.exists(f"{G['D']}/img/logos/{hero[5:]}.png"):
+        h = f'<div class=fl style="left:250px;top:260px;width:580px;height:540px;transform:rotate(-2deg);display:flex;align-items:center;justify-content:center;border-radius:36px"><img src="file://{G["D"]}/img/logos/{hero[5:]}.png" style="width:100%;height:100%;object-fit:contain"></div>'
     else:
         h = f'<div class=fl style="border:none;background:none;box-shadow:none;left:140px;top:250px;width:800px;height:540px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))">{ms.icon(P.get("icono", "warning"), 540, -4)}</div>'
     tit = N.get('titulo')
@@ -95,6 +97,7 @@ def gigante():
     base = (P.get('kicker', '') + P.get('cifra_unidad', '')).lower()
     col = Q.get('color') or ('#F7931A' if ('bitcoin' in base or 'btc' in base) else '#34F5B0')
     coin = ''
+    if str(Q.get('coin','')).startswith('logo:'): coin = f'<div class=coin style="opacity:.16"><img src="file://{D}/img/logos/{Q["coin"][5:]}.png" width=1300></div>'
     if (Q.get('coin') or ('btc' if col == '#F7931A' else '')) == 'btc':
         svg = open(f'{D}/img/bitcoin.svg').read().replace('<svg', f'<svg width="1400" height="1400" fill="{col}"', 1)
         coin = f'<div class=coin>{svg}</div>'

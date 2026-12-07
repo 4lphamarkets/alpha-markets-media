@@ -31,7 +31,7 @@ def partir(text):
         cur.append(w)
     if cur: out.append(cur)
     # evita un trozo final de 1 palabra corta
-    if len(out) > 1 and len(out[-1]) == 1 and plain(out[-1]) <= 4: out[-2] += out.pop()
+    if len(out) > 1 and len(out[-1]) == 1 and plain(out[-1]) <= 4: _l = out.pop(); out[-1] += _l
     res, ab = [], None
     for ws in out:   # las marcas * # ^ se cierran dentro de cada trozo
         t = ' '.join(ws)

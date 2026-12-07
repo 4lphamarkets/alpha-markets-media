@@ -1,155 +1,169 @@
 {
- "slug": "2026_12_04_broadcom_resultados_9_dic_fed",
- "titulo_seo": "Broadcom cae casi un 9% y presenta resultados el miércoles 9 de diciembre",
- "descripcion": "¿Calmarán las cuentas de Broadcom a la IA, o la hundirán más? Broadcom cae casi un 9% hoy y el miércoles 9 de diciembre presenta resultados 📉\n\nLas opciones apuntan a un movimiento de alrededor del 10%, al alza o a la baja (TipRanks, CMC Markets). El consenso espera unos 34.900 millones de dólares de ingresos, casi el doble que hace un año, y un beneficio de unos 3,83 dólares por acción.\n\nEl mismo miércoles 9 decide la Fed, con una subida de tipos de 25 puntos básicos casi descontada (Reuters). Hoy, tras el informe del Wall Street Journal sobre los ingresos de OpenAI, los chips de IA lideran la caída del Nasdaq: Nvidia -8,1%, AMD -8,9%, Nasdaq Composite -2,4% (Investing.com, 19:05 hora de Madrid).\n\n¿Calmarán o hundirán? Te leo en comentarios 👇 Mándaselo a quien siga la IA en bolsa.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_07_adobe_nuevo_ceo_resultados_9_dic",
+ "titulo_seo": "Adobe pierde un 35 % y su nuevo CEO debuta el miércoles: ¿víctima de la IA?",
+ "descripcion": "¿Víctima de la IA o castigo exagerado? Adobe pierde más de un 35 % en bolsa en 2026 y el miércoles 9 de diciembre presenta resultados por primera vez con su nuevo CEO.\n\nAnil Chakravarthy es CEO desde el 1 de diciembre y Shantanu Narayen pasa a presidente ejecutivo. Adobe publica el cuarto trimestre fiscal tras el cierre del miércoles (23:00 hora de Madrid) y prevé unos ingresos de entre 6.800 y 6.850 millones de dólares. En noviembre cayó un 9,5 % por el miedo a que la inteligencia artificial erosione su negocio, y todavía no ha dado objetivos para 2027.\n\n¿Víctima de la IA o castigo exagerado? Te leo en comentarios 👇 Mándaselo a quien siga la bolsa de EEUU.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: Adobe (comunicado SEC 8-K), TradingKey, Admiral Markets (6-12-2026).\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
-  "broadcom",
-  "avgo",
+  "adobe",
+  "adbe",
   "wallstreet",
-  "nasdaq",
   "bolsa",
+  "nasdaq",
+  "ia",
   "inteligenciaartificial",
-  "fed",
-  "nvidia",
-  "chips",
+  "resultados",
+  "ceo",
+  "acciones",
   "mercadosfinancieros",
   "inversiones",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "Broadcom resultados",
-  "Broadcom 9 diciembre",
-  "Broadcom cae",
-  "Fed 9 diciembre",
-  "chips IA caen"
+  "Adobe resultados",
+  "Anil Chakravarthy",
+  "nuevo CEO Adobe",
+  "ADBE",
+  "9 diciembre"
  ],
  "portada": {
-  "t1": "BROADCOM",
-  "t2": "CAE CASI 9%",
+  "t1": "ADOBE",
+  "t2": "-35% EN 2026",
   "tag": "MIÉ 9 DIC",
-  "sub": "Resultados el <b>miércoles 9</b>: ±10% en juego",
+  "sub": "Debuta su <b>nuevo CEO</b> con resultados",
   "rows": [
    {
-    "n": "AVGO",
-    "s": "HOY",
-    "p": "",
-    "c": "-8,8 %",
+    "n": "ADOBE 2026",
+    "s": "EN BOLSA",
+    "p": "-35%",
+    "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
+  "iconos": [
+   "down"
+  ],
   "estilos": [
    "gigante",
    "alerta"
   ]
  },
  "portada4": {
-  "fecha": "4 DIC 2026",
-  "kicker": "BROADCOM · AVGO",
-  "fuente": "TipRanks · CMC Markets · Reuters",
-  "cifra": "±10%",
-  "cifra_unidad": "MOVIMIENTO ESPERADO",
-  "pregunta": "¿*Calma* o más caídas para la IA?",
-  "sub": "Broadcom cae casi un <b>9%</b> hoy y presenta resultados el <b>miércoles 9</b>, el mismo día que decide la Fed",
+  "fecha": "7 DIC 2026",
+  "kicker": "ADOBE · ADBE",
+  "fuente": "Adobe · TradingKey · Admiral Markets",
+  "cifra": "-35%",
+  "cifra_unidad": "ADOBE EN BOLSA EN 2026",
+  "pregunta": "¿Víctima de la *IA*?",
+  "sub": "Debuta su <b>nuevo CEO</b> el miércoles 9 con resultados",
   "pct": null,
   "antes": {
-   "t": "AVGO · CIERRE JUE",
-   "v": "344 $"
+   "t": "CEO HASTA 30 NOV",
+   "v": "NARAYEN"
   },
   "hoy": {
-   "t": "AVGO · HOY 19:10",
-   "v": "314 $"
+   "t": "CEO DESDE 1 DIC",
+   "v": "CHAKRAVARTHY"
   },
-  "versus_pie": "BROADCOM -8,8 % · RESULTADOS MIÉ 9 DIC",
-  "icono": "warning",
-  "pie_icono": "BROADCOM · RESULTADOS 9 DIC",
-  "frase": "Broadcom cae casi un 9% antes de sus resultados",
-  "t1": "BROADCOM",
-  "t2": "CAE CASI 9%",
+  "versus_pie": "RELEVO EN ADOBE ANTES DE RESULTADOS",
+  "icono": "down",
+  "pie_icono": "ADOBE · RESULTADOS MIÉ 9 DIC",
+  "frase": "Adobe pierde un 35 % y su nuevo CEO debuta el miércoles",
+  "t1": "ADOBE",
+  "t2": "-35% EN 2026",
   "rows": [
    {
-    "n": "AVGO",
-    "s": "HOY",
-    "p": "$314",
-    "c": "-8,8 %",
+    "n": "ADOBE 2026",
+    "s": "EN BOLSA",
+    "p": "-35%",
+    "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
   "noticia": {
-   "hero": "icono",
-   "titulo": "BROADCOM<br>PRESENTA <b>RESULTADOS</b>",
-   "sub": "Miércoles 9 dic · ±10 % esperado",
-   "ticker": "★ AVGO -8,8% HOY · FED EL MISMO DÍA ★"
+   "hero": "logo:adobe",
+   "titulo": "ADOBE<br>ESTRENA <b>CEO</b>",
+   "sub": "Resultados el miércoles 9 dic · -35% en 2026",
+   "ticker": "★ NOVIEMBRE -9,5 % ★"
+  },
+  "pase": {
+   "top": "CEO HASTA EL 30 NOV",
+   "antes": "NARAYEN",
+   "sello": "RELEVO",
+   "ahora1": "DESDE EL 1 DIC MANDA",
+   "ahora_hl": "CHAKRAVARTHY",
+   "ahora2": "CEO DE ADOBE",
+   "pie": "DEBUTA CON RESULTADOS EL MIÉ 9 DIC",
+   "chip": "ADOBE"
   },
   "gigante": {
-   "chip": "BROADCOM · AVGO",
-   "num": "±10%",
-   "t1": "MOVIMIENTO QUE",
-   "t2": "APUNTAN LAS OPCIONES",
+   "chip": "ADOBE · ADBE",
+   "num": "-35%",
+   "t1": "ADOBE EN BOLSA",
+   "t2": "EN LO QUE VA DE 2026",
    "stats": [
     [
-     "AVGO HOY",
-     "-8,8 %",
-     "19:10 MADRID"
+     "NOVIEMBRE",
+     "-9,5 %",
+     "PEOR DEL AÑO"
     ],
     [
      "RESULTADOS",
      "MIÉ 9 DIC",
-     "+ FED"
+     "23:00 MADRID"
     ]
    ],
-   "pie": "TIPRANKS · CMC MARKETS",
+   "pie": "TRADINGKEY · ADMIRAL MARKETS",
    "color": "#FF4D5A",
-   "coin": "btc"
+   "coin": "logo:adobe"
   },
   "movil": {
-   "dia": "viernes, 4 de diciembre",
-   "hora": "19:10",
+   "dia": "lunes, 7 de diciembre",
+   "hora": "15:30",
    "notifs": [
     {
-     "app": "4LPHA MARKETS",
-     "cuando": "ahora",
-     "t": "AVGO cae casi un 9% hoy",
-     "s": "Resultados el miércoles 9 · ±10% esperado",
+     "app": "AGENDA",
+     "t": "MIÉ 9 DIC · 23:00 · RESULTADOS DE ADOBE",
+     "s": "Primer informe con Anil Chakravarthy como CEO",
      "rojo": true
     },
     {
-     "app": "FED",
-     "t": "Decisión de tipos el miércoles 9",
-     "s": "Subida de 25 pb casi descontada"
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "Adobe cayó un 9,5 % en noviembre",
+     "s": "Acumula más de -35 % en 2026"
     }
    ],
-   "cierre1": "¿CALMA",
-   "cierre2": "O CAÍDAS?"
+   "cierre1": "¿VÍCTIMA",
+   "cierre2": "DE LA IA?"
   },
   "ticket": {
-   "tit_rojo": "BROADCOM",
-   "recibo": "BROADCOM · AVGO",
+   "tit_rojo": "ADOBE · ADBE",
+   "recibo": "RESULTADOS 4T FISCAL",
    "filas": [
     [
-     "RESULTADOS",
+     "FECHA",
      "MIÉ 9 DIC"
     ],
     [
-     "INGRESOS ESP.",
-     "34.900 M$"
+     "HORA",
+     "23:00 MADRID"
     ],
     [
-     "EPS ESP.",
-     "3,83 $"
+     "INGRESOS",
+     "6.800-6.850 M$"
     ],
     [
-     "AVGO HOY",
-     "-8,8 %"
+     "BPA PREVISTO",
+     "6,30-6,35 $"
     ]
    ],
-   "gran": "±10%",
-   "unidad": "MOVIMIENTO ESPERADO",
-   "gran_sub": "según las opciones",
-   "sello": "MIÉ 9 DIC",
-   "banda": "BROADCOM · AVGO",
-   "fs": 90
+   "gran": "-35%",
+   "unidad": "EN 2026",
+   "gran_sub": "ADOBE EN BOLSA",
+   "sello": "NUEVO CEO",
+   "banda": "ADOBE · TRADINGKEY",
+   "fs": 80
   }
  }
 }
