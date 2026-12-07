@@ -17,6 +17,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Historia 3 = BTC 15 MIN (única del día; pub 11:30, Metricool 457471988). BTC $47.837 a las 09:00 -> $47.937 a las 11:04 (+0,21%); máx 6h $48.651, mín $47.118, 24h +7,57%. Datos CoinMarketCap 11:04 Madrid."
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 (estilo gigante, pub 12:30, Metricool 457546926): 'Trump exige recorte «gigante» de la Fed; mercado ~95% subida 0,25pp el mié 9-dic'. Fuentes: Al Jazeera 6-dic, Yahoo Finance, NBC News, Seoul Economic Daily 7-dic, Tldr/BigGo (prob. 95%). Omitida inflación (fuentes ambiguas). Candidatas: salida 23h trading Nasdaq/NYSE Arca (arrancó dom 6-dic), Toll Brothers resultados lun, Broadcom/Adobe 9-dic, CPI jue."
   }
  },
  "noticias": [
@@ -44,6 +48,11 @@
    "titular": "BITCOIN 15 MIN: +0,21% desde las 09:00",
    "hora_pub": "11:30",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Trump pide recorte gigante; Fed subiría 0,25pp el 9-dic",
+   "hora_pub": "12:30",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
