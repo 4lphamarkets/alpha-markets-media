@@ -45,6 +45,10 @@
   "18:00": {
    "estado": "ok",
    "detalle": "Historia 9 (estilo noticia, pub 19:00, Metricool 458087276): 'NASDAQ -1,5% a mediasesión lun 7-dic; TSLA -10,6%, MU -8%, NVDA -5%; S&P -1%, Dow -0,5%'. Fuentes: AP (Korea Times/NVDaily, 11:22 ET), Upstox/Business Recorder. Omitido Fed (fuentes contradictorias recorte/subida). Logos NVDA+TSLA. Candidatas: Fed mié 9-dic, CPI jue 10-dic, Adobe/Broadcom 9-dic."
+  },
+  "19:00": {
+   "estado": "parcial",
+   "detalle": "Historia 10 (estilo gigante, pub 20:00, Metricool 458189203): 'Broadcom reporta mié 9-dic tras el cierre; chips IA ~22.000M$ (est. Morningstar); consenso ingresos 34.900M$ (Mott Capital 4-dic)'. Fuentes: Morningstar, Mott Capital/CMC, Yahoo Finance live 7-dic. Vídeo E pendiente."
   }
  },
  "noticias": [
@@ -111,6 +115,11 @@
   {
    "titular": "Nasdaq -1,5%: Tesla -10,6%, Micron -8%, Nvidia -5%",
    "hora_pub": "19:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Broadcom reporta el 9-dic tras el cierre",
+   "hora_pub": "20:00",
    "tipo": "historia"
   }
  ],
