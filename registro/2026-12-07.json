@@ -1,0 +1,17 @@
+{
+ "fecha": "2026-12-07",
+ "modo": "bolsa EEUU (lunes)",
+ "huecos": {
+  "06:00": {
+   "estado": "ok",
+   "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 457213968): 'OpenAI factura 50.000 M$ anualizados, -20% vs su previsión; NVDA -7,8%; Anthropic +4,1% récord'. Hechos: WSJ 3-dic, OpenAI cierra nov ~50.000 M$ anualizados, plano 2 meses, ~20% bajo previsión (TheStreet 4-dic, Yahoo Finance vía BusinessToday, CNBC/Bloomberg/SeekingAlpha titulares 4-dic); NVDA cierre vie 4-dic 138,81$ -7,81% (Motley Fool/Yahoo, TheStreet week-ahead 7,8%); ANT cierre vie 4-dic 126,00$ +4,10%, récord, 7ª subida seguida (Motley Fool 5-dic, TheStreet). Omitido Oracle (fuente única). Audio 32,3 s, 470 créditos (~53.300 restantes). Portada propia oscura con logos OpenAI+Anthropic, distinta a la del W3 (foto Huang). Carpeta Escritorio 2026_12_07_openai_ingresos_nvidia_anthropic (3 archivos, 1 portada). Candidatas sin usar: Fed mié 9-dic 14:00 ET; Broadcom/Adobe 9-dic; CPI jue 10-dic; Costco 10-dic."
+  }
+ },
+ "noticias": [
+  {
+   "titular": "OpenAI -20% vs previsión de ingresos; NVDA -7,8%; Anthropic récord",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ]
+}
