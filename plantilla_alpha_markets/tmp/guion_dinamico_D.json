@@ -1,397 +1,387 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "NVIDIA · 10-Q",
+ "tag": "TESLA · SPACEX",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "NVIDIA · 10-Q",
+   "tag": "TESLA · SPACEX",
+   "mood": "red",
    "comps": [
     {
      "type": "logo",
-     "src": "img/logos/nvidia.png",
-     "size": 300,
-     "y": 330,
-     "at": 0.1,
-     "enter": "pop"
+     "src": "img/logos/tesla.png",
+     "size": 330,
+     "x": 300,
+     "y": 300,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "logo",
+     "src": "img/logos/spacex.png",
+     "size": 330,
+     "x": 780,
+     "y": 300,
+     "at": 0.3,
+     "enter": "zoom"
     },
     {
      "type": "odo",
-     "value": "-7",
-     "suffix": "%",
-     "size": 250,
-     "y": 700,
-     "at": 0.3,
-     "color": "#ff4d5a",
-     "label": "NVDA · HOY"
+     "value": "10",
+     "prefix": "-",
+     "suffix": " %",
+     "size": 230,
+     "y": 760,
+     "at": 0.4,
+     "color": "#FF4655",
+     "label": "TESLA EN PREMERCADO",
+     "dur": 1.8
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 220,
+     "x": 850,
+     "y": 900,
+     "at": 2.6,
+     "enter": "slam"
     },
     {
      "type": "stamp",
-     "text": "ENTREGA: HOY",
-     "tone": "gold",
-     "size": 84,
-     "y": 1080,
-     "at": 2.7,
+     "text": "FUSIÓN CANCELADA",
+     "tone": "red",
+     "size": 92,
+     "y": 1170,
+     "at": 3.8,
      "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.8,
+     "type": "crash",
+     "dur": 1.6,
+     "text": "SIN FUSIÓN"
     }
    ],
    "segs": [
     [
-     0.1,
-     4.4,
-     "*Nvidia* cae cerca de un #7%# por un papel que tenía que entregar *hoy*."
+     0.37,
+     3.44,
+     "*Tesla* se hunde casi un #10 %# en premercado"
+    ],
+    [
+     3.55,
+     5.76,
+     "¡Adiós a la #fusión# con *SpaceX*!"
     ]
-   ],
-   "mood": "red",
-   "fx": [
-    {
-     "at": 0.2,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.06
-    },
-    {
-     "at": 1.6,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 8
-    },
-    {
-     "at": 3.0,
-     "type": "flash",
-     "color": "#ff4d5a",
-     "a": 0.25
-    }
    ]
   },
   {
    "id": "s2",
-   "a": 4.5,
-   "tag": "SEMAFOR · 10-Q",
+   "a": 5.9,
+   "tag": "8-K ANTE LA SEC",
+   "mood": "red",
    "comps": [
     {
      "type": "icon",
      "name": "doc",
-     "size": 380,
-     "x": 420,
-     "y": 330,
-     "at": 0.1,
-     "enter": "left",
+     "size": 330,
+     "y": 310,
+     "at": 0.05,
+     "enter": "pop",
      "anim": "wiggle"
     },
     {
-     "type": "icon",
-     "name": "clock",
-     "size": 230,
-     "x": 860,
-     "y": 420,
+     "type": "stamp",
+     "text": "ANTE LA SEC",
+     "tone": "white",
+     "size": 88,
+     "y": 760,
      "at": 1.0,
-     "enter": "spin"
+     "rot": -2
+    },
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 280,
+     "y": 900,
+     "at": 3.2,
+     "enter": "slam"
     },
     {
      "type": "stamp",
-     "text": "VENCÍA ESTE VIERNES",
+     "text": "SIN ACUERDO: VALORACIÓN",
      "tone": "red",
-     "size": 78,
-     "y": 820,
-     "at": 1.8,
-     "rot": -3
-    },
-    {
-     "type": "ticker",
-     "text": "SEMAFOR · INFORME TRIMESTRAL",
-     "y": 1230,
-     "at": 3.4
+     "size": 64,
+     "y": 1220,
+     "at": 5.2,
+     "rot": 2
     },
     {
      "type": "icon",
-     "name": "eye",
-     "size": 200,
-     "x": 200,
-     "y": 1000,
-     "at": 2.6,
-     "enter": "pop"
+     "name": "bolt",
+     "size": 150,
+     "x": 180,
+     "y": 420,
+     "at": 3.9,
+     "enter": "pop",
+     "anim": "bob"
     }
    ],
    "segs": [
     [
-     4.6,
-     9.7,
-     "Según *Semafor*, retrasaría su informe trimestral, el *10-Q*, que vencía este *viernes*."
+     5.92,
+     8.24,
+     "Tesla lo confirma *ante la SEC*"
+    ],
+    [
+     8.32,
+     11.76,
+     "Los *comités especiales* no se pusieron de acuerdo"
+    ],
+    [
+     11.8,
+     14.4,
+     "en los términos, incluida la #valoración#"
     ]
    ],
-   "mood": "red",
    "fx": [
     {
-     "at": 0.1,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.2
-    },
-    {
-     "at": 2.5,
+     "at": 4.0,
      "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.07
-    },
-    {
-     "at": 4.2,
-     "type": "shake",
      "dur": 0.4,
-     "amp": 8
+     "amt": 0.05
     }
    ]
   },
   {
    "id": "s3",
-   "a": 9.8,
-   "tag": "MOTIVO: ¿?",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "question",
-     "size": 420,
-     "y": 330,
-     "at": 0.1,
-     "enter": "pop",
-     "anim": "bob"
-    },
-    {
-     "type": "stamp",
-     "text": "MOTIVO DESCONOCIDO",
-     "tone": "red",
-     "size": 80,
-     "y": 900,
-     "at": 0.8,
-     "rot": -3
-    }
-   ],
-   "segs": [
-    [
-     9.85,
-     12.15,
-     "Y el *motivo*, por ahora, #se desconoce#."
-    ]
-   ],
-   "mood": "red",
-   "fx": [
-    {
-     "at": 0.3,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 8
-    }
-   ]
-  },
-  {
-   "id": "s4",
-   "a": 12.2,
-   "tag": "YA LO APLAZÓ",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "warning",
-     "size": 340,
-     "x": 330,
-     "y": 340,
-     "at": 0.1,
-     "enter": "down"
-    },
-    {
-     "type": "stamp",
-     "text": "YA APLAZADO",
-     "tone": "gold",
-     "size": 90,
-     "y": 790,
-     "at": 0.7,
-     "rot": -3
-    },
-    {
-     "type": "card",
-     "text": "Lo habitual: *el mismo día* que los resultados",
-     "size": 58,
-     "y": 1000,
-     "at": 2.7,
-     "tone": "g"
-    }
-   ],
-   "segs": [
-    [
-     12.27,
-     17.2,
-     "Pero *ojo*: ya lo había #aplazado# tras presentar resultados, algo *inusual* en Nvidia."
-    ]
-   ],
+   "a": 14.5,
+   "tag": "ELON MUSK",
    "mood": "gold",
-   "fx": [
-    {
-     "at": 0.2,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.07
-    },
-    {
-     "at": 2.6,
-     "type": "flash",
-     "color": "#ffd24a",
-     "a": 0.25
-    }
-   ]
-  },
-  {
-   "id": "s5",
-   "a": 17.3,
-   "tag": "SENADO · JUEVES",
    "comps": [
     {
-     "type": "photo",
-     "src": "img/personas/jensen_huang.png",
-     "size": 560,
+     "type": "headline",
+     "text": "ELON MUSK",
+     "size": 150,
      "y": 330,
-     "at": 0.1,
-     "enter": "pop",
-     "ring": "#34F5B0",
-     "pos": "50% 20%"
-    },
-    {
-     "type": "icon",
-     "name": "bank",
-     "size": 250,
-     "x": 860,
-     "y": 420,
-     "at": 1.2,
-     "enter": "right"
-    },
-    {
-     "type": "stamp",
-     "text": "SENADO · JUE 3 DIC",
-     "tone": "gold",
-     "size": 80,
-     "y": 960,
-     "at": 2.0,
-     "rot": -3
-    }
-   ],
-   "segs": [
-    [
-     17.35,
-     20.95,
-     "Y llega un día después de que *Jensen Huang* declarase ante el *Senado*."
-    ]
-   ],
-   "mood": "gold",
-   "fx": [
-    {
-     "at": 0.2,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.06
-    }
-   ]
-  },
-  {
-   "id": "s6",
-   "a": 21.1,
-   "tag": "NASDAQ",
-   "comps": [
-    {
-     "type": "odo",
-     "value": "-1,6",
-     "suffix": "%",
-     "size": 230,
-     "y": 330,
-     "at": 0.1,
-     "color": "#ff4d5a",
-     "label": "NASDAQ · APERTURA"
+     "at": 0.1
     },
     {
      "type": "vs",
      "a": {
-      "label": "CIERRE JUEVES",
-      "value": "24.773",
-      "sub": "NASDAQ COMPOSITE",
-      "tone": "green"
+      "label": "CEO DE",
+      "value": "TESLA",
+      "sub": "",
+      "tone": "g"
      },
      "b": {
-      "label": "APERTURA HOY",
-      "value": "24.380",
-      "sub": "NASDAQ COMPOSITE",
-      "tone": "red"
+      "label": "CEO DE",
+      "value": "SPACEX",
+      "sub": "",
+      "tone": "g"
      },
-     "y": 740,
-     "at": 0.9
+     "y": 700,
+     "at": 1.4,
+     "size": 50
+    },
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 240,
+     "y": 1020,
+     "at": 3.6,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "APARTADO: CONFLICTO DE INTERESES",
+     "tone": "gold",
+     "size": 54,
+     "y": 1260,
+     "at": 4.4,
+     "rot": -2
     }
    ],
    "segs": [
     [
-     21.15,
-     24.0,
-     "El *Nasdaq* abrió cayendo un #1,6%#."
+     14.48,
+     17.36,
+     "Ojo: *Elon Musk* es CEO de #ambas#"
+    ],
+    [
+     17.44,
+     20.72,
+     "y se apartó por ^conflicto de intereses^"
     ]
-   ],
-   "mood": "red",
-   "fx": [
-    {
-     "at": 1.2,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 8
-    }
    ]
   },
   {
-   "id": "s7",
-   "a": 24.1,
-   "tag": "¿ALARMA?",
+   "id": "s4",
+   "a": 20.8,
+   "tag": "TSLA · VIERNES",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/tesla.png",
+     "size": 240,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop"
+    },
+    {
+     "type": "odo",
+     "value": "410,65",
+     "prefix": "$",
+     "size": 210,
+     "y": 700,
+     "at": 0.3,
+     "color": "#fff",
+     "label": "CIERRE DEL VIERNES",
+     "dur": 2.0
+    },
+    {
+     "type": "candles",
+     "trend": "dip",
+     "style": "candles",
+     "title": "TSLA · JUE→VIE",
+     "n": 24,
+     "dur": 2.4,
+     "h": 330,
+     "w": 900,
+     "y": 1000,
+     "at": 1.0,
+     "price0": 424.76,
+     "price1": 410.65
+    }
+   ],
+   "segs": [
+    [
+     20.8,
+     24.16,
+     "El viernes *Tesla* cerró en ^410 dólares^"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 24.25,
+   "tag": "TERAFAB",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 320,
+     "y": 310,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "headline",
+     "text": "TERAFAB",
+     "size": 160,
+     "y": 720,
+     "at": 0.5
+    },
+    {
+     "type": "stamp",
+     "text": "CHIPS · TEXAS",
+     "tone": "green",
+     "size": 84,
+     "y": 1060,
+     "at": 1.8,
+     "rot": -2
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    }
+   ],
+   "segs": [
+    [
+     24.25,
+     25.12,
+     "Pero *seguirán juntas*"
+    ],
+    [
+     25.2,
+     27.76,
+     "en *Terafab*, su proyecto de chips en Texas"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 28.1,
+   "tag": "¿Y AHORA?",
+   "mood": "gold",
    "comps": [
     {
      "type": "icon",
      "name": "question",
-     "size": 330,
-     "y": 340,
+     "size": 400,
+     "y": 320,
      "at": 0.1,
-     "enter": "pop",
-     "anim": "wiggle"
+     "enter": "zoom",
+     "anim": "pulse"
     },
     {
-     "type": "stamp",
-     "text": "¿TRÁMITE O ALARMA?",
-     "tone": "gold",
-     "size": 84,
-     "y": 800,
-     "at": 0.7,
-     "rot": -3
+     "type": "headline",
+     "text": "¿SOLO PRECIO?",
+     "size": 120,
+     "y": 860,
+     "at": 1.2
+    },
+    {
+     "type": "logo",
+     "src": "img/logos/spacex.png",
+     "size": 230,
+     "x": 300,
+     "y": 1100,
+     "at": 2.0,
+     "enter": "pop"
+    },
+    {
+     "type": "logo",
+     "src": "img/logos/tesla.png",
+     "size": 230,
+     "x": 780,
+     "y": 1100,
+     "at": 2.3,
+     "enter": "pop"
     }
    ],
    "segs": [
     [
-     24.15,
-     26.45,
-     "¿Simple *trámite* o señal de #alarma#?"
+     28.16,
+     31.36,
+     "¿Fusión #imposible# o solo cuestión de *precio*?"
     ]
-   ],
-   "fx": [
-    {
-     "at": 0.1,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.2
-    }
    ]
   },
   {
-   "id": "s8",
-   "a": 26.55,
+   "id": "s7",
+   "a": 31.4,
    "tag": "4LPHA MARKETS",
+   "tagTone": "g",
    "comps": [
     {
-     "type": "coin",
-     "sym": "usd",
-     "size": 280,
-     "y": 340,
+     "type": "icon",
+     "name": "up",
+     "size": 300,
+     "y": 330,
      "at": 0.1,
-     "mode": "float",
-     "enter": "pop"
+     "enter": "pop",
+     "anim": "bob"
     },
     {
      "type": "follow",
@@ -405,35 +395,44 @@
      "at": 1.2
     },
     {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1180,
+     "at": 2.6,
+     "rot": -2
+    },
+    {
      "type": "icon",
-     "name": "rocket",
-     "size": 200,
-     "x": 850,
-     "y": 380,
-     "at": 3.3,
+     "name": "bolt",
+     "size": 170,
+     "x": 180,
+     "y": 420,
+     "at": 1.8,
      "enter": "pop",
      "anim": "bob"
     }
    ],
    "segs": [
     [
-     26.6,
-     31.7,
+     31.44,
+     36.9,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
    ],
    "fx": [
     {
-     "at": 1.2,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.05
-    },
-    {
      "at": 3.6,
      "type": "flash",
      "color": "#34F5B0",
      "a": 0.3
+    },
+    {
+     "at": 1.9,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
     }
    ]
   }

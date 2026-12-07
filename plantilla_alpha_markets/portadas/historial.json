@@ -622,5 +622,21 @@
   "concepto": "Portada diseño alerta: ADOBE -35% EN 2026",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-07T16:14:26",
+  "slug": "2026_12_07_tesla_spacex_fin_fusion",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: TESLA -10% SIN FUSIÓN",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-07T16:14:26",
+  "slug": "2026_12_07_tesla_spacex_fin_fusion",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: TESLA -10% SIN FUSIÓN",
+  "tipografia": "",
+  "paleta": ""
  }
 ]
