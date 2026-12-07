@@ -638,5 +638,21 @@
   "concepto": "Portada diseño alerta: TESLA -10% SIN FUSIÓN",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-07T19:18:33",
+  "slug": "2026_12_07_fed_warsh_subida_empleo",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: LA FED SUBE CON -6.000 EMPLEOS",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-07T19:18:33",
+  "slug": "2026_12_07_fed_warsh_subida_empleo",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: LA FED SUBE CON -6.000 EMPLEOS",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

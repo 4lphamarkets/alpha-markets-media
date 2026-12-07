@@ -1,167 +1,167 @@
 {
- "slug": "2026_12_07_tesla_spacex_fin_fusion",
- "titulo_seo": "Tesla se hunde un 10 % tras romper la fusión con SpaceX: ¿solo era cuestión de precio?",
- "descripcion": "¿Fusión imposible o solo una cuestión de precio? Tesla cae cerca de un 10 % en el premercado tras anunciar que ha puesto fin a las conversaciones para fusionarse con SpaceX.\n\nSegún el documento presentado hoy lunes 7 de diciembre ante la SEC, los comités especiales de ambas empresas no lograron acordar los términos, incluida la valoración. Elon Musk es consejero delegado de las dos y se apartó de la negociación por conflicto de intereses. Tesla cerró el viernes a 410,65 dólares. Las dos compañías seguirán colaborando en Terafab, su proyecto conjunto de fabricación de chips en Texas.\n\n¿Fusión imposible o solo cuestión de precio? Te leo en comentarios 👇 Mándaselo a quien siga la bolsa de EEUU.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: Tesla (comunicado a la SEC), Fox Business, Electrek (7-12-2026).\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_07_fed_warsh_subida_empleo",
+ "titulo_seo": "Mañana arranca la Fed de Warsh: ¿subir tipos con EEUU perdiendo empleo?",
+ "descripcion": "¿Subir tipos con el empleo cayendo? Mañana martes 8 de diciembre arranca la reunión de la Fed de Kevin Warsh y la decisión llega el miércoles 9 a las 20:00 (hora de Madrid); Warsh habla a las 20:30.\n\nEEUU perdió 6.000 empleos en noviembre (BLS, 4 de diciembre) y aun así los 93 economistas de la encuesta de Reuters esperan una subida de 0,25 puntos: de 3,75-4 % a 4-4,25 %.\n\n¿Acierto o error de la Fed? Te leo en comentarios 👇 Mándaselo a quien siga la bolsa de EEUU.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: Reuters (vía Yahoo Finance y StockTitan), BLS (Fox Business, StockAnalysis), 3 y 7-12-2026.\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
-  "tesla",
-  "tsla",
-  "spacex",
-  "elonmusk",
+  "fed",
+  "warsh",
+  "tiposdeinteres",
   "wallstreet",
   "bolsa",
+  "empleo",
   "nasdaq",
-  "fusion",
-  "acciones",
+  "sp500",
   "mercadosfinancieros",
   "inversiones",
+  "economia",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "Tesla SpaceX fusión",
-  "TSLA premercado",
-  "Elon Musk",
-  "Terafab",
-  "7 diciembre"
+  "Fed Warsh",
+  "subida de tipos",
+  "empleo EEUU noviembre",
+  "9 diciembre",
+  "Reuters economistas"
  ],
  "portada": {
-  "t1": "TESLA",
-  "t2": "-10% SIN FUSIÓN",
-  "tag": "LUN 7 DIC",
-  "sub": "Se acaba la fusión con <b>SpaceX</b>",
+  "t1": "LA FED",
+  "t2": "SUBE CON -6.000 EMPLEOS",
+  "tag": "MIÉ 9 DIC",
+  "sub": "Warsh decide a las <b>20:00</b>",
   "rows": [
    {
-    "n": "TESLA",
-    "s": "PREMERCADO",
-    "p": "-10%",
+    "n": "EMPLEO NOV",
+    "s": "BLS",
+    "p": "-6.000",
     "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
   "iconos": [
-   "down"
+   "bank"
   ],
   "estilos": [
-   "gigante",
-   "alerta"
+   "alerta",
+   "gigante"
   ]
  },
  "portada4": {
   "fecha": "7 DIC 2026",
-  "kicker": "TESLA · SPACEX",
-  "fuente": "Tesla (SEC) · Fox Business · Electrek",
-  "cifra": "-10%",
-  "cifra_unidad": "TESLA EN PREMERCADO",
-  "pregunta": "¿Solo era cuestión de *precio*?",
-  "sub": "Tesla y SpaceX <b>rompen</b> las conversaciones de fusión",
+  "kicker": "FED · KEVIN WARSH",
+  "fuente": "Reuters · BLS · Yahoo Finance · StockTitan",
+  "cifra": "20:00",
+  "cifra_unidad": "MIÉ 9 DIC · DECISIÓN FED",
+  "pregunta": "¿Subir tipos con el *empleo* cayendo?",
+  "sub": "Warsh y la Fed deciden el <b>miércoles</b> tras perder EEUU 6.000 empleos",
   "pct": null,
   "antes": {
-   "t": "CIERRE VIE 4 DIC",
-   "v": "$410,65"
+   "t": "TIPOS AHORA",
+   "v": "3,75-4%"
   },
   "hoy": {
-   "t": "PREMERCADO LUN 7",
-   "v": "-10%"
+   "t": "PREVISIÓN MIÉ",
+   "v": "4-4,25%"
   },
-  "versus_pie": "TESLA TRAS ROMPER CON SPACEX",
-  "icono": "down",
-  "pie_icono": "TESLA · SPACEX · LUN 7 DIC",
-  "frase": "Tesla cae un 10 % al romper la fusión con SpaceX",
-  "t1": "TESLA",
-  "t2": "-10% EN PREMERCADO",
+  "versus_pie": "93 ECONOMISTAS DE REUTERS ESPERAN +0,25",
+  "icono": "bank",
+  "pie_icono": "FED · WARSH · MIÉ 9 DIC",
+  "frase": "La Fed de Warsh decide el miércoles con -6.000 empleos",
+  "t1": "LA FED",
+  "t2": "SUBE CON -6.000 EMPLEOS",
   "rows": [
    {
-    "n": "TESLA",
-    "s": "PREMERCADO",
-    "p": "-10%",
+    "n": "EMPLEO NOV",
+    "s": "BLS",
+    "p": "-6.000",
     "c": "",
     "cc": "r"
    }
   ],
   "dir": "down",
   "noticia": {
-   "hero": "logo:tesla",
-   "titulo": "TESLA <b>ROMPE</b><br>CON SPACEX",
-   "sub": "Sin acuerdo en la valoración · lunes 7 dic",
-   "ticker": "★ TSLA CAE CERCA DE UN 10 % ★"
+   "hero": "icono",
+   "titulo": "LA FED DE <b>WARSH</b><br>DECIDE EL MIÉRCOLES",
+   "sub": "20:00 Madrid · rueda de prensa 20:30",
+   "ticker": "★ EMPLEO -6.000 EN NOVIEMBRE · SUBIDA ESPERADA ★"
   },
   "pase": {
-   "top": "TESLA + SPACEX",
-   "antes": "FUSIÓN",
-   "sello": "CANCELADA",
-   "ahora1": "LOS COMITÉS NO SE PUSIERON DE ACUERDO EN",
-   "ahora_hl": "LA VALORACIÓN",
-   "ahora2": "COMUNICADO A LA SEC",
-   "pie": "SIGUEN JUNTAS EN TERAFAB",
-   "chip": "TESLA"
+   "top": "FED · MIÉ 9 DIC",
+   "antes": "3,75-4%",
+   "sello": "¿SUBIDA?",
+   "ahora1": "93 ECONOMISTAS DE REUTERS ESPERAN",
+   "ahora_hl": "4-4,25%",
+   "ahora2": "DECISIÓN 20:00 · WARSH 20:30",
+   "pie": "EMPLEO NOVIEMBRE: -6.000",
+   "chip": "FED"
   },
   "gigante": {
-   "chip": "TESLA · TSLA",
-   "num": "-10%",
-   "t1": "TESLA EN PREMERCADO",
-   "t2": "TRAS ROMPER CON SPACEX",
+   "chip": "FED · KEVIN WARSH",
+   "num": "-6.000",
+   "t1": "EMPLEOS EN NOVIEMBRE",
+   "t2": "Y LA FED SUBE TIPOS",
    "stats": [
     [
-     "CIERRE VIERNES",
-     "$410,65",
-     "TSLA"
+     "DECISIÓN",
+     "MIÉ 20:00",
+     "MADRID"
     ],
     [
-     "MOTIVO",
-     "VALORACIÓN",
-     "SIN ACUERDO"
+     "PREVISIÓN",
+     "4-4,25%",
+     "REUTERS"
     ]
    ],
-   "pie": "TESLA (SEC) · FOX BUSINESS · ELECTREK",
+   "pie": "BLS · REUTERS · STOCKTITAN",
    "color": "#FF4D5A",
-   "coin": "logo:tesla"
+   "coin": "icono:bank"
   },
   "movil": {
    "dia": "lunes, 7 de diciembre",
-   "hora": "13:30",
+   "hora": "19:30",
    "notifs": [
     {
-     "app": "TESLA · SEC",
-     "t": "FIN DE LAS CONVERSACIONES CON SPACEX",
-     "s": "Sin acuerdo en los términos, incluida la valoración",
+     "app": "FED · FOMC",
+     "t": "MAÑANA ARRANCA LA REUNIÓN",
+     "s": "Decisión el miércoles a las 20:00 (Madrid)",
      "rojo": true
     },
     {
      "app": "4LPHA MARKETS",
      "cuando": "ahora",
-     "t": "Tesla cae cerca de un 10 % en premercado",
-     "s": "Musk, CEO de ambas, se apartó de la negociación"
+     "t": "EEUU perdió 6.000 empleos en noviembre",
+     "s": "93 economistas esperan una subida de 0,25"
     }
    ],
-   "cierre1": "¿SOLO CUESTIÓN",
-   "cierre2": "DE PRECIO?"
+   "cierre1": "¿SUBIR TIPOS",
+   "cierre2": "CON EMPLEO A LA BAJA?"
   },
   "ticket": {
-   "tit_rojo": "TESLA · SPACEX",
-   "recibo": "FIN DE LA FUSIÓN",
+   "tit_rojo": "FED · WARSH",
+   "recibo": "DECISIÓN DE TIPOS",
    "filas": [
     [
      "FECHA",
-     "LUN 7 DIC"
+     "MIÉ 9 DIC"
     ],
     [
-     "DOCUMENTO",
-     "COMUNICADO SEC"
+     "HORA MADRID",
+     "20:00"
     ],
     [
-     "MOTIVO",
-     "VALORACIÓN"
+     "TIPOS HOY",
+     "3,75-4%"
     ],
     [
-     "TSLA VIE",
-     "$410,65"
+     "PREVISIÓN",
+     "4-4,25%"
     ]
    ],
-   "gran": "-10%",
-   "unidad": "TESLA PREMERCADO",
-   "gran_sub": "lunes 7 dic",
-   "sello": "HOY",
-   "banda": "FOX BUSINESS · ELECTREK",
+   "gran": "-6.000",
+   "unidad": "EMPLEOS EN NOVIEMBRE",
+   "gran_sub": "BLS · 4 dic",
+   "sello": "FED",
+   "banda": "REUTERS · BLS",
    "fs": 80
   }
  }
