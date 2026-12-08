@@ -1,0 +1,380 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "FED · WARSH",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "FED · MAÑANA",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 430,
+     "y": 330,
+     "at": 0.1,
+     "enter": "zoom",
+     "anim": "pulse"
+    },
+    {
+     "type": "headline",
+     "text": "KEVIN WARSH",
+     "size": 125,
+     "y": 830,
+     "at": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "MAÑANA · LA FED",
+     "tone": "gold",
+     "size": 110,
+     "y": 1090,
+     "at": 1.8,
+     "rot": -4
+    },
+    {
+     "type": "ticker",
+     "text": "ÚLTIMA HORA · FED",
+     "y": 1370,
+     "at": 3.3
+    },
+    {
+     "type": "icon",
+     "name": "siren",
+     "size": 220,
+     "x": 850,
+     "y": 430,
+     "at": 3.4,
+     "enter": "pop",
+     "anim": "pulse"
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.8,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 3.3,
+     "type": "flash",
+     "color": "#34F5B0"
+    }
+   ],
+   "segs": [
+    [
+     0.2,
+     4.9,
+     "Mañana arranca la *Fed* de *Kevin Warsh* y se espera una #subida de tipos#"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 5.0,
+   "tag": "EMPLEO EEUU",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 380,
+     "y": 330,
+     "at": 0.1,
+     "enter": "down"
+    },
+    {
+     "type": "odo",
+     "value": "6.000",
+     "prefix": "-",
+     "suffix": " EMPLEOS",
+     "size": 165,
+     "y": 830,
+     "at": 0.4,
+     "color": "#FF3B48",
+     "dur": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "NOVIEMBRE",
+     "tone": "red",
+     "size": 120,
+     "y": 1090,
+     "at": 2.2,
+     "rot": -4
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "crash",
+     "dur": 1.6,
+     "text": "ALERTA EMPLEO"
+    }
+   ],
+   "segs": [
+    [
+     5.0,
+     8.5,
+     "Pero EEUU perdió #6.000 empleos# en noviembre"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 8.6,
+   "tag": "REUTERS",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 400,
+     "y": 330,
+     "at": 0.1,
+     "enter": "left",
+     "anim": "wiggle"
+    },
+    {
+     "type": "odo",
+     "value": "93",
+     "suffix": " ECONOMISTAS",
+     "size": 150,
+     "y": 830,
+     "at": 0.5,
+     "color": "#fff",
+     "dur": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "ENCUESTA REUTERS",
+     "tone": "white",
+     "size": 90,
+     "y": 1090,
+     "at": 2.5,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     8.6,
+     13.5,
+     "Y no acaba ahí: los *93 economistas* de Reuters esperan un *cuarto de punto* más,"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 13.6,
+   "tag": "TIPOS",
+   "comps": [
+    {
+     "type": "vs",
+     "a": {
+      "label": "AHORA",
+      "value": "3,75-4%",
+      "sub": "tipos Fed",
+      "tone": "white"
+     },
+     "b": {
+      "label": "MIÉRCOLES",
+      "value": "4-4,25%",
+      "sub": "previsión",
+      "tone": "red"
+     },
+     "y": 420,
+     "at": 0.2
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 300,
+     "y": 1000,
+     "at": 1.6,
+     "enter": "slam"
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.6,
+     "type": "flash",
+     "color": "#FF3B48"
+    }
+   ],
+   "segs": [
+    [
+     13.6,
+     16.5,
+     "hasta el *4-4,25 %*"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 16.6,
+   "tag": "MIÉ 9 DIC",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 400,
+     "y": 330,
+     "at": 0.1,
+     "enter": "spin",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "MIÉ · 20:00",
+     "tone": "gold",
+     "size": 170,
+     "y": 830,
+     "at": 1.0,
+     "rot": -4
+    },
+    {
+     "type": "card",
+     "text": "Warsh habla a las *20:30*",
+     "size": 62,
+     "y": 1090,
+     "at": 3.6,
+     "tone": "green"
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     16.6,
+     22.1,
+     "La decisión llega el *miércoles a las 20:00* y *Warsh habla* media hora después"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 22.2,
+   "tag": "¿ACIERTO?",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 480,
+     "y": 330,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿ACIERTO O ERROR?",
+     "tone": "white",
+     "size": 96,
+     "y": 960,
+     "at": 1.4,
+     "rot": -3
+    },
+    {
+     "type": "ticker",
+     "text": "COMÉNTALO ABAJO",
+     "y": 1370,
+     "at": 3.8
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 260,
+     "x": 850,
+     "y": 1100,
+     "at": 2.8,
+     "enter": "down"
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.4,
+     "type": "glitch",
+     "dur": 0.4
+    },
+    {
+     "at": 3.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     22.2,
+     27.6,
+     "¿Subir tipos con el #empleo cayendo#: acierto o error? Cuéntamelo en comentarios"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 27.7,
+   "tag": "4LPHA MARKETS",
+   "tagTone": "g",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 300,
+     "y": 340,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.4
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    }
+   ],
+   "segs": [
+    [
+     27.7,
+     33.4,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 2.3,
+     "type": "flash",
+     "color": "#34F5B0"
+    },
+    {
+     "at": 4.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.05
+    }
+   ]
+  }
+ ]
+}
