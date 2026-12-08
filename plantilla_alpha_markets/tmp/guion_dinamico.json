@@ -1,158 +1,49 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "FED · WARSH",
+ "tag": "LULULEMON · HOY",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "FED · MAÑANA",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "bank",
-     "size": 430,
-     "y": 330,
-     "at": 0.1,
-     "enter": "zoom",
-     "anim": "pulse"
-    },
-    {
-     "type": "headline",
-     "text": "KEVIN WARSH",
-     "size": 125,
-     "y": 830,
-     "at": 0.3
-    },
-    {
-     "type": "stamp",
-     "text": "MAÑANA · LA FED",
-     "tone": "gold",
-     "size": 110,
-     "y": 1090,
-     "at": 1.8,
-     "rot": -4
-    },
-    {
-     "type": "ticker",
-     "text": "ÚLTIMA HORA · FED",
-     "y": 1370,
-     "at": 3.3
-    },
-    {
-     "type": "icon",
-     "name": "siren",
-     "size": 220,
-     "x": 850,
-     "y": 430,
-     "at": 3.4,
-     "enter": "pop",
-     "anim": "pulse"
-    }
-   ],
-   "fx": [
-    {
-     "at": 1.8,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
-    },
-    {
-     "at": 3.3,
-     "type": "flash",
-     "color": "#34F5B0"
-    }
-   ],
-   "segs": [
-    [
-     0.2,
-     4.9,
-     "Mañana arranca la *Fed* de *Kevin Warsh* y se espera una #subida de tipos#"
-    ]
-   ]
-  },
-  {
-   "id": "s2",
-   "a": 5.0,
-   "tag": "EMPLEO EEUU",
+   "tag": "LULULEMON · HOY",
    "mood": "red",
    "comps": [
     {
+     "type": "logo",
+     "src": "img/logos/lululemon.png",
+     "size": 420,
+     "y": 290,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "odo",
+     "value": "50",
+     "prefix": "-",
+     "suffix": " %",
+     "size": 230,
+     "y": 820,
+     "at": 0.2,
+     "color": "#FF4655",
+     "label": "EN BOLSA ESTE AÑO",
+     "dur": 2.0
+    },
+    {
      "type": "icon",
      "name": "down",
-     "size": 380,
-     "y": 330,
-     "at": 0.1,
-     "enter": "down"
-    },
-    {
-     "type": "odo",
-     "value": "6.000",
-     "prefix": "-",
-     "suffix": " EMPLEOS",
-     "size": 165,
-     "y": 830,
-     "at": 0.4,
-     "color": "#FF3B48",
-     "dur": 1.6
+     "size": 240,
+     "x": 850,
+     "y": 380,
+     "at": 2.6,
+     "enter": "slam"
     },
     {
      "type": "stamp",
-     "text": "NOVIEMBRE",
-     "tone": "red",
-     "size": 120,
-     "y": 1090,
-     "at": 2.2,
-     "rot": -4
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.3,
-     "type": "crash",
-     "dur": 1.6,
-     "text": "ALERTA EMPLEO"
-    }
-   ],
-   "segs": [
-    [
-     5.0,
-     8.5,
-     "Pero EEUU perdió #6.000 empleos# en noviembre"
-    ]
-   ]
-  },
-  {
-   "id": "s3",
-   "a": 8.6,
-   "tag": "REUTERS",
-   "mood": "green",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "doc",
-     "size": 400,
-     "y": 330,
-     "at": 0.1,
-     "enter": "left",
-     "anim": "wiggle"
-    },
-    {
-     "type": "odo",
-     "value": "93",
-     "suffix": " ECONOMISTAS",
-     "size": 150,
-     "y": 830,
-     "at": 0.5,
-     "color": "#fff",
-     "dur": 1.2
-    },
-    {
-     "type": "stamp",
-     "text": "ENCUESTA REUTERS",
-     "tone": "white",
-     "size": 90,
-     "y": 1090,
-     "at": 2.5,
+     "text": "RESULTADOS ESTA NOCHE",
+     "tone": "gold",
+     "size": 80,
+     "y": 1180,
+     "at": 3.8,
      "rot": -3
     }
    ],
@@ -166,179 +57,309 @@
    ],
    "segs": [
     [
-     8.6,
-     13.5,
-     "Y no acaba ahí: los *93 economistas* de Reuters esperan un *cuarto de punto* más,"
+     0.15,
+     2.9,
+     "*Lululemon* cae #casi un 50 %# este año"
+    ],
+    [
+     3.0,
+     5.4,
+     "y ^esta noche^ rinde cuentas"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 5.5,
+   "tag": "NUEVA CEO",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "headline",
+     "text": "NUEVA CEO",
+     "size": 130,
+     "y": 330,
+     "at": 0.1
+    },
+    {
+     "type": "stamp",
+     "text": "HEIDI O'NEILL",
+     "tone": "white",
+     "size": 96,
+     "y": 800,
+     "at": 1.5,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "trophy",
+     "size": 260,
+     "x": 820,
+     "y": 420,
+     "at": 0.4,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "VIENE DE NIKE",
+     "tone": "gold",
+     "size": 84,
+     "y": 1100,
+     "at": 3.6,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     5.5,
+     8.7,
+     "Es la primera vez que presenta resultados su nueva *CEO*,"
+    ],
+    [
+     8.8,
+     10.6,
+     "*Heidi O'Neill*, que viene de ^Nike^"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 10.7,
+   "tag": "PREVISIÓN RECORTADA",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 300,
+     "y": 300,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "shake"
+    },
+    {
+     "type": "vs",
+     "a": {
+      "label": "BENEFICIO / ACCIÓN",
+      "value": "~11 $",
+      "sub": "previsión inicial",
+      "tone": "g"
+     },
+     "b": {
+      "label": "BENEFICIO / ACCIÓN",
+      "value": "~9,6 $",
+      "sub": "recorte de septiembre",
+      "tone": "r"
+     },
+     "y": 720,
+     "at": 2.4,
+     "size": 64
+    },
+    {
+     "type": "stamp",
+     "text": "RECORTE EN SEPTIEMBRE",
+     "tone": "red",
+     "size": 70,
+     "y": 1200,
+     "at": 1.0,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 200,
+     "x": 170,
+     "y": 430,
+     "at": 4.6,
+     "enter": "slam",
+     "anim": "shake"
+    },
+    {
+     "type": "stamp",
+     "text": "-13 % APROX.",
+     "tone": "red",
+     "size": 64,
+     "y": 1000,
+     "at": 5.6,
+     "rot": 2
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "shake",
+     "dur": 0.6,
+     "amp": 14
+    },
+    {
+     "at": 3.6,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     10.7,
+     13.6,
+     "Pero ojo: en septiembre la empresa ya #recortó# la previsión"
+    ],
+    [
+     13.7,
+     17.9,
+     "de beneficio, de unos *11* a unos #9,6# dólares por acción"
     ]
    ]
   },
   {
    "id": "s4",
-   "a": 13.6,
-   "tag": "TIPOS",
+   "a": 18.0,
+   "tag": "VENTAS EN AMÉRICA",
+   "mood": "red",
    "comps": [
     {
-     "type": "vs",
-     "a": {
-      "label": "AHORA",
-      "value": "3,75-4%",
-      "sub": "tipos Fed",
-      "tone": "white"
-     },
-     "b": {
-      "label": "MIÉRCOLES",
-      "value": "4-4,25%",
-      "sub": "previsión",
-      "tone": "red"
-     },
-     "y": 420,
-     "at": 0.2
+     "type": "icon",
+     "name": "down",
+     "size": 320,
+     "y": 300,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "shake"
     },
     {
-     "type": "icon",
-     "name": "up",
-     "size": 300,
-     "y": 1000,
-     "at": 1.6,
-     "enter": "slam"
-    }
-   ],
-   "fx": [
+     "type": "odo",
+     "value": "12",
+     "prefix": "-",
+     "suffix": " %",
+     "size": 230,
+     "y": 760,
+     "at": 0.5,
+     "color": "#FF4655",
+     "label": "VENTAS COMPARABLES · AMÉRICA",
+     "dur": 1.8
+    },
     {
-     "at": 1.6,
-     "type": "flash",
-     "color": "#FF3B48"
+     "type": "stamp",
+     "text": "TRIMESTRE ANTERIOR",
+     "tone": "red",
+     "size": 70,
+     "y": 1180,
+     "at": 2.4,
+     "rot": 2
     }
    ],
    "segs": [
     [
-     13.6,
-     16.5,
-     "hasta el *4-4,25 %*"
+     18.0,
+     22.7,
+     "Y el trimestre anterior las ventas comparables en América cayeron un #12 %#"
     ]
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "shake",
+     "dur": 0.6,
+     "amp": 14
+    }
    ]
   },
   {
    "id": "s5",
-   "a": 16.6,
-   "tag": "MIÉ 9 DIC",
-   "mood": "gold",
+   "a": 22.8,
+   "tag": "HOY 22:30",
+   "mood": "green",
    "comps": [
     {
      "type": "icon",
      "name": "clock",
-     "size": 400,
-     "y": 330,
-     "at": 0.1,
+     "size": 340,
+     "y": 300,
+     "at": 0.05,
      "enter": "spin",
-     "anim": "bob"
+     "anim": "pulse"
+    },
+    {
+     "type": "odo",
+     "value": "22:30",
+     "size": 200,
+     "y": 800,
+     "at": 0.4,
+     "color": "#fff",
+     "label": "LLAMADA · HORA DE MADRID",
+     "dur": 1.6
     },
     {
      "type": "stamp",
-     "text": "MIÉ · 20:00",
-     "tone": "gold",
-     "size": 170,
-     "y": 830,
-     "at": 1.0,
-     "rot": -4
-    },
-    {
-     "type": "card",
-     "text": "Warsh habla a las *20:30*",
-     "size": 62,
-     "y": 1090,
-     "at": 3.6,
-     "tone": "green"
-    }
-   ],
-   "fx": [
-    {
-     "at": 1.0,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
+     "text": "TRAS EL CIERRE DE WALL STREET",
+     "tone": "green",
+     "size": 58,
+     "y": 1180,
+     "at": 2.4,
+     "rot": -3
     }
    ],
    "segs": [
     [
-     16.6,
-     22.1,
-     "La decisión llega el *miércoles a las 20:00* y *Warsh habla* media hora después"
+     22.8,
+     27.0,
+     "La llamada es a las *22:30*, hora de Madrid, tras el cierre de *Wall Street*"
     ]
    ]
   },
   {
    "id": "s6",
-   "a": 22.2,
-   "tag": "¿ACIERTO?",
+   "a": 27.1,
+   "tag": "¿GIRO?",
    "mood": "red",
    "comps": [
     {
      "type": "icon",
      "name": "question",
-     "size": 480,
-     "y": 330,
-     "at": 0.1,
-     "enter": "slam",
-     "anim": "wiggle"
+     "size": 380,
+     "y": 320,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "pulse"
     },
     {
      "type": "stamp",
-     "text": "¿ACIERTO O ERROR?",
-     "tone": "white",
-     "size": 96,
-     "y": 960,
-     "at": 1.4,
+     "text": "¿GIRO O MÁS CAÍDAS?",
+     "tone": "gold",
+     "size": 68,
+     "y": 900,
+     "at": 0.8,
      "rot": -3
-    },
-    {
-     "type": "ticker",
-     "text": "COMÉNTALO ABAJO",
-     "y": 1370,
-     "at": 3.8
-    },
-    {
-     "type": "icon",
-     "name": "down",
-     "size": 260,
-     "x": 850,
-     "y": 1100,
-     "at": 2.8,
-     "enter": "down"
     }
    ],
    "fx": [
     {
-     "at": 1.4,
-     "type": "glitch",
-     "dur": 0.4
-    },
-    {
-     "at": 3.2,
+     "at": 0.1,
      "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
+     "dur": 0.4,
+     "amt": 0.05
     }
    ],
    "segs": [
     [
-     22.2,
-     27.6,
-     "¿Subir tipos con el #empleo cayendo#: acierto o error? Cuéntamelo en comentarios"
+     27.1,
+     29.4,
+     "¿Girará el rumbo o se #hundirá# más?"
     ]
    ]
   },
   {
    "id": "s7",
-   "a": 27.7,
+   "a": 29.5,
    "tag": "4LPHA MARKETS",
    "tagTone": "g",
    "comps": [
     {
      "type": "icon",
-     "name": "bolt",
+     "name": "up",
      "size": 300,
-     "y": 340,
+     "y": 330,
      "at": 0.1,
      "enter": "pop",
      "anim": "bob"
@@ -347,33 +368,37 @@
      "type": "follow",
      "y": 760,
      "at": 0.6,
-     "tapAt": 3.4
+     "tapAt": 3.0
     },
     {
      "type": "disc",
      "y": 990,
      "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1180,
+     "at": 2.6,
+     "rot": -2
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
     }
    ],
    "segs": [
     [
-     27.7,
-     33.4,
+     29.5,
+     34.5,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
-   ],
-   "fx": [
-    {
-     "at": 2.3,
-     "type": "flash",
-     "color": "#34F5B0"
-    },
-    {
-     "at": 4.2,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.05
-    }
    ]
   }
  ]

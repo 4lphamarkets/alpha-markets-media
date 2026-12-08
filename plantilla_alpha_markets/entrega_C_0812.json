@@ -1,0 +1,177 @@
+{
+ "slug": "2026_12_08_lululemon_resultados_heidi_oneill",
+ "titulo_seo": "Lululemon rinde cuentas esta noche: cae casi un 50 % y debuta su nueva CEO",
+ "descripcion": "Lululemon cae casi un 50 % este año y esta noche rinde cuentas: es la primera vez que presenta resultados su nueva CEO, Heidi O'Neill, que llegó de Nike el 8 de septiembre.\n\nContexto: en septiembre la compañía recortó su previsión de beneficio anual de entre 10,95 y 11,15 dólares por acción a entre 9,48 y 9,73. En el trimestre anterior las ventas comparables en América cayeron un 12 %. La llamada con analistas es hoy martes 8 de diciembre a las 22:30 (hora de Madrid), tras el cierre de Wall Street.\n\n¿Girará el rumbo o se hundirá más? Te leo en comentarios 👇 Mándaselo a quien siga Lululemon.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: The Motley Fool (4 dic 2026), AskTraders (7 dic 2026), Investing.com (8 dic 2026).\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "lululemon",
+  "lulu",
+  "heidioneill",
+  "resultadostrimestrales",
+  "wallstreet",
+  "bolsaeeuu",
+  "acciones",
+  "ceo",
+  "nike",
+  "mercadosfinancieros",
+  "inversiones",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "Lululemon resultados",
+  "Heidi O'Neill CEO",
+  "Lululemon acción cae",
+  "resultados trimestrales Wall Street",
+  "Lululemon previsión beneficio"
+ ],
+ "portada": {
+  "t1": "LULULEMON",
+  "t2": "-50% Y NUEVA CEO",
+  "tag": "HOY 22:30",
+  "sub": "Resultados <b>esta noche</b> con Heidi O'Neill",
+  "rows": [
+   {
+    "n": "EN BOLSA 2026",
+    "s": "APROX.",
+    "p": "",
+    "c": "-50%",
+    "cc": "r"
+   },
+   {
+    "n": "VENTAS AMÉRICA",
+    "s": "T. ANTERIOR",
+    "p": "",
+    "c": "-12%",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "iconos": [
+   "down"
+  ],
+  "logo": "lululemon",
+  "estilos": [
+   "alerta",
+   "gigante"
+  ]
+ },
+ "portada4": {
+  "fecha": "8 DIC 2026",
+  "kicker": "LULULEMON · RESULTADOS",
+  "fuente": "The Motley Fool · AskTraders · Investing.com",
+  "cifra": "-50%",
+  "cifra_unidad": "EN BOLSA ESTE AÑO",
+  "pregunta": "¿Girará el rumbo *Lululemon*?",
+  "sub": "Primeros resultados de la CEO <b>Heidi O'Neill</b> esta noche a las 22:30",
+  "pct": null,
+  "antes": {
+   "t": "PREVISIÓN BPA",
+   "v": "~11$"
+  },
+  "hoy": {
+   "t": "TRAS EL RECORTE",
+   "v": "~9,6$"
+  },
+  "versus_pie": "BENEFICIO POR ACCIÓN · RECORTE DE SEPTIEMBRE",
+  "icono": "down",
+  "logo": "lululemon",
+  "pie_icono": "LULULEMON · RESULTADOS",
+  "frase": "Lululemon rinde cuentas esta noche con su nueva CEO",
+  "t1": "LULULEMON",
+  "t2": "-50% Y NUEVA CEO",
+  "rows": [
+   {
+    "n": "EN BOLSA 2026",
+    "s": "APROX.",
+    "p": "",
+    "c": "-50%",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "noticia": {
+   "hero": "logo:lululemon",
+   "titulo": "LULULEMON <b>RINDE CUENTAS</b><br>ESTA NOCHE",
+   "sub": "Primera vez de la CEO Heidi O'Neill · llamada 22:30 (Madrid)",
+   "ticker": "★ ACCIÓN -50% EN 2026 · VENTAS AMÉRICA -12% ★"
+  },
+  "pase": {
+   "top": "LULULEMON · RESULTADOS",
+   "antes": "-50%",
+   "sello": "¿GIRO?",
+   "ahora1": "HEIDI O'NEILL ESTRENA",
+   "ahora_hl": "22:30 HOY",
+   "ahora2": "LLAMADA TRAS EL CIERRE",
+   "pie": "HORA DE MADRID · 8 DIC",
+   "chip": "LULU"
+  },
+  "gigante": {
+   "chip": "LULULEMON · RESULTADOS",
+   "num": "-50%",
+   "t1": "EN BOLSA ESTE AÑO",
+   "t2": "NUEVA CEO DEBUTA HOY",
+   "stats": [
+    [
+     "VENTAS AMÉRICA",
+     "-12%",
+     "T. ANTERIOR"
+    ],
+    [
+     "PREVISIÓN BPA",
+     "~9,6$",
+     "TRAS RECORTE"
+    ]
+   ],
+   "pie": "MOTLEY FOOL · ASKTRADERS",
+   "color": "#FF4D5A",
+   "coin": "logo:lululemon"
+  },
+  "movil": {
+   "dia": "martes, 8 de diciembre",
+   "hora": "14:30",
+   "notifs": [
+    {
+     "app": "LULULEMON",
+     "t": "RESULTADOS ESTA NOCHE",
+     "s": "Primera vez de la CEO Heidi O'Neill",
+     "rojo": true
+    },
+    {
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "Acción -50% en 2026",
+     "s": "Llamada a las 22:30 (Madrid)"
+    }
+   ],
+   "cierre1": "¿GIRARÁ",
+   "cierre2": "EL RUMBO?"
+  },
+  "ticket": {
+   "tit_rojo": "LULULEMON · LULU",
+   "recibo": "RESULTADOS 3T",
+   "filas": [
+    [
+     "FECHA",
+     "8 DIC"
+    ],
+    [
+     "HORA",
+     "22:30 MAD"
+    ],
+    [
+     "VENTAS AMÉR.",
+     "-12%"
+    ],
+    [
+     "BPA PREV.",
+     "~9,6$"
+    ]
+   ],
+   "gran": "-50%",
+   "unidad": "EN BOLSA ESTE AÑO",
+   "gran_sub": "Lululemon",
+   "sello": "HOY",
+   "banda": "MOTLEY FOOL · ASKTRADERS",
+   "fs": 80
+  }
+ }
+}
