@@ -13,6 +13,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo alerta, pub 10:30, Metricool 459021017): 'IA: Bloomberg Intelligence recorta 40% la previsión de inversión de neoclouds 2027-2030 (1,27 billones$ -> 754.800 M$, -515.000 M$); S&P 500 -1,0% lun 7-dic'. Fuentes: Yahoo Finance 7-dic, StockAnalysis 7-dic (+Benzinga/TheStreet). Descartadas: Tesla-SpaceX (ya cubierta 7-dic), Nvidia 10-Q (ya cubierta). Candidatas sin usar: Micron -8% Bernstein, chips -600.000 M$ (Yahoo). Dado BTC 15 MIN: mañana 12:00, tarde 15:00."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 (estilo gigante, pub 11:30, Metricool 459078915): 'Strategy (Saylor) compra 500 BTC (24,1M$) a 48.270$ medio del 30-nov al 6-dic; total 853.000 BTC, coste medio 75.409$; pérdida latente ~24.000M$'. Fuentes: The Block 7-dic, Decrypt 7-dic (8-K lun 7-dic); coincide Cointelegraph/CoinGabbar. Descartadas: Freedom Holding (ya cubierta 7-dic), Glamsterdam, Kalshi, SHIFTS State Dept. Candidatas sin usar: Anthropic/OpenAI debilidad criptografía curva elíptica (The Block/NYT), Ethereum Glamsterdam 26-ene-2027, Kalshi Supremo, CPI jue 10-dic, Huang comité jue 10-dic. Recordatorio: BTC 15 MIN mañana a las 12:00 (pub 12:30)."
   }
  },
  "noticias": [
@@ -34,6 +38,11 @@
   {
    "titular": "IA: Bloomberg Intelligence recorta 40% la inversión prevista en neoclouds",
    "hora_pub": "10:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Strategy compra 500 BTC a 48.270$; ya 853.000 BTC, pérdida latente ~24.000M$",
+   "hora_pub": "11:30",
    "tipo": "historia"
   }
  ],
