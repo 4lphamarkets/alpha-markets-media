@@ -25,6 +25,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 5 (estilo noticia con logo Micron, pub 13:30, Metricool 459211749): 'MICRON CAE 9%: Bernstein la rebaja a Market Perform (pico precios DRAM), objetivo 1.300$->760$ (-42%)'. Fuentes: CNBC 7-dic (titular), Yahoo Finance 7-dic, Gurufocus 9,11%, Unusual Whales 8,9%. Descartadas: Blue Origin 10.000M$ (noticia de jul/sep, no fresca), Tesla-SpaceX y Nvidia (ya cubiertas). Candidatas sin usar: Citi recorta objetivo Nvidia 240->190$, Fed arranca hoy (decision mie 9 20:00 Madrid), cierre de gobierno EEUU 12-dic, Dimon/seguridad cripto. Recordatorio: BTC 15 MIN tarde a las 15:00 (pub 15:30 o 16:00 segun hueco)."
+  },
+  "14:00": {
+   "estado": "ok",
+   "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool 459293219): 'Lululemon cae casi 50% en 2026 y esta noche (llamada 22:30 Madrid, tras cierre) presenta resultados 3T, primeros de la CEO Heidi O'Neill (ex Nike, desde 8-sep); recorte guía BPA sept 10,95-11,15 -> 9,48-9,73; ventas comparables América -12% 2T'. Hechos: Motley Fool 4-dic (CEO desde 8-sep, primera call, -50% año, comps Américas -12%, guía recortada), AskTraders 8-dic (fecha/hora call 4:30pm ET, CEO), titulares Investing.com y Nacionale (martes 8-dic, call 4:30pm ET). Omitido: consenso EPS 0,99/ingresos 2,31 mM, -57% vs máx y movimiento implícito 11% (fuente única). Gancho: protagonista+cifra+tensión. Audio 34,4 s, 559 créditos (~49.000 restantes); vídeo 35,6 s. Portada subida nº3 (gigante -50%, distinta a Coinbase 'noticia'). LOGO: no se pudo descargar logo oficial (npm/simple-icons denegado, proxy bloquea); se usó wordmark tipográfico propio img/logos/lululemon.png (placeholder, sustituir por oficial). Sin foto de O'Neill. Descartadas ya cubiertas: Nvidia/Huang (Teter-Megaspeed, cadena ya cubierta). Candidatas sin usar: CPI jue 10-dic, Fed decisión mié 9-dic 20:00 Madrid, Citi Nvidia 240->190$, Binance FSRA."
   }
  },
  "noticias": [
@@ -62,6 +66,11 @@
    "titular": "Micron cae 9% tras rebaja de Bernstein; objetivo 1.300->760$",
    "hora_pub": "13:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Lululemon rinde cuentas esta noche: -50% en 2026 y debuta CEO O'Neill",
+   "hora_pub": "15:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
