@@ -7,8 +7,8 @@
    "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 458854013): 'Broadcom presenta mañana mié 9-dic tras el cierre: prometió 21.700 M$ en chips IA (+236%); -12% el 20-nov por informe de analista sobre Google sin confirmar; margen 77->75%'. Hechos: Motley Fool 2-dic (fecha, guía IA 21,7 mM +236%, Q4 ~34,8 mM, caída >12% 20-nov por Kuo/Google no confirmado, margen 75% vs 77,1%), Morningstar (miércoles 9-dic tras el cierre; Hock Tan CEO; preocupación Google TPU), Earnings Whispers/Finviz 1-dic (consenso 34,86 mM, IA 21,7 mM +236%). Omitido: hora exacta y margen guiado 73% (fuente única). Descartados por ya cubiertos esta semana: Nvidia 10-Q/Huang, Tesla-SpaceX, Fed, Adobe, OpenAI. Fórmula: protagonista(CEO)+cifra+tensión. Audio 37,6 s, 599 créditos (~50.400 restantes). Vídeo 38,8 s. Portada subida nº1 (noticia, logo Broadcom, distinta al reel anterior Fed); 7 portadas en carpeta Escritorio 2026_12_08_broadcom_resultados_ia_hock_tan. Sin foto de Hock Tan (no hay en recursos). Candidatas sin usar: CPI jue 10-dic (3,7% esperado), Huang audiencia House Intelligence jue 10-dic, Micron/SanDisk -7/-11% (sin causa clara), Costco 10-dic."
   },
   "09:00": {
-   "estado": "parcial",
-   "detalle": "Historia 1 (estilo noticia, pub 09:30, Metricool 458966857): 'BITCOIN -23% en 7 días, peor semana desde 2022; mín 40.844$ el finde; ETF spot -1.800M$ (2ª mayor salida semanal); -62% vs máx oct-25 126.000$'. BTC 47.548$ (-0,93% 24h, -21,8% 7d) leído CMC 09:05. Fuentes: Motley Fool 7-dic, crypto.news 7-dic. Vídeo B: pendiente."
+   "estado": "ok",
+   "detalle": "Historia 1 (estilo noticia, pub 09:30, Metricool 458966857): 'BITCOIN -23% en 7 días, peor semana desde 2022; mín 40.844$ el finde; ETF spot -1.800M$ (2ª mayor salida semanal); -62% vs máx oct-25'. BTC 47.548$ (-0,93% 24h, -21,8% 7d) CMC 09:05. Fuentes: Motley Fool 7-dic, crypto.news 7-dic. Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 458975317): 'Coinbase pone 1M$ (Localhost Research) para blindar Bitcoin contra el cuántico; CEO Armstrong: listo antes de que haga falta'. Hechos: Bitcoin Magazine 7-dic (1M$, Localhost, NSA 2-dic, BTC -15% al día siguiente, 9 devs borradores fin enero), crypto.news 8-dic, cryptonews.net 7-dic (Armstrong cita en X, consorcio), The Block 3-dic (BTC -15% ~51K), Motley Fool 7-dic (-23% semana, peor desde 2022, Glassnode 9,6% expuesto). Omitido: 'Code Red' y NAEST 7.210 bytes (fuente única). Candidatas sin usar: Binance bajo revisión FSRA Abu Dhabi (crypto.news 7-dic, Reuters; 1 fuente), Solana 306M$ liquidaciones, CPI jue 10-dic, Huang comité jue 10-dic, Micron buyback, Costco. Audio 46,6 s, 803 créditos (~49.560 restantes); vídeo 47,8 s (--max 48; pasa de 40 s, audio no regenerado). Portada subida nº1 'noticia' logo Coinbase (logo generado de simple-icons, azul oficial). Ojo: misma plantilla que A (Broadcom) pero logo/colores distintos. Carpeta Escritorio 2026_12_08_coinbase_bitcoin_cuantico_armstrong."
   }
  },
  "noticias": [
@@ -21,6 +21,11 @@
    "titular": "Bitcoin -23% en 7 días, peor semana desde 2022; ETF -1.800M$",
    "hora_pub": "09:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Coinbase pone 1M$ para blindar Bitcoin contra el cuántico; Armstrong",
+   "hora_pub": "12:00",
+   "tipo": "video"
   }
  ],
  "btc15m": {

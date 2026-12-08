@@ -1,0 +1,170 @@
+{
+ "slug": "2026_12_08_coinbase_bitcoin_cuantico_armstrong",
+ "titulo_seo": "Coinbase pone 1 millón para blindar Bitcoin contra el ordenador cuántico",
+ "descripcion": "Coinbase acaba de comprometer 1 millón de dólares con Localhost Research para investigar firmas de Bitcoin resistentes al ordenador cuántico, y su CEO, Brian Armstrong, promete que Bitcoin estará listo antes de que haga falta.\n\nContexto: el 2 de diciembre la NSA pidió acelerar la criptografía poscuántica y Bitcoin cayó cerca de un 15 % al día siguiente; la semana pasada perdió un 23 %, su peor semana desde 2022. Nueve desarrolladores de Bitcoin Core prevén borradores de propuestas a finales de enero de 2027. Glassnode estima que alrededor del 9,6 % de los bitcoins está en direcciones más expuestas a un futuro ataque cuántico.\n\n¿Se blindará a tiempo o seguirá mandando el miedo? Te leo en comentarios 👇 Mándaselo a quien tenga bitcoin.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: Bitcoin Magazine, crypto.news y cryptonews.net (7-8 dic 2026), The Block (3 dic), The Motley Fool (7 dic).\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "bitcoin",
+  "btc",
+  "coinbase",
+  "brianarmstrong",
+  "computacioncuantica",
+  "criptomonedas",
+  "cripto",
+  "etfbitcoin",
+  "glassnode",
+  "mercadosfinancieros",
+  "inversiones",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "Coinbase Bitcoin cuántico",
+  "Brian Armstrong",
+  "Localhost Research",
+  "Bitcoin peor semana 2022",
+  "NSA criptografía poscuántica"
+ ],
+ "portada": {
+  "t1": "COINBASE",
+  "t2": "BLINDA BITCOIN",
+  "tag": "8 DIC",
+  "sub": "1 millón contra el <b>ordenador cuántico</b>",
+  "rows": [
+   {
+    "n": "BTC 7 DÍAS",
+    "s": "CMC",
+    "p": "",
+    "c": "-21.8%",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "iconos": [
+   "shield"
+  ],
+  "logo": "btc",
+  "estilos": [
+   "alerta",
+   "gigante"
+  ]
+ },
+ "portada4": {
+  "fecha": "8 DIC 2026",
+  "kicker": "COINBASE · BITCOIN",
+  "fuente": "Bitcoin Magazine · crypto.news · cryptonews.net · The Block",
+  "cifra": "1 M$",
+  "cifra_unidad": "DE COINBASE CONTRA EL CUÁNTICO",
+  "pregunta": "¿Llegará *Bitcoin* blindado a tiempo?",
+  "sub": "Coinbase da <b>1 millón</b> a Localhost Research tras caer BTC un 23% en una semana",
+  "pct": null,
+  "antes": {
+   "t": "BTC 7 DÍAS",
+   "v": "-23%"
+  },
+  "hoy": {
+   "t": "BORRADORES",
+   "v": "ENERO 2027"
+  },
+  "versus_pie": "9 DEVS DE BITCOIN CORE · FIN DE ENERO",
+  "icono": "shield",
+  "logo": "btc",
+  "pie_icono": "COINBASE · BITCOIN · CUÁNTICO",
+  "frase": "Coinbase pone 1 millón para blindar Bitcoin contra el cuántico",
+  "t1": "COINBASE",
+  "t2": "BLINDA BITCOIN",
+  "rows": [
+   {
+    "n": "BTC 7 DÍAS",
+    "s": "CMC",
+    "p": "",
+    "c": "-21.8%",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "noticia": {
+   "hero": "logo:coinbase",
+   "titulo": "COINBASE PONE <b>1 MILLÓN</b><br>PARA BLINDAR BITCOIN",
+   "sub": "Contra el ordenador cuántico · Armstrong: «listo antes de que haga falta»",
+   "ticker": "★ BTC -23% EN 7 DÍAS · PEOR SEMANA DESDE 2022 ★"
+  },
+  "pase": {
+   "top": "BITCOIN · CUÁNTICO",
+   "antes": "-23%",
+   "sello": "¿BLINDAJE?",
+   "ahora1": "COINBASE COMPROMETE",
+   "ahora_hl": "1 MILLÓN $",
+   "ahora2": "BORRADORES FIN DE ENERO",
+   "pie": "LOCALHOST RESEARCH · BITCOIN CORE",
+   "chip": "BTC"
+  },
+  "gigante": {
+   "chip": "BITCOIN · CUÁNTICO",
+   "num": "-23%",
+   "t1": "EN 7 DÍAS",
+   "t2": "PEOR SEMANA DESDE 2022",
+   "stats": [
+    [
+     "COINBASE",
+     "1 M$",
+     "LOCALHOST"
+    ],
+    [
+     "EXPUESTO",
+     "9,6%",
+     "GLASSNODE"
+    ]
+   ],
+   "pie": "BITCOIN MAGAZINE · CRYPTO.NEWS · GLASSNODE",
+   "color": "#FF4D5A",
+   "coin": "logo:coinbase"
+  },
+  "movil": {
+   "dia": "martes, 8 de diciembre",
+   "hora": "09:15",
+   "notifs": [
+    {
+     "app": "COINBASE",
+     "t": "1 MILLÓN PARA BLINDAR BITCOIN",
+     "s": "Investigación de firmas resistentes al cuántico",
+     "rojo": true
+    },
+    {
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "BTC cae 23% en 7 días",
+     "s": "Peor semana desde 2022"
+    }
+   ],
+   "cierre1": "¿BITCOIN LISTO",
+   "cierre2": "ANTES DEL CUÁNTICO?"
+  },
+  "ticket": {
+   "tit_rojo": "COINBASE · BITCOIN",
+   "recibo": "APORTACIÓN CUÁNTICA",
+   "filas": [
+    [
+     "FECHA",
+     "7 DIC"
+    ],
+    [
+     "DESTINO",
+     "LOCALHOST"
+    ],
+    [
+     "BTC 7 DÍAS",
+     "-23%"
+    ],
+    [
+     "BORRADORES",
+     "ENE 2027"
+    ]
+   ],
+   "gran": "1 M$",
+   "unidad": "PARA BITCOIN POSCUÁNTICO",
+   "gran_sub": "Coinbase",
+   "sello": "CUÁNTICO",
+   "banda": "BITCOIN MAGAZINE · CRYPTO.NEWS",
+   "fs": 80
+  }
+ }
+}
