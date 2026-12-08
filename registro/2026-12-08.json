@@ -37,6 +37,10 @@
   "16:00": {
    "estado": "ok",
    "detalle": "Historia 7 (estilo alerta, pub 17:00, Metricool 459456371): 'FED MAÑANA: 95% prob. de subida de tipos +0,25 pts, decisión mié 9-dic 20:00 Madrid; bono 10a 5,02%; S&P -1,02% y Nasdaq -1,49% lun 7-dic'. Fuentes: TipRanks 8-dic (CME FedWatch 95%), 24/7 Wall St 8-dic, Eurasia Business News, Company Chronicle (Robinhood 96%). Vídeo D (pub 18:30 IG Reel + YT Short, Metricool 459470796): 'El CEO de Anthropic (Amodei) dice sí a parar la IA solo si es global, verificable y con China (X, dom 6-dic; prob. muy baja); ANT cae 3-5% premercado lun; +52% desde IPO 19-nov (83$); 15-dic se liberan ~300M acciones (lock-up); 21-dic entra en Nasdaq-100'. Hechos: Investing.com 6-7 dic, TipRanks 7 dic, Blockonomi 7 dic, Nasdaq IR 3-dic (21-dic), Admirals/Stocktwits (lock-up 15-dic ~299-303M). Omitidos precios (discrepan: 111-126$). Ojo: el 4-dic hubo vídeo 'anthropic_nasdaq_100_21_dic'; ángulo nuevo (Amodei+pausa+lock-up). Fórmula: protagonista(CEO)+condición+cifra. Audio 37,7 s, 559 créditos (~48.450 restantes); vídeo 38,9 s. Portada subida nº1 (noticia, logo Anthropic img/logos/anthropic.png generado del SVG simple-icons; distinta al reel anterior Lululemon 'gigante'). 7 portadas en Escritorio 2026_12_08_anthropic_amodei_pausa_ia_nasdaq100. Sin foto de Amodei. Candidatas sin usar: Fed decisión mié (para vídeo E 'qué pasa mañana'), CPI jue 10-dic, Toll Brothers -9% (1 fuente), Nvidia 10-Q mié, CoreWeave $3B (sin confirmar), Binance FSRA."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 8 (estilo gigante, pub 18:00, Metricool 459536368): 'ACCENTURE DESPIDE A SU CEO AMÉRICAS (John Walsh, cesado 6-dic por relación no declarada; sin indemnización; sucesor Manish Sharma; Américas 36,5 mM$ ingresos; resultados 17-dic)'. Fuentes: SEC 8-K (7-dic), StockAnalysis 7-dic. Hecho: tema CEO, no cubierto antes. Candidatas sin usar: Cogent/Charter (mid-caps), Bitcoin/Ether bajan ante subida Fed (Wisevoter 8-dic), CPI jue 10-dic, Binance FSRA."
   }
  },
  "noticias": [
@@ -94,6 +98,11 @@
    "titular": "El CEO de Anthropic dice sí a parar la IA, con condición; ANT +52% desde IPO; 15-dic lock-up; 21-dic Nasdaq-100",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Accenture despide a su CEO de Américas (John Walsh); resultados 17-dic",
+   "hora_pub": "18:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
