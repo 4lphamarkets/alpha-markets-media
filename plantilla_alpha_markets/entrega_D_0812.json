@@ -1,0 +1,178 @@
+{
+ "slug": "2026_12_08_anthropic_amodei_pausa_ia_nasdaq100",
+ "titulo_seo": "El CEO de Anthropic dice sí a parar la IA, con una condición",
+ "descripcion": "¿Frenar la IA o seguir acelerando? El CEO de Anthropic dice sí a una pausa… con condición.\n\nDario Amodei escribió el domingo 6 de diciembre en X que sí apoyaría una pausa de la IA, pero solo si es global, verificable y con China; ve esa probabilidad «muy baja».\n\nLa acción de Anthropic (ANT) cayó entre un 3 y un 5 % en premercado el lunes, tras subir un 52 % desde su salida a bolsa el 19 de noviembre (precio de salida: 83 dólares). Además, el 15 de diciembre se desbloquean unos 300 millones de acciones y el 21 de diciembre entra en el Nasdaq-100, según el calendario de Nasdaq y el folleto de la compañía.\n\nTe leo en comentarios 👇 Mándaselo a quien siga la IA.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: Investing.com (6-7 dic 2026), TipRanks (7 dic 2026), Blockonomi (7 dic 2026), Nasdaq (3 dic 2026), Admirals (23 nov 2026).\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "anthropic",
+  "darioamodei",
+  "inteligenciaartificial",
+  "ia",
+  "nasdaq100",
+  "wallstreet",
+  "bolsaeeuu",
+  "acciones",
+  "ceo",
+  "claude",
+  "mercadosfinancieros",
+  "inversiones",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "Anthropic ANT",
+  "Dario Amodei pausa IA",
+  "Anthropic Nasdaq-100",
+  "Anthropic lock-up",
+  "acciones inteligencia artificial"
+ ],
+ "portada": {
+  "t1": "ANTHROPIC",
+  "t2": "¿PARAR LA IA?",
+  "tag": "AMODEI",
+  "sub": "El CEO dice <b>sí</b>, pero con China",
+  "rows": [
+   {
+    "n": "DESDE SU IPO",
+    "s": "ANT",
+    "p": "",
+    "c": "+52%",
+    "cc": "v"
+   },
+   {
+    "n": "PREMERCADO LUNES",
+    "s": "ANT",
+    "p": "",
+    "c": "-3% A -5%",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "iconos": [
+   "question"
+  ],
+  "logo": "anthropic",
+  "estilos": [
+   "alerta",
+   "tweet"
+  ]
+ },
+ "portada4": {
+  "fecha": "8 DIC 2026",
+  "kicker": "ANTHROPIC · IA",
+  "fuente": "Investing.com · TipRanks · Nasdaq",
+  "cifra": "+52%",
+  "cifra_unidad": "DESDE SU SALIDA A BOLSA",
+  "pregunta": "¿Frenar la IA o seguir *acelerando*?",
+  "sub": "El CEO <b>Dario Amodei</b> dice sí a una pausa… solo si es global y con China",
+  "pct": null,
+  "antes": {
+   "t": "PRECIO DE SALIDA",
+   "v": "83$"
+  },
+  "hoy": {
+   "t": "CIERRE VIE 4-DIC",
+   "v": "126$"
+  },
+  "versus_pie": "ANTHROPIC (ANT) · PRECIO POR ACCIÓN",
+  "icono": "question",
+  "logo": "anthropic",
+  "pie_icono": "ANTHROPIC · AMODEI",
+  "frase": "El CEO de Anthropic dice sí a parar la IA, con una condición",
+  "t1": "ANTHROPIC",
+  "t2": "¿PARAR LA IA?",
+  "rows": [
+   {
+    "n": "DESDE SU IPO",
+    "s": "ANT",
+    "p": "",
+    "c": "+52%",
+    "cc": "v"
+   }
+  ],
+  "dir": "up",
+  "noticia": {
+   "hero": "logo:anthropic",
+   "titulo": "AMODEI: <b>SÍ A PARAR</b><br>LA IA, PERO…",
+   "sub": "Solo si es global, verificable y con China",
+   "ticker": "★ ANT +52% DESDE SU IPO · 15 DIC SE LIBERAN ~300 M DE ACCIONES · 21 DIC NASDAQ-100 ★"
+  },
+  "pase": {
+   "top": "ANTHROPIC · ANT",
+   "antes": "+52%",
+   "sello": "¿PAUSA?",
+   "ahora1": "AMODEI DICE SÍ, PERO",
+   "ahora_hl": "CON CHINA",
+   "ahora2": "GLOBAL Y VERIFICABLE",
+   "pie": "X · DOMINGO 6 DIC",
+   "chip": "ANT"
+  },
+  "gigante": {
+   "chip": "ANTHROPIC · AMODEI",
+   "num": "+52%",
+   "t1": "DESDE SU SALIDA A BOLSA",
+   "t2": "¿FRENAR LA IA?",
+   "stats": [
+    [
+     "15 DIC",
+     "~300 M",
+     "ACCIONES LIBERADAS"
+    ],
+    [
+     "21 DIC",
+     "NASDAQ-100",
+     "ENTRADA"
+    ]
+   ],
+   "pie": "INVESTING · TIPRANKS · NASDAQ",
+   "color": "#34F5B0",
+   "coin": "logo:anthropic"
+  },
+  "movil": {
+   "dia": "martes, 8 de diciembre",
+   "hora": "16:30",
+   "notifs": [
+    {
+     "app": "DARIO AMODEI · X",
+     "t": "Sí a una pausa de la IA… con China",
+     "s": "Solo si es global y verificable",
+     "rojo": true
+    },
+    {
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "ANT -3% a -5% en premercado",
+     "s": "+52% desde su salida a bolsa"
+    }
+   ],
+   "cierre1": "¿FRENAR O",
+   "cierre2": "ACELERAR?"
+  },
+  "ticket": {
+   "tit_rojo": "ANTHROPIC · ANT",
+   "recibo": "CALENDARIO",
+   "filas": [
+    [
+     "IPO",
+     "19 NOV"
+    ],
+    [
+     "LOCK-UP",
+     "15 DIC"
+    ],
+    [
+     "~ACCIONES",
+     "300 M"
+    ],
+    [
+     "NASDAQ-100",
+     "21 DIC"
+    ]
+   ],
+   "gran": "+52%",
+   "unidad": "DESDE SU SALIDA A BOLSA",
+   "gran_sub": "Anthropic",
+   "sello": "IA",
+   "banda": "INVESTING · TIPRANKS · NASDAQ",
+   "fs": 80
+  }
+ }
+}

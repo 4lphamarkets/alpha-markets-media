@@ -1,0 +1,56 @@
+{"audio":"tmp/voz.mp3","tag":"ANTHROPIC · IA","scenes":[
+{"id":"s1","a":0,"tag":"CEO DE ANTHROPIC","mood":"red","comps":[
+ {"type":"logo","src":"img/logos/anthropic.svg","size":440,"y":290,"at":0.05,"enter":"zoom"},
+ {"type":"stamp","text":"¿PARAR LA IA?","tone":"red","size":120,"y":860,"at":0.3,"rot":-3},
+ {"type":"icon","name":"question","size":240,"x":860,"y":380,"at":2.6,"enter":"slam","anim":"pulse"},
+ {"type":"stamp","text":"CON UNA CONDICIÓN","tone":"gold","size":76,"y":1180,"at":4.0,"rot":3}],
+ "fx":[{"at":0.2,"type":"zoom","dur":0.5,"amt":0.06}],
+ "segs":[[0.15,3.8,"El *CEO* de *Anthropic* dice #sí# a parar la IA"],[3.85,5.55,"pero con ^una condición^"]]},
+{"id":"s2","a":5.6,"tag":"DARIO AMODEI","mood":"gold","comps":[
+ {"type":"headline","text":"AMODEI EN X","size":130,"y":330,"at":0.1},
+ {"type":"stamp","text":"DOMINGO 6 DIC","tone":"white","size":88,"y":800,"at":1.2,"rot":-3},
+ {"type":"icon","name":"eye","size":240,"x":830,"y":420,"at":2.9,"enter":"pop","anim":"bob"},
+ {"type":"stamp","text":"GLOBAL + CHINA","tone":"gold","size":84,"y":1110,"at":4.4,"rot":3}],
+ "segs":[[5.65,8.4,"*Dario Amodei* escribió el domingo en *X*"],[8.45,12.1,"solo si es global, ^verificable^ y con *China*"]]},
+{"id":"s3","a":12.1,"tag":"PROBABILIDAD","mood":"red","comps":[
+ {"type":"icon","name":"warning","size":320,"y":320,"at":0.1,"enter":"slam","anim":"shake"},
+ {"type":"stamp","text":"PROBABILIDAD MUY BAJA","tone":"red","size":72,"y":900,"at":0.7,"rot":-3}],
+ "fx":[{"at":0.1,"type":"shake","dur":0.5,"amp":12}],
+ "segs":[[12.12,14.5,"Y ve esa probabilidad #muy baja#"]]},
+{"id":"s4","a":14.55,"tag":"ANT PREMERCADO","mood":"red","comps":[
+ {"type":"logo","src":"img/logos/anthropic.svg","size":260,"x":170,"y":300,"at":0.05,"enter":"pop"},
+ {"type":"candles","trend":"down","style":"candles","title":"ANT · PREMERCADO LUNES","n":22,"dur":2.6,"h":560,"w":900,"y":560,"at":0.3,"big":"-3% A -5%"},
+ {"type":"stamp","text":"LUNES · PREMERCADO","tone":"red","size":64,"y":1230,"at":2.4,"rot":2}],
+ "fx":[{"at":0.3,"type":"shake","dur":0.5,"amp":12}],
+ "segs":[[14.6,18.4,"*Anthropic* cayó entre un #3# y un #5 %# en premercado"]]},
+{"id":"s5","a":18.45,"tag":"DESDE EL IPO","mood":"green","comps":[
+ {"type":"icon","name":"rocket","size":260,"x":170,"y":330,"at":0.1,"enter":"pop","anim":"bob"},
+ {"type":"odo","value":"52","prefix":"+","suffix":" %","size":240,"y":760,"at":0.3,"color":"#34F5B0","label":"DESDE SU SALIDA A BOLSA","dur":1.8},
+ {"type":"stamp","text":"IPO 19 NOV","tone":"green","size":70,"y":1180,"at":2.3,"rot":-3}],
+ "fx":[{"at":0.3,"type":"pump","dur":1.2}],
+ "segs":[[18.5,22.1,"tras subir un *52 %* desde su salida a bolsa"]]},
+{"id":"s6","a":22.15,"tag":"PERO OJO","mood":"red","comps":[
+ {"type":"icon","name":"clock","size":260,"x":170,"y":330,"at":0.1,"enter":"spin","anim":"pulse"},
+ {"type":"stamp","text":"15 DIC","tone":"red","size":130,"y":560,"at":0.2,"rot":-3},
+ {"type":"odo","value":"300","suffix":" M","size":230,"y":860,"at":1.6,"color":"#FF4655","label":"ACCIONES SE DESBLOQUEAN","dur":1.6},
+ {"type":"stamp","text":"FIN DEL BLOQUEO","tone":"gold","size":64,"y":1220,"at":3.6,"rot":2}],
+ "fx":[{"at":0.1,"type":"zoom","dur":0.5,"amt":0.07},{"at":1.6,"type":"shake","dur":0.5,"amp":12}],
+ "segs":[[22.15,24.1,"Pero ojo: el *15 de diciembre*"],[24.15,26.9,"se liberan unos #300 millones# de acciones"]]},
+{"id":"s7","a":26.95,"tag":"NASDAQ-100","mood":"green","comps":[
+ {"type":"icon","name":"trophy","size":280,"y":320,"at":0.1,"enter":"pop","anim":"bob"},
+ {"type":"stamp","text":"NASDAQ-100 · 21 DIC","tone":"green","size":70,"y":860,"at":0.5,"rot":-3}],
+ "fx":[{"at":0.4,"type":"flash","color":"#34F5B0","a":0.3}],
+ "segs":[[26.95,29.7,"y el *21* entra en el *Nasdaq 100*"]]},
+{"id":"s8","a":29.75,"tag":"¿FRENAR O ACELERAR?","mood":"red","comps":[
+ {"type":"icon","name":"question","size":380,"y":320,"at":0.05,"enter":"pop","anim":"pulse"},
+ {"type":"stamp","text":"¿FRENAR O ACELERAR?","tone":"gold","size":66,"y":900,"at":0.7,"rot":-3}],
+ "fx":[{"at":0.1,"type":"zoom","dur":0.4,"amt":0.05}],
+ "segs":[[29.75,32.5,"¿Frenar la IA o seguir #acelerando#?"]]},
+{"id":"s9","a":32.55,"tag":"4LPHA MARKETS","tagTone":"g","comps":[
+ {"type":"icon","name":"up","size":300,"y":330,"at":0.1,"enter":"pop","anim":"bob"},
+ {"type":"follow","y":760,"at":0.6,"tapAt":3.0},
+ {"type":"disc","y":990,"at":1.2},
+ {"type":"stamp","text":"@4LPHAMARKETS","tone":"green","size":64,"y":1180,"at":2.6,"rot":-2}],
+ "fx":[{"at":3.6,"type":"flash","color":"#34F5B0","a":0.3}],
+ "segs":[[32.55,37.8,"Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"]]}
+]}
