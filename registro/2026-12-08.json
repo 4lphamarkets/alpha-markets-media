@@ -9,6 +9,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (estilo noticia, pub 09:30, Metricool 458966857): 'BITCOIN -23% en 7 días, peor semana desde 2022; mín 40.844$ el finde; ETF spot -1.800M$ (2ª mayor salida semanal); -62% vs máx oct-25'. BTC 47.548$ (-0,93% 24h, -21,8% 7d) CMC 09:05. Fuentes: Motley Fool 7-dic, crypto.news 7-dic. Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 458975317): 'Coinbase pone 1M$ (Localhost Research) para blindar Bitcoin contra el cuántico; CEO Armstrong: listo antes de que haga falta'. Hechos: Bitcoin Magazine 7-dic (1M$, Localhost, NSA 2-dic, BTC -15% al día siguiente, 9 devs borradores fin enero), crypto.news 8-dic, cryptonews.net 7-dic (Armstrong cita en X, consorcio), The Block 3-dic (BTC -15% ~51K), Motley Fool 7-dic (-23% semana, peor desde 2022, Glassnode 9,6% expuesto). Omitido: 'Code Red' y NAEST 7.210 bytes (fuente única). Candidatas sin usar: Binance bajo revisión FSRA Abu Dhabi (crypto.news 7-dic, Reuters; 1 fuente), Solana 306M$ liquidaciones, CPI jue 10-dic, Huang comité jue 10-dic, Micron buyback, Costco. Audio 46,6 s, 803 créditos (~49.560 restantes); vídeo 47,8 s (--max 48; pasa de 40 s, audio no regenerado). Portada subida nº1 'noticia' logo Coinbase (logo generado de simple-icons, azul oficial). Ojo: misma plantilla que A (Broadcom) pero logo/colores distintos. Carpeta Escritorio 2026_12_08_coinbase_bitcoin_cuantico_armstrong."
+  },
+  "10:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (estilo alerta, pub 10:30, Metricool 459021017): 'IA: Bloomberg Intelligence recorta 40% la previsión de inversión de neoclouds 2027-2030 (1,27 billones$ -> 754.800 M$, -515.000 M$); S&P 500 -1,0% lun 7-dic'. Fuentes: Yahoo Finance 7-dic, StockAnalysis 7-dic (+Benzinga/TheStreet). Descartadas: Tesla-SpaceX (ya cubierta 7-dic), Nvidia 10-Q (ya cubierta). Candidatas sin usar: Micron -8% Bernstein, chips -600.000 M$ (Yahoo). Dado BTC 15 MIN: mañana 12:00, tarde 15:00."
   }
  },
  "noticias": [
@@ -26,10 +30,15 @@
    "titular": "Coinbase pone 1M$ para blindar Bitcoin contra el cuántico; Armstrong",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "IA: Bloomberg Intelligence recorta 40% la inversión prevista en neoclouds",
+   "hora_pub": "10:30",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
-  "manana": null,
-  "tarde": null
+  "manana": "12:00",
+  "tarde": "15:00"
  }
 }
