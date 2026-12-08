@@ -21,6 +21,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 = BTC 15 MIN (estilo velas, pub 12:30, Metricool 459145549). BTC $47.598 a las 09:00 -> $47.621 a las 12:05 (+0,05%), máx 6h $47.939, mín $47.208. Datos CMC 12:04. Nota: gráfica con ~75 puntos (últimas ~6 h) por limitación de pegado. Mañana BTC15M ya hecho (12:00); tarde 15:00."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo noticia con logo Micron, pub 13:30, Metricool 459211749): 'MICRON CAE 9%: Bernstein la rebaja a Market Perform (pico precios DRAM), objetivo 1.300$->760$ (-42%)'. Fuentes: CNBC 7-dic (titular), Yahoo Finance 7-dic, Gurufocus 9,11%, Unusual Whales 8,9%. Descartadas: Blue Origin 10.000M$ (noticia de jul/sep, no fresca), Tesla-SpaceX y Nvidia (ya cubiertas). Candidatas sin usar: Citi recorta objetivo Nvidia 240->190$, Fed arranca hoy (decision mie 9 20:00 Madrid), cierre de gobierno EEUU 12-dic, Dimon/seguridad cripto. Recordatorio: BTC 15 MIN tarde a las 15:00 (pub 15:30 o 16:00 segun hueco)."
   }
  },
  "noticias": [
@@ -53,6 +57,11 @@
    "titular": "BTC 15 MIN: +0,05% desde las 09:00 ($47.621)",
    "hora_pub": "12:30",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Micron cae 9% tras rebaja de Bernstein; objetivo 1.300->760$",
+   "hora_pub": "13:30",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
