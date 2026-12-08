@@ -1,0 +1,21 @@
+{
+ "fecha": "2026-12-08",
+ "modo": "bolsa EEUU (martes)",
+ "huecos": {
+  "06:00": {
+   "estado": "ok",
+   "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 458854013): 'Broadcom presenta mañana mié 9-dic tras el cierre: prometió 21.700 M$ en chips IA (+236%); -12% el 20-nov por informe de analista sobre Google sin confirmar; margen 77->75%'. Hechos: Motley Fool 2-dic (fecha, guía IA 21,7 mM +236%, Q4 ~34,8 mM, caída >12% 20-nov por Kuo/Google no confirmado, margen 75% vs 77,1%), Morningstar (miércoles 9-dic tras el cierre; Hock Tan CEO; preocupación Google TPU), Earnings Whispers/Finviz 1-dic (consenso 34,86 mM, IA 21,7 mM +236%). Omitido: hora exacta y margen guiado 73% (fuente única). Descartados por ya cubiertos esta semana: Nvidia 10-Q/Huang, Tesla-SpaceX, Fed, Adobe, OpenAI. Fórmula: protagonista(CEO)+cifra+tensión. Audio 37,6 s, 599 créditos (~50.400 restantes). Vídeo 38,8 s. Portada subida nº1 (noticia, logo Broadcom, distinta al reel anterior Fed); 7 portadas en carpeta Escritorio 2026_12_08_broadcom_resultados_ia_hock_tan. Sin foto de Hock Tan (no hay en recursos). Candidatas sin usar: CPI jue 10-dic (3,7% esperado), Huang audiencia House Intelligence jue 10-dic, Micron/SanDisk -7/-11% (sin causa clara), Costco 10-dic."
+  }
+ },
+ "noticias": [
+  {
+   "titular": "Broadcom presenta mañana: prometió 21.700 M$ en chips de IA; -12% el 20-nov",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ],
+ "btc15m": {
+  "manana": null,
+  "tarde": null
+ }
+}

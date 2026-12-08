@@ -654,5 +654,21 @@
   "concepto": "Portada diseño gigante: LA FED SUBE CON -6.000 EMPLEOS",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-08T06:17:13",
+  "slug": "2026_12_08_broadcom_resultados_ia_hock_tan",
+  "arquetipo": "est_noticia",
+  "concepto": "Portada diseño noticia: BROADCOM RINDE CUENTAS MAÑANA",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-08T06:17:13",
+  "slug": "2026_12_08_broadcom_resultados_ia_hock_tan",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: BROADCOM RINDE CUENTAS MAÑANA",
+  "tipografia": "",
+  "paleta": ""
  }
 ]
