@@ -17,6 +17,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Historia 3 (estilo gigante, pub 11:30, Metricool 459078915): 'Strategy (Saylor) compra 500 BTC (24,1M$) a 48.270$ medio del 30-nov al 6-dic; total 853.000 BTC, coste medio 75.409$; pérdida latente ~24.000M$'. Fuentes: The Block 7-dic, Decrypt 7-dic (8-K lun 7-dic); coincide Cointelegraph/CoinGabbar. Descartadas: Freedom Holding (ya cubierta 7-dic), Glamsterdam, Kalshi, SHIFTS State Dept. Candidatas sin usar: Anthropic/OpenAI debilidad criptografía curva elíptica (The Block/NYT), Ethereum Glamsterdam 26-ene-2027, Kalshi Supremo, CPI jue 10-dic, Huang comité jue 10-dic. Recordatorio: BTC 15 MIN mañana a las 12:00 (pub 12:30)."
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 = BTC 15 MIN (estilo velas, pub 12:30, Metricool 459145549). BTC $47.598 a las 09:00 -> $47.621 a las 12:05 (+0,05%), máx 6h $47.939, mín $47.208. Datos CMC 12:04. Nota: gráfica con ~75 puntos (últimas ~6 h) por limitación de pegado. Mañana BTC15M ya hecho (12:00); tarde 15:00."
   }
  },
  "noticias": [
@@ -44,6 +48,11 @@
    "titular": "Strategy compra 500 BTC a 48.270$; ya 853.000 BTC, pérdida latente ~24.000M$",
    "hora_pub": "11:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BTC 15 MIN: +0,05% desde las 09:00 ($47.621)",
+   "hora_pub": "12:30",
+   "tipo": "btc15m"
   }
  ],
  "btc15m": {
