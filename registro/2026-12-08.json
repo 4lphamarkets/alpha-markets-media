@@ -29,6 +29,10 @@
   "14:00": {
    "estado": "ok",
    "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool 459293219): 'Lululemon cae casi 50% en 2026 y esta noche (llamada 22:30 Madrid, tras cierre) presenta resultados 3T, primeros de la CEO Heidi O'Neill (ex Nike, desde 8-sep); recorte guía BPA sept 10,95-11,15 -> 9,48-9,73; ventas comparables América -12% 2T'. Hechos: Motley Fool 4-dic (CEO desde 8-sep, primera call, -50% año, comps Américas -12%, guía recortada), AskTraders 8-dic (fecha/hora call 4:30pm ET, CEO), titulares Investing.com y Nacionale (martes 8-dic, call 4:30pm ET). Omitido: consenso EPS 0,99/ingresos 2,31 mM, -57% vs máx y movimiento implícito 11% (fuente única). Gancho: protagonista+cifra+tensión. Audio 34,4 s, 559 créditos (~49.000 restantes); vídeo 35,6 s. Portada subida nº3 (gigante -50%, distinta a Coinbase 'noticia'). LOGO: no se pudo descargar logo oficial (npm/simple-icons denegado, proxy bloquea); se usó wordmark tipográfico propio img/logos/lululemon.png (placeholder, sustituir por oficial). Sin foto de O'Neill. Descartadas ya cubiertas: Nvidia/Huang (Teter-Megaspeed, cadena ya cubierta). Candidatas sin usar: CPI jue 10-dic, Fed decisión mié 9-dic 20:00 Madrid, Citi Nvidia 240->190$, Binance FSRA."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 = BTC 15 MIN tarde (estilo velas, pub 16:00, Metricool 459361301). BTC $47.777 a las 10:00 -> $47.670 a las 15:05 (-0,23%), máx 6h $48.075, mín $47.339. Datos CMC 15:04 (75 puntos)."
   }
  },
  "noticias": [
@@ -71,10 +75,16 @@
    "titular": "Lululemon rinde cuentas esta noche: -50% en 2026 y debuta CEO O'Neill",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "BTC 15 MIN: -0,23% desde las 10:00 ($47.670)",
+   "hora_pub": "16:00",
+   "tipo": "btc15m"
   }
  ],
  "btc15m": {
   "manana": "12:00",
-  "tarde": "15:00"
+  "tarde": "15:00",
+  "tarde_hecho": "15:00"
  }
 }
