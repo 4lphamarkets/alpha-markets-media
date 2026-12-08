@@ -670,5 +670,21 @@
   "concepto": "Portada diseño alerta: BROADCOM RINDE CUENTAS MAÑANA",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-08T09:15:12",
+  "slug": "2026_12_08_coinbase_bitcoin_cuantico_armstrong",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: COINBASE BLINDA BITCOIN",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-08T09:15:12",
+  "slug": "2026_12_08_coinbase_bitcoin_cuantico_armstrong",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: COINBASE BLINDA BITCOIN",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

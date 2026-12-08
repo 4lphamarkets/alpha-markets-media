@@ -1,167 +1,169 @@
 {
- "slug": "2026_12_07_fed_warsh_subida_empleo",
- "titulo_seo": "Mañana arranca la Fed de Warsh: ¿subir tipos con EEUU perdiendo empleo?",
- "descripcion": "¿Subir tipos con el empleo cayendo? Mañana martes 8 de diciembre arranca la reunión de la Fed de Kevin Warsh y la decisión llega el miércoles 9 a las 20:00 (hora de Madrid); Warsh habla a las 20:30.\n\nEEUU perdió 6.000 empleos en noviembre (BLS, 4 de diciembre) y aun así los 93 economistas de la encuesta de Reuters esperan una subida de 0,25 puntos: de 3,75-4 % a 4-4,25 %.\n\n¿Acierto o error de la Fed? Te leo en comentarios 👇 Mándaselo a quien siga la bolsa de EEUU.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: Reuters (vía Yahoo Finance y StockTitan), BLS (Fox Business, StockAnalysis), 3 y 7-12-2026.\n\n⚠️ Esto no es consejo financiero.",
+ "slug": "2026_12_08_coinbase_bitcoin_cuantico_armstrong",
+ "titulo_seo": "Coinbase pone 1 millón para blindar Bitcoin contra el ordenador cuántico",
+ "descripcion": "Coinbase acaba de comprometer 1 millón de dólares con Localhost Research para investigar firmas de Bitcoin resistentes al ordenador cuántico, y su CEO, Brian Armstrong, promete que Bitcoin estará listo antes de que haga falta.\n\nContexto: el 2 de diciembre la NSA pidió acelerar la criptografía poscuántica y Bitcoin cayó cerca de un 15 % al día siguiente; la semana pasada perdió un 23 %, su peor semana desde 2022. Nueve desarrolladores de Bitcoin Core prevén borradores de propuestas a finales de enero de 2027. Glassnode estima que alrededor del 9,6 % de los bitcoins está en direcciones más expuestas a un futuro ataque cuántico.\n\n¿Se blindará a tiempo o seguirá mandando el miedo? Te leo en comentarios 👇 Mándaselo a quien tenga bitcoin.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: Bitcoin Magazine, crypto.news y cryptonews.net (7-8 dic 2026), The Block (3 dic), The Motley Fool (7 dic).\n\n⚠️ Esto no es consejo financiero.",
  "hashtags": [
-  "fed",
-  "warsh",
-  "tiposdeinteres",
-  "wallstreet",
-  "bolsa",
-  "empleo",
-  "nasdaq",
-  "sp500",
+  "bitcoin",
+  "btc",
+  "coinbase",
+  "brianarmstrong",
+  "computacioncuantica",
+  "criptomonedas",
+  "cripto",
+  "etfbitcoin",
+  "glassnode",
   "mercadosfinancieros",
   "inversiones",
-  "economia",
   "4lphamarkets"
  ],
  "palabras_clave": [
-  "Fed Warsh",
-  "subida de tipos",
-  "empleo EEUU noviembre",
-  "9 diciembre",
-  "Reuters economistas"
+  "Coinbase Bitcoin cuántico",
+  "Brian Armstrong",
+  "Localhost Research",
+  "Bitcoin peor semana 2022",
+  "NSA criptografía poscuántica"
  ],
  "portada": {
-  "t1": "LA FED",
-  "t2": "SUBE CON -6.000 EMPLEOS",
-  "tag": "MIÉ 9 DIC",
-  "sub": "Warsh decide a las <b>20:00</b>",
+  "t1": "COINBASE",
+  "t2": "BLINDA BITCOIN",
+  "tag": "8 DIC",
+  "sub": "1 millón contra el <b>ordenador cuántico</b>",
   "rows": [
    {
-    "n": "EMPLEO NOV",
-    "s": "BLS",
-    "p": "-6.000",
-    "c": "",
+    "n": "BTC 7 DÍAS",
+    "s": "CMC",
+    "p": "",
+    "c": "-21.8%",
     "cc": "r"
    }
   ],
   "dir": "down",
   "iconos": [
-   "bank"
+   "shield"
   ],
+  "logo": "btc",
   "estilos": [
    "alerta",
    "gigante"
   ]
  },
  "portada4": {
-  "fecha": "7 DIC 2026",
-  "kicker": "FED · KEVIN WARSH",
-  "fuente": "Reuters · BLS · Yahoo Finance · StockTitan",
-  "cifra": "20:00",
-  "cifra_unidad": "MIÉ 9 DIC · DECISIÓN FED",
-  "pregunta": "¿Subir tipos con el *empleo* cayendo?",
-  "sub": "Warsh y la Fed deciden el <b>miércoles</b> tras perder EEUU 6.000 empleos",
+  "fecha": "8 DIC 2026",
+  "kicker": "COINBASE · BITCOIN",
+  "fuente": "Bitcoin Magazine · crypto.news · cryptonews.net · The Block",
+  "cifra": "1 M$",
+  "cifra_unidad": "DE COINBASE CONTRA EL CUÁNTICO",
+  "pregunta": "¿Llegará *Bitcoin* blindado a tiempo?",
+  "sub": "Coinbase da <b>1 millón</b> a Localhost Research tras caer BTC un 23% en una semana",
   "pct": null,
   "antes": {
-   "t": "TIPOS AHORA",
-   "v": "3,75-4%"
+   "t": "BTC 7 DÍAS",
+   "v": "-23%"
   },
   "hoy": {
-   "t": "PREVISIÓN MIÉ",
-   "v": "4-4,25%"
+   "t": "BORRADORES",
+   "v": "ENERO 2027"
   },
-  "versus_pie": "93 ECONOMISTAS DE REUTERS ESPERAN +0,25",
-  "icono": "bank",
-  "pie_icono": "FED · WARSH · MIÉ 9 DIC",
-  "frase": "La Fed de Warsh decide el miércoles con -6.000 empleos",
-  "t1": "LA FED",
-  "t2": "SUBE CON -6.000 EMPLEOS",
+  "versus_pie": "9 DEVS DE BITCOIN CORE · FIN DE ENERO",
+  "icono": "shield",
+  "logo": "btc",
+  "pie_icono": "COINBASE · BITCOIN · CUÁNTICO",
+  "frase": "Coinbase pone 1 millón para blindar Bitcoin contra el cuántico",
+  "t1": "COINBASE",
+  "t2": "BLINDA BITCOIN",
   "rows": [
    {
-    "n": "EMPLEO NOV",
-    "s": "BLS",
-    "p": "-6.000",
-    "c": "",
+    "n": "BTC 7 DÍAS",
+    "s": "CMC",
+    "p": "",
+    "c": "-21.8%",
     "cc": "r"
    }
   ],
   "dir": "down",
   "noticia": {
-   "hero": "icono",
-   "titulo": "LA FED DE <b>WARSH</b><br>DECIDE EL MIÉRCOLES",
-   "sub": "20:00 Madrid · rueda de prensa 20:30",
-   "ticker": "★ EMPLEO -6.000 EN NOVIEMBRE · SUBIDA ESPERADA ★"
+   "hero": "logo:coinbase",
+   "titulo": "COINBASE PONE <b>1 MILLÓN</b><br>PARA BLINDAR BITCOIN",
+   "sub": "Contra el ordenador cuántico · Armstrong: «listo antes de que haga falta»",
+   "ticker": "★ BTC -23% EN 7 DÍAS · PEOR SEMANA DESDE 2022 ★"
   },
   "pase": {
-   "top": "FED · MIÉ 9 DIC",
-   "antes": "3,75-4%",
-   "sello": "¿SUBIDA?",
-   "ahora1": "93 ECONOMISTAS DE REUTERS ESPERAN",
-   "ahora_hl": "4-4,25%",
-   "ahora2": "DECISIÓN 20:00 · WARSH 20:30",
-   "pie": "EMPLEO NOVIEMBRE: -6.000",
-   "chip": "FED"
+   "top": "BITCOIN · CUÁNTICO",
+   "antes": "-23%",
+   "sello": "¿BLINDAJE?",
+   "ahora1": "COINBASE COMPROMETE",
+   "ahora_hl": "1 MILLÓN $",
+   "ahora2": "BORRADORES FIN DE ENERO",
+   "pie": "LOCALHOST RESEARCH · BITCOIN CORE",
+   "chip": "BTC"
   },
   "gigante": {
-   "chip": "FED · KEVIN WARSH",
-   "num": "-6.000",
-   "t1": "EMPLEOS EN NOVIEMBRE",
-   "t2": "Y LA FED SUBE TIPOS",
+   "chip": "BITCOIN · CUÁNTICO",
+   "num": "-23%",
+   "t1": "EN 7 DÍAS",
+   "t2": "PEOR SEMANA DESDE 2022",
    "stats": [
     [
-     "DECISIÓN",
-     "MIÉ 20:00",
-     "MADRID"
+     "COINBASE",
+     "1 M$",
+     "LOCALHOST"
     ],
     [
-     "PREVISIÓN",
-     "4-4,25%",
-     "REUTERS"
+     "EXPUESTO",
+     "9,6%",
+     "GLASSNODE"
     ]
    ],
-   "pie": "BLS · REUTERS · STOCKTITAN",
+   "pie": "BITCOIN MAGAZINE · CRYPTO.NEWS · GLASSNODE",
    "color": "#FF4D5A",
-   "coin": "icono:bank"
+   "coin": "logo:coinbase"
   },
   "movil": {
-   "dia": "lunes, 7 de diciembre",
-   "hora": "19:30",
+   "dia": "martes, 8 de diciembre",
+   "hora": "09:15",
    "notifs": [
     {
-     "app": "FED · FOMC",
-     "t": "MAÑANA ARRANCA LA REUNIÓN",
-     "s": "Decisión el miércoles a las 20:00 (Madrid)",
+     "app": "COINBASE",
+     "t": "1 MILLÓN PARA BLINDAR BITCOIN",
+     "s": "Investigación de firmas resistentes al cuántico",
      "rojo": true
     },
     {
      "app": "4LPHA MARKETS",
      "cuando": "ahora",
-     "t": "EEUU perdió 6.000 empleos en noviembre",
-     "s": "93 economistas esperan una subida de 0,25"
+     "t": "BTC cae 23% en 7 días",
+     "s": "Peor semana desde 2022"
     }
    ],
-   "cierre1": "¿SUBIR TIPOS",
-   "cierre2": "CON EMPLEO A LA BAJA?"
+   "cierre1": "¿BITCOIN LISTO",
+   "cierre2": "ANTES DEL CUÁNTICO?"
   },
   "ticket": {
-   "tit_rojo": "FED · WARSH",
-   "recibo": "DECISIÓN DE TIPOS",
+   "tit_rojo": "COINBASE · BITCOIN",
+   "recibo": "APORTACIÓN CUÁNTICA",
    "filas": [
     [
      "FECHA",
-     "MIÉ 9 DIC"
+     "7 DIC"
     ],
     [
-     "HORA MADRID",
-     "20:00"
+     "DESTINO",
+     "LOCALHOST"
     ],
     [
-     "TIPOS HOY",
-     "3,75-4%"
+     "BTC 7 DÍAS",
+     "-23%"
     ],
     [
-     "PREVISIÓN",
-     "4-4,25%"
+     "BORRADORES",
+     "ENE 2027"
     ]
    ],
-   "gran": "-6.000",
-   "unidad": "EMPLEOS EN NOVIEMBRE",
-   "gran_sub": "BLS · 4 dic",
-   "sello": "FED",
-   "banda": "REUTERS · BLS",
+   "gran": "1 M$",
+   "unidad": "PARA BITCOIN POSCUÁNTICO",
+   "gran_sub": "Coinbase",
+   "sello": "CUÁNTICO",
+   "banda": "BITCOIN MAGAZINE · CRYPTO.NEWS",
    "fs": 80
   }
  }
