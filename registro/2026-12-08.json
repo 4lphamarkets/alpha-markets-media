@@ -41,6 +41,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 (estilo gigante, pub 18:00, Metricool 459536368): 'ACCENTURE DESPIDE A SU CEO AMÉRICAS (John Walsh, cesado 6-dic por relación no declarada; sin indemnización; sucesor Manish Sharma; Américas 36,5 mM$ ingresos; resultados 17-dic)'. Fuentes: SEC 8-K (7-dic), StockAnalysis 7-dic. Hecho: tema CEO, no cubierto antes. Candidatas sin usar: Cogent/Charter (mid-caps), Bitcoin/Ether bajan ante subida Fed (Wisevoter 8-dic), CPI jue 10-dic, Binance FSRA."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (estilo noticia, logo BTC, pub 19:00, Metricool 459623856): 'ETF DE BITCOIN: VUELVEN ENTRADAS; +214 M$ el lun 7-dic (preliminar, 11 de 12 fondos) tras 6 semanas de salidas (~7.780 M$); BTC ~47.000$ (mín 5-dic ~40.800$)'. Fuentes: Altcoin Buzz 8-dic, crypto.news 8-dic (ambas citan Farside). Descartadas: Citi-Nvidia 240->190 (no verificable), CNBC/Chartmill movers (páginas no accesibles)."
   }
  },
  "noticias": [
@@ -102,6 +106,11 @@
   {
    "titular": "Accenture despide a su CEO de Américas (John Walsh); resultados 17-dic",
    "hora_pub": "18:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "ETF de Bitcoin: vuelven entradas, +214M$ el 7-dic tras 6 semanas de salidas",
+   "hora_pub": "19:00",
    "tipo": "historia"
   }
  ],
