@@ -57,6 +57,10 @@
   "21:00": {
    "estado": "ok",
    "detalle": "Historias de precios: Cripto hoy (Metricool 461428252, 21:30) BTC $49,895 +4.52%, ETH +3.71%, HYPE +4.39%, SOL +2.39%, BNB +1.48%, LIT -1.04%, F&G 5 (miedo extremo), CoinMarketCap 21:14. Wall Street hoy (Metricool 461428270, 21:31) SPX 7,220.10 -0.51%, NDX -0.40%, ANT +2.64%, SPCX +2.57%, AMZN -1.08%, GOOGL -1.33%, AAPL -1.22%, NVDA +1.34%, MSFT -4.37%, Investing.com 21:14. Nota: el registro de 20:10 deja PENDIENTE un vídeo Warsh (no es del hueco 21:00; no ejecutado)."
+  },
+  "21:20": {
+   "estado": "ok",
+   "detalle": "Vídeo extra (orden de Antonio): 'Warsh habla tras la subida de la Fed: ¿malo para la bolsa y neutro para bitcoin?'. Hechos: Warsh dispuesto a hacer lo necesario contra la inflación (XTB 9-dic), no cree que haya empeorado desde que llegó y no está muy pendiente de la bolsa (CoinDesk 9-dic, cita única); S&P 500 ~-1 %, Nasdaq 100 -0,7 % (Investing.com, ~21:19 Madrid); BTC ~49.491 $, +3,73 % 24 h (CoinMarketCap). Lectura: negativo bolsa / neutro bitcoin. ElevenLabs 612 créditos (~45.500 restantes). Portada 1 (noticia) subida. Metricool id 461456692 (IG Reel + YT Short, 22:05). Carpeta Escritorio 2026_12_09_warsh_rueda_prensa_bolsa_bitcoin. NOTA: el vídeo de la Fed decía mediana 2027 = 4,6 % (Investing/CryptoBriefing); CoinDesk habla de 50 pb de subidas en la mediana (~4,75 %): cifra discrepante, no verificada con la fuente oficial."
   }
  },
  "noticias": [
@@ -118,6 +122,11 @@
   {
    "titular": "La Fed sube al 4,25 % y ve el 4,6 % en 2027",
    "hora_pub": "20:45",
+   "tipo": "video"
+  },
+  {
+   "titular": "Warsh: tono duro; bolsa -1 %, bitcoin aguanta",
+   "hora_pub": "22:05",
    "tipo": "video"
   }
  ],
