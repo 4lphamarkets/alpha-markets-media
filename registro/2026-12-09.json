@@ -25,6 +25,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 5 (estilo noticia): 'DÍA DE LA FED, se espera subida'; decisión FOMC hoy 9-dic (último de 2026, rueda de prensa Warsh); futuros S&P -0,46%, Nasdaq -0,84%, Dow -0,35% (Yahoo Finance 9-dic); ayer S&P +0,5%, Nasdaq +0,8% (AP/BNN Bloomberg). Metricool id 460728986 (STORY IG, 13:30)."
+  },
+  "14:00": {
+   "estado": "ok",
+   "detalle": "Vídeo C = atemporal de la cola (regla v32): 'Qué es la Reserva Federal' (atemporal_23), encaja con la decisión FOMC de hoy 20:00 CET. Motivo: sin noticia fresca nueva que pase §5b (Broadcom, Adobe, Fed, Tesla, Nvidia, Bitcoin ya cubiertos en vídeos de 7-9 dic; fuentes de hoy = Saxo/Schwab, el resto de 7-8 dic). 0 créditos ElevenLabs (quedan ~47.700). Portada SUBIR (nº 7). Metricool id 460824675, IG Reel + YT Short, pub 15:30. Ejecutado 14:13 (retraso 13 min, sin cambio de hora). Carpeta del Escritorio atemporal_23 a borrar cuando salga PUBLISHED."
   }
  },
  "noticias": [
@@ -42,6 +46,11 @@
    "titular": "Día de la Fed: se espera subida de tipos; futuros en rojo",
    "hora_pub": "13:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Qué es la Reserva Federal y por qué mueve todos los mercados (atemporal, día de Fed)",
+   "hora_pub": "15:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {}
