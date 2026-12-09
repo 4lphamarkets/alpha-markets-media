@@ -702,5 +702,21 @@
   "concepto": "Portada diseño gigante: LULULEMON -50% Y NUEVA CEO",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-09T19:20:55",
+  "slug": "2026_12_09_ipc_eeuu_jueves_1430",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: IPC EEUU MAÑANA 14:30",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-09T19:20:55",
+  "slug": "2026_12_09_ipc_eeuu_jueves_1430",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: IPC EEUU MAÑANA 14:30",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

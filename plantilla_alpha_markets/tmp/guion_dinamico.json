@@ -1,55 +1,51 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "LULULEMON · HOY",
+ "tag": "IPC EEUU · MAÑANA",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "LULULEMON · HOY",
+   "tag": "MAÑANA 14:30",
    "mood": "red",
    "comps": [
     {
-     "type": "logo",
-     "src": "img/logos/lululemon.png",
-     "size": 420,
-     "y": 290,
-     "at": 0.05,
-     "enter": "zoom"
-    },
-    {
-     "type": "odo",
-     "value": "50",
-     "prefix": "-",
-     "suffix": " %",
-     "size": 230,
-     "y": 820,
-     "at": 0.2,
-     "color": "#FF4655",
-     "label": "EN BOLSA ESTE AÑO",
-     "dur": 2.0
-    },
-    {
      "type": "icon",
-     "name": "down",
-     "size": 240,
-     "x": 850,
-     "y": 380,
-     "at": 2.6,
-     "enter": "slam"
+     "name": "clock",
+     "size": 380,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom",
+     "anim": "pulse"
     },
     {
      "type": "stamp",
-     "text": "RESULTADOS ESTA NOCHE",
+     "text": "MAÑANA 14:30",
      "tone": "gold",
-     "size": 80,
-     "y": 1180,
-     "at": 3.8,
-     "rot": -3
+     "size": 130,
+     "y": 800,
+     "at": 0.3,
+     "rot": -4
+    },
+    {
+     "type": "headline",
+     "text": "IPC DE EEUU",
+     "size": 140,
+     "y": 1000,
+     "at": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 300,
+     "x": 800,
+     "y": 380,
+     "at": 3.6,
+     "enter": "slam"
     }
    ],
    "fx": [
     {
-     "at": 0.2,
+     "at": 3.7,
      "type": "zoom",
      "dur": 0.5,
      "amt": 0.06
@@ -57,143 +53,202 @@
    ],
    "segs": [
     [
-     0.15,
-     2.9,
-     "*Lululemon* cae #casi un 50 %# este año"
-    ],
-    [
-     3.0,
-     5.4,
-     "y ^esta noche^ rinde cuentas"
+     0.1,
+     5.7,
+     "Mañana a las *14:30*, el *IPC de EEUU* llega justo después de la *Fed* de Warsh"
     ]
    ]
   },
   {
    "id": "s2",
-   "a": 5.5,
-   "tag": "NUEVA CEO",
-   "mood": "gold",
+   "a": 5.8,
+   "tag": "INFLACIÓN",
+   "mood": "green",
    "comps": [
     {
-     "type": "headline",
-     "text": "NUEVA CEO",
-     "size": 130,
-     "y": 330,
-     "at": 0.1
-    },
-    {
-     "type": "stamp",
-     "text": "HEIDI O'NEILL",
-     "tone": "white",
-     "size": 96,
-     "y": 800,
-     "at": 1.5,
-     "rot": -3
-    },
-    {
-     "type": "icon",
-     "name": "trophy",
-     "size": 260,
-     "x": 820,
+     "type": "odo",
+     "value": "3,7",
+     "suffix": "%",
+     "size": 330,
      "y": 420,
      "at": 0.4,
-     "enter": "pop",
-     "anim": "bob"
+     "color": "#34F5B0",
+     "label": "IPC ANUAL · PREVISIÓN",
+     "dur": 2.4
     },
     {
      "type": "stamp",
-     "text": "VIENE DE NIKE",
-     "tone": "gold",
-     "size": 84,
-     "y": 1100,
-     "at": 3.6,
-     "rot": 3
+     "text": "NOVIEMBRE",
+     "tone": "white",
+     "size": 110,
+     "y": 1000,
+     "at": 2.6,
+     "rot": -3
     }
    ],
    "segs": [
     [
-     5.5,
-     8.7,
-     "Es la primera vez que presenta resultados su nueva *CEO*,"
-    ],
-    [
-     8.8,
-     10.6,
-     "*Heidi O'Neill*, que viene de ^Nike^"
+     5.8,
+     10.4,
+     "Son los precios de *noviembre*: los analistas esperan un *3,7%* anual"
     ]
    ]
   },
   {
    "id": "s3",
-   "a": 10.7,
-   "tag": "PREVISIÓN RECORTADA",
+   "a": 10.5,
+   "tag": "SUBYACENTE",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "vs",
+     "a": {
+      "label": "ANUAL",
+      "value": "2,9%",
+      "sub": "sin energía ni alimentos",
+      "tone": "r"
+     },
+     "b": {
+      "label": "MENSUAL",
+      "value": "0,2%",
+      "sub": "previsión",
+      "tone": "g"
+     },
+     "y": 420,
+     "at": 0.3,
+     "size": 110
+    },
+    {
+     "type": "stamp",
+     "text": "IPC SUBYACENTE",
+     "tone": "red",
+     "size": 100,
+     "y": 1050,
+     "at": 3.0,
+     "rot": -3
+    },
+    {
+     "type": "ticker",
+     "text": "SIN ENERGÍA NI ALIMENTOS",
+     "tone": "red",
+     "y": 1300,
+     "at": 3.6
+    }
+   ],
+   "segs": [
+    [
+     10.6,
+     17.3,
+     "La *subyacente*, sin energía ni alimentos, un *2,9%* anual y un *0,2%* mensual"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 5.4,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 17.4,
+   "tag": "MISMA HORA",
    "mood": "red",
    "comps": [
     {
      "type": "icon",
      "name": "warning",
-     "size": 300,
-     "y": 300,
+     "size": 360,
+     "y": 340,
      "at": 0.1,
      "enter": "slam",
      "anim": "shake"
     },
     {
-     "type": "vs",
-     "a": {
-      "label": "BENEFICIO / ACCIÓN",
-      "value": "~11 $",
-      "sub": "previsión inicial",
-      "tone": "g"
-     },
-     "b": {
-      "label": "BENEFICIO / ACCIÓN",
-      "value": "~9,6 $",
-      "sub": "recorte de septiembre",
-      "tone": "r"
-     },
-     "y": 720,
-     "at": 2.4,
-     "size": 64
+     "type": "headline",
+     "text": "PETICIONES DE PARO",
+     "size": 110,
+     "y": 820,
+     "at": 1.5
     },
     {
      "type": "stamp",
-     "text": "RECORTE EN SEPTIEMBRE",
-     "tone": "red",
-     "size": 70,
-     "y": 1200,
-     "at": 1.0,
-     "rot": -3
-    },
-    {
-     "type": "icon",
-     "name": "down",
-     "size": 200,
-     "x": 170,
-     "y": 430,
-     "at": 4.6,
-     "enter": "slam",
-     "anim": "shake"
-    },
-    {
-     "type": "stamp",
-     "text": "-13 % APROX.",
-     "tone": "red",
-     "size": 64,
-     "y": 1000,
-     "at": 5.6,
-     "rot": 2
+     "text": "14:30 TAMBIÉN",
+     "tone": "gold",
+     "size": 100,
+     "y": 1080,
+     "at": 2.6,
+     "rot": -4
     }
    ],
    "fx": [
     {
      "at": 0.1,
-     "type": "shake",
-     "dur": 0.6,
-     "amp": 14
+     "type": "flash",
+     "color": "#ff3b48",
+     "a": 0.5
+    }
+   ],
+   "segs": [
+    [
+     17.4,
+     21.4,
+     "Y *ojo*, no acaba ahí: a la *misma hora* salen las *peticiones de paro*"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 21.5,
+   "tag": "WALL STREET + BTC",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 340,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "mode": "spin"
     },
     {
-     "at": 3.6,
+     "type": "candles",
+     "trend": "chop",
+     "style": "candles",
+     "h": 420,
+     "y": 760,
+     "at": 0.6,
+     "dur": 2.5,
+     "title": "BTC · 9 DIC",
+     "w": 900,
+     "price0": 49600,
+     "price1": 50400
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 320,
+     "y": 380,
+     "x": 800,
+     "at": 3.0,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "¿INFLACIÓN O EMPLEO?",
+     "tone": "gold",
+     "size": 84,
+     "y": 1190,
+     "at": 3.4,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.0,
      "type": "zoom",
      "dur": 0.5,
      "amt": 0.06
@@ -201,204 +256,59 @@
    ],
    "segs": [
     [
-     10.7,
-     13.6,
-     "Pero ojo: en septiembre la empresa ya #recortó# la previsión"
-    ],
-    [
-     13.7,
-     17.9,
-     "de beneficio, de unos *11* a unos #9,6# dólares por acción"
-    ]
-   ]
-  },
-  {
-   "id": "s4",
-   "a": 18.0,
-   "tag": "VENTAS EN AMÉRICA",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "down",
-     "size": 320,
-     "y": 300,
-     "at": 0.1,
-     "enter": "slam",
-     "anim": "shake"
-    },
-    {
-     "type": "odo",
-     "value": "12",
-     "prefix": "-",
-     "suffix": " %",
-     "size": 230,
-     "y": 760,
-     "at": 0.5,
-     "color": "#FF4655",
-     "label": "VENTAS COMPARABLES · AMÉRICA",
-     "dur": 1.8
-    },
-    {
-     "type": "stamp",
-     "text": "TRIMESTRE ANTERIOR",
-     "tone": "red",
-     "size": 70,
-     "y": 1180,
-     "at": 2.4,
-     "rot": 2
-    }
-   ],
-   "segs": [
-    [
-     18.0,
-     22.7,
-     "Y el trimestre anterior las ventas comparables en América cayeron un #12 %#"
-    ]
-   ],
-   "fx": [
-    {
-     "at": 0.1,
-     "type": "shake",
-     "dur": 0.6,
-     "amp": 14
-    }
-   ]
-  },
-  {
-   "id": "s5",
-   "a": 22.8,
-   "tag": "HOY 22:30",
-   "mood": "green",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "clock",
-     "size": 340,
-     "y": 300,
-     "at": 0.05,
-     "enter": "spin",
-     "anim": "pulse"
-    },
-    {
-     "type": "odo",
-     "value": "22:30",
-     "size": 200,
-     "y": 800,
-     "at": 0.4,
-     "color": "#fff",
-     "label": "LLAMADA · HORA DE MADRID",
-     "dur": 1.6
-    },
-    {
-     "type": "stamp",
-     "text": "TRAS EL CIERRE DE WALL STREET",
-     "tone": "green",
-     "size": 58,
-     "y": 1180,
-     "at": 2.4,
-     "rot": -3
-    }
-   ],
-   "segs": [
-    [
-     22.8,
-     27.0,
-     "La llamada es a las *22:30*, hora de Madrid, tras el cierre de *Wall Street*"
+     21.5,
+     27.6,
+     "*Wall Street* y *bitcoin* pueden moverse en segundos. ¿Qué mueve más el mercado: inflación o empleo?"
     ]
    ]
   },
   {
    "id": "s6",
-   "a": 27.1,
-   "tag": "¿GIRO?",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "question",
-     "size": 380,
-     "y": 320,
-     "at": 0.05,
-     "enter": "pop",
-     "anim": "pulse"
-    },
-    {
-     "type": "stamp",
-     "text": "¿GIRO O MÁS CAÍDAS?",
-     "tone": "gold",
-     "size": 68,
-     "y": 900,
-     "at": 0.8,
-     "rot": -3
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.1,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.05
-    }
-   ],
-   "segs": [
-    [
-     27.1,
-     29.4,
-     "¿Girará el rumbo o se #hundirá# más?"
-    ]
-   ]
-  },
-  {
-   "id": "s7",
-   "a": 29.5,
+   "a": 27.7,
    "tag": "4LPHA MARKETS",
    "tagTone": "g",
    "comps": [
     {
-     "type": "icon",
-     "name": "up",
-     "size": 300,
-     "y": 330,
+     "type": "coin",
+     "sym": "btc",
+     "size": 320,
+     "y": 340,
      "at": 0.1,
-     "enter": "pop",
-     "anim": "bob"
+     "mode": "float",
+     "enter": "pop"
     },
     {
      "type": "follow",
      "y": 760,
      "at": 0.6,
-     "tapAt": 3.0
+     "tapAt": 3.4
     },
     {
      "type": "disc",
      "y": 990,
      "at": 1.2
-    },
-    {
-     "type": "stamp",
-     "text": "@4LPHAMARKETS",
-     "tone": "green",
-     "size": 64,
-     "y": 1180,
-     "at": 2.6,
-     "rot": -2
-    }
-   ],
-   "fx": [
-    {
-     "at": 3.6,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.3
     }
    ],
    "segs": [
     [
-     29.5,
-     34.5,
+     27.7,
+     33.0,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
+   ],
+   "fx": [
+    {
+     "at": 2.4,
+     "type": "flash",
+     "color": "#ffd24a",
+     "a": 0.4
+    },
+    {
+     "at": 4.4,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.05
+    }
    ]
   }
  ]
