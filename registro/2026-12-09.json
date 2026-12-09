@@ -29,6 +29,10 @@
   "14:00": {
    "estado": "ok",
    "detalle": "Vídeo C = atemporal de la cola (regla v32): 'Qué es la Reserva Federal' (atemporal_23), encaja con la decisión FOMC de hoy 20:00 CET. Motivo: sin noticia fresca nueva que pase §5b (Broadcom, Adobe, Fed, Tesla, Nvidia, Bitcoin ya cubiertos en vídeos de 7-9 dic; fuentes de hoy = Saxo/Schwab, el resto de 7-8 dic). 0 créditos ElevenLabs (quedan ~47.700). Portada SUBIR (nº 7). Metricool id 460824675, IG Reel + YT Short, pub 15:30. Ejecutado 14:13 (retraso 13 min, sin cambio de hora). Carpeta del Escritorio atemporal_23 a borrar cuando salga PUBLISHED."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 = BTC 15 MIN (velas 6 h, ref 09:15): BTC $48,091 -> $49,595 (+3.13%), máx 49,781 mín 48,029. Datos CoinMarketCap 15:14 Madrid; contexto CoinDesk 9-dic (BTC recupera 49.000$ antes de la Fed). Metricool id 460916150 (STORY IG, 16:00)."
   }
  },
  "noticias": [
@@ -51,7 +55,14 @@
    "titular": "Qué es la Reserva Federal y por qué mueve todos los mercados (atemporal, día de Fed)",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "BTC 15 MIN: Bitcoin +3,13% hasta 49.595$ antes de la Fed",
+   "hora_pub": "16:00",
+   "tipo": "btc15m"
   }
  ],
- "btc15m": {}
+ "btc15m": {
+  "tarde": "15:00"
+ }
 }
