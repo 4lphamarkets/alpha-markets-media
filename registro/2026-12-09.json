@@ -65,6 +65,10 @@
   "23:15": {
    "estado": "ok",
    "detalle": "Vídeo extra por orden de Antonio: 'Broadcom bate todo: IA +245 %, previsión 38.700 M$ ¿y Nvidia?' (resultados 4T FY26 publicados 9-dic tras el cierre). Hechos (StockAnalysis y Investing.com 9-dic, coinciden): ingresos 35,4 mil M$ (+97 %, est. 34,9), BPA ajustado 3,91 (est. 3,81-3,83), chips IA 22,3 mil M$ (+245 %), guía 1T 38,7 mil M$ y IA 26 mil M$, dividendo +11 % a 0,72 $. Reacción after-hours discrepante entre fuentes (+0,4 % a +2,85 %): omitida. Aclarado a Antonio: Broadcom no vende chips a Nvidia, hace chips de IA a medida (alternativa a las GPU). ElevenLabs 713 créditos. Portada 1 (noticia, logo Broadcom). Metricool id 461576350 (IG Reel + YT Short, 23:25). Carpeta Escritorio 2026_12_09_broadcom_resultados_ia_nvidia."
+  },
+  "23:40": {
+   "estado": "ok",
+   "detalle": "VÍDEO URGENTE por orden de Antonio: 'Nvidia presenta el 10-Q: 115.800 M$ sin reexpresión, pero controles ineficaces' (10-Q registrado 16:41 ET = 22:41 Madrid del 9-dic). Hechos: ingresos 115.844 M$ (x2 interanual), beneficio 65.287 M$ (10-Q SEC); sin reexpresión de cuentas previas ni del trimestre; disclosure controls NO efectivos, debilidades materiales (tono de la dirección, relaciones no declaradas, hotline); investigación del consejo sobre Huang/Megaspeed/Puri sigue abierta; revisión de envíos a Taiwán, multas 'razonablemente posibles' y potencialmente materiales sin estimar (10-Q SEC); acción termina al alza tras el cierre (Yahoo Finance, BeInCrypto/InvestingLive). Fuentes: SEC 10-Q, BeInCrypto, Yahoo Finance. Veredicto: cuentas reales y sin errores declarados, gobernanza en el punto de mira. ElevenLabs 580 créditos (~44.300 restantes). Portada 4 (claro editorial; la del reel anterior fue 'noticia'). Metricool id 461598587 (IG Reel + YT Short, 23:52). Carpeta Escritorio 2026_12_09_nvidia_10q_cuentas_reales_controles. Vigilancia 10-Q finalizada."
   }
  },
  "noticias": [
@@ -131,6 +135,11 @@
   {
    "titular": "Warsh: tono duro; bolsa -1 %, bitcoin aguanta",
    "hora_pub": "22:05",
+   "tipo": "video"
+  },
+  {
+   "titular": "Nvidia presenta el 10-Q: 115.800 M$ sin reexpresión, pero controles ineficaces",
+   "hora_pub": "23:52",
    "tipo": "video"
   }
  ],
