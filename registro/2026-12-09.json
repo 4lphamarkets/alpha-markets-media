@@ -4,7 +4,7 @@
  "huecos": {
   "06:00": {
    "estado": "error",
-   "detalle": "Sin ejecución: la rutina anterior no dejó registro ni publicaciones; rutina recreada el 09-12 a las ~12:50. Hueco perdido, no recuperado."
+   "detalle": "Vídeo A 'Nvidia se juega hoy su 10-Q con su CEO investigado' generado a las 06:29 (carpeta Escritorio 2026_12_09_nvidia_10q_plazo_huang con vídeo, descripción y 7 portadas) pero NO subido a Metricool: sin programación ni publicación el 09-12 (comprobado 13:05 con getScheduledPosts y analíticas IG/YT). Pendiente de subir."
   },
   "09:00": {
    "estado": "error",
