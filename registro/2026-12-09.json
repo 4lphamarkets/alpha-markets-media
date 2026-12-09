@@ -45,6 +45,10 @@
   "18:00": {
    "estado": "ok",
    "detalle": "Historia 9 (estilo noticia, pub 19:00, Metricool 461186330, STORY IG): 'MICRON SUBE 8%': expira la restricción de 2 años a recompras ligada a la CHIPS Act (9-dic); SOX +1,9%; autorización de recompras >35.000M$ (oct). Fuentes: Seeking Alpha, Yahoo Finance live 9-dic, AOL 9-dic (CNBC midday titular). Cifra de Micron discrepante entre fuentes (8% vs >10%): se usó 8%."
+  },
+  "19:00": {
+   "estado": "ok",
+   "detalle": "Historia 10 (estilo gigante, pub 20:00, Metricool 461272011, STORY IG): 'CHEWY SE DISPARA +29%' tras elevar previsión de ventas del año; ventas Q3 3.375M$ +8,3%; recompras +1.250M$ (StockAnalysis 9-dic, The Motley Fool midday 9-dic, Investing.com 19,3%). Cifra +29% = Fool (premercado +18,5%). Sin logo Chewy (no disponible). Y Vídeo E 'Mañana 14:30: el IPC de EEUU justo después de la Fed' (pub 21:00 IG Reel + YT Short, Metricool 461282005, portada nº3 gigante verde). Hechos: IPC nov jueves 10-dic 8:30 ET=14:30 Madrid; previsión 3,7% anual, subyacente 2,9% anual/0,2% mensual; paro 14:30 (Investing.com semana 8-11 dic, CMC Markets vía HeyGoTrade, Yahoo). Sin afirmar resultado de la Fed (decisión 20:00). ElevenLabs 483 créditos (quedan ~46.800). Carpeta Escritorio 2026_12_09_ipc_eeuu_jueves_1430."
   }
  },
  "noticias": [
@@ -92,6 +96,16 @@
    "titular": "Micron sube 8% al expirar la restricción de recompras de la CHIPS Act",
    "hora_pub": "19:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Chewy +29%: eleva previsión de ventas, Q3 +8,3%",
+   "hora_pub": "20:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Mañana 14:30: IPC de EEUU (prev. 3,7% anual) justo después de la Fed",
+   "hora_pub": "21:00",
+   "tipo": "video"
   }
  ],
  "btc15m": {
