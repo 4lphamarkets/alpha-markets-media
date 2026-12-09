@@ -1,0 +1,168 @@
+{
+ "slug": "2026_12_09_nvidia_10q_cuentas_reales_controles",
+ "titulo_seo": "Nvidia presenta el 10-Q: 115.800 M$ y sin reexpresión, pero con controles ineficaces",
+ "descripcion": "¿Alivio o bomba de relojería? Nvidia por fin ha presentado su informe trimestral (10-Q) 📊\n\nEl miércoles 9 de diciembre, a las 16:41 hora de Nueva York (22:41 en Madrid), Nvidia registró el 10-Q del tercer trimestre fiscal: ingresos de 115.844 millones de dólares (el doble que hace un año) y beneficio neto de 65.287 millones. La compañía asegura que las debilidades de control no han provocado errores en sus cuentas: no hay reexpresión de lo ya publicado ni del trimestre.\n\nEl matiz: el informe reconoce que sus controles de divulgación no son efectivos. Habla de una dirección que no marcó el tono adecuado y no comunicó relaciones como exige su código de conducta. La investigación del consejo sobre Jensen Huang sigue abierta y Nvidia revisa envíos a Taiwán: admite que las multas son «razonablemente posibles» y podrían ser materiales, sin cifra todavía. Tras el cierre, la acción terminó al alza.\n\nCuentas que cuadran, pero gobernanza en el punto de mira. ¿Alivio o bomba de relojería? Te leo en comentarios 👇 Mándaselo a quien siga a Nvidia.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: 10-Q de Nvidia (SEC, 9 dic 2026), BeInCrypto (9 dic 2026), Yahoo Finance (9 dic 2026).\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "nvidia",
+  "nvda",
+  "jensenhuang",
+  "10q",
+  "inteligenciaartificial",
+  "wallstreet",
+  "bolsaeeuu",
+  "acciones",
+  "mercadosfinancieros",
+  "inversiones",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "Nvidia 10-Q",
+  "Nvidia informe trimestral",
+  "Jensen Huang investigación",
+  "NVDA",
+  "Nvidia controles internos"
+ ],
+ "portada": {
+  "t1": "NVIDIA",
+  "t2": "10-Q: ¿ALIVIO?",
+  "tag": "INFORME",
+  "sub": "Ingresos <b>115.800 M$</b> · controles <b>ineficaces</b>",
+  "rows": [
+   {
+    "n": "INGRESOS 3T",
+    "s": "x2",
+    "p": "115.800 M$",
+    "c": "",
+    "cc": "v"
+   },
+   {
+    "n": "CONTROLES",
+    "s": "INTERNOS",
+    "p": "INEFICACES",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "up",
+  "logos": [
+   "nvidia"
+  ],
+  "estilos": [
+   "alerta",
+   "tweet"
+  ]
+ },
+ "portada4": {
+  "fecha": "9 DIC 2026",
+  "kicker": "INFORME 10-Q NVIDIA",
+  "fuente": "SEC · BeInCrypto · Yahoo Finance",
+  "cifra": "115.800 M$",
+  "cifra_unidad": "INGRESOS 3T · EL DOBLE QUE HACE UN AÑO",
+  "pregunta": "¿Alivio o *bomba de relojería*?",
+  "sub": "Sin reexpresión, pero controles <b>ineficaces</b>",
+  "pct": null,
+  "antes": {
+   "t": "CUENTAS",
+   "v": "SIN REEXPRESIÓN"
+  },
+  "hoy": {
+   "t": "CONTROLES",
+   "v": "INEFICACES"
+  },
+  "versus_pie": "NVIDIA 10-Q · 9 DIC 2026",
+  "icono": "warning",
+  "pie_icono": "NVIDIA · 9 DIC 2026",
+  "frase": "Nvidia presenta el 10-Q: cuentas sin errores, pero controles ineficaces",
+  "t1": "NVIDIA",
+  "t2": "10-Q",
+  "rows": [
+   {
+    "n": "INGRESOS 3T",
+    "s": "x2",
+    "p": "115.800 M$",
+    "c": "",
+    "cc": "v"
+   },
+   {
+    "n": "CONTROLES",
+    "s": "INTERNOS",
+    "p": "INEFICACES",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "up",
+  "noticia": {
+   "hero": "logo:nvidia",
+   "titulo": "NVIDIA<br>PRESENTA EL 10-Q",
+   "sub": "115.800 M$ de ingresos · controles ineficaces",
+   "tag": "ÚLTIMA HORA"
+  },
+  "gigante": {
+   "num": "115.800 M$",
+   "coin": "logo:nvidia",
+   "color": "#34F5B0",
+   "t1": "INGRESOS 3T",
+   "t2": "*NVIDIA*",
+   "stats": [
+    [
+     "BENEFICIO",
+     "65.300 M$",
+     "3T"
+    ],
+    [
+     "REEXPRESIÓN",
+     "NO",
+     "CUENTAS"
+    ]
+   ]
+  },
+  "movil": {
+   "dia": "miércoles, 9 de diciembre",
+   "hora": "22:41",
+   "notifs": [
+    {
+     "app": "NVIDIA",
+     "t": "10-Q presentado: ingresos 115.800 M$",
+     "s": "Beneficio 65.300 M$ · sin reexpresión"
+    },
+    {
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "Controles internos: no efectivos",
+     "s": "Investigación a Huang sigue abierta"
+    }
+   ],
+   "cierre1": "¿ALIVIO O BOMBA",
+   "cierre2": "DE RELOJERÍA?"
+  },
+  "ticket": {
+   "tit_rojo": "NVIDIA",
+   "recibo": "INFORME 10-Q 3T",
+   "filas": [
+    [
+     "FECHA",
+     "MIÉRCOLES 9 DIC"
+    ],
+    [
+     "INGRESOS",
+     "115.800 M$"
+    ],
+    [
+     "BENEFICIO",
+     "65.300 M$"
+    ],
+    [
+     "CONTROLES",
+     "INEFICACES"
+    ]
+   ],
+   "gran": "x2",
+   "sello": "SIN ERRORES",
+   "unidad": "",
+   "gran_sub": "ingresos interanual",
+   "banda": "SEC · BEINCRYPTO · YAHOO",
+   "fs": 80
+  }
+ }
+}

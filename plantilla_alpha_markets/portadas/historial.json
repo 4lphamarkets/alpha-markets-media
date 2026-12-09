@@ -750,5 +750,21 @@
   "concepto": "Portada diseño noticia: WARSH HABLA TONO DURO",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-09T23:38:30",
+  "slug": "2026_12_09_nvidia_10q_cuentas_reales_controles",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: NVIDIA 10-Q: ¿ALIVIO?",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-09T23:38:30",
+  "slug": "2026_12_09_nvidia_10q_cuentas_reales_controles",
+  "arquetipo": "est_tweet",
+  "concepto": "Portada diseño tweet: NVIDIA 10-Q: ¿ALIVIO?",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

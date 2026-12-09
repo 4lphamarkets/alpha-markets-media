@@ -1,0 +1,68 @@
+{
+ "audio": "tmp/voz_nvda.mp3",
+ "tag": "NVIDIA 10-Q",
+ "scenes": [
+  {"id": "s1", "a": 0, "tag": "NVIDIA 10-Q", "mood": "gold",
+   "comps": [
+    {"type": "logo", "src": "img/logos/nvidia.png", "size": 460, "y": 290, "at": 0.05, "enter": "zoom"},
+    {"type": "odo", "value": "115.800", "prefix": "$", "suffix": " M", "size": 200, "y": 840, "at": 2.5, "color": "#34F5B0", "label": "INGRESOS 3T", "dur": 1.8},
+    {"type": "stamp", "text": "x2 EN UN AÑO", "tone": "green", "size": 110, "y": 1160, "at": 5.0, "rot": -3}
+   ],
+   "fx": [{"at": 0.2, "type": "zoom", "dur": 0.5, "amt": 0.06}, {"at": 5.0, "type": "flash", "color": "#34F5B0", "a": 0.3}],
+   "segs": [[0.16, 2.45, "*Nvidia* presenta por fin su informe"], [2.5, 6.7, "^115.800 millones^ de ingresos, el doble que hace un año"]]},
+  {"id": "s2", "a": 6.75, "tag": "LAS CUENTAS", "mood": "green",
+   "comps": [
+    {"type": "icon", "name": "shield", "size": 280, "y": 330, "at": 0.1, "enter": "pop", "anim": "bob"},
+    {"type": "stamp", "text": "SIN REEXPRESIÓN", "tone": "green", "size": 100, "y": 780, "at": 1.4, "rot": -3}
+   ],
+   "fx": [{"at": 1.4, "type": "pump", "dur": 1.0}],
+   "segs": [[6.78, 9.38, "y asegura que no hay *errores* en sus cuentas"], [9.41, 10.52, "sin *reexpresión*"]]},
+  {"id": "s3", "a": 10.6, "tag": "PERO OJO", "mood": "red",
+   "comps": [
+    {"type": "icon", "name": "warning", "size": 300, "y": 330, "at": 0.05, "enter": "slam", "anim": "pulse"},
+    {"type": "stamp", "text": "CONTROLES INEFICACES", "tone": "red", "size": 88, "y": 820, "at": 1.2, "rot": 3}
+   ],
+   "fx": [{"at": 0.1, "type": "shake", "dur": 0.5, "amp": 12}, {"at": 1.2, "type": "flash", "color": "#FF3B48", "a": 0.3}],
+   "segs": [[10.69, 13.92, "Pero ojo: reconoce #controles internos# ineficaces"]]},
+  {"id": "s4", "a": 14.0, "tag": "LA DIRECCIÓN", "mood": "red",
+   "comps": [
+    {"type": "icon", "name": "doc", "size": 260, "x": 200, "y": 330, "at": 0.1, "enter": "left", "anim": "wiggle"},
+    {"type": "stamp", "text": "NO DECLARÓ RELACIONES", "tone": "red", "size": 80, "y": 700, "at": 0.4, "rot": -3},
+    {"type": "icon", "name": "eye", "size": 260, "x": 820, "y": 900, "at": 2.2, "enter": "pop", "anim": "pulse"},
+    {"type": "stamp", "text": "INVESTIGACIÓN ABIERTA", "tone": "gold", "size": 80, "y": 1100, "at": 2.3, "rot": 3}
+   ],
+   "segs": [[14.11, 18.3, "La dirección no declaró sus relaciones y la investigación a #Huang# sigue abierta"]]},
+  {"id": "s5", "a": 18.33, "tag": "MULTAS", "mood": "red",
+   "comps": [
+    {"type": "icon", "name": "scales", "size": 280, "y": 330, "at": 0.1, "enter": "pop", "anim": "bob"},
+    {"type": "stamp", "text": "TAIWÁN", "tone": "white", "size": 130, "y": 760, "at": 1.0, "rot": -3},
+    {"type": "stamp", "text": "MULTAS SIN CIFRA", "tone": "red", "size": 90, "y": 1020, "at": 2.5, "rot": 3}
+   ],
+   "fx": [{"at": 2.5, "type": "zoom", "dur": 0.4, "amt": 0.05}],
+   "segs": [[18.37, 22.26, "Además, posibles #multas# por envíos a *Taiwán* todavía sin cifra"]]},
+  {"id": "s6", "a": 22.35, "tag": "BENEFICIO", "mood": "green",
+   "comps": [
+    {"type": "odo", "value": "65.300", "prefix": "$", "suffix": " M", "size": 200, "y": 330, "at": 0.15, "until": 3.0, "color": "#34F5B0", "label": "BENEFICIO 3T", "dur": 1.8},
+    {"type": "candles", "trend": "pump", "style": "candles", "title": "NVDA TRAS EL CIERRE", "price0": 132.82, "price1": 134.7, "n": 24, "dur": 2.6, "h": 420, "y": 330, "at": 3.1},
+    {"type": "stamp", "text": "AL ALZA", "tone": "green", "size": 120, "y": 860, "at": 3.8, "rot": -3}
+   ],
+   "fx": [{"at": 3.8, "type": "pump", "dur": 1.0}],
+   "segs": [[22.51, 25.7, "Beneficio: *65.300 millones*"], [25.81, 28.08, "la acción termina *al alza* tras el cierre"]]},
+  {"id": "s7", "a": 28.2, "tag": "¿QUÉ OPINAS?", "mood": "gold",
+   "comps": [
+    {"type": "icon", "name": "question", "size": 280, "y": 320, "at": 0.05, "enter": "pop", "anim": "pulse"},
+    {"type": "stamp", "text": "¿ALIVIO?", "tone": "green", "size": 110, "y": 760, "at": 0.5, "rot": -3},
+    {"type": "stamp", "text": "¿BOMBA DE RELOJERÍA?", "tone": "red", "size": 76, "y": 980, "at": 2.0, "rot": 3}
+   ],
+   "segs": [[28.29, 30.26, "¿*Alivio* o #bomba# de relojería?"], [30.45, 31.7, "Cuéntamelo en comentarios"]]},
+  {"id": "s8", "a": 31.8, "tag": "4LPHA MARKETS", "tagTone": "g",
+   "comps": [
+    {"type": "icon", "name": "up", "size": 300, "y": 330, "at": 0.1, "enter": "pop", "anim": "bob"},
+    {"type": "follow", "y": 760, "at": 0.6, "tapAt": 3.0},
+    {"type": "disc", "y": 990, "at": 1.2},
+    {"type": "stamp", "text": "@4LPHAMARKETS", "tone": "green", "size": 64, "y": 1180, "at": 2.6, "rot": -2}
+   ],
+   "fx": [{"at": 3.6, "type": "flash", "color": "#34F5B0", "a": 0.3}],
+   "segs": [[31.9, 37.1, "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"]]}
+ ]
+}
