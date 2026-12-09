@@ -33,6 +33,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Historia 6 = BTC 15 MIN (velas 6 h, ref 09:15): BTC $48,091 -> $49,595 (+3.13%), máx 49,781 mín 48,029. Datos CoinMarketCap 15:14 Madrid; contexto CoinDesk 9-dic (BTC recupera 49.000$ antes de la Fed). Metricool id 460916150 (STORY IG, 16:00)."
+  },
+  "16:00": {
+   "estado": "ok",
+   "detalle": "Historia 7 (estilo noticia, pub 17:00, Metricool 461005388): 'LA SEC ABRE LA PUERTA': propuesta 8-dic para que un broker custodie valores, tokenizados y cripto no valor en una entidad; comentarios 60 días; recorte 20% / stablecoins GENIUS 2%. Fuentes: CoinDesk 8-dic, Cointelegraph 8-9 dic. Y Vídeo D 'GameStop se queda sin bitcoin' (pub 18:30 IG Reel + YT Short, Metricool 461020380, portada SUBIR = pase nº2). Hechos: 10-Q 8-dic: 3.858 BTC vendidos por 328,7M$ (~85.200$), compra 4.710 BTC 500M$ mayo 2025 (~106.000$), ~864 BTC entregados por covered calls; BTC hoy ~50.000$ (Yahoo/CMC). Fuentes: Decrypt 9-dic, Bitcoin Magazine 8-dic, Cointelegraph 9-dic, SEC 10-Q. ElevenLabs 461 créditos (quedan ~47.300). Carpeta Escritorio 2026_12_09_gamestop_vende_todo_su_bitcoin. Logo GameStop (Wikimedia) añadido a img/logos. Cohen/foto no usados."
   }
  },
  "noticias": [
@@ -60,6 +64,16 @@
    "titular": "BTC 15 MIN: Bitcoin +3,13% hasta 49.595$ antes de la Fed",
    "hora_pub": "16:00",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "La SEC propone que brokers custodien cripto y valores tokenizados",
+   "hora_pub": "17:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "GameStop se queda sin bitcoin: vendió 3.858 BTC por 328,7M$",
+   "hora_pub": "18:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
