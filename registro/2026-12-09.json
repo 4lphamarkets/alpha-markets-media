@@ -41,6 +41,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 (estilo gigante, pub 18:00, Metricool 461098712, STORY IG): 'SAMSUNG COMPRA MODINE' 14.500M$ equity, 267,35$/acción en efectivo, anunciada 8-dic, cierre previsto mediados 2027 (8-K SEC 8-dic; Investing.com 9-dic: MOD +23,8% premercado). Omitido: prima (no figura en el comunicado) y mención a IA."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (estilo noticia, pub 19:00, Metricool 461186330, STORY IG): 'MICRON SUBE 8%': expira la restricción de 2 años a recompras ligada a la CHIPS Act (9-dic); SOX +1,9%; autorización de recompras >35.000M$ (oct). Fuentes: Seeking Alpha, Yahoo Finance live 9-dic, AOL 9-dic (CNBC midday titular). Cifra de Micron discrepante entre fuentes (8% vs >10%): se usó 8%."
   }
  },
  "noticias": [
@@ -82,6 +86,11 @@
   {
    "titular": "Samsung compra Modine/Modexus por 14.500M$ (267,35$/acción)",
    "hora_pub": "18:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Micron sube 8% al expirar la restricción de recompras de la CHIPS Act",
+   "hora_pub": "19:00",
    "tipo": "historia"
   }
  ],
