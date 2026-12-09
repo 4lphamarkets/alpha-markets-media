@@ -1,0 +1,34 @@
+{
+ "fecha": "2026-12-09",
+ "modo": "cripto+bolsa EEUU (miércoles)",
+ "huecos": {
+  "06:00": {
+   "estado": "error",
+   "detalle": "Sin ejecución: la rutina anterior no dejó registro ni publicaciones; rutina recreada el 09-12 a las ~12:50. Hueco perdido, no recuperado."
+  },
+  "09:00": {
+   "estado": "error",
+   "detalle": "Sin ejecución: la rutina anterior no dejó registro ni publicaciones; rutina recreada el 09-12 a las ~12:50. Hueco perdido, no recuperado."
+  },
+  "10:00": {
+   "estado": "error",
+   "detalle": "Sin ejecución: la rutina anterior no dejó registro ni publicaciones; rutina recreada el 09-12 a las ~12:50. Hueco perdido, no recuperado."
+  },
+  "11:00": {
+   "estado": "error",
+   "detalle": "Sin ejecución: la rutina anterior no dejó registro ni publicaciones; rutina recreada el 09-12 a las ~12:50. Hueco perdido, no recuperado."
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 (estilo gigante, pub 13:00 por retraso): 'LULULEMON sale del calzado; -7% premercado; ventas Américas -16%, comparables Américas -19%; previsión ingresos 2026 recortada (~-7%); 1.er informe de la CEO Heidi O'Neill'. Fuentes: CNBC 8-dic, nota oficial Lululemon 8-dic, Investing.com 8-9 dic. Omitido: EPS (fuentes discrepan 1,74 con reembolsos de aranceles vs 1,18 ajustado)."
+  }
+ },
+ "noticias": [
+  {
+   "titular": "Lululemon sale del calzado; -7% premercado; Américas -16%; 1.er informe CEO O'Neill",
+   "hora_pub": "13:00",
+   "tipo": "historia"
+  }
+ ],
+ "btc15m": {}
+}
