@@ -1,0 +1,10 @@
+{
+ "fecha": "2026-12-10",
+ "modo": "cripto+bolsa EEUU (jueves)",
+ "huecos": {
+  "00:10": {
+   "estado": "ok",
+   "detalle": "Carrusel IG 4:5 (6 diapositivas) por orden de Antonio: Nvidia 10-Q '¿Dice la verdad Huang?'. Hechos: ingresos 115,8 mil M$ (57,0 hace un año), beneficio 65,3 (31,9), recompras 22,2 mil M$, sin reexpresión, 4 debilidades materiales, controles no efectivos, investigación del consejo sobre Huang abierta, multas Taiwán 'razonablemente posibles' (10-Q SEC, Invezz, Nacionale, 9-dic). Metricool id 461631517, publicación 00:18."
+  }
+ }
+}
