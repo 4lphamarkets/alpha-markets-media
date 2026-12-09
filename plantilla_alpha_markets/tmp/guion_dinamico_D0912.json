@@ -1,0 +1,486 @@
+{
+ "audio": "tmp/voz_gme.mp3",
+ "tag": "GAMESTOP",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "GAMESTOP",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/gamestop.svg",
+     "size": 700,
+     "y": 300,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 230,
+     "x": 830,
+     "y": 930,
+     "at": 0.3,
+     "enter": "slam",
+     "mode": "spin"
+    },
+    {
+     "type": "stamp",
+     "text": "SIN BITCOIN",
+     "tone": "red",
+     "size": 130,
+     "y": 1120,
+     "at": 0.5,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     0.16,
+     2.45,
+     "*GameStop* se ha quedado #sin bitcoin#"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 2.5,
+   "tag": "EL INFORME",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 250,
+     "x": 180,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "MARTES 8 DIC",
+     "tone": "white",
+     "size": 92,
+     "y": 640,
+     "at": 0.3,
+     "rot": -3
+    },
+    {
+     "type": "odo",
+     "value": "0",
+     "suffix": " BTC",
+     "size": 250,
+     "y": 880,
+     "at": 1.5,
+     "color": "#FF4655",
+     "label": "EN CARTERA",
+     "dur": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.6,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ],
+   "segs": [
+    [
+     2.56,
+     5.7,
+     "Su informe del *martes* lo confirma: cero *bitcoin*"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 5.8,
+   "tag": "LA VENTA",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "3.858",
+     "suffix": " BTC",
+     "size": 210,
+     "y": 340,
+     "at": 0.1,
+     "color": "#fff",
+     "label": "VENDIDOS",
+     "dur": 1.6
+    },
+    {
+     "type": "icon",
+     "name": "money",
+     "size": 240,
+     "x": 820,
+     "y": 760,
+     "at": 2.3,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "odo",
+     "value": "328",
+     "prefix": "$",
+     "suffix": " M",
+     "size": 230,
+     "y": 900,
+     "at": 2.6,
+     "color": "#34F5B0",
+     "label": "INGRESADOS",
+     "dur": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "at": 2.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    }
+   ],
+   "segs": [
+    [
+     5.92,
+     8.3,
+     "Vendió *3.858* por"
+    ],
+    [
+     8.4,
+     10.8,
+     "*328 millones* de dólares"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 10.85,
+   "tag": "PRECIO MEDIO",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 300,
+     "y": 320,
+     "at": 0.05,
+     "enter": "zoom",
+     "mode": "spin"
+    },
+    {
+     "type": "odo",
+     "value": "85.200",
+     "prefix": "$",
+     "size": 200,
+     "y": 720,
+     "at": 0.5,
+     "color": "#FFD24A",
+     "label": "VENTA POR BITCOIN",
+     "dur": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "MEDIA",
+     "tone": "gold",
+     "size": 80,
+     "y": 1120,
+     "at": 1.8,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     10.9,
+     13.58,
+     "a unos ^85.200^ cada uno"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 13.62,
+   "tag": "LO QUE PAGÓ",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "vs",
+     "y": 330,
+     "at": 0.2,
+     "a": {
+      "label": "COMPRA MAY 2025",
+      "value": "106.000",
+      "sub": "$ POR BTC",
+      "tone": "green"
+     },
+     "b": {
+      "label": "VENTA 3T 2026",
+      "value": "85.200",
+      "sub": "$ POR BTC",
+      "tone": "red"
+     }
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 230,
+     "x": 180,
+     "y": 900,
+     "at": 1.8,
+     "enter": "drop",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "CASI -20%",
+     "tone": "red",
+     "size": 120,
+     "y": 1170,
+     "at": 2.4,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 2.4,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 12
+    }
+   ],
+   "segs": [
+    [
+     13.62,
+     17.5,
+     "Los compró en mayo de 2025 a unos #106.000#"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 17.55,
+   "tag": "PERO OJO",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "PERO OJO",
+     "tone": "gold",
+     "size": 120,
+     "y": 300,
+     "at": 0.05,
+     "rot": -3
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 280,
+     "y": 560,
+     "at": 0.5,
+     "enter": "pop",
+     "mode": "float"
+    },
+    {
+     "type": "odo",
+     "value": "50.000",
+     "prefix": "$",
+     "size": 210,
+     "y": 900,
+     "at": 1.0,
+     "color": "#34F5B0",
+     "label": "BITCOIN HOY",
+     "dur": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.07
+    },
+    {
+     "at": 0.15,
+     "type": "flash",
+     "color": "#FFD24A",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     17.6,
+     20.9,
+     "Pero ojo: *hoy* bitcoin ronda los ^50.000^"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 20.95,
+   "tag": "OPCIONES",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "rain",
+     "sym": "btc",
+     "n": 18,
+     "at": 0.1,
+     "dir": "down",
+     "spread": 3
+    },
+    {
+     "type": "odo",
+     "value": "864",
+     "suffix": " BTC",
+     "size": 230,
+     "y": 520,
+     "at": 0.6,
+     "color": "#fff",
+     "label": "EXTRA POR OPCIONES",
+     "dur": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "CALLS CERRADAS",
+     "tone": "gold",
+     "size": 84,
+     "y": 1000,
+     "at": 2.4,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     20.98,
+     22.9,
+     "Y otros *864* salieron"
+    ],
+    [
+     22.95,
+     25.4,
+     "para cerrar #opciones# que había vendido"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 25.45,
+   "tag": "¿QUÉ OPINAS?",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 340,
+     "y": 320,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "¿CAPITULACIÓN?",
+     "tone": "red",
+     "size": 96,
+     "y": 820,
+     "at": 0.4,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "¿JUGADA MAESTRA?",
+     "tone": "green",
+     "size": 84,
+     "y": 1060,
+     "at": 1.5,
+     "rot": 3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ],
+   "segs": [
+    [
+     25.48,
+     27.6,
+     "¿#Capitulación# o *jugada maestra*?"
+    ],
+    [
+     27.65,
+     28.95,
+     "Dímelo en comentarios"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "a": 29,
+   "tag": "4LPHA MARKETS",
+   "tagTone": "g",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1180,
+     "at": 2.6,
+     "rot": -2
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     29.0,
+     34.0,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ]
+  }
+ ]
+}

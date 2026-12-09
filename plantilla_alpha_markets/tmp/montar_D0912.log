@@ -1,0 +1,83 @@
+MONTAR · video · modo dinamico
+
+[1] Comprobar entorno
+== ENTORNO ==
+  ! AVISO : sherpa-onnx no instalado (solo hace falta para transcribir con scripts/transcribir.py: pip install sherpa-onnx)
+  ✔ sin errores (revisa los avisos)
+    (0.5 s)
+
+[2] Preparar timeline (prep_dinamico.py)
+timeline.json OK · fin 35.1333 · 9 escenas · 20 subtítulos
+    (0.3 s)
+
+[3] Validar timeline
+== TIMELINE (dinamico) · 9 escenas · 20 subtítulos · 35.1 s ==
+  ✔ todo correcto
+    (0.0 s)
+
+[4] Revisar gancho y retención (v33)
+== RETENCIÓN Y GANCHO ==
+  ! AVISO : Gancho sin número ni nombre propio en la 1ª frase: nombra el protagonista (Nvidia, Jensen Huang, BlackRock…) o la cifra clave.
+  ! AVISO : El arranque no tiene ancla de tiempo («mañana», «hoy antes de abrir», «en 2 horas») ni contraste/pérdida/récord («de 250$ a 150$», «nadie la quiere»). Los 5 reels con más vistas tienen uno de los dos.
+  (2 aviso/s; no paran el montaje, pero léelos antes de renderizar. Guía: RETENCION_Y_GANCHO.md)
+    (0.0 s)
+
+[5] Generar index.html
+index.html ok · template_dinamico.html
+    (0.0 s)
+
+[6] Fotogramas de revisión (18)
+    (9.1 s)
+    hoja de contacto: out/hoja_contacto.jpg  (ábrela y busca texto cortado, solapes o piezas fuera de la zona segura)
+
+[7] Render del vídeo (PNG sin pérdida → H.264 CRF 12)
+workers: 4 · 35.13 s · 1054 fotogramas
+  render 0 %  (1/1054 fotogramas)
+  render 10 %  (106/1054 fotogramas)
+  render 20 %  (211/1054 fotogramas)
+  render 30 %  (317/1054 fotogramas)
+  render 40 %  (422/1054 fotogramas)
+  render 50 %  (527/1054 fotogramas)
+  render 60 %  (633/1054 fotogramas)
+  render 70 %  (738/1054 fotogramas)
+  render 80 %  (844/1054 fotogramas)
+  render 90 %  (949/1054 fotogramas)
+  render 100 %  (1054/1054 fotogramas)
+listo tmp/video.mp4 1054 frames
+    (253.1 s)
+
+(insertos.json vacío: sin insertos; recuerda que cada vídeo lleva 1-2 momentos dibujados, ver LEEME)
+
+[8] Eventos de sonido
+143 eventos
+    (0.9 s)
+
+[9] Efectos de sonido
+control de saturación: 95 efectos pedidos -> 38 se conservan (tope 42)
+ok 38 sonidos colocados
+    (1.2 s)
+
+[10] Mezcla final (voz + efectos, -16 LUFS)
+medido: -17.7 LUFS, pico -3.2 dBTP → objetivo -16 LUFS
+exportado out/video_final.mp4
+    (3.9 s)
+
+[11] Control de calidad
+QA video_final.mp4: 1080x1920 · 30 fps · duración 35.1 s · -16.0 LUFS
+  ✔ listo para entregar
+    (2.0 s)
+
+✔ TERMINADO en 271 s
+      0.5 s  Comprobar entorno
+      0.3 s  Preparar timeline (prep_dinamico.py)
+      0.0 s  Validar timeline
+      0.0 s  Revisar gancho y retención (v33)
+      0.0 s  Generar index.html
+      9.1 s  Fotogramas de revisión (18)
+    253.1 s  Render del vídeo (PNG sin pérdida → H.264 CRF 12)
+      0.9 s  Eventos de sonido
+      1.2 s  Efectos de sonido
+      3.9 s  Mezcla final (voz + efectos, -16 LUFS)
+      2.0 s  Control de calidad
+
+Siguiente paso: escribir entrega.json y  python scripts/entrega.py out/video_final.mp4
