@@ -21,6 +21,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 (estilo gigante, pub 13:00 por retraso): 'LULULEMON sale del calzado; -7% premercado; ventas Américas -16%, comparables Américas -19%; previsión ingresos 2026 recortada (~-7%); 1.er informe de la CEO Heidi O'Neill'. Fuentes: CNBC 8-dic, nota oficial Lululemon 8-dic, Investing.com 8-9 dic. Omitido: EPS (fuentes discrepan 1,74 con reembolsos de aranceles vs 1,18 ajustado). Metricool id 460716120 (STORY IG, 13:00)."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo noticia): 'DÍA DE LA FED, se espera subida'; decisión FOMC hoy 9-dic (último de 2026, rueda de prensa Warsh); futuros S&P -0,46%, Nasdaq -0,84%, Dow -0,35% (Yahoo Finance 9-dic); ayer S&P +0,5%, Nasdaq +0,8% (AP/BNN Bloomberg). Metricool id 460728986 (STORY IG, 13:30)."
   }
  },
  "noticias": [
@@ -33,6 +37,11 @@
    "titular": "Nvidia se juega hoy su 10-Q con su CEO investigado (plazo 9-dic)",
    "hora_pub": "13:12",
    "tipo": "video"
+  },
+  {
+   "titular": "Día de la Fed: se espera subida de tipos; futuros en rojo",
+   "hora_pub": "13:30",
+   "tipo": "historia"
   }
  ],
  "btc15m": {}
