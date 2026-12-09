@@ -1,0 +1,22 @@
+{
+ "slug": "2026_12_09_fed_sube_tipos_4_25_2027",
+ "titulo_seo": "La Fed sube los tipos al 4,25 % y ve el 4,6 % en 2027: ¿aguantará bitcoin?",
+ "descripcion": "¿Aguantará bitcoin con tipos más altos durante más tiempo? La Fed acaba de decidir 📊\n\nEl miércoles 9 de diciembre la Fed subió los tipos 0,25 puntos, hasta el rango 4 %-4,25 %, por unanimidad (12 votos a 0). Es la segunda subida de 2026. Lo que más pesa: la mediana de sus proyecciones ve los tipos en el 4,6 % a finales de 2027, frente al 4,1 % de septiembre. Bitcoin llegó a la reunión con una subida cercana al 7 % en 24 horas y Wall Street cotizaba en rojo. Mañana, a las 14:30 (hora de Madrid), llega el IPC de EEUU.\n\n¿Peor para bitcoin o ya estaba en el precio? Te leo en comentarios 👇 Mándaselo a quien siga la Fed.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: Yahoo Finance (9 dic 2026), Investing.com (9 dic 2026), Crypto Briefing (9 dic 2026).\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": ["fed","tiposdeinteres","bitcoin","btc","wallstreet","bolsaeeuu","kevinwarsh","ipc","mercadosfinancieros","inversiones","criptomonedas","4lphamarkets"],
+ "palabras_clave": ["Fed sube tipos","tipos 4,25","Warsh","bitcoin Fed","IPC EEUU"],
+ "portada": {"t1":"LA FED SUBE","t2":"4,25 %","tag":"9 DIC","sub":"Ve el <b>4,6 %</b> a finales de 2027","rows":[{"n":"TIPOS 2027","s":"MEDIANA FED","p":"4,6 %","c":"","cc":"r"}],"dir":"down","estilos":["gigante","noticia"]},
+ "portada4": {
+  "fecha":"9 DIC 2026","kicker":"DECISIÓN FED","fuente":"Yahoo Finance · Investing.com · Crypto Briefing",
+  "cifra":"4,25 %","cifra_unidad":"TIPOS · SUBE 0,25","pregunta":"¿Aguantará *bitcoin*?",
+  "sub":"La Fed sube al <b>4,25 %</b> y ve el <b>4,6 %</b> en 2027","pct":null,
+  "antes":{"t":"FED 2027 · SEPTIEMBRE","v":"4,1 %"},"hoy":{"t":"FED 2027 · AHORA","v":"4,6 %"},
+  "versus_pie":"TIPOS FED A FINALES DE 2027: SEPTIEMBRE VS AHORA","icono":"bank","pie_icono":"FED · 9 DIC 2026",
+  "frase":"La Fed sube los tipos al 4,25 % y ve el 4,6 % en 2027",
+  "t1":"LA FED SUBE","t2":"4,25 %","rows":[{"n":"TIPOS 2027","s":"MEDIANA FED","p":"4,6 %","c":"","cc":"r"}],"dir":"down",
+  "movil":{"dia":"miércoles, 9 de diciembre","hora":"20:00","notifs":[
+    {"app":"FED","t":"Sube los tipos 0,25 puntos","s":"Rango 4 %-4,25 % · unanimidad 12-0","rojo":true},
+    {"app":"4LPHA MARKETS","cuando":"ahora","t":"La Fed ve el 4,6 % a finales de 2027","s":"En septiembre veía el 4,1 %"}],
+    "cierre1":"¿AGUANTARÁ","cierre2":"BITCOIN?"},
+  "ticket":{"tit_rojo":"FED","recibo":"DECISIÓN DE TIPOS","filas":[["FECHA","MIÉRCOLES 9 DIC"],["RANGO","4 %-4,25 %"],["VOTOS","12 A 0"],["2027","4,6 %"]],"gran":"+0,25","unidad":"PUNTOS","gran_sub":"segunda subida de 2026","sello":"SUBE","banda":"YAHOO · INVESTING","fs":80}
+ }
+}

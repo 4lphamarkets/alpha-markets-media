@@ -718,5 +718,21 @@
   "concepto": "Portada diseño alerta: IPC EEUU MAÑANA 14:30",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-09T20:19:14",
+  "slug": "2026_12_09_fed_sube_tipos_4_25_2027",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: LA FED SUBE 4,25 %",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-09T20:19:14",
+  "slug": "2026_12_09_fed_sube_tipos_4_25_2027",
+  "arquetipo": "est_noticia",
+  "concepto": "Portada diseño noticia: LA FED SUBE 4,25 %",
+  "tipografia": "",
+  "paleta": ""
  }
 ]
