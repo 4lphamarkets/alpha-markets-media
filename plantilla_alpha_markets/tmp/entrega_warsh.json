@@ -1,0 +1,22 @@
+{
+ "slug": "2026_12_09_warsh_rueda_prensa_bolsa_bitcoin",
+ "titulo_seo": "Warsh habla tras la subida de la Fed: ¿malo para la bolsa y neutro para bitcoin?",
+ "descripcion": "¿Y si los tipos siguen subiendo en 2027? Warsh ya ha hablado 🎙️\n\nTras subir los tipos 0,25 puntos (4 %-4,25 %), el presidente de la Fed, Kevin Warsh, mostró un tono duro en su rueda de prensa: dijo estar dispuesto a hacer lo necesario contra la inflación y que no cree que haya empeorado desde que llegó. Sobre la bolsa, según CoinDesk, dijo no estar muy pendiente de ella. En el mercado, el S&P 500 caía cerca de un 1 % y el Nasdaq 100 un 0,7 % (Investing.com, tarde del 9 de diciembre), mientras bitcoin aguantaba cerca de 49.500 dólares, con un 3,7 % más en 24 horas (CoinMarketCap).\n\nLectura del mercado: negativa para la bolsa y neutra para bitcoin. ¿Tú qué opinas? Te leo en comentarios 👇 Mándaselo a quien siga la Fed.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: CoinDesk (9 dic 2026), XTB (9 dic 2026), Investing.com (9 dic 2026), CoinMarketCap (9 dic 2026).\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": ["fed","kevinwarsh","tiposdeinteres","bitcoin","btc","wallstreet","sp500","nasdaq","mercadosfinancieros","inversiones","criptomonedas","4lphamarkets"],
+ "palabras_clave": ["Warsh rueda de prensa","Fed bolsa bitcoin","subida de tipos"],
+ "portada": {"t1":"WARSH HABLA","t2":"TONO DURO","tag":"9 DIC","sub":"Bolsa <b>-1 %</b> · Bitcoin <b>+3,7 %</b>","rows":[{"n":"S&P 500","s":"TARDE 9 DIC","p":"","c":"-1%","cc":"r"},{"n":"BITCOIN","s":"24 H","p":"$49.500","c":"+3.7%","cc":"v"}],"dir":"down","estilos":["gigante","noticia"]},
+ "portada4": {
+  "fecha":"9 DIC 2026","kicker":"WARSH · FED","fuente":"CoinDesk · XTB · Investing.com · CoinMarketCap",
+  "cifra":"-1 %","cifra_unidad":"S&P 500 · TARDE","pregunta":"¿Malo para la *bolsa*?",
+  "sub":"Warsh, duro con la inflación: S&P <b>-1 %</b> · bitcoin <b>+3,7 %</b>","pct":null,
+  "antes":{"t":"BITCOIN · 24 H","v":"+3,7 %"},"hoy":{"t":"S&P 500 · TARDE","v":"-1 %"},
+  "versus_pie":"BITCOIN AGUANTA, LA BOLSA CAE","icono":"bank","pie_icono":"WARSH · 9 DIC 2026",
+  "frase":"Warsh, duro con la inflación: la bolsa cae cerca de un 1 % y bitcoin aguanta",
+  "t1":"WARSH HABLA","t2":"TONO DURO","rows":[{"n":"S&P 500","s":"TARDE 9 DIC","p":"","c":"-1%","cc":"r"}],"dir":"down",
+  "movil":{"dia":"miércoles, 9 de diciembre","hora":"21:30","notifs":[
+    {"app":"FED","t":"Warsh: dispuesto a hacer lo necesario","s":"Contra la inflación","rojo":true},
+    {"app":"4LPHA MARKETS","cuando":"ahora","t":"S&P 500 cerca de -1 %","s":"Bitcoin aguanta cerca de 49.500 $"}],
+    "cierre1":"¿MÁS SUBIDAS","cierre2":"EN 2027?"},
+  "ticket":{"tit_rojo":"WARSH","recibo":"LECTURA DEL MERCADO","filas":[["FECHA","MIÉRCOLES 9 DIC"],["S&P 500","CERCA DE -1 %"],["NASDAQ 100","-0,7 %"],["BITCOIN","49.500 $"]],"gran":"-1 %","unidad":"S&P 500","gran_sub":"bitcoin +3,7 % en 24 h","sello":"DURO","banda":"COINDESK · XTB","fs":80}
+ }
+}

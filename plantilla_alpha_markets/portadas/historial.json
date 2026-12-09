@@ -734,5 +734,21 @@
   "concepto": "Portada diseño noticia: LA FED SUBE 4,25 %",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-09T21:34:52",
+  "slug": "2026_12_09_warsh_rueda_prensa_bolsa_bitcoin",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: WARSH HABLA TONO DURO",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-09T21:34:52",
+  "slug": "2026_12_09_warsh_rueda_prensa_bolsa_bitcoin",
+  "arquetipo": "est_noticia",
+  "concepto": "Portada diseño noticia: WARSH HABLA TONO DURO",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

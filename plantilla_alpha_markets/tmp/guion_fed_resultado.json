@@ -1,0 +1,443 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "DECISIÓN FED",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "DECISIÓN FED",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 420,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom",
+     "anim": "pulse"
+    },
+    {
+     "type": "odo",
+     "value": "4,25",
+     "suffix": " %",
+     "size": 230,
+     "y": 830,
+     "at": 0.3,
+     "color": "#fff",
+     "label": "TIPOS DE LA FED"
+    },
+    {
+     "type": "stamp",
+     "text": "SUBE 0,25",
+     "tone": "red",
+     "size": 150,
+     "y": 1110,
+     "at": 2.6,
+     "rot": -5
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 240,
+     "x": 810,
+     "y": 420,
+     "at": 4.0,
+     "enter": "slam"
+    }
+   ],
+   "fx": [
+    {
+     "at": 2.6,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     0.3,
+     5.8,
+     "La *Fed* vuelve a *subir los tipos*: ya están entre el *4 y el 4,25 %*"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 5.9,
+   "tag": "UNANIMIDAD",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 300,
+     "y": 340,
+     "at": 0.1,
+     "enter": "pop"
+    },
+    {
+     "type": "odo",
+     "value": "12-0",
+     "size": 260,
+     "y": 740,
+     "at": 0.3,
+     "color": "#34F5B0",
+     "label": "VOTOS"
+    },
+    {
+     "type": "stamp",
+     "text": "2.ª SUBIDA DE 2026",
+     "tone": "gold",
+     "size": 120,
+     "y": 1100,
+     "at": 2.6,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     6.0,
+     10.4,
+     "Por *unanimidad*, *doce votos a cero*. Es la *segunda subida* de este año"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 10.5,
+   "tag": "EL FUTURO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 320,
+     "y": 340,
+     "at": 0.1,
+     "enter": "slam"
+    },
+    {
+     "type": "headline",
+     "text": "LO QUE MUEVE EL MERCADO",
+     "size": 120,
+     "y": 740,
+     "at": 0.8
+    },
+    {
+     "type": "odo",
+     "value": "4,6",
+     "suffix": " %",
+     "size": 230,
+     "y": 1050,
+     "at": 3.0,
+     "color": "#FF3B48",
+     "label": "FED 2027"
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.0,
+     "type": "flash",
+     "color": "#FF3B48"
+    }
+   ],
+   "segs": [
+    [
+     10.5,
+     15.5,
+     "Pero lo que *mueve el mercado* es el futuro: la mediana de la Fed ve los tipos en el *4,6 %*"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 15.6,
+   "tag": "TIPOS 2027",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "vs",
+     "a": {
+      "label": "SEPTIEMBRE",
+      "value": "4,1 %",
+      "tone": "green"
+     },
+     "b": {
+      "label": "AHORA",
+      "value": "4,6 %",
+      "tone": "red"
+     },
+     "y": 460,
+     "at": 0.2
+    },
+    {
+     "type": "ticker",
+     "text": "MÁS ALTOS, MÁS TIEMPO",
+     "tone": "red",
+     "at": 3.6
+    },
+    {
+     "type": "card",
+     "text": "Tipos *más altos* durante *más tiempo*",
+     "y": 900,
+     "at": 1.8
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 240,
+     "y": 1130,
+     "at": 3.4,
+     "enter": "slam"
+    }
+   ],
+   "segs": [
+    [
+     15.6,
+     20.8,
+     "a *finales de 2027*, cuando en septiembre veía el *4,1*"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 20.9,
+   "tag": "BITCOIN",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 400,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom",
+     "mode": "spin"
+    },
+    {
+     "type": "odo",
+     "value": "+7",
+     "suffix": " %",
+     "size": 230,
+     "y": 830,
+     "at": 0.6,
+     "color": "#34F5B0",
+     "label": "BTC EN 24 H"
+    },
+    {
+     "type": "candles",
+     "trend": "pump",
+     "style": "area",
+     "title": "BTC 24 H",
+     "h": 330,
+     "w": 900,
+     "y": 1000,
+     "at": 2.4,
+     "dur": 2,
+     "price0": 47000,
+     "price1": 50600
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 260,
+     "x": 800,
+     "y": 380,
+     "at": 4.6,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "WALL STREET EN ROJO",
+     "tone": "red",
+     "size": 100,
+     "y": 1110,
+     "at": 4.9,
+     "rot": -4
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "pump",
+     "dur": 1.0
+    },
+    {
+     "at": 4.9,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 14
+    }
+   ],
+   "segs": [
+    [
+     20.9,
+     27.6,
+     "*Bitcoin* llegó con una subida cercana al *7 %* en 24 horas, y *Wall Street* cotizaba en #rojo#"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 27.65,
+   "tag": "MAÑANA",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 360,
+     "y": 340,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "IPC EEUU · 14:30",
+     "tone": "gold",
+     "size": 130,
+     "y": 860,
+     "at": 0.8,
+     "rot": -3
+    },
+    {
+     "type": "ticker",
+     "text": "MAÑANA · IPC DE EEUU",
+     "tone": "red",
+     "at": 2.0
+    },
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 220,
+     "x": 820,
+     "y": 400,
+     "at": 2.2,
+     "enter": "slam"
+    }
+   ],
+   "segs": [
+    [
+     27.7,
+     31.3,
+     "*Mañana*, a las *14:30*, llega el *IPC* de Estados Unidos"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 31.35,
+   "tag": "¿Y BITCOIN?",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 380,
+     "y": 330,
+     "at": 0.1,
+     "enter": "zoom",
+     "mode": "beat"
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 240,
+     "x": 810,
+     "y": 420,
+     "at": 0.6,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "¿AGUANTARÁ?",
+     "tone": "white",
+     "size": 140,
+     "y": 900,
+     "at": 1.6,
+     "rot": -4
+    },
+    {
+     "type": "ticker",
+     "text": "¿PEOR O YA ESTÁ EN EL PRECIO?",
+     "tone": "red",
+     "at": 3.0
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#34F5B0"
+    },
+    {
+     "at": 1.9,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 2.9,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ],
+   "segs": [
+    [
+     31.35,
+     36.0,
+     "¿*Aguantará bitcoin* con tipos más altos durante más tiempo? *Te leo en comentarios*"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 36.05,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 340,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "mode": "float"
+    },
+    {
+     "type": "follow",
+     "at": 0.6
+    },
+    {
+     "type": "disc",
+     "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "SÍGUEME",
+     "tone": "green",
+     "size": 120,
+     "y": 1100,
+     "at": 3.4,
+     "rot": -4
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 220,
+     "x": 830,
+     "y": 440,
+     "at": 2.2,
+     "enter": "slam"
+    }
+   ],
+   "segs": [
+    [
+     36.05,
+     41.2,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ]
+  }
+ ]
+}
