@@ -1,0 +1,167 @@
+{
+ "slug": "2026_12_09_ipc_eeuu_jueves_1430",
+ "titulo_seo": "Mañana 14:30: el IPC de EEUU, justo después de la Fed",
+ "descripcion": "¿Inflación o empleo: qué mueve más al mercado mañana?\n\nEl jueves 10 de diciembre a las 14:30 (hora de Madrid) se publica el IPC de noviembre en EEUU, justo después de la reunión de la Fed de este miércoles (presidida por Kevin Warsh). Los analistas esperan una inflación del 3,7 % anual y una subyacente (sin energía ni alimentos) del 2,9 % anual y +0,2 % mensual. A la misma hora salen las peticiones semanales de subsidio de desempleo.\n\nTe leo en comentarios 👇 Mándaselo a quien siga Wall Street.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: Investing.com (calendario semanal, dic 2026), CMC Markets, Yahoo Finance (9 dic 2026).\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "ipc",
+  "inflacion",
+  "fed",
+  "warsh",
+  "wallstreet",
+  "bolsaeeuu",
+  "bitcoin",
+  "mercadosfinancieros",
+  "economia",
+  "inversiones",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "IPC EEUU noviembre",
+  "inflación Estados Unidos",
+  "Fed Warsh",
+  "peticiones de paro",
+  "Wall Street mañana"
+ ],
+ "portada": {
+  "t1": "IPC EEUU",
+  "t2": "MAÑANA 14:30",
+  "tag": "INFLACIÓN",
+  "sub": "Previsión: <b>3,7%</b> anual",
+  "rows": [
+   {
+    "n": "IPC ANUAL",
+    "s": "PREVISIÓN",
+    "p": "",
+    "c": "3,7%",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "iconos": [
+   "clock"
+  ],
+  "estilos": [
+   "gigante",
+   "alerta"
+  ]
+ },
+ "portada4": {
+  "fecha": "9 DIC 2026",
+  "kicker": "IPC EEUU · MAÑANA",
+  "fuente": "Investing.com · CMC Markets",
+  "cifra": "3,7%",
+  "cifra_unidad": "IPC ANUAL · PREVISIÓN",
+  "pregunta": "¿Inflación o *empleo*: qué mueve más al mercado?",
+  "sub": "Mañana <b>14:30</b>: IPC de noviembre justo después de la Fed",
+  "pct": null,
+  "antes": {
+   "t": "IPC SUBYACENTE ANUAL",
+   "v": "2,9%"
+  },
+  "hoy": {
+   "t": "IPC ANUAL · PREVISIÓN",
+   "v": "3,7%"
+  },
+  "versus_pie": "IPC EEUU · NOVIEMBRE · PREVISIÓN",
+  "icono": "clock",
+  "pie_icono": "IPC EEUU · 14:30",
+  "frase": "Mañana 14:30: el IPC de EEUU, justo después de la Fed",
+  "t1": "IPC EEUU",
+  "t2": "MAÑANA 14:30",
+  "rows": [
+   {
+    "n": "IPC ANUAL",
+    "s": "PREVISIÓN",
+    "p": "",
+    "c": "3,7%",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "noticia": {
+   "hero": "icon:clock",
+   "titulo": "IPC DE EEUU<br><b>MAÑANA 14:30</b>",
+   "sub": "Justo después de la reunión de la Fed",
+   "ticker": "★ IPC ANUAL 3,7% PREVISIÓN · SUBYACENTE 2,9% · 14:30 TAMBIÉN PETICIONES DE PARO ★"
+  },
+  "pase": {
+   "top": "IPC EEUU · NOVIEMBRE",
+   "antes": "2,9%",
+   "sello": "¿INFLACIÓN?",
+   "ahora1": "PREVISIÓN ANUAL",
+   "ahora_hl": "3,7%",
+   "ahora2": "SUBYACENTE 2,9%",
+   "pie": "JUEVES 10 DIC · 14:30",
+   "chip": "IPC"
+  },
+  "gigante": {
+   "chip": "IPC EEUU · NOVIEMBRE",
+   "num": "14:30",
+   "t1": "MAÑANA, JUEVES 10 DIC",
+   "t2": "¿INFLACIÓN O EMPLEO?",
+   "stats": [
+    [
+     "3,7%",
+     "IPC ANUAL",
+     "PREVISIÓN"
+    ],
+    [
+     "2,9%",
+     "SUBYACENTE",
+     "ANUAL"
+    ]
+   ],
+   "pie": "INVESTING · CMC MARKETS",
+   "color": "#34F5B0",
+   "coin": "icon:clock"
+  },
+  "movil": {
+   "dia": "miércoles, 9 de diciembre",
+   "hora": "19:45",
+   "notifs": [
+    {
+     "app": "CALENDARIO",
+     "t": "Mañana 14:30: IPC de EEUU",
+     "s": "Previsión 3,7% anual",
+     "rojo": true
+    },
+    {
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "Subyacente prevista 2,9% anual",
+     "s": "+ peticiones de paro a las 14:30"
+    }
+   ],
+   "cierre1": "¿INFLACIÓN O",
+   "cierre2": "EMPLEO?"
+  },
+  "ticket": {
+   "tit_rojo": "IPC EEUU · NOVIEMBRE",
+   "recibo": "CALENDARIO",
+   "filas": [
+    [
+     "IPC ANUAL",
+     "3,7%"
+    ],
+    [
+     "SUBYACENTE ANUAL",
+     "2,9%"
+    ],
+    [
+     "SUBYACENTE MENSUAL",
+     "0,2%"
+    ],
+    [
+     "HORA (MADRID)",
+     "14:30"
+    ]
+   ],
+   "gran": "14:30",
+   "unidad": "JUEVES 10 DIC",
+   "gran_sub": "IPC EEUU",
+   "sello": "IPC",
+   "banda": "INVESTING · CMC MARKETS",
+   "fs": 80
+  }
+ }
+}

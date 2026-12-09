@@ -1,0 +1,61 @@
+{
+ "audio": "tmp/voz_avgo.mp3",
+ "tag": "BROADCOM",
+ "scenes": [
+  {"id": "s1", "a": 0, "tag": "BROADCOM", "mood": "green",
+   "comps": [
+    {"type": "logo", "src": "img/logos/broadcom_negro.png", "size": 640, "y": 290, "at": 0.05, "enter": "zoom"},
+    {"type": "odo", "value": "35.400", "prefix": "$", "suffix": " M", "size": 200, "y": 800, "at": 2.6, "color": "#34F5B0", "label": "INGRESOS 4T", "dur": 1.8},
+    {"type": "stamp", "text": "+97%", "tone": "green", "size": 150, "y": 1130, "at": 5.8, "rot": -3}
+   ],
+   "fx": [{"at": 0.2, "type": "zoom", "dur": 0.5, "amt": 0.06}, {"at": 5.8, "type": "flash", "color": "#34F5B0", "a": 0.3}],
+   "segs": [[0.16, 2.56, "*Broadcom* casi duplica sus ingresos"], [2.64, 8.0, "35.400 millones de dólares, un ^97%^ más"]]},
+  {"id": "s2", "a": 8.05, "tag": "CHIPS DE IA", "mood": "green",
+   "comps": [
+    {"type": "icon", "name": "bolt", "size": 260, "x": 150, "y": 330, "at": 0.1, "enter": "pop", "anim": "bob"},
+    {"type": "odo", "value": "22.300", "prefix": "$", "suffix": " M", "size": 210, "y": 700, "at": 2.0, "color": "#fff", "label": "CHIPS DE IA", "dur": 1.8},
+    {"type": "stamp", "text": "+245%", "tone": "gold", "size": 140, "y": 1100, "at": 4.6, "rot": 3}
+   ],
+   "fx": [{"at": 4.6, "type": "pump", "dur": 1.2}],
+   "segs": [[8.08, 12.4, "Sus chips de *IA* facturan 22.300 millones"], [12.48, 15.12, "un ^245%^ más"]]},
+  {"id": "s3", "a": 15.17, "tag": "PREVISIÓN", "mood": "green",
+   "comps": [
+    {"type": "candles", "trend": "pump", "style": "candles", "title": "PRÓXIMO TRIMESTRE", "price0": 34800, "price1": 38700, "n": 26, "dur": 4.5, "h": 420, "y": 330, "at": 0.1},
+    {"type": "odo", "value": "38.700", "prefix": "$", "suffix": " M", "size": 200, "y": 860, "at": 1.6, "color": "#34F5B0", "label": "PREVISIÓN 1T", "dur": 1.8},
+    {"type": "stamp", "text": "MUY POR ENCIMA", "tone": "green", "size": 90, "y": 1170, "at": 3.8, "rot": -3}
+   ],
+   "segs": [[15.2, 18.96, "Prevé *38.700 millones* el próximo trimestre"], [19.0, 21.52, "muy por encima de lo esperado"]]},
+  {"id": "s4", "a": 21.65, "tag": "VEREDICTO", "mood": "green",
+   "comps": [
+    {"type": "icon", "name": "trophy", "size": 300, "y": 330, "at": 0.05, "enter": "pop", "anim": "bob"},
+    {"type": "stamp", "text": "MUY BUENO", "tone": "green", "size": 150, "y": 760, "at": 0.8, "rot": -3},
+    {"type": "icon", "name": "rocket", "size": 220, "x": 780, "y": 1000, "at": 2.6, "enter": "pop", "anim": "rise"}
+   ],
+   "fx": [{"at": 0.8, "type": "pump", "dur": 1.2}],
+   "segs": [[21.8, 23.12, "Resultado *muy bueno*"], [23.16, 26.48, "la inversión en *IA* sigue acelerando"]]},
+  {"id": "s5", "a": 26.55, "tag": "PERO OJO", "mood": "red",
+   "comps": [
+    {"type": "logo", "src": "img/logos/nvidia.png", "size": 420, "x": 330, "y": 330, "at": 0.1, "enter": "left"},
+    {"type": "icon", "name": "warning", "size": 230, "x": 780, "y": 380, "at": 0.5, "enter": "pop", "anim": "pulse"},
+    {"type": "stamp", "text": "CHIPS A MEDIDA", "tone": "red", "size": 100, "y": 900, "at": 2.0, "rot": 3}
+   ],
+   "fx": [{"at": 0.2, "type": "shake", "dur": 0.4, "amp": 10}],
+   "segs": [[26.56, 29.36, "Pero ojo: Broadcom hace #chips a medida#"], [29.44, 31.8, "alternativa a las GPU de *Nvidia*"]]},
+  {"id": "s6", "a": 31.9, "tag": "¿QUÉ OPINAS?", "mood": "gold",
+   "comps": [
+    {"type": "icon", "name": "question", "size": 300, "y": 320, "at": 0.05, "enter": "pop", "anim": "pulse"},
+    {"type": "stamp", "text": "¿BUENA PARA LA IA?", "tone": "green", "size": 84, "y": 760, "at": 0.5, "rot": -3},
+    {"type": "stamp", "text": "¿AMENAZA PARA NVIDIA?", "tone": "red", "size": 76, "y": 980, "at": 2.2, "rot": 3}
+   ],
+   "segs": [[32.0, 35.44, "¿Buena noticia para la *IA* o #amenaza# para Nvidia?"], [35.48, 37.12, "Cuéntamelo en comentarios"]]},
+  {"id": "s7", "a": 37.15, "tag": "4LPHA MARKETS", "tagTone": "g",
+   "comps": [
+    {"type": "icon", "name": "up", "size": 300, "y": 330, "at": 0.1, "enter": "pop", "anim": "bob"},
+    {"type": "follow", "y": 760, "at": 0.6, "tapAt": 3.0},
+    {"type": "disc", "y": 990, "at": 1.2},
+    {"type": "stamp", "text": "@4LPHAMARKETS", "tone": "green", "size": 64, "y": 1180, "at": 2.6, "rot": -2}
+   ],
+   "fx": [{"at": 3.6, "type": "flash", "color": "#34F5B0", "a": 0.3}],
+   "segs": [[37.16, 42.5, "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"]]}
+ ]
+}

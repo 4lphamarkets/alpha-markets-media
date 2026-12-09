@@ -1,0 +1,169 @@
+{
+ "slug": "2026_12_09_broadcom_resultados_ia_nvidia",
+ "titulo_seo": "Broadcom bate todo: IA +245 %, previsión 38.700 M$ ¿y Nvidia?",
+ "descripcion": "¿Buena noticia para toda la IA o amenaza para Nvidia? Broadcom acaba de dar resultados 📊\n\nEl miércoles 9 de diciembre, tras el cierre de Wall Street, Broadcom presentó su cuarto trimestre fiscal: ingresos de 35.400 millones de dólares (+97 % interanual, por encima de los 34.900 millones esperados), BPA ajustado de 3,91 $ (vs 3,81 $ estimado) y 22.300 millones en chips de inteligencia artificial (+245 %). Para el próximo trimestre prevé unos 38.700 millones de ingresos y 26.000 millones en chips de IA, por encima de lo que esperaba el mercado, y sube el dividendo un 11 % hasta 0,72 $.\n\nEs un resultado muy bueno que apunta a que la inversión en IA sigue acelerando. El matiz: Broadcom fabrica chips de IA a medida, una alternativa a las GPU de Nvidia, así que su fuerza también es competencia.\n\n¿Buena para toda la IA o amenaza para Nvidia? Te leo en comentarios 👇 Mándaselo a quien siga a Nvidia.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: StockAnalysis (9 dic 2026), Investing.com (9 dic 2026), resultados oficiales de Broadcom.\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "broadcom",
+  "avgo",
+  "nvidia",
+  "nvda",
+  "inteligenciaartificial",
+  "chips",
+  "wallstreet",
+  "bolsaeeuu",
+  "resultados",
+  "mercadosfinancieros",
+  "inversiones",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "Broadcom resultados",
+  "AVGO",
+  "chips de IA",
+  "Nvidia Broadcom",
+  "previsión Broadcom"
+ ],
+ "portada": {
+  "t1": "BROADCOM",
+  "t2": "IA +245 %",
+  "tag": "RESULTADOS",
+  "sub": "Previsión <b>38.700 M$</b>",
+  "rows": [
+   {
+    "n": "INGRESOS 4T",
+    "s": "+97 %",
+    "p": "35.400 M$",
+    "c": "",
+    "cc": "v"
+   },
+   {
+    "n": "CHIPS DE IA",
+    "s": "+245 %",
+    "p": "22.300 M$",
+    "c": "",
+    "cc": "v"
+   }
+  ],
+  "dir": "up",
+  "logos": [
+   "broadcom"
+  ],
+  "estilos": [
+   "gigante",
+   "noticia"
+  ]
+ },
+ "portada4": {
+  "fecha": "9 DIC 2026",
+  "kicker": "RESULTADOS BROADCOM",
+  "fuente": "StockAnalysis · Investing.com",
+  "cifra": "+245 %",
+  "cifra_unidad": "CHIPS DE IA · INTERANUAL",
+  "pregunta": "¿Amenaza para *Nvidia*?",
+  "sub": "Broadcom prevé <b>38.700 M$</b> el próximo trimestre",
+  "pct": null,
+  "antes": {
+   "t": "INGRESOS 4T · ESPERADO",
+   "v": "34.900 M$"
+  },
+  "hoy": {
+   "t": "INGRESOS 4T · REAL",
+   "v": "35.400 M$"
+  },
+  "versus_pie": "BROADCOM 4T FISCAL 2026: ESPERADO VS REAL",
+  "icono": "up",
+  "pie_icono": "BROADCOM · 9 DIC 2026",
+  "frase": "Broadcom bate todo y dispara sus chips de IA un 245 %",
+  "t1": "BROADCOM",
+  "t2": "IA +245 %",
+  "rows": [
+   {
+    "n": "INGRESOS 4T",
+    "s": "+97 %",
+    "p": "35.400 M$",
+    "c": "",
+    "cc": "v"
+   },
+   {
+    "n": "CHIPS DE IA",
+    "s": "+245 %",
+    "p": "22.300 M$",
+    "c": "",
+    "cc": "v"
+   }
+  ],
+  "dir": "up",
+  "noticia": {
+   "hero": "logo:broadcom_negro",
+   "titulo": "BROADCOM<br>BATE TODO",
+   "sub": "Chips de IA +245 % · previsión 38.700 M$",
+   "tag": "RESULTADOS"
+  },
+  "gigante": {
+   "num": "+245%",
+   "coin": "logo:broadcom",
+   "color": "#34F5B0",
+   "t1": "CHIPS DE IA",
+   "t2": "*BROADCOM*",
+   "stats": [
+    [
+     "INGRESOS",
+     "35.400 M$",
+     "+97 %"
+    ],
+    [
+     "PREVISIÓN",
+     "38.700 M$",
+     "1T"
+    ]
+   ]
+  },
+  "movil": {
+   "dia": "miércoles, 9 de diciembre",
+   "hora": "22:15",
+   "notifs": [
+    {
+     "app": "BROADCOM",
+     "t": "Ingresos 35.400 M$ (+97 %)",
+     "s": "Chips de IA 22.300 M$ (+245 %)"
+    },
+    {
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "Previsión 1T: 38.700 M$",
+     "s": "Por encima de lo esperado"
+    }
+   ],
+   "cierre1": "¿AMENAZA PARA",
+   "cierre2": "NVIDIA?"
+  },
+  "ticket": {
+   "tit_rojo": "BROADCOM",
+   "recibo": "RESULTADOS 4T FISCAL",
+   "filas": [
+    [
+     "FECHA",
+     "MIÉRCOLES 9 DIC"
+    ],
+    [
+     "INGRESOS",
+     "35.400 M$"
+    ],
+    [
+     "CHIPS IA",
+     "22.300 M$"
+    ],
+    [
+     "PREVISIÓN",
+     "38.700 M$"
+    ]
+   ],
+   "gran": "+97%",
+   "sello": "BATE",
+   "unidad": "",
+   "gran_sub": "ingresos interanual",
+   "banda": "STOCKANALYSIS · INVESTING",
+   "fs": 80
+  }
+ }
+}
