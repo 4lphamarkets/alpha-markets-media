@@ -11,8 +11,8 @@
    "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 461898457): 'Hoy Huang declara a puerta cerrada ante el comité de Inteligencia (HPSCI, sesión clasificada jue 10-dic); 1-dic ~12 h ante 2 comités con Inteligencia excluida; 8-dic DOJ acusa a directivo chino ligado a Megaspeed de desviar chips de Nvidia a China'. Fórmula: protagonista+hora+puerta cerrada. Hechos: CNBC 4-dic (vía AI Weekly), intelligence.house.gov (vía LetsDataScience 4-dic), Spectrum News 7-dic; OPB 2-dic, Journal Arta 1-dic; CBS/CNBC/New Republic 8-dic. Omitido: hora de la sesión (no reportada), importes de chips y contacto MSS (fuente única), 'Nvidia coopera' (fuente única, quitado de la descripción). Audio 33,2 s, 566 créditos (~43.700 restantes); vídeo 34,4 s. Portada subida nº1 (noticia, foto de Huang de img/personas; la del reel anterior fue 'claro'). 7 portadas en carpeta Escritorio 2026_12_10_huang_comite_inteligencia_puerta_cerrada. Candidatas sin usar: IPC EEUU 14:30 (ya cubierto en vídeo E 9-dic), Strategy/MSCI."
   },
   "09:00": {
-   "estado": "parcial",
-   "detalle": "Historia 1 (estilo noticia, pub 09:30, Metricool 462024568): 'LA FED SUBE Y VIENEN 2 MÁS' tipos 4-4,25% (12-0), dot plot 2 subidas más en 2027; futuros Nasdaq100 -1%, S&P -0,6%; BTC/ETH -3% tras la decisión (The Block 9-dic, TradingView 10-dic 06:41 UTC). Vídeo B en curso."
+   "estado": "ok",
+   "detalle": "Historia 1 (estilo noticia, pub 09:30, Metricool 462024568): 'LA FED SUBE Y VIENEN 2 MÁS' tipos 4-4,25% (12-0), dot plot 2 subidas más en 2027; futuros Nasdaq100 -1%, S&P -0,6%; BTC/ETH -3% tras decisión (The Block 9-dic, TradingView 10-dic). Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 462035101): 'Nscale frena el centro de datos de 45.000 M$ de Anthropic: ¿retraso o grieta?'. Hechos: Nscale (UK, respaldada por Nvidia) pausa obras Monarch Compute, Virginia Occidental, contrato 45.000M$ con Anthropic; financiación no cerrada, IPO retrasada, abandona compra de Anyscale por 1.650M$, retomar 1T 2027 (CoinDesk 9-dic 21:23 ET; Yahoo/Investing 9-dic citando Bloomberg/FT y comunicado Nscale). Omitido: respaldo Nvidia crédito, cláusula de rescisión, 10.500/22.000M$ (fuente única). Descartada: GameStop (ya en vídeo D 9-dic), Amodei/Tesla-SpaceX (7-dic, antiguas). Audio 36,7 s, 578 créditos (~43.100 restantes), vídeo 37,9 s. Portada subida nº4 (alerta roja; la del reel A fue nº1 foto). 7 portadas v35 en Escritorio 2026_12_10_nscale_anthropic_45000_millones."
   }
  },
  "noticias": [
@@ -25,6 +25,11 @@
    "titular": "La Fed sube y vienen 2 subidas más en 2027",
    "hora_pub": "09:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Nscale frena el centro de datos de 45.000 M$ de Anthropic",
+   "hora_pub": "12:00",
+   "tipo": "video"
   }
  ]
 }

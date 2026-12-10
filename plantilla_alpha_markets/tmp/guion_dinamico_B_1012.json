@@ -1,0 +1,577 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "ANTHROPIC · NSCALE",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "ANTHROPIC · HOY",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/anthropic.png",
+     "size": 420,
+     "y": 300,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "stamp",
+     "text": "FRENADO",
+     "tone": "red",
+     "size": 130,
+     "y": 900,
+     "at": 0.3,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     0.1,
+     2.1,
+     "Anoche se #frenó# un contrato"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 0.3,
+     "type": "flash",
+     "color": "#FF3B48",
+     "a": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 2.15,
+   "tag": "45.000 M$",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "45.000",
+     "suffix": " M$",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "color": "#FFC93C",
+     "label": "CONTRATO CON ANTHROPIC",
+     "dur": 1.5
+    },
+    {
+     "type": "stamp",
+     "text": "CONTRATO FRENADO",
+     "tone": "red",
+     "size": 92,
+     "y": 820,
+     "at": 1.7,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     2.2,
+     4.7,
+     "de *45.000 millones* de *Anthropic*"
+    ]
+   ],
+   "mood": "gold",
+   "fx": [
+    {
+     "at": 1.4,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 4.75,
+   "tag": "NSCALE",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 340,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "NSCALE · REINO UNIDO",
+     "tone": "white",
+     "size": 80,
+     "y": 820,
+     "at": 0.7,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     4.8,
+     6.9,
+     "*Nscale*, una empresa británica"
+    ]
+   ],
+   "mood": "red"
+  },
+  {
+   "id": "s4",
+   "a": 6.95,
+   "tag": "RESPALDO",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 400,
+     "y": 320,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "stamp",
+     "text": "RESPALDADA POR NVIDIA",
+     "tone": "green",
+     "size": 76,
+     "y": 840,
+     "at": 0.7,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     7.0,
+     9.1,
+     "respaldada por *Nvidia*, pausa"
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 0.7,
+     "type": "pump",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 9.15,
+   "tag": "OBRAS PAUSADAS",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 330,
+     "y": 320,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "OBRAS PAUSADAS",
+     "tone": "red",
+     "size": 100,
+     "y": 800,
+     "at": 0.8,
+     "rot": 3
+    },
+    {
+     "type": "ticker",
+     "text": "VIRGINIA OCCIDENTAL · CENTRO DE DATOS",
+     "y": 1120,
+     "at": 1.5
+    }
+   ],
+   "segs": [
+    [
+     9.2,
+     11.85,
+     "las obras de su #centro de datos# en Virginia Occidental"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.8,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 11.9,
+   "tag": "FINANCIACIÓN",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "money",
+     "size": 340,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "SIN FINANCIACIÓN CERRADA",
+     "tone": "red",
+     "size": 80,
+     "y": 820,
+     "at": 1.2,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     11.95,
+     15.6,
+     "Según la compañía, todavía no tiene cerrada toda la #financiación#"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 1.2,
+     "type": "flash",
+     "color": "#FF3B48",
+     "a": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 15.65,
+   "tag": "Y HAY MÁS",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 320,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "SALIDA A BOLSA RETRASADA",
+     "tone": "gold",
+     "size": 76,
+     "y": 820,
+     "at": 0.9,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     15.7,
+     18.25,
+     "Y hay *más*: retrasa su salida a bolsa"
+    ]
+   ],
+   "mood": "gold",
+   "fx": [
+    {
+     "at": 0.9,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 18.3,
+   "tag": "ANYSCALE",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "boom",
+     "size": 330,
+     "y": 330,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "COMPRA CANCELADA",
+     "tone": "red",
+     "size": 96,
+     "y": 800,
+     "at": 0.7,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     18.35,
+     20.0,
+     "y #abandona# la compra de Anyscale"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "a": 20.05,
+   "tag": "1.650 M$",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "1.650",
+     "suffix": " M$",
+     "size": 280,
+     "y": 330,
+     "at": 0.1,
+     "color": "#FF3B48",
+     "label": "ANYSCALE · COMPRA ABANDONADA",
+     "dur": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "ADIÓS ANYSCALE",
+     "tone": "red",
+     "size": 88,
+     "y": 820,
+     "at": 1.5,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     20.1,
+     22.55,
+     "por *1.650 millones*"
+    ]
+   ],
+   "mood": "red"
+  },
+  {
+   "id": "s10",
+   "a": 22.6,
+   "tag": "RETOMAR OBRAS",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 330,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "RETOMAR OBRAS",
+     "tone": "green",
+     "size": 96,
+     "y": 800,
+     "at": 0.7,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     22.65,
+     24.65,
+     "Prevé *retomar* la construcción"
+    ]
+   ],
+   "mood": "green"
+  },
+  {
+   "id": "s11",
+   "a": 24.7,
+   "tag": "1T 2027",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 300,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "1.ER TRIMESTRE 2027",
+     "tone": "green",
+     "size": 84,
+     "y": 780,
+     "at": 0.5,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     24.75,
+     26.7,
+     "en el primer trimestre de *2027*"
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 0.5,
+     "type": "pump",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "a": 26.75,
+   "tag": "¿RETRASO?",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 320,
+     "y": 320,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "¿SOLO UN RETRASO?",
+     "tone": "green",
+     "size": 90,
+     "y": 780,
+     "at": 0.5,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     26.8,
+     29.05,
+     "¿Es solo un *retraso*, o la primera #grieta#"
+    ]
+   ],
+   "mood": "gold"
+  },
+  {
+   "id": "s13",
+   "a": 29.1,
+   "tag": "BOOM IA",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "siren",
+     "size": 330,
+     "y": 320,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "¿GRIETA EN EL BOOM IA?",
+     "tone": "red",
+     "size": 84,
+     "y": 800,
+     "at": 0.5,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     29.15,
+     31.45,
+     "del boom de la *inteligencia artificial*?"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.5,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 10
+    },
+    {
+     "at": 0.5,
+     "type": "flash",
+     "color": "#FF3B48",
+     "a": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "a": 31.5,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1180,
+     "at": 2.6,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     31.55,
+     36.9,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}
