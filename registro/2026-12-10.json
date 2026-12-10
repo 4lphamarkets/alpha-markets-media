@@ -21,6 +21,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo alerta, pub 10:30, Metricool 462093539): 'BITCOIN MIEDO EXTREMO' BTC 47.596$ (-1,77% 24h; máx 51.023, mín 47.495), Fear&Greed 5/100, 62% bajo máximo oct-2025 (CoinMarketCap leído 10:19, CryptoTimes, The Block). Omitido: 'rebote a 48.900' (dato antiguo), 83 firmas post-cuánticas/34,1% BTC expuesto y flujo ETF 418M (fuente única/sin verificar). BTC 15 MIN de la mañana: hueco 11:00 (historia 3)."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 = BTC 15 MIN mañana (pub 11:30, Metricool 462157704). BTC 48.470$ a las 09:00 -> 47.802$ a las 11:14 (-1,38%), máx 48.948, mín 47.498 (CoinMarketCap 11:14). Nota: raw.githubusercontent tardó en servir la URL /main/; se usó la URL por SHA."
   }
  },
  "noticias": [
@@ -43,6 +47,11 @@
    "titular": "Bitcoin en miedo extremo (Fear&Greed 5), 47.600$",
    "hora_pub": "10:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BTC 15 MIN: -1,38% desde las 09:00 (47.802$)",
+   "hora_pub": "11:30",
+   "tipo": "btc15m"
   }
  ],
  "btc15m": {
