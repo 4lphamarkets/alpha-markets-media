@@ -1,0 +1,92 @@
+{
+ "slug": "2026_12_10_microsoft_copilot_peor_dia_desde_junio",
+ "logo": "microsoft",
+ "fecha": "10 DIC 2026",
+ "fecha_num": "10-12-2026",
+ "pill": "MIÉ 9 DIC · -4 %",
+ "kicker": "MICROSOFT · COPILOT",
+ "t1": "MICROSOFT",
+ "t2": "CAE CASI 4%",
+ "t3": "PEOR DÍA",
+ "pie1": "COPILOT Y EL PLAN E7, EN DUDA",
+ "q": [
+  "¿AVISO PARA",
+  "TODA LA IA",
+  "EN BOLSA?"
+ ],
+ "sub2": "Cleveland Research ve beneficios limitados de Copilot y del plan E7.",
+ "fuentes": "TechFlow · OnInvest · GuruFocus",
+ "cifra": "-4",
+ "cifra_txt": "MSFT EN UN DÍA",
+ "cifra_sub": "MIÉRCOLES 9 DIC: SU PEOR<br>SESIÓN DESDE JUNIO.",
+ "pie3": "MICROSOFT · COPILOT · 10 DIC 2026",
+ "alerta0": "PEOR DÍA",
+ "alerta1": "DESDE",
+ "alerta2": "JUNIO",
+ "alerta_txt1": "MICROSOFT CAE CASI UN 4 %",
+ "alerta_txt2": "POR DUDAS CON COPILOT",
+ "alerta_sub": "Cleveland Research · plan E7 de 99 $ al mes",
+ "pie4": "MICROSOFT · JUEVES 10 DIC",
+ "diag_top": "MICROSOFT · 9 DIC",
+ "diag1": "¿AVISO",
+ "diag2": "O CASTIGO?",
+ "pie5": "COPILOT · PLAN E7 · SOFTWARE EN ROJO",
+ "exp_no": "EXP. Nº 10-12-26",
+ "expediente": [
+  [
+   "EXPEDIENTE",
+   "MICROSOFT"
+  ],
+  [
+   "PRODUCTO",
+   "COPILOT"
+  ],
+  [
+   "PLAN",
+   "E7 · 99 $/MES"
+  ],
+  [
+   "FECHA",
+   "MIÉRCOLES 9 DIC"
+  ],
+  [
+   "CAÍDA",
+   "CASI -4 %"
+  ],
+  [
+   "INFORME",
+   "CLEVELAND"
+  ],
+  [
+   "VEREDICTO",
+   null
+  ]
+ ],
+ "sello": "PEOR DÍA DESDE JUNIO",
+ "marker1": "¿Aviso",
+ "marker2": "o castigo?",
+ "prompt": "MSFT@WALLSTREET:~$",
+ "cmd": "cierre --9dic",
+ "term1": "PEOR DÍA",
+ "term2": "EN BOLSA",
+ "terminal": [
+  [
+   "09 DIC",
+   "MSFT -4 % · ~458 $ ....... ROJO"
+  ],
+  [
+   "      ",
+   "CLEVELAND: COPILOT LIMITADO"
+  ],
+  [
+   "      ",
+   "ADOBE · RUBRIK · SAILPOINT . ROJO"
+  ],
+  [
+   "10 DIC",
+   "¿AVISO O CASTIGO?_"
+  ]
+ ],
+ "fin1": "¿AVISO O",
+ "fin2": "CASTIGO?"
+}
