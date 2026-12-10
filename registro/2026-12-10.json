@@ -55,8 +55,8 @@
    "detalle": "Historia 9 (estilo gigante, pub 19:00, Metricool 462752917): 'ANTHROPIC SE DESBLOQUEA' hasta 303 M de acciones ANT libres el martes 15-dic (fin lock-up); ANT 121,30$ (+2,38%) leído en Investing 18:14 vs OPV 83$; valor ~36.800M$ = 303M x 121,30 (cálculo propio). Fuentes: Crypto Briefing 27-nov (prospecto 424B4), Yahoo Finance live 10-dic, FourWeekMBA/RegardsOfWallStreet. Omitido: % del float (las fuentes discrepan: 21%/27%/31%) y nº de acciones de la OPV (980M vs 1.127M, discrepancia). Descartadas: Oracle CDS (fuente única), Dow/Fed/Nscale/CPI (ya cubiertas)."
   },
   "19:00": {
-   "estado": "parcial",
-   "detalle": "Historia 10 (estilo tweet con logo SpaceX, pub 20:00, Metricool 462834279): 'SPACEX GANA EL VOTO: CENTRO DE DATOS DE 50.000 M$' Cochise County (Arizona) aprueba 7-2 zonificación Colossus 3, 6 GW; faltan acuerdo/permisos, obras abril 2027. Fuentes: azfamily 10-dic, QZ 10-dic, Tom's Hardware. Omitido: 3.600M$ red eléctrica y 1.000 empleos (fuente única). Vídeo E (21:00): en curso, tema Strategy/Saylor."
+   "estado": "ok",
+   "detalle": "Historia 10 (estilo tweet con logo SpaceX, pub 20:00, Metricool 462834279): 'SPACEX GANA EL VOTO: CENTRO DE DATOS DE 50.000 M$' Cochise County (Arizona) aprueba 7-2 zonificación Colossus 3, 6 GW; faltan acuerdo/permisos, obras abril 2027 (azfamily 10-dic, QZ 10-dic, Tom's Hardware). Vídeo E (pub 21:00 IG Reel + YT Short, Metricool 462846983): 'Strategy pierde un 37% en bitcoin: ¿Saylor visionario o expuesto?'. Fórmula: protagonista+cifra+contraste. Hechos: SEC 8-K 7-dic (853.000 BTC, coste medio 75.409$, compra 500 BTC a 48.270$), TokenPost 7-dic, BTC 47.542$ CoinMarketCap 19:15 Madrid; pérdida ~24.000M$ y -37% cálculo propio (853.000x47.542=40,55 mil M$ vs 64,32 mil M$ coste). Omitido: MSTR 64,40$ mínimo 34 meses y pérdida > capitalización (fuente única). Audio 39,0 s, 336 créditos (~42.150 restantes); vídeo 40,2 s. Portada subida nº1 (logo bitcoin sobre verde marca; el reel D fue alerta roja nº4; sin foto de Saylor). Se creó img/logos/bitcoin.png y spacex_blanco.png. 7 portadas v35 en carpeta Escritorio 2026_12_10_strategy_saylor_37_bajo_coste."
   }
  },
  "noticias": [
@@ -129,6 +129,11 @@
    "titular": "SpaceX gana el voto de zonificación de su centro de datos de 50.000 M$ en Arizona",
    "hora_pub": "20:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Strategy pierde un 37% en bitcoin (853.000 BTC a 75.409$, BTC 47.542$)",
+   "hora_pub": "21:00",
+   "tipo": "video"
   }
  ],
  "btc15m": {
