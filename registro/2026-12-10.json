@@ -43,8 +43,8 @@
    "detalle": "Historia 6 (estilo noticia, pub 16:00, Metricool 462479580): 'IPC EEUU 3,7% — caen los futuros' IPC nov 3,7% interanual y subyacente 2,9% (en línea con lo previsto), futuros Nasdaq100 -1,1% y Dow -1,06% en premercado. Fuentes: Benzinga 10-dic 8:46 ET, TokenPost 10-dic, Reuters vía PIQ 10-dic. Omitido: subyacente mensual 0,2% vs 0,3% y rendimiento 10 años 4,96% (fuente única). BTC 15 MIN de la tarde: sorteado hueco 16:00 (historia 7)."
   },
   "16:00": {
-   "estado": "parcial",
-   "detalle": "Historia 7 = BTC 15 MIN tarde (pub 17:00, Metricool 462561207): BTC 48.325$ a las 15:30 -> 47.956$ a las 16:13 (-0,76%), máx 48.496, mín 47.578 (CoinMarketCap 16:13). Vídeo D: en curso."
+   "estado": "ok",
+   "detalle": "Historia 7 = BTC 15 MIN tarde (pub 17:00, Metricool 462561207): BTC 48.325$ a las 15:30 -> 47.956$ a las 16:13 (-0,76%), máx 48.496, mín 47.578 (CoinMarketCap 16:13). Vídeo D (pub 18:30 IG Reel + YT Short, Metricool 462579209): 'Microsoft cae casi un 4% y firma su peor día desde junio' (mié 9-dic; Copilot/E7, Cleveland Research). Fórmula: protagonista+cifra+tensión. Hechos: TechFlow 10-dic (-4%, peor día desde junio, cierre 457,89$), OnInvest 9-dic (Cleveland: beneficios limitados Copilot/E7, 99$/usuario/mes; trimestre en línea), GuruFocus 9-dic (adopción débil), Wisevoter 9-dic (457,74$ a la 1pm, Adobe/Rubrik/SailPoint a la baja). Omitido: 135.000M$ perdidos, retrasos centros de datos 2027, Brad Smith (fuente única), +19%/+32% resultados. Audio 43,3 s original, ajustado atempo 1,09 -> 39,8 s; 322 créditos (~42.500 restantes); vídeo 40,9 s. Logo Microsoft dibujado (4 cuadrados) porque la red no permite descargarlo. Portada subida nº4 (alerta roja; la del reel C fue nº1). 7 portadas v35 en carpeta Escritorio 2026_12_10_microsoft_copilot_peor_dia_desde_junio."
   }
  },
  "noticias": [
@@ -97,6 +97,11 @@
    "titular": "BTC 15 MIN: -0,76% desde las 15:30 (47.956$)",
    "hora_pub": "17:00",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Microsoft cae casi un 4% (peor día desde junio) por dudas con Copilot",
+   "hora_pub": "18:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
