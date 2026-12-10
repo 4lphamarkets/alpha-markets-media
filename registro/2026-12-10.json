@@ -25,6 +25,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Historia 3 = BTC 15 MIN mañana (pub 11:30, Metricool 462157704). BTC 48.470$ a las 09:00 -> 47.802$ a las 11:14 (-1,38%), máx 48.948, mín 47.498 (CoinMarketCap 11:14). Nota: raw.githubusercontent tardó en servir la URL /main/; se usó la URL por SHA."
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 (estilo gigante, pub 12:30, Metricool 462231490): 'SERVIDORES HACKEADOS EN SOLANA': Megaport confirma 5 servidores comprometidos de Latitude.sh (20 accedidos, brecha detectada 7-dic, sin pérdidas confirmadas, ~1.170M$ SOL en staking, ~100 validadores Solana). Fuentes: Cointelegraph 9-dic, DailyCoin 9-dic (ASX Megaport). Omitido: ~1M$ perdido (afirmación de un investigador, fuente única), % de stake (estimación de terceros). Descartadas: Binance hack (1-nov, antigua), Huang/Fed/Nscale (ya cubiertas)."
   }
  },
  "noticias": [
@@ -52,6 +56,11 @@
    "titular": "BTC 15 MIN: -1,38% desde las 09:00 (47.802$)",
    "hora_pub": "11:30",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Hackean 5 servidores de Latitude.sh, host de validadores de Solana",
+   "hora_pub": "12:30",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
