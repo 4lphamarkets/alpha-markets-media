@@ -53,6 +53,10 @@
   "18:00": {
    "estado": "ok",
    "detalle": "Historia 9 (estilo gigante, pub 19:00, Metricool 462752917): 'ANTHROPIC SE DESBLOQUEA' hasta 303 M de acciones ANT libres el martes 15-dic (fin lock-up); ANT 121,30$ (+2,38%) leído en Investing 18:14 vs OPV 83$; valor ~36.800M$ = 303M x 121,30 (cálculo propio). Fuentes: Crypto Briefing 27-nov (prospecto 424B4), Yahoo Finance live 10-dic, FourWeekMBA/RegardsOfWallStreet. Omitido: % del float (las fuentes discrepan: 21%/27%/31%) y nº de acciones de la OPV (980M vs 1.127M, discrepancia). Descartadas: Oracle CDS (fuente única), Dow/Fed/Nscale/CPI (ya cubiertas)."
+  },
+  "19:00": {
+   "estado": "parcial",
+   "detalle": "Historia 10 (estilo tweet con logo SpaceX, pub 20:00, Metricool 462834279): 'SPACEX GANA EL VOTO: CENTRO DE DATOS DE 50.000 M$' Cochise County (Arizona) aprueba 7-2 zonificación Colossus 3, 6 GW; faltan acuerdo/permisos, obras abril 2027. Fuentes: azfamily 10-dic, QZ 10-dic, Tom's Hardware. Omitido: 3.600M$ red eléctrica y 1.000 empleos (fuente única). Vídeo E (21:00): en curso, tema Strategy/Saylor."
   }
  },
  "noticias": [
@@ -119,6 +123,11 @@
   {
    "titular": "Anthropic: 303 M de acciones se desbloquean el 15-dic (ANT 121,30$)",
    "hora_pub": "19:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "SpaceX gana el voto de zonificación de su centro de datos de 50.000 M$ en Arizona",
+   "hora_pub": "20:00",
    "tipo": "historia"
   }
  ],
