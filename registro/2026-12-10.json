@@ -41,6 +41,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Historia 6 (estilo noticia, pub 16:00, Metricool 462479580): 'IPC EEUU 3,7% — caen los futuros' IPC nov 3,7% interanual y subyacente 2,9% (en línea con lo previsto), futuros Nasdaq100 -1,1% y Dow -1,06% en premercado. Fuentes: Benzinga 10-dic 8:46 ET, TokenPost 10-dic, Reuters vía PIQ 10-dic. Omitido: subyacente mensual 0,2% vs 0,3% y rendimiento 10 años 4,96% (fuente única). BTC 15 MIN de la tarde: sorteado hueco 16:00 (historia 7)."
+  },
+  "16:00": {
+   "estado": "parcial",
+   "detalle": "Historia 7 = BTC 15 MIN tarde (pub 17:00, Metricool 462561207): BTC 48.325$ a las 15:30 -> 47.956$ a las 16:13 (-0,76%), máx 48.496, mín 47.578 (CoinMarketCap 16:13). Vídeo D: en curso."
   }
  },
  "noticias": [
@@ -88,6 +92,11 @@
    "titular": "IPC EEUU 3,7% en línea; caen futuros Nasdaq -1,1%",
    "hora_pub": "16:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "BTC 15 MIN: -0,76% desde las 15:30 (47.956$)",
+   "hora_pub": "17:00",
+   "tipo": "btc15m"
   }
  ],
  "btc15m": {
