@@ -33,6 +33,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 5 (estilo tweet con logo Broadcom, pub 13:30, Metricool 462309650): 'BROADCOM SUBE SU META DE IA' previsión chips IA año fiscal 2027 125.000M$ (antes 115.000M$); 4T fiscal: IA 22.300M$ (+245%), ingresos 35.400M$ (+97%); AVGO +0,9% premercado. Fuentes: TrendForce 10-dic, QZ 9-dic, Reuters vía KWSN 10-dic. Omitido: reacción en bolsa tras apertura (aún no abierta). Descartadas: Adobe -5% (sin segunda fuente fuerte), Fed/Huang/Nscale (ya cubiertas). Nota: se añadió opción logo_img/hero_txt al estilo tweet de make_story_estilos.py."
+  },
+  "14:00": {
+   "estado": "ok",
+   "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool 462404966): 'Time elige a Dario Amodei, CEO de Anthropic, Persona del Año 2026' (anunciado jue 10-dic en Today). Fórmula: protagonista+contraste (pide frenar la IA / lidera la carrera). Hechos: Time.com 10-dic, NBC Bay Area/Today 10-dic, Yahoo News 10-dic (Person of the Year 2025 'Architects of AI'; Nasdaq 19-nov, ~81.000 M$ recaudados, mayor salida a bolsa). Omitido: valoración (1,5 vs 1,75 billones, fuentes discrepan), frase 'tecnólogo que no quiere tecnólogos' y 'hombre más peligroso' (fuente única), Adobe -5,6% (fuente única), IPC 14:30 (aún no publicado al generar). Audio 36,2 s, 288 créditos (~42.800 restantes); vídeo 37,4 s. Portada subida nº1 (logo Anthropic sobre verde marca; anterior reel B fue alerta roja nº4; sin foto de Amodei en img/personas). 7 portadas v35 en carpeta Escritorio 2026_12_10_time_amodei_persona_del_ano_anthropic."
   }
  },
  "noticias": [
@@ -70,6 +74,11 @@
    "titular": "Broadcom sube a 125.000 M$ su previsión de ingresos de chips IA 2027",
    "hora_pub": "13:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Time elige a Dario Amodei (Anthropic) Persona del Año 2026",
+   "hora_pub": "15:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
