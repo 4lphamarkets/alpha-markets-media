@@ -57,6 +57,10 @@
   "19:00": {
    "estado": "ok",
    "detalle": "Historia 10 (estilo tweet con logo SpaceX, pub 20:00, Metricool 462834279): 'SPACEX GANA EL VOTO: CENTRO DE DATOS DE 50.000 M$' Cochise County (Arizona) aprueba 7-2 zonificación Colossus 3, 6 GW; faltan acuerdo/permisos, obras abril 2027 (azfamily 10-dic, QZ 10-dic, Tom's Hardware). Vídeo E (pub 21:00 IG Reel + YT Short, Metricool 462846983): 'Strategy pierde un 37% en bitcoin: ¿Saylor visionario o expuesto?'. Fórmula: protagonista+cifra+contraste. Hechos: SEC 8-K 7-dic (853.000 BTC, coste medio 75.409$, compra 500 BTC a 48.270$), TokenPost 7-dic, BTC 47.542$ CoinMarketCap 19:15 Madrid; pérdida ~24.000M$ y -37% cálculo propio (853.000x47.542=40,55 mil M$ vs 64,32 mil M$ coste). Omitido: MSTR 64,40$ mínimo 34 meses y pérdida > capitalización (fuente única). Audio 39,0 s, 336 créditos (~42.150 restantes); vídeo 40,2 s. Portada subida nº1 (logo bitcoin sobre verde marca; el reel D fue alerta roja nº4; sin foto de Saylor). Se creó img/logos/bitcoin.png y spacex_blanco.png. 7 portadas v35 en carpeta Escritorio 2026_12_10_strategy_saylor_37_bajo_coste."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Historias de precios leidas 21:13 (CMC / Investing). Cripto hoy pub 21:30 (Metricool 462986012): BTC 47.484 -4,87%, ETH 1.472 -1,31%, HYPE 60,81 -2,62%, SOL 59,39 -3,86%, BNB 444,33 -2,22%, LIT 1,98 +7,16%, F&G 5. Wall Street hoy pub 21:31 (Metricool 462986055): SPX 7063 -2,68%, NDX 23391 -2,79%, NVDA -5,07%, GOOGL -3,87%, AMZN -3,09%, MSFT -3,32%, AAPL -2,82%, ANT -1,56%, SPCX -0,05%."
   }
  },
  "noticias": [
