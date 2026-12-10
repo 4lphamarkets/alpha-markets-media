@@ -37,6 +37,10 @@
   "14:00": {
    "estado": "ok",
    "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool 462404966): 'Time elige a Dario Amodei, CEO de Anthropic, Persona del Año 2026' (anunciado jue 10-dic en Today). Fórmula: protagonista+contraste (pide frenar la IA / lidera la carrera). Hechos: Time.com 10-dic, NBC Bay Area/Today 10-dic, Yahoo News 10-dic (Person of the Year 2025 'Architects of AI'; Nasdaq 19-nov, ~81.000 M$ recaudados, mayor salida a bolsa). Omitido: valoración (1,5 vs 1,75 billones, fuentes discrepan), frase 'tecnólogo que no quiere tecnólogos' y 'hombre más peligroso' (fuente única), Adobe -5,6% (fuente única), IPC 14:30 (aún no publicado al generar). Audio 36,2 s, 288 créditos (~42.800 restantes); vídeo 37,4 s. Portada subida nº1 (logo Anthropic sobre verde marca; anterior reel B fue alerta roja nº4; sin foto de Amodei en img/personas). 7 portadas v35 en carpeta Escritorio 2026_12_10_time_amodei_persona_del_ano_anthropic."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 (estilo noticia, pub 16:00, Metricool 462479580): 'IPC EEUU 3,7% — caen los futuros' IPC nov 3,7% interanual y subyacente 2,9% (en línea con lo previsto), futuros Nasdaq100 -1,1% y Dow -1,06% en premercado. Fuentes: Benzinga 10-dic 8:46 ET, TokenPost 10-dic, Reuters vía PIQ 10-dic. Omitido: subyacente mensual 0,2% vs 0,3% y rendimiento 10 años 4,96% (fuente única). BTC 15 MIN de la tarde: sorteado hueco 16:00 (historia 7)."
   }
  },
  "noticias": [
@@ -79,9 +83,15 @@
    "titular": "Time elige a Dario Amodei (Anthropic) Persona del Año 2026",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "IPC EEUU 3,7% en línea; caen futuros Nasdaq -1,1%",
+   "hora_pub": "16:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
-  "manana": "11:00"
+  "manana": "11:00",
+  "tarde": "16:00"
  }
 }
