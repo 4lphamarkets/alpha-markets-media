@@ -1,0 +1,92 @@
+{
+ "slug": "2026_12_10_time_amodei_persona_del_ano_anthropic",
+ "logo": "anthropic",
+ "fecha": "10 DIC 2026",
+ "fecha_num": "10-12-2026",
+ "pill": "HOY · 10 DIC",
+ "kicker": "ANTHROPIC · TIME",
+ "t1": "AMODEI",
+ "t2": "PERSONA",
+ "t3": "DEL AÑO 2026",
+ "pie1": "TIME ELIGE AL CEO DE ANTHROPIC",
+ "q": [
+  "¿VISIONARIO",
+  "O RIESGO",
+  "PARA LA IA?"
+ ],
+ "sub2": "Time nombra Persona del Año 2026 a Dario Amodei, CEO de Anthropic.",
+ "fuentes": "Time · NBC Bay Area · Yahoo",
+ "cifra": "81",
+ "cifra_txt": "MIL MILLONES $",
+ "cifra_sub": "ANTHROPIC DEBUTÓ EN EL NASDAQ EL 19 NOV:<br>LA MAYOR SALIDA A BOLSA.",
+ "pie3": "ANTHROPIC · AMODEI · 10 DIC 2026",
+ "alerta0": "TIME NOMBRA",
+ "alerta1": "PERSONA",
+ "alerta2": "DEL AÑO",
+ "alerta_txt1": "AMODEI, CEO DE ANTHROPIC,",
+ "alerta_txt2": "ES LA ELECCIÓN DE TIME",
+ "alerta_sub": "Anunciado hoy en el programa Today",
+ "pie4": "ANTHROPIC · JUEVES 10 DIC",
+ "diag_top": "ANTHROPIC · 10 DIC",
+ "diag1": "¿LÍDER",
+ "diag2": "O RIESGO?",
+ "pie5": "TIME · PERSONA DEL AÑO 2026",
+ "exp_no": "EXP. Nº 10-12-26",
+ "expediente": [
+  [
+   "EXPEDIENTE",
+   "ANTHROPIC"
+  ],
+  [
+   "PERSONAJE",
+   "DARIO AMODEI"
+  ],
+  [
+   "CARGO",
+   "CEO"
+  ],
+  [
+   "DISTINCIÓN",
+   "PERSONA DEL AÑO"
+  ],
+  [
+   "FECHA",
+   "JUEVES 10 DIC"
+  ],
+  [
+   "MEDIO",
+   "TIME"
+  ],
+  [
+   "MOTIVO",
+   null
+  ]
+ ],
+ "sello": "PERSONA DEL AÑO",
+ "marker1": "¿Visionario",
+ "marker2": "o riesgo?",
+ "prompt": "AMODEI@TIME:~$",
+ "cmd": "elige --2026",
+ "term1": "PERSONA",
+ "term2": "DEL AÑO",
+ "terminal": [
+  [
+   "2025",
+   "TIME: ARQUITECTOS DE LA IA"
+  ],
+  [
+   "19 NOV",
+   "ANTHROPIC DEBUTA EN NASDAQ"
+  ],
+  [
+   "      ",
+   "81.000 M$ · MAYOR SALIDA .. OK"
+  ],
+  [
+   "10 DIC",
+   "PERSONA DEL AÑO: AMODEI_"
+  ]
+ ],
+ "fin1": "¿VISIONARIO",
+ "fin2": "O RIESGO?"
+}

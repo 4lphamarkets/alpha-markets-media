@@ -1,431 +1,410 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "WARSH HABLA",
+ "tag": "PERSONA DEL AÑO",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "WARSH HABLA",
-   "mood": "red",
+   "tag": "PERSONA DEL AÑO",
    "comps": [
     {
-     "type": "icon",
-     "name": "bank",
+     "type": "logo",
+     "src": "img/logos/anthropic.png",
      "size": 420,
      "y": 330,
      "at": 0.05,
-     "enter": "zoom",
-     "anim": "pulse"
+     "enter": "zoom"
     },
     {
-     "type": "headline",
-     "text": "TONO DURO",
+     "type": "odo",
+     "value": "2026",
      "size": 190,
-     "y": 830,
-     "at": 0.3
-    },
-    {
-     "type": "stamp",
-     "text": "RUEDA DE PRENSA",
-     "tone": "red",
-     "size": 110,
-     "y": 1110,
-     "at": 1.6,
-     "rot": -5
-    }
-   ],
-   "fx": [
-    {
+     "y": 840,
      "at": 0.3,
-     "type": "flash",
-     "color": "#FF3B48"
-    },
-    {
-     "at": 1.6,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
-    }
-   ],
-   "segs": [
-    [
-     0.24,
-     2.8,
-     "*Warsh* acaba de hablar y el tono es #duro#"
-    ]
-   ]
-  },
-  {
-   "id": "s2",
-   "a": 2.9,
-   "tag": "INFLACIÓN",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "warning",
-     "size": 300,
-     "y": 340,
-     "at": 0.1,
-     "enter": "slam"
-    },
-    {
-     "type": "card",
-     "text": "Dispuesto a hacer *lo necesario* contra la inflación",
-     "y": 720,
-     "at": 0.8
-    },
-    {
-     "type": "stamp",
-     "text": "NO HA EMPEORADO",
-     "tone": "gold",
-     "size": 120,
-     "y": 1080,
-     "at": 3.6,
-     "rot": -4
-    }
-   ],
-   "fx": [
-    {
-     "at": 3.6,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 12
-    }
-   ],
-   "segs": [
-    [
-     2.96,
-     9.05,
-     "Dice que está *dispuesto a hacer lo necesario* contra la *inflación*, y que no cree que haya #empeorado# desde que llegó"
-    ]
-   ]
-  },
-  {
-   "id": "s3",
-   "a": 9.1,
-   "tag": "BOLSA",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "eye",
-     "size": 300,
-     "y": 340,
-     "at": 0.1,
-     "enter": "pop"
-    },
-    {
-     "type": "stamp",
-     "text": "SEGÚN COINDESK",
-     "tone": "white",
-     "size": 110,
-     "y": 800,
-     "at": 1.0,
-     "rot": -3
-    },
-    {
-     "type": "card",
-     "text": "La bolsa *no es su prioridad*",
-     "y": 1020,
-     "at": 2.0
-    }
-   ],
-   "segs": [
-    [
-     9.12,
-     12.6,
-     "Sobre la *bolsa*, según *CoinDesk*, no está muy pendiente de ella"
-    ]
-   ]
-  },
-  {
-   "id": "s4",
-   "a": 12.9,
-   "tag": "WALL STREET",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "down",
-     "size": 300,
-     "y": 330,
-     "at": 0.1,
-     "enter": "slam"
-    },
-    {
-     "type": "odo",
-     "value": "-1",
-     "suffix": " %",
-     "size": 230,
-     "y": 720,
-     "at": 0.9,
-     "color": "#FF3B48",
-     "label": "S&P 500"
-    },
-    {
-     "type": "odo",
-     "value": "-0,7",
-     "suffix": " %",
-     "size": 170,
-     "y": 1000,
-     "at": 4.3,
-     "color": "#FF3B48",
-     "label": "NASDAQ 100"
-    },
-    {
-     "type": "stamp",
-     "text": "CAEN LOS ÍNDICES",
-     "tone": "red",
-     "size": 90,
-     "y": 1290,
-     "at": 2.4,
-     "rot": -4
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.9,
-     "type": "crash",
-     "dur": 1.6,
-     "text": "WALL STREET"
-    },
-    {
-     "at": 3.2,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 12
-    }
-   ],
-   "segs": [
-    [
-     13.04,
-     19.8,
-     "*Wall Street* #cayó#: el *S&P 500*, cerca de un *1 %*, y el *Nasdaq 100*, un *0,7*"
-    ]
-   ]
-  },
-  {
-   "id": "s5",
-   "a": 19.9,
-   "tag": "BITCOIN",
-   "mood": "green",
-   "comps": [
-    {
-     "type": "coin",
-     "sym": "btc",
-     "size": 400,
-     "y": 330,
-     "at": 0.05,
-     "enter": "zoom",
-     "mode": "spin"
-    },
-    {
-     "type": "odo",
-     "value": "49.500",
-     "prefix": "$",
-     "size": 190,
-     "y": 830,
-     "at": 0.5,
      "color": "#fff",
-     "label": "BITCOIN"
-    },
-    {
-     "type": "stamp",
-     "text": "+3,7 % EN 24 H",
-     "tone": "green",
-     "size": 100,
-     "y": 1040,
-     "at": 4.4,
-     "rot": -4
-    },
-    {
-     "type": "candles",
-     "trend": "chop",
-     "style": "area",
-     "title": "BTC",
-     "h": 280,
-     "w": 900,
-     "y": 1230,
-     "at": 2.4,
-     "dur": 2,
-     "price0": 47500,
-     "price1": 49500
+     "label": "TIME · PERSONA DEL AÑO",
+     "dur": 1.4
     },
     {
      "type": "icon",
-     "name": "up",
-     "size": 230,
-     "x": 820,
-     "y": 400,
-     "at": 3.6,
-     "enter": "slam"
-    }
-   ],
-   "fx": [
-    {
-     "at": 4.4,
-     "type": "pump",
-     "dur": 1.0
-    },
-    {
-     "at": 5.6,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.05
-    }
-   ],
-   "segs": [
-    [
-     20.0,
-     27.6,
-     "*Bitcoin*, en cambio, *aguanta* cerca de los *49.500 dólares*, con un *3,7 %* más en 24 horas"
-    ]
-   ]
-  },
-  {
-   "id": "s6",
-   "a": 27.75,
-   "tag": "LECTURA",
-   "comps": [
-    {
-     "type": "vs",
-     "a": {
-      "label": "BOLSA · S&P 500",
-      "value": "-1 %",
-      "tone": "red"
-     },
-     "b": {
-      "label": "BITCOIN · 24 H",
-      "value": "+3,7 %",
-      "tone": "green"
-     },
-     "y": 420,
-     "at": 0.2
-    },
-    {
-     "type": "stamp",
-     "text": "LECTURA DEL MERCADO",
-     "tone": "gold",
-     "size": 80,
-     "y": 1000,
-     "at": 1.6,
-     "rot": -3
-    },
-    {
-     "type": "ticker",
-     "text": "NO ES CONSEJO FINANCIERO",
-     "tone": "red",
-     "at": 2.9
-    }
-   ],
-   "segs": [
-    [
-     27.84,
-     32.1,
-     "*Lectura del mercado*: #negativo# para la bolsa, *neutro* para bitcoin"
-    ]
-   ]
-  },
-  {
-   "id": "s7",
-   "a": 32.25,
-   "tag": "2027",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "question",
-     "size": 320,
-     "y": 340,
-     "at": 0.1,
-     "enter": "slam"
-    },
-    {
-     "type": "stamp",
-     "text": "¿MÁS SUBIDAS EN 2027?",
-     "tone": "white",
-     "size": 78,
-     "y": 800,
-     "at": 0.8,
-     "rot": -4
-    },
-    {
-     "type": "coin",
-     "sym": "btc",
+     "name": "trophy",
      "size": 300,
-     "y": 1000,
-     "at": 2.0,
-     "enter": "pop",
-     "mode": "beat"
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.2,
-     "type": "flash",
-     "color": "#34F5B0"
-    },
-    {
-     "at": 3.0,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
-    }
-   ],
-   "segs": [
-    [
-     32.3,
-     36.85,
-     "¿Y si los *tipos* siguen subiendo en *2027*? *Te leo en comentarios*"
-    ]
-   ]
-  },
-  {
-   "id": "s8",
-   "a": 36.9,
-   "tag": "4LPHA MARKETS",
-   "comps": [
-    {
-     "type": "coin",
-     "sym": "btc",
-     "size": 340,
-     "y": 330,
-     "at": 0.1,
-     "enter": "pop",
-     "mode": "float"
-    },
-    {
-     "type": "icon",
-     "name": "rocket",
-     "size": 220,
-     "x": 830,
-     "y": 440,
-     "at": 2.2,
+     "x": 820,
+     "y": 420,
+     "at": 2.6,
      "enter": "slam"
     },
     {
-     "type": "follow",
-     "at": 0.6
-    },
-    {
-     "type": "disc",
-     "at": 1.2
-    },
-    {
      "type": "stamp",
-     "text": "SÍGUEME",
-     "tone": "green",
-     "size": 120,
-     "y": 1100,
+     "text": "AMODEI",
+     "tone": "gold",
+     "size": 150,
+     "y": 1120,
      "at": 3.4,
      "rot": -4
     }
    ],
    "segs": [
     [
-     36.95,
-     42.6,
+     0.3,
+     1.95,
+     "¡*Time* elige a Dario *Amodei*,"
+    ],
+    [
+     2.0,
+     5.55,
+     "el jefe de *Anthropic*, Persona del Año *2026*!"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#34F5B0"
+    },
+    {
+     "at": 3.5,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "tagTone": "g"
+  },
+  {
+   "id": "s2",
+   "a": 5.6,
+   "tag": "HOY · JUEVES 10 DIC",
+   "comps": [
+    {
+     "type": "ticker",
+     "text": "ÚLTIMA HORA · TIME ELIGE A AMODEI",
+     "tone": "red",
+     "y": 420,
+     "at": 0.05
+    },
+    {
+     "type": "stamp",
+     "text": "HOY · PROGRAMA TODAY",
+     "tone": "white",
+     "size": 96,
+     "y": 760,
+     "at": 0.4,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 300,
+     "y": 1000,
+     "at": 1.2,
+     "enter": "pop",
+     "anim": "wiggle"
+    }
+   ],
+   "segs": [
+    [
+     5.65,
+     7.95,
+     "Lo anunciaron *hoy* en el programa *Today*."
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 7.96,
+   "tag": "EL CONTRASTE",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 420,
+     "y": 350,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿FRENAR LA IA?",
+     "tone": "red",
+     "size": 120,
+     "y": 900,
+     "at": 2.0,
+     "rot": -4
+    },
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 260,
+     "x": 800,
+     "y": 1120,
+     "at": 3.4,
+     "enter": "pop",
+     "anim": "pulse"
+    }
+   ],
+   "segs": [
+    [
+     8.05,
+     13.35,
+     "Y fíjate en el *contraste*: es el directivo que pide #frenar# el ritmo de la inteligencia artificial..."
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 2.1,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 13.4,
+   "tag": "LIDERA LA CARRERA",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 420,
+     "y": 340,
+     "at": 0.05,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "MIENTRAS LIDERA",
+     "tone": "green",
+     "size": 120,
+     "y": 930,
+     "at": 0.5,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     13.45,
+     15.15,
+     "mientras *lidera* la carrera."
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "pump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 15.2,
+   "tag": "TIME 2025 → 2026",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "2025: LOS ARQUITECTOS",
+     "tone": "white",
+     "size": 84,
+     "y": 520,
+     "at": 0.2,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "trophy",
+     "size": 330,
+     "y": 760,
+     "at": 2.6,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "2026: UNO SOLO",
+     "tone": "gold",
+     "size": 130,
+     "y": 1130,
+     "at": 3.5,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     15.25,
+     20.65,
+     "Hace un año, Time ya premió a los arquitectos de la IA; ahora elige a *uno solo*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 20.7,
+   "tag": "SALIDA A BOLSA",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/anthropic.png",
+     "size": 300,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "NASDAQ · 19 NOV",
+     "tone": "white",
+     "size": 110,
+     "y": 700,
+     "at": 0.5,
+     "rot": -3
+    },
+    {
+     "type": "rain",
+     "sym": "usd",
+     "n": 24,
+     "at": 3.0,
+     "spread": 3
+    },
+    {
+     "type": "odo",
+     "value": "81.000",
+     "suffix": " M$",
+     "size": 190,
+     "y": 930,
+     "at": 3.2,
+     "color": "#34F5B0",
+     "label": "RECAUDADOS",
+     "dur": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "MAYOR SALIDA A BOLSA",
+     "tone": "gold",
+     "size": 80,
+     "y": 1200,
+     "at": 6.2,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     20.75,
+     29.15,
+     "Anthropic debutó en el *Nasdaq* el 19 de noviembre: recaudó unos *81.000 millones* de dólares, la mayor salida a bolsa de la historia."
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 3.3,
+     "type": "pump",
+     "dur": 1.2
+    },
+    {
+     "at": 6.3,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 29.2,
+   "tag": "¿VISIONARIO O RIESGO?",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 480,
+     "y": 350,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿VISIONARIO O RIESGO?",
+     "tone": "white",
+     "size": 92,
+     "y": 960,
+     "at": 0.7,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     29.25,
+     31.05,
+     "¿*Visionario* o #riesgo#?"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#34F5B0"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 31.1,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 320,
+     "y": 340,
+     "at": 0.1,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.4
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    }
+   ],
+   "segs": [
+    [
+     31.15,
+     36.4,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
+   ],
+   "tagTone": "g",
+   "fx": [
+    {
+     "at": 2.0,
+     "type": "flash",
+     "color": "#34F5B0"
+    },
+    {
+     "at": 4.0,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.05
+    }
    ]
   }
  ]
