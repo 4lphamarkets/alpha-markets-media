@@ -29,6 +29,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 (estilo gigante, pub 12:30, Metricool 462231490): 'SERVIDORES HACKEADOS EN SOLANA': Megaport confirma 5 servidores comprometidos de Latitude.sh (20 accedidos, brecha detectada 7-dic, sin pérdidas confirmadas, ~1.170M$ SOL en staking, ~100 validadores Solana). Fuentes: Cointelegraph 9-dic, DailyCoin 9-dic (ASX Megaport). Omitido: ~1M$ perdido (afirmación de un investigador, fuente única), % de stake (estimación de terceros). Descartadas: Binance hack (1-nov, antigua), Huang/Fed/Nscale (ya cubiertas)."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo tweet con logo Broadcom, pub 13:30, Metricool 462309650): 'BROADCOM SUBE SU META DE IA' previsión chips IA año fiscal 2027 125.000M$ (antes 115.000M$); 4T fiscal: IA 22.300M$ (+245%), ingresos 35.400M$ (+97%); AVGO +0,9% premercado. Fuentes: TrendForce 10-dic, QZ 9-dic, Reuters vía KWSN 10-dic. Omitido: reacción en bolsa tras apertura (aún no abierta). Descartadas: Adobe -5% (sin segunda fuente fuerte), Fed/Huang/Nscale (ya cubiertas). Nota: se añadió opción logo_img/hero_txt al estilo tweet de make_story_estilos.py."
   }
  },
  "noticias": [
@@ -60,6 +64,11 @@
   {
    "titular": "Hackean 5 servidores de Latitude.sh, host de validadores de Solana",
    "hora_pub": "12:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Broadcom sube a 125.000 M$ su previsión de ingresos de chips IA 2027",
+   "hora_pub": "13:30",
    "tipo": "historia"
   }
  ],
