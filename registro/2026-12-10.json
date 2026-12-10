@@ -49,6 +49,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 (estilo alerta, pub 18:00, Metricool 462661154): 'EL DOW CAE UN 2%' tras IPC nov en línea (3,7% a/a, -0,1% m/m) y subida de la Fed del 9-dic; apuestas de más subidas. Precios leídos en Investing 17:14 Madrid: Dow 49.648 (-2,14%), S&P 500 7.135 (-1,70%), Nasdaq 23.681 (-1,59%), NVDA 127,82$ (-3,76%). Fuentes: Reuters vía Investing 10-dic 9:35 ET (apertura), Kalkine 10-dic (IPC/Fed/Nscale/Adobe). Omitido: causa de la caída de MSTR/AMAT/CAT (sin segunda fuente). BTC 15 MIN ya hechas (11:30 y 17:00)."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (estilo gigante, pub 19:00, Metricool 462752917): 'ANTHROPIC SE DESBLOQUEA' hasta 303 M de acciones ANT libres el martes 15-dic (fin lock-up); ANT 121,30$ (+2,38%) leído en Investing 18:14 vs OPV 83$; valor ~36.800M$ = 303M x 121,30 (cálculo propio). Fuentes: Crypto Briefing 27-nov (prospecto 424B4), Yahoo Finance live 10-dic, FourWeekMBA/RegardsOfWallStreet. Omitido: % del float (las fuentes discrepan: 21%/27%/31%) y nº de acciones de la OPV (980M vs 1.127M, discrepancia). Descartadas: Oracle CDS (fuente única), Dow/Fed/Nscale/CPI (ya cubiertas)."
   }
  },
  "noticias": [
@@ -110,6 +114,11 @@
   {
    "titular": "El Dow cae un 2% tras IPC en línea y apuestas de más subidas de la Fed",
    "hora_pub": "18:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Anthropic: 303 M de acciones se desbloquean el 15-dic (ANT 121,30$)",
+   "hora_pub": "19:00",
    "tipo": "historia"
   }
  ],
