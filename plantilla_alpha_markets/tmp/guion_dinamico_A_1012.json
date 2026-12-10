@@ -1,0 +1,549 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "HUANG · INTELIGENCIA",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "HUANG · HOY",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "photo",
+     "src": "img/personas/jensen_huang.png",
+     "size": 560,
+     "y": 290,
+     "at": 0.05,
+     "enter": "zoom",
+     "pos": "50% 20%"
+    },
+    {
+     "type": "stamp",
+     "text": "JUEVES 10 DIC",
+     "tone": "gold",
+     "size": 110,
+     "y": 930,
+     "at": 0.3,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 0.3,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    }
+   ],
+   "segs": [
+    [
+     0.1,
+     2.5,
+     "Hoy, *Jensen Huang* declara"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 2.6,
+   "tag": "CONGRESO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 380,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "PUERTA CERRADA",
+     "tone": "red",
+     "size": 100,
+     "y": 830,
+     "at": 0.8,
+     "rot": 3
+    },
+    {
+     "type": "ticker",
+     "text": "COMITÉ DE INTELIGENCIA",
+     "y": 1370,
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.8,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ],
+   "segs": [
+    [
+     2.65,
+     5.1,
+     "a #puerta cerrada# ante el comité de *Inteligencia*"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 5.2,
+   "tag": "CLASIFICADA",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 330,
+     "y": 330,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "shake"
+    },
+    {
+     "type": "stamp",
+     "text": "SESIÓN CLASIFICADA",
+     "tone": "red",
+     "size": 92,
+     "y": 800,
+     "at": 0.7,
+     "rot": 3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.7,
+     "type": "flash",
+     "color": "#FF3B48",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     5.3,
+     7.1,
+     "sesión cerrada y #clasificada#"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 7.25,
+   "tag": "1 DE DICIEMBRE",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "12",
+     "suffix": " H",
+     "size": 300,
+     "y": 330,
+     "at": 0.15,
+     "color": "#34F5B0",
+     "label": "A PUERTA CERRADA",
+     "dur": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "1 DE DICIEMBRE",
+     "tone": "green",
+     "size": 100,
+     "y": 860,
+     "at": 1.2,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.2,
+     "type": "pump",
+     "dur": 0.8
+    }
+   ],
+   "segs": [
+    [
+     7.35,
+     9.6,
+     "El *1 de diciembre* ya aguantó casi *12 horas*"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 9.65,
+   "tag": "2 COMITÉS",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 300,
+     "y": 330,
+     "at": 0.05,
+     "enter": "left",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "OTROS 2 COMITÉS",
+     "tone": "white",
+     "size": 96,
+     "y": 780,
+     "at": 0.5,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     9.7,
+     11.25,
+     "ante otros dos comités"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 11.3,
+   "tag": "EXCLUIDO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 320,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "INTELIGENCIA: FUERA",
+     "tone": "red",
+     "size": 84,
+     "y": 800,
+     "at": 0.6,
+     "rot": 3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.6,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     11.35,
+     13.5,
+     "pero el de *Inteligencia* #quedó fuera#"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 13.6,
+   "tag": "Y OJO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "siren",
+     "size": 340,
+     "y": 330,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "MARTES 8 DIC",
+     "tone": "gold",
+     "size": 110,
+     "y": 800,
+     "at": 0.8,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 12
+    },
+    {
+     "at": 0.8,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     13.65,
+     16.0,
+     "Y *ojo*, que llega dos días después"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 16.1,
+   "tag": "JUSTICIA",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 340,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "ACUSACIÓN · DOJ",
+     "tone": "red",
+     "size": 92,
+     "y": 800,
+     "at": 0.7,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     16.15,
+     18.6,
+     "de que #Justicia# acusara a un directivo chino"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "a": 18.7,
+   "tag": "CHIPS A CHINA",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 380,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "stamp",
+     "text": "CHIPS A CHINA",
+     "tone": "red",
+     "size": 110,
+     "y": 830,
+     "at": 0.9,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.9,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     18.75,
+     21.0,
+     "de conspirar para desviar chips de *Nvidia* a China"
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "a": 21.1,
+   "tag": "HUANG",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "photo",
+     "src": "img/personas/jensen_huang.png",
+     "size": 500,
+     "y": 300,
+     "at": 0.05,
+     "enter": "zoom",
+     "pos": "50% 20%"
+    },
+    {
+     "type": "stamp",
+     "text": "ACEPTÓ COMPARECER",
+     "tone": "green",
+     "size": 84,
+     "y": 860,
+     "at": 0.5,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.5,
+     "type": "pump",
+     "dur": 0.8
+    }
+   ],
+   "segs": [
+    [
+     21.15,
+     22.75,
+     "Huang *aceptó* comparecer"
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "a": 22.8,
+   "tag": "NO ES CONDENA",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 320,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "NO ES UNA CONDENA",
+     "tone": "gold",
+     "size": 88,
+     "y": 800,
+     "at": 0.4,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     22.85,
+     24.05,
+     "No es una *condena*"
+    ]
+   ]
+  },
+  {
+   "id": "s12",
+   "a": 24.1,
+   "tag": "¿QUÉ OPINAS?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 300,
+     "y": 320,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "¿CONVENCE?",
+     "tone": "green",
+     "size": 110,
+     "y": 760,
+     "at": 0.3,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "¿MÁS PROBLEMAS?",
+     "tone": "red",
+     "size": 84,
+     "y": 980,
+     "at": 1.8,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     24.15,
+     25.6,
+     "¿*Convencerá* a Washington,"
+    ],
+    [
+     25.7,
+     27.7,
+     "o habrá más #problemas# para *Nvidia*?"
+    ]
+   ]
+  },
+  {
+   "id": "s13",
+   "a": 27.8,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1180,
+     "at": 2.6,
+     "rot": -2
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     27.9,
+     33.1,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "tagTone": "g"
+  }
+ ]
+}

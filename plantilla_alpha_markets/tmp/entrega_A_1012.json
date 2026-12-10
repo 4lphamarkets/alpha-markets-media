@@ -1,0 +1,28 @@
+{
+ "slug": "2026_12_10_huang_comite_inteligencia_puerta_cerrada",
+ "titulo_seo": "Hoy Huang declara a puerta cerrada ante el comité de Inteligencia: ¿convencerá a Washington?",
+ "descripcion": "¿Convencerá Jensen Huang a Washington o habrá más problemas para Nvidia? 🔒\n\nHoy, jueves 10 de diciembre, el CEO de Nvidia declara en una sesión cerrada y clasificada ante el Comité de Inteligencia de la Cámara de Representantes de EEUU. Huang aceptó comparecer y no es una condena: es una declaración.\n\nEl 1 de diciembre ya pasó casi 12 horas a puerta cerrada ante otros dos comités de la Cámara (Asuntos Exteriores y el comité especial sobre el Partido Comunista Chino), con el de Inteligencia fuera de aquella sesión. Y llega dos días después de que el Departamento de Justicia acusara a un directivo chino ligado a Megaspeed de conspirar para desviar chips de Nvidia a China (martes 8 de diciembre). Nvidia dice que coopera con las autoridades.\n\nLa hora de la sesión no se ha hecho pública.\n\n¿Convencerá a Washington o habrá más problemas? Te leo en comentarios 👇 Mándaselo a quien siga a Nvidia.\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: CNBC (4 dic 2026), Spectrum News (7 dic 2026), OPB/NPR (2 dic 2026), CBS News y New Republic (8 dic 2026).\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": ["nvidia","nvda","jensenhuang","congreso","china","chips","inteligenciaartificial","wallstreet","bolsaeeuu","acciones","mercadosfinancieros","4lphamarkets"],
+ "palabras_clave": ["Jensen Huang","Nvidia Congreso","comité de Inteligencia","Nvidia China chips","Megaspeed"],
+ "portada": {"t1":"JENSEN HUANG","t2":"A PUERTA CERRADA","tag":"HOY · 10 DIC","sub":"Comité de <b>Inteligencia</b> del Congreso","rows":[{"n":"SESIÓN","s":"HOY","p":"CLASIFICADA","c":"","cc":"r"}],"dir":"down","iconos":["lock"],"estilos":["alerta","gigante"]},
+ "portada4": {
+  "fecha":"10 DIC 2026","kicker":"NVIDIA · CONGRESO","fuente":"CNBC · Spectrum News · OPB · CBS",
+  "cifra":"HOY","cifra_unidad":"HUANG DECLARA A PUERTA CERRADA",
+  "pregunta":"¿Convencerá Huang a *Washington*?",
+  "sub":"Sesión <b>clasificada</b> ante el Comité de Inteligencia de la Cámara",
+  "pct":null,
+  "antes":{"t":"1 DIC · 12 HORAS","v":"2 COMITÉS"},
+  "hoy":{"t":"HOY · 10 DIC","v":"INTELIGENCIA"},
+  "versus_pie":"HUANG ANTE EL CONGRESO",
+  "icono":"lock","pie_icono":"NVIDIA · 10 DIC 2026",
+  "frase":"Huang declara hoy a puerta cerrada ante el comité de Inteligencia",
+  "persona":"jensen_huang",
+  "t1":"JENSEN HUANG","t2":"A PUERTA CERRADA",
+  "rows":[{"n":"SESIÓN","s":"HOY","p":"CLASIFICADA","c":"","cc":"r"}],"dir":"down",
+  "noticia":{"hero":"persona:jensen_huang","titulo":"HUANG<br>DECLARA A<br><b>PUERTA CERRADA</b>","sub":"Comité de Inteligencia · sesión clasificada","tag":"HOY · 10 DIC","ticker":"★ JUEVES 10 DIC · CÁMARA DE REPRESENTANTES · NVIDIA ★"},
+  "pase":{"sello":"FUERA","ahora2":"AHORA","chip":"HUANG · INTELIGENCIA"},
+  "gigante":{"chip":"NVIDIA · CONGRESO","num":"12 H","coin":"logo:nvidia","color":"#34F5B0","t1":"EL 1 DE DICIEMBRE","t2":"*A PUERTA CERRADA*","stats":[["COMITÉS","2","1 DIC"],["HOY","INTELIGENCIA","10 DIC"]],"pie":"NVIDIA · HUANG"},
+  "movil":{"dia":"jueves, 10 de diciembre","hora":"09:00","notifs":[{"app":"CONGRESO EEUU","t":"Huang declara hoy a puerta cerrada","s":"Comité de Inteligencia · sesión clasificada"},{"app":"4LPHA MARKETS","cuando":"ahora","t":"Martes: Justicia acusa a un directivo chino","s":"Conspiración para desviar chips de Nvidia"}],"cierre1":"¿CONVENCERÁ A","cierre2":"WASHINGTON?"},
+  "ticket":{"tit_rojo":"NVIDIA","recibo":"HUANG · CONGRESO","filas":[["FECHA","JUEVES 10 DIC"],["COMITÉ","INTELIGENCIA"],["FORMATO","PUERTA CERRADA"],["1 DIC","12 H · 2 COMITÉS"]],"gran":"HOY","sello":"CLASIFICADA","unidad":"","gran_sub":"sesión del CEO de Nvidia","banda":"CNBC · SPECTRUM · OPB · CBS","fs":80}
+ }
+}

@@ -766,5 +766,21 @@
   "concepto": "Portada diseño tweet: NVIDIA 10-Q: ¿ALIVIO?",
   "tipografia": "",
   "paleta": ""
+ },
+ {
+  "fecha": "2026-12-10T06:26:10",
+  "slug": "2026_12_10_huang_comite_inteligencia_puerta_cerrada",
+  "arquetipo": "est_alerta",
+  "concepto": "Portada diseño alerta: JENSEN HUANG A PUERTA CERRADA",
+  "tipografia": "",
+  "paleta": ""
+ },
+ {
+  "fecha": "2026-12-10T06:26:10",
+  "slug": "2026_12_10_huang_comite_inteligencia_puerta_cerrada",
+  "arquetipo": "est_gigante",
+  "concepto": "Portada diseño gigante: JENSEN HUANG A PUERTA CERRADA",
+  "tipografia": "",
+  "paleta": ""
  }
 ]

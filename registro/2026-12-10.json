@@ -5,6 +5,17 @@
   "00:10": {
    "estado": "ok",
    "detalle": "Carrusel IG 4:5 (6 diapositivas) por orden de Antonio: Nvidia 10-Q '¿Dice la verdad Huang?'. Hechos: ingresos 115,8 mil M$ (57,0 hace un año), beneficio 65,3 (31,9), recompras 22,2 mil M$, sin reexpresión, 4 debilidades materiales, controles no efectivos, investigación del consejo sobre Huang abierta, multas Taiwán 'razonablemente posibles' (10-Q SEC, Invezz, Nacionale, 9-dic). Metricool id 461631517, publicación 00:18."
+  },
+  "06:00": {
+   "estado": "ok",
+   "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 461898457): 'Hoy Huang declara a puerta cerrada ante el comité de Inteligencia (HPSCI, sesión clasificada jue 10-dic); 1-dic ~12 h ante 2 comités con Inteligencia excluida; 8-dic DOJ acusa a directivo chino ligado a Megaspeed de desviar chips de Nvidia a China'. Fórmula: protagonista+hora+puerta cerrada. Hechos: CNBC 4-dic (vía AI Weekly), intelligence.house.gov (vía LetsDataScience 4-dic), Spectrum News 7-dic; OPB 2-dic, Journal Arta 1-dic; CBS/CNBC/New Republic 8-dic. Omitido: hora de la sesión (no reportada), importes de chips y contacto MSS (fuente única), 'Nvidia coopera' (fuente única, quitado de la descripción). Audio 33,2 s, 566 créditos (~43.700 restantes); vídeo 34,4 s. Portada subida nº1 (noticia, foto de Huang de img/personas; la del reel anterior fue 'claro'). 7 portadas en carpeta Escritorio 2026_12_10_huang_comite_inteligencia_puerta_cerrada. Candidatas sin usar: IPC EEUU 14:30 (ya cubierto en vídeo E 9-dic), Strategy/MSCI."
   }
- }
+ },
+ "noticias": [
+  {
+   "titular": "Huang declara hoy a puerta cerrada ante el comité de Inteligencia de la Cámara",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ]
 }
