@@ -1,0 +1,9 @@
+{"slug":"2026_12_10_huang_comite_inteligencia_puerta_cerrada","logo":"nvidia","persona":"jensen_huang",
+"fecha":"10 DIC 2026","fecha_num":"10-12-2026","pill":"HOY · 10 DIC","kicker":"NVIDIA · CONGRESO",
+"t1":"HUANG","t2":"DECLARA A","t3":"PUERTA CERRADA","pie1":"COMITÉ DE INTELIGENCIA · SESIÓN CLASIFICADA",
+"q":["¿CONVENCERÁ","HUANG A","WASHINGTON?"],"sub2":"Declara hoy a puerta cerrada ante el Comité de Inteligencia de la Cámara.","fuentes":"CNBC · Spectrum News · CBS News",
+"cifra":"12H","cifra_txt":"A PUERTA CERRADA","cifra_sub":"EL 1 DIC, DOS COMITÉS.<br>HOY, EL DE INTELIGENCIA.","pie3":"NVIDIA · HUANG · 10 DIC 2026",
+"alerta0":"SESIÓN","alerta1":"CLASI","alerta2":"FICADA","alerta_txt1":"HUANG DECLARA","alerta_txt2":"HOY A PUERTA CERRADA","alerta_sub":"Comité de Inteligencia · Cámara de Representantes","pie4":"NVIDIA · JUEVES 10 DIC",
+"diag_top":"NVIDIA · 10 DIC","diag1":"¿HUANG","diag2":"CONVENCE?","pie5":"SESIÓN CLASIFICADA · COMITÉ DE INTELIGENCIA",
+"exp_no":"EXP. Nº 10-12-26","expediente":[["EXPEDIENTE","NVIDIA"],["TESTIGO","JENSEN HUANG"],["LUGAR","INTELIGENCIA"],["FECHA","JUEVES 10 DIC"],["HORA",null],["SESIÓN","CERRADA"],["TESTIMONIO",null]],"sello":"A PUERTA CERRADA","marker1":"¿Qué dirá","marker2":"a Washington?",
+"prompt":"HUANG@CONGRESO:~$","cmd":"declara --hoy","term1":"SESIÓN","term2":"CERRADA","terminal":[["01 DIC","12H · 2 COMITÉS ........ OK"],["08 DIC","JUSTICIA ACUSA A DIRECTIVO"],["      ","LIGADO A MEGASPEED .. ALERTA"],["10 DIC","INTELIGENCIA EN CURSO_"]],"fin1":"¿CONVENCERÁ","fin2":"A WASHINGTON?"}
