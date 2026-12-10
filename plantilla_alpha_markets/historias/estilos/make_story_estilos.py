@@ -461,6 +461,9 @@ def gigante(d):
 def tweet(d):
     t1, t2 = head(d); rs = rows(d, 3); ics = icons_of(d) or ['bolt']
     met = ''.join(f'<div class=m><b style="color:{rcol(x.get("cc"))}">{E(x.get("p") or x.get("c",""))}</b><span>{E(x["n"])}</span></div>' for x in rs)
+    if d.get('logo_img'):
+        heroinner = f'<div style="text-align:center"><img src="../../img/logos/{d["logo_img"]}" style="width:{d.get("logo_w",800)}px"><div style="font-family:Anton;font-size:{d.get("hero_fs",190)}px;color:#34F5B0;margin-top:40px;line-height:1">{E(d.get("hero_txt",""))}</div></div>'
+    else: heroinner = icon(ics[0],460,-6)
     return f"""{bhead(d)}<style>.card{{position:absolute;left:50px;right:50px;top:300px;background:#fff;border-radius:40px;padding:46px 46px 40px;box-shadow:0 0 0 4px rgba(52,245,176,.7),0 30px 90px rgba(0,0,0,.5);color:#0F1419;font-family:Inter,Mont}}
 .u{{display:flex;gap:22px;align-items:center}}.u img{{width:104px;height:104px;border-radius:50%}}.u b{{font-size:42px;display:block}}.u b i{{display:inline-block;width:38px;height:38px;border-radius:50%;background:#1D9BF0;color:#fff;font-style:normal;font-size:26px;text-align:center;line-height:38px;vertical-align:middle;margin-left:10px}}.u span{{font-size:28px;color:#536471}}
 .x{{margin-left:auto;font-size:60px;font-weight:900}}.tx{{font-size:{fitw(t1+' '+t2,880,96,.5)}px;font-weight:800;line-height:1.12;margin-top:34px}}.tx em{{font-style:normal;color:#0fa968}}
@@ -469,7 +472,7 @@ def tweet(d):
 .mt{{display:flex;justify-content:space-around;margin-top:30px;padding-top:26px;border-top:2px solid #E1E8ED}}.m{{text-align:center}}.m b{{font-family:Anton;font-size:58px;display:block}}.m span{{font-size:22px;color:#536471;font-weight:800;text-transform:uppercase}}</style>
 <div style="position:absolute;left:0;right:0;top:205px;text-align:center;font-weight:900;font-size:32px;letter-spacing:.2em;color:#34F5B0">{E(d.get('tag') or 'EN TENDENCIA')}</div>
 <div class=card><div class=u><img src={AV}><div><b>4LPHA MARKETS<i>✓</i></b><span>@4lphamarkets · ahora</span></div><div class=x>𝕏</div></div>
-<div class=tx>{t1} <em>{t2}</em></div><div class=sub>{sub(d)}</div><div class=hero>{icon(ics[0],460,-6)}</div><div class=mt>{met}</div></div>
+<div class=tx>{t1} <em>{t2}</em></div><div class=sub>{sub(d)}</div><div class=hero>{heroinner}</div><div class=mt>{met}</div></div>
 <div class=bsrc style="bottom:170px">{fuente(d)}</div>"""
 
 FN.update(noticia=noticia, alerta=alerta, poster=poster, gigante=gigante, tweet=tweet)
