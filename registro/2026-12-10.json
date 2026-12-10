@@ -13,6 +13,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (estilo noticia, pub 09:30, Metricool 462024568): 'LA FED SUBE Y VIENEN 2 MÁS' tipos 4-4,25% (12-0), dot plot 2 subidas más en 2027; futuros Nasdaq100 -1%, S&P -0,6%; BTC/ETH -3% tras decisión (The Block 9-dic, TradingView 10-dic). Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 462035101): 'Nscale frena el centro de datos de 45.000 M$ de Anthropic: ¿retraso o grieta?'. Hechos: Nscale (UK, respaldada por Nvidia) pausa obras Monarch Compute, Virginia Occidental, contrato 45.000M$ con Anthropic; financiación no cerrada, IPO retrasada, abandona compra de Anyscale por 1.650M$, retomar 1T 2027 (CoinDesk 9-dic 21:23 ET; Yahoo/Investing 9-dic citando Bloomberg/FT y comunicado Nscale). Omitido: respaldo Nvidia crédito, cláusula de rescisión, 10.500/22.000M$ (fuente única). Descartada: GameStop (ya en vídeo D 9-dic), Amodei/Tesla-SpaceX (7-dic, antiguas). Audio 36,7 s, 578 créditos (~43.100 restantes), vídeo 37,9 s. Portada subida nº4 (alerta roja; la del reel A fue nº1 foto). 7 portadas v35 en Escritorio 2026_12_10_nscale_anthropic_45000_millones."
+  },
+  "09:40": {
+   "estado": "ok",
+   "detalle": "Carrusel IG 4:5 (6 diapositivas) por orden de Antonio: retorno total anual del S&P 500 1987-2026 (+7,18 % hasta 8-dic; 33 años positivos, 7 negativos, x69, +11,2 % anualizado). Fuentes: Slickcharts, History of Market, SimianX; cálculos propios. Metricool id 462051321, publicación 14:30."
   }
  },
  "noticias": [
