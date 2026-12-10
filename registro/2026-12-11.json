@@ -1,0 +1,13 @@
+{
+  "fecha": "2026-12-11",
+  "modo": "normal",
+  "huecos": {
+    "14:30": {
+      "tipo": "carrusel_ig",
+      "tema": "Nasdaq-100 retorno 1987-2026 (6 imgs)",
+      "metricool_id": 462222872,
+      "estado": "PROGRAMADO",
+      "nota": "pedido por Antonio el 10-12"
+    }
+  }
+}
