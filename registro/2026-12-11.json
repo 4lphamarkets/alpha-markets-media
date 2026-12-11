@@ -36,6 +36,10 @@
   "14:00": {
    "estado": "ok",
    "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool 463922933): 'Trump acusa a la Fed de matar el mercado; Dow -1.586 pts (-3,1 %) el jue 10-dic'. Hechos: Dow cierra 49.148,59 (-1.586,58) jue 10-dic; Trump en Truth Social jue 10-dic 2:12 pm ET 'drove down the Stock Market 1500 points, or 2.3 Trillion Dollars', 'Interest Rate Policy is INSANE', 7:30 pm ET 'THE FED IS KILLING THE MARKET!!!'; 2,3 bn es cifra de Trump (no verificada); Fed +25 pb a 4,00-4,25 % el mié 9-dic, 12-0, presidente Kevin Warsh (elegido por Trump); Trump: cada punto menos ahorra 660.000 M$. Fuentes: 24/7 Wall St 11-dic, TipRanks 11-dic, Yahoo Finance 10-dic, MarketScreener/Dow Jones 11-dic. Fórmula: acusación con nombre propio + cifra. Audio 45,9 s acelerado x1,15 -> 40 s, 375 créditos (~41.200 restantes). Portada subida nº4 (alerta roja, distinta de la nº3 menta del vídeo B). 7 portadas v35 en Escritorio 2026_12_11_trump_fed_matando_mercado_dow_1586. Sin foto de Trump: logo Fed."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 (estilo noticia, pub 16:00, Metricool 463987472): 'Strategy cae 8 %' MSTR $64,48 (-8,02 %, 12:50 ET jue 10-dic), COIN $101,30 -6 %, BTC $47.637 -6 % 24h, HOOD $71,55 -4 %; MSTR -57 % en el año. Fuentes: 24/7 Wall St vía AroundPrague 10-dic, TradingView; corroboración parcial (ticker CoinCodex ~64 $). Fuente casi única: cifras intradía del jue."
   }
  },
  "noticias": [
@@ -78,6 +82,11 @@
    "titular": "Trump acusa a la Fed de matar el mercado (Dow -1.586)",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Strategy cae 8 % con Bitcoin; cripto en bolsa en rojo",
+   "hora_pub": "16:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
