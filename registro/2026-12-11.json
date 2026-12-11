@@ -24,6 +24,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Historia 3 (estilo gigante, pub 11:30, Metricool 463693668): 'ETFs de Bitcoin cortan racha' salidas netas spot -41,05 M$ el 10-dic tras 809 M$ de entradas lun-mié (FBTC -41,23, IBIT +40,8); BTC 46.918$ (CMC 11:14), Fear&Greed 4/100, caída con bolsas asiáticas. Fuentes: CryptoTicker 11-dic 07:16 UTC, crypto.news 11-dic 06:02 UTC. Omitido: liquidaciones 404 M$ (fuente única). BTC 15 MIN de la mañana sorteado: hueco 12:00 (historia 4)."
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 = BTC 15 MIN (estilo velas, pub 12:30, Metricool 463761951): BTC $46.247 a las 09:00 -> $46.808 a las 12:14 (+1,21 %), máx 46.929, mín 46.240, 24h -2,90 %. Fuente: CoinMarketCap 12:14 Madrid."
   }
  },
  "noticias": [
@@ -51,6 +55,11 @@
    "titular": "ETFs de Bitcoin cortan racha: -41 M$",
    "hora_pub": "11:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BITCOIN 15 MIN: +1,21 % desde las 09:00",
+   "hora_pub": "12:30",
+   "tipo": "btc15m"
   }
  ],
  "btc15m": {
