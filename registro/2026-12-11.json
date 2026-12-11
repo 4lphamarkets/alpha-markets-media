@@ -1,13 +1,24 @@
 {
-  "fecha": "2026-12-11",
-  "modo": "normal",
-  "huecos": {
-    "14:30": {
-      "tipo": "carrusel_ig",
-      "tema": "Nasdaq-100 retorno 1987-2026 (6 imgs)",
-      "metricool_id": 462222872,
-      "estado": "PROGRAMADO",
-      "nota": "pedido por Antonio el 10-12"
-    }
+ "fecha": "2026-12-11",
+ "modo": "cripto+bolsa EEUU (viernes)",
+ "huecos": {
+  "14:30": {
+   "tipo": "carrusel_ig",
+   "tema": "Nasdaq-100 retorno 1987-2026 (6 imgs)",
+   "metricool_id": 462222872,
+   "estado": "PROGRAMADO",
+   "nota": "pedido por Antonio el 10-12"
+  },
+  "06:00": {
+   "estado": "ok",
+   "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 463444912): 'Dow -1.587 pts (-3,13 %), Nvidia -5,5 %, S&P -2,91 % (9,9 % bajo récord 6-oct), Fed subió 25 pb a 4,00-4,25 % el mié 9-dic, Nscale frena centro de datos IA, BTC mínimo 47.170 $ (-6,5 %) el 10-dic; Wall Street abre hoy 15:30'. Fórmula: cifra + tensión. Fuentes: etf.net (cierre 10-dic, 11-dic 03:26 UTC), Wisevoter 11-dic (BTC, Fed), political.org/thedailyscout (Dow -1.586/-1.587). Omitido: titular 'Huang dimite' de Epoch Times (fuente dudosa, contradice testimonio de Huang el 10-dic), IPC (cifras discrepantes). Nvidia -5,5 % (etf.net; investing.com decía 5,6 %). Audio 40,5 s, 293 créditos (~42.000 restantes antes del audio: 42.181); vídeo 41,8 s. Portada subida nº1 (logo Nvidia sobre fondo de marca). 7 portadas en carpeta Escritorio 2026_12_11_wall_street_dow_1587_fed."
   }
+ },
+ "noticias": [
+  {
+   "titular": "Dow -1.587 pts, Nvidia -5,5 %, Fed 4-4,25 %, BTC 47.000 $",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ]
 }
