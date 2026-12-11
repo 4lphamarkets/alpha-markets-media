@@ -1,0 +1,156 @@
+{
+ "slug": "2026_12_11_micron_lutnick_jueves_17",
+ "titulo_seo": "Jueves 17: Micron y Lutnick ante el Senado por Nvidia",
+ "descripcion": "¿Dos citas en un solo día para la IA? El jueves 17 de diciembre Micron presenta resultados y Lutnick declara ante el Senado por Nvidia.\n\nMicron publica los resultados de su primer trimestre fiscal de 2027 el jueves 17 (conferencia con analistas a las 22:30, hora de Madrid). Su propia previsión es de unos 61.500 millones de dólares de ingresos; la acción ronda un 40 % por debajo de su récord de junio.\n\nEse mismo jueves, el secretario de Comercio, Howard Lutnick, declarará bajo juramento ante el Comité Bancario del Senado sobre la supervisión de las exportaciones de chips de Nvidia y el riesgo de que acaben en China.\n\n¿Rebotará la IA o seguirá cayendo? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\nFuentes: Reuters (11 dic 2026), CMC Markets (11 dic), HeyGoTrade (7 dic), The Motley Fool (7 dic), The Next Web y Al Jazeera (2 dic).\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "micron",
+  "nvidia",
+  "lutnick",
+  "senado",
+  "inteligenciaartificial",
+  "ia",
+  "wallstreet",
+  "nasdaq",
+  "acciones",
+  "chips",
+  "mercadosfinancieros",
+  "inversiones",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "Micron resultados",
+  "Lutnick Senado",
+  "Nvidia China chips",
+  "jueves 17 diciembre"
+ ],
+ "portada": {
+  "t1": "MICRON",
+  "t2": "JUEVES 17",
+  "tag": "RESULTADOS",
+  "sub": "Y <b>Lutnick</b> declara ante el Senado por Nvidia",
+  "rows": [
+   {
+    "n": "MU vs RÉCORD JUNIO",
+    "s": "MU",
+    "p": "",
+    "c": "-40 %",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "logo": "micron",
+  "estilos": [
+   "alerta",
+   "gigante"
+  ]
+ },
+ "portada4": {
+  "fecha": "4 DIC 2026",
+  "kicker": "NVIDIA · 10-Q",
+  "fuente": "Semafor · Reuters · Seeking Alpha",
+  "cifra": "-7%",
+  "cifra_unidad": "NVIDIA HOY",
+  "pregunta": "¿*Trámite* o señal de alarma?",
+  "sub": "Nvidia cae cerca de un <b>7%</b> tras informar Semafor de que <b>retrasaría</b> su informe trimestral 10-Q",
+  "pct": null,
+  "antes": {
+   "t": "NASDAQ · CIERRE JUE",
+   "v": "24.773"
+  },
+  "hoy": {
+   "t": "NASDAQ · APERTURA",
+   "v": "24.380"
+  },
+  "versus_pie": "NASDAQ COMPOSITE · -1,6 % EN LA APERTURA",
+  "icono": "doc",
+  "pie_icono": "NVIDIA · 10-Q · SEMAFOR",
+  "frase": "Nvidia cae un 7% por un informe que vencía hoy",
+  "t1": "NVIDIA",
+  "t2": "CAE ~7%",
+  "rows": [
+   {
+    "n": "NVDA",
+    "s": "HOY",
+    "p": "",
+    "c": "-7 %",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "noticia": {
+   "hero": "icono",
+   "titulo": "NVIDIA<br>RETRASARÍA SU <b>10-Q</b>",
+   "sub": "Semafor · vencía el viernes 4 dic",
+   "ticker": "★ ÚLTIMA HORA · NVDA -7% ★"
+  },
+  "gigante": {
+   "chip": "NVIDIA · NVDA",
+   "num": "-7%",
+   "t1": "POR UN INFORME",
+   "t2": "QUE VENCÍA HOY",
+   "stats": [
+    [
+     "NASDAQ",
+     "-1,6 %",
+     "APERTURA"
+    ],
+    [
+     "10-Q",
+     "4 DIC",
+     "FECHA LÍMITE"
+    ]
+   ],
+   "pie": "SEMAFOR · REUTERS",
+   "color": "#FF4D5A",
+   "coin": "btc"
+  },
+  "movil": {
+   "dia": "viernes, 4 de diciembre",
+   "hora": "15:40",
+   "notifs": [
+    {
+     "app": "SEMAFOR",
+     "t": "Nvidia retrasaría su informe 10-Q",
+     "s": "Vencía hoy · motivo desconocido",
+     "rojo": true
+    },
+    {
+     "app": "4LPHA MARKETS",
+     "cuando": "ahora",
+     "t": "NVDA cae cerca de un 7%",
+     "s": "Nasdaq -1,6% en la apertura"
+    }
+   ],
+   "cierre1": "¿TRÁMITE",
+   "cierre2": "O ALARMA?"
+  },
+  "ticket": {
+   "tit_rojo": "NVIDIA 10-Q",
+   "recibo": "NVIDIA · NVDA",
+   "filas": [
+    [
+     "VENCÍA",
+     "VIE 4 DIC"
+    ],
+    [
+     "FUENTE",
+     "SEMAFOR"
+    ],
+    [
+     "MOTIVO",
+     "DESCONOCIDO"
+    ],
+    [
+     "NVDA HOY",
+     "-7 %"
+    ]
+   ],
+   "gran": "-7%",
+   "unidad": "NVDA HOY",
+   "gran_sub": "según Reuters e Investing",
+   "sello": "RETRASO",
+   "banda": "NVIDIA · SEMAFOR",
+   "fs": 90
+  }
+ }
+}

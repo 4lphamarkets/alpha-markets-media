@@ -52,6 +52,10 @@
   "18:00": {
    "estado": "ok",
    "detalle": "Historia 9 (estilo noticia, pub 19:00, Metricool 464236064): 'Nvidia devuelve todo con Huang' cierre jue 10-dic 125,57 $ (-5,46 %) ≈ cierre 20-nov (125,53) previo a su vuelta como CEO (23-nov, +31,48 % a 165,05 $); -47,5 % vs récord 6-oct (239,24 $). Fuentes: 24/7 Wall St 11-dic 13:52 UTC, Yahoo Finance live 11-dic. Matiz: Yahoo dice mínimo intradía viernes bajo el del 20-nov; 24/7 que el mínimo anual 124,50 no se rompió: se usó solo el cierre."
+  },
+  "19:00": {
+   "estado": "ok",
+   "detalle": "Historia 10 = BTC 15 MIN tarde (pub 20:00, Metricool 464315166): BTC $46.510 a las 15:30 -> $46.829 a las 19:15 (+0,69 %), máx 46.996, mín 45.677 (CMC). Vídeo E (pub 21:00 IG Reel + YT Short, Metricool 464325777): 'Jueves 17: Micron resultados (previsión 61.500 M$, ~-40 % bajo récord de junio; conferencia 22:30 Madrid) y Lutnick declara bajo juramento ante el Comité Bancario del Senado por chips Nvidia/China'. Fuentes: Reuters 11-dic, CMC Markets 11-dic, HeyGoTrade 7-dic, Motley Fool 7-dic, TheNextWeb y Al Jazeera 2-dic. Formato (público/cerrado) de Lutnick no confirmado: no se menciona. Audio 33,8 s, 261 créditos (~40.600 restantes). Portada subida nº1 (logo Micron sobre fondo de marca; distinta de la diagonal nº5 del vídeo D). 7 portadas en Escritorio 2026_12_11_micron_lutnick_jueves_17."
   }
  },
  "noticias": [
@@ -119,6 +123,16 @@
    "titular": "Nvidia devuelve todo lo ganado desde la vuelta de Huang",
    "hora_pub": "19:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "BITCOIN 15 MIN: +0,69 % desde las 15:30",
+   "hora_pub": "20:00",
+   "tipo": "btc15m"
+  },
+  {
+   "titular": "Jueves 17: Micron resultados y Lutnick ante el Senado por Nvidia",
+   "hora_pub": "21:00",
+   "tipo": "video"
   }
  ],
  "btc15m": {

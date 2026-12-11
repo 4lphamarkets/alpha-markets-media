@@ -1,105 +1,58 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "FED · DÓLAR",
+ "tag": "MICRON · LUTNICK",
  "scenes": [
   {
    "id": "s1",
-   "a": 0,
-   "tag": "FED · HOY",
+   "a": 0.05,
+   "tag": "JUEVES 17 DIC",
    "comps": [
     {
-     "type": "icon",
-     "name": "bank",
-     "size": 400,
-     "y": 320,
+     "type": "logo",
+     "src": "img/logos/micron.png",
+     "size": 380,
+     "y": 300,
      "at": 0.05,
-     "enter": "zoom",
-     "anim": "pulse"
+     "enter": "zoom"
+    },
+    {
+     "type": "odo",
+     "value": "17",
+     "suffix": " DIC",
+     "size": 250,
+     "y": 760,
+     "at": 0.3,
+     "color": "#FFC93C",
+     "label": "JUEVES · DOS CITAS CLAVE",
+     "dur": 1.3
     },
     {
      "type": "stamp",
-     "text": "¿HA TERMINADO?",
+     "text": "MUEVEN LA IA",
      "tone": "gold",
      "size": 100,
-     "y": 900,
-     "at": 0.5,
+     "y": 1150,
+     "at": 2.4,
      "rot": -3
     }
    ],
    "segs": [
     [
-     0.15,
-     1.85,
-     "¿Y si la *Fed* no ha terminado?"
+     0.1,
+     4.4,
+     "El *jueves 17* se juntan dos citas que pueden mover toda la *IA*"
     ]
    ],
    "mood": "gold",
    "fx": [
     {
-     "at": 0.2,
+     "at": 0.3,
      "type": "zoom",
      "dur": 0.5,
      "amt": 0.06
     },
     {
-     "at": 0.3,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.25
-    }
-   ]
-  },
-  {
-   "id": "s2",
-   "a": 1.95,
-   "tag": "17 DE 18",
-   "comps": [
-    {
-     "type": "odo",
-     "value": "17",
-     "suffix": " DE 18",
-     "size": 280,
-     "y": 330,
-     "at": 0.1,
-     "color": "#FF3B48",
-     "label": "FUNCIONARIOS DE LA FED",
-     "dur": 1.3
-    },
-    {
-     "type": "icon",
-     "name": "up",
-     "size": 280,
-     "y": 820,
-     "at": 1.6,
-     "enter": "slam",
-     "anim": "bob"
-    },
-    {
-     "type": "stamp",
-     "text": "MÁS SUBIDAS",
-     "tone": "red",
-     "size": 100,
-     "y": 1110,
-     "at": 2.4,
-     "rot": 3
-    }
-   ],
-   "segs": [
-    [
-     2.0,
-     3.9,
-     "*Diecisiete* de sus *dieciocho*"
-    ],
-    [
-     3.95,
-     5.95,
-     "ven más #subidas# de tipos"
-    ]
-   ],
-   "mood": "red",
-   "fx": [
-    {
-     "at": 2.4,
+     "at": 0.5,
      "type": "shake",
      "dur": 0.4,
      "amp": 10
@@ -107,233 +60,141 @@
    ]
   },
   {
-   "id": "s3",
-   "a": 6.0,
-   "tag": "MIÉ 9 DIC",
+   "id": "s2",
+   "a": 4.5,
+   "tag": "MICRON · RESULTADOS",
    "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/micron.png",
+     "size": 300,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop"
+    },
     {
      "type": "odo",
-     "value": "4.25",
-     "suffix": " %",
-     "size": 300,
-     "y": 330,
-     "at": 0.1,
-     "color": "#FFC93C",
-     "label": "TIPOS FED · LÍMITE SUPERIOR",
-     "dur": 1.5
-    },
-    {
-     "type": "stamp",
-     "text": "+25 PUNTOS BÁSICOS",
-     "tone": "gold",
-     "size": 84,
-     "y": 860,
-     "at": 0.8,
-     "rot": -3
-    },
-    {
-     "type": "stamp",
-     "text": "RANGO 4,00-4,25 %",
-     "tone": "white",
-     "size": 80,
-     "y": 1060,
-     "at": 3.4,
-     "rot": 3
-    }
-   ],
-   "segs": [
-    [
-     6.05,
-     8.5,
-     "El miércoles *subió* 25 puntos básicos,"
-    ],
-    [
-     8.55,
-     11.7,
-     "hasta un rango de *4 a 4,25 %*"
-    ]
-   ],
-   "mood": "gold",
-   "fx": [
-    {
-     "at": 0.8,
-     "type": "flash",
-     "color": "#FFC93C",
-     "a": 0.3
-    }
-   ]
-  },
-  {
-   "id": "s4",
-   "a": 11.75,
-   "tag": "2027",
-   "comps": [
-    {
-     "type": "vs",
-     "y": 420,
-     "at": 0.2,
-     "a": {
-      "label": "9 FUNCIONARIOS",
-      "value": "+50 PB",
-      "sub": "EN 2027",
-      "tone": "r"
-     },
-     "b": {
-      "label": "8 FUNCIONARIOS",
-      "value": "+75 PB",
-      "sub": "EN 2027",
-      "tone": "r"
-     },
-     "size": 100
-    },
-    {
-     "type": "icon",
-     "name": "warning",
-     "size": 240,
-     "y": 1000,
-     "at": 2.3,
-     "enter": "pop",
-     "anim": "pulse"
-    }
-   ],
-   "segs": [
-    [
-     11.8,
-     14.5,
-     "Nueve prevén otros *50* en 2027;"
-    ],
-    [
-     14.55,
-     16.0,
-     "ocho, *75*"
-    ]
-   ],
-   "mood": "red",
-   "fx": [
-    {
-     "at": 0.1,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.06
-    }
-   ]
-  },
-  {
-   "id": "s5",
-   "a": 16.05,
-   "tag": "DÓLAR · 21 MESES",
-   "comps": [
-    {
-     "type": "coin",
-     "sym": "usd",
-     "size": 380,
-     "y": 320,
-     "at": 0.05,
-     "enter": "zoom",
-     "mode": "spin"
-    },
-    {
-     "type": "rain",
-     "sym": "usd",
-     "n": 24,
+     "value": "61.500",
+     "prefix": "$",
+     "suffix": " M",
+     "size": 220,
+     "y": 700,
      "at": 0.3,
-     "dir": "up",
-     "spread": 3
+     "color": "#34F5B0",
+     "label": "PREVISIÓN DE INGRESOS",
+     "dur": 1.6
     },
     {
      "type": "stamp",
-     "text": "MÁXIMOS DE 21 MESES",
+     "text": "RESULTADOS JUE 17",
      "tone": "green",
      "size": 84,
-     "y": 850,
-     "at": 0.8,
+     "y": 1100,
+     "at": 3.4,
      "rot": -3
-    },
-    {
-     "type": "odo",
-     "value": "3.7",
-     "suffix": " %",
-     "size": 220,
-     "y": 1020,
-     "at": 2.5,
-     "color": "#FF3B48",
-     "label": "IPC NOVIEMBRE",
-     "dur": 1.2
     }
    ],
    "segs": [
     [
-     16.1,
-     18.25,
-     "El *dólar* toca máximos de *21 meses*,"
-    ],
-    [
-     18.3,
-     20.4,
-     "la inflación sigue en el #3,7 %#"
+     4.6,
+     10.5,
+     "*Micron* presenta resultados, con una previsión de *61.500 millones* de dólares de ingresos"
     ]
    ],
    "mood": "green",
    "fx": [
     {
-     "at": 0.8,
+     "at": 3.0,
      "type": "pump",
      "dur": 0.8
     }
    ]
   },
   {
-   "id": "s6",
-   "a": 20.45,
-   "tag": "ENERO",
+   "id": "s3",
+   "a": 10.6,
+   "tag": "MU · DESDE JUNIO",
    "comps": [
     {
-     "type": "odo",
-     "value": "70",
-     "prefix": ">",
-     "suffix": " %",
-     "size": 300,
+     "type": "candles",
+     "trend": "crash",
+     "style": "candles",
+     "title": "MICRON (MU) · DESDE EL RÉCORD DE JUNIO",
+     "price0": 1214,
+     "price1": 727,
+     "n": 26,
+     "dur": 2.4,
+     "h": 420,
+     "w": 900,
      "y": 330,
-     "at": 0.1,
+     "at": 0.1
+    },
+    {
+     "type": "odo",
+     "value": "-40",
+     "suffix": " %",
+     "size": 250,
+     "y": 850,
+     "at": 1.0,
      "color": "#FF3B48",
-     "label": "PROBABILIDAD DE SUBIDA",
-     "dur": 1.4
-    },
-    {
-     "type": "icon",
-     "name": "clock",
-     "size": 260,
-     "y": 830,
-     "at": 1.8,
-     "enter": "pop",
-     "anim": "wiggle"
-    },
-    {
-     "type": "stamp",
-     "text": "OTRA EN ENERO",
-     "tone": "red",
-     "size": 96,
-     "y": 1110,
-     "at": 2.6,
-     "rot": 3
+     "label": "BAJO SU RÉCORD DE JUNIO",
+     "dur": 1.2
     }
    ],
    "segs": [
     [
-     20.5,
-     22.6,
-     "el mercado da más de un *70 %*"
-    ],
+     10.6,
+     14.0,
+     "y su acción cae más de un #40 %# desde junio"
+    ]
+   ],
+   "mood": "red"
+  },
+  {
+   "id": "s4",
+   "a": 14.05,
+   "tag": "LUTNICK · SENADO",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 240,
+     "x": 780,
+     "y": 700,
+     "at": 1.5,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "BAJO JURAMENTO",
+     "tone": "red",
+     "size": 96,
+     "y": 1060,
+     "at": 2.2,
+     "rot": -3
+    }
+   ],
+   "segs": [
     [
-     22.65,
-     24.15,
-     "a otra subida en #enero#"
+     14.05,
+     18.4,
+     "Ese mismo *jueves*, el secretario de Comercio, *Lutnick*, declara #bajo juramento#"
     ]
    ],
    "mood": "red",
    "fx": [
     {
-     "at": 2.6,
+     "at": 2.2,
      "type": "shake",
      "dur": 0.4,
      "amp": 10
@@ -341,60 +202,171 @@
    ]
   },
   {
-   "id": "s7",
-   "a": 24.2,
-   "tag": "¿AGUANTARÁN?",
+   "id": "s5",
+   "a": 18.45,
+   "tag": "NVIDIA · CHINA",
    "comps": [
     {
-     "type": "candles",
-     "trend": "dip",
-     "style": "candles",
-     "title": "BITCOIN · CERCA DE 47.000 $",
-     "price0": 50000,
-     "price1": 47000,
-     "n": 26,
-     "dur": 2.6,
-     "h": 420,
-     "w": 900,
-     "y": 330,
-     "at": 0.1
-    },
-    {
-     "type": "coin",
-     "sym": "btc",
-     "size": 260,
-     "y": 850,
-     "at": 0.8,
-     "enter": "pop",
-     "mode": "beat"
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 380,
+     "y": 300,
+     "at": 0.05,
+     "enter": "zoom"
     },
     {
      "type": "stamp",
-     "text": "¿AGUANTARÁN?",
-     "tone": "gold",
-     "size": 110,
-     "y": 1120,
-     "at": 1.8,
+     "text": "SENADO · CHIPS A CHINA",
+     "tone": "red",
+     "size": 84,
+     "y": 900,
+     "at": 0.8,
      "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 240,
+     "y": 1020,
+     "at": 1.8,
+     "enter": "slam",
+     "anim": "pulse"
     }
    ],
    "segs": [
     [
-     24.25,
-     26.3,
-     "¿Aguantarán las *bolsas* y *bitcoin*?"
-    ],
-    [
-     26.35,
-     27.65,
-     "Dímelo en *comentarios*"
+     18.45,
+     21.3,
+     "ante el *Senado* por los chips de *Nvidia* a China"
     ]
    ],
    "mood": "red"
   },
   {
+   "id": "s6",
+   "a": 21.35,
+   "tag": "UN SOLO DÍA",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 220,
+     "x": 790,
+     "y": 620,
+     "at": 1.0,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "JUEVES 17",
+     "tone": "gold",
+     "size": 120,
+     "y": 1000,
+     "at": 1.9,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     21.35,
+     24.3,
+     "*Memoria*, *chips* y *política* en un solo día"
+    ]
+   ],
+   "mood": "gold",
+   "fx": [
+    {
+     "at": 1.9,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 24.4,
+   "tag": "¿REBOTE?",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 340,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿REBOTE O CAÍDA?",
+     "tone": "gold",
+     "size": 100,
+     "y": 850,
+     "at": 0.6,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 220,
+     "y": 1010,
+     "at": 1.6,
+     "enter": "slam",
+     "anim": "bob"
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 220,
+     "x": 780,
+     "y": 1010,
+     "at": 2.4,
+     "enter": "slam",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     24.5,
+     26.95,
+     "¿*Rebotará* la IA o seguirá #cayendo#?"
+    ],
+    [
+     27.05,
+     28.5,
+     "Dímelo en *comentarios*"
+    ]
+   ],
+   "mood": "gold",
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    },
+    {
+     "at": 2.3,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.25
+    }
+   ]
+  },
+  {
    "id": "s8",
-   "a": 27.7,
+   "a": 28.6,
    "tag": "4LPHA MARKETS",
    "comps": [
     {
@@ -410,12 +382,12 @@
      "type": "follow",
      "y": 760,
      "at": 0.6,
-     "tapAt": 3.0
+     "tapAt": 2.4
     },
     {
      "type": "disc",
      "y": 990,
-     "at": 1.2
+     "at": 1.0
     },
     {
      "type": "stamp",
@@ -423,20 +395,20 @@
      "tone": "green",
      "size": 64,
      "y": 1180,
-     "at": 2.6,
+     "at": 2.2,
      "rot": -2
     }
    ],
    "segs": [
     [
-     27.75,
-     32.75,
+     28.65,
+     33.9,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
    ],
    "fx": [
     {
-     "at": 3.6,
+     "at": 2.8,
      "type": "flash",
      "color": "#34F5B0",
      "a": 0.3
