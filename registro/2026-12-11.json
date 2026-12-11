@@ -40,6 +40,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Historia 6 (estilo noticia, pub 16:00, Metricool 463987472): 'Strategy cae 8 %' MSTR $64,48 (-8,02 %, 12:50 ET jue 10-dic), COIN $101,30 -6 %, BTC $47.637 -6 % 24h, HOOD $71,55 -4 %; MSTR -57 % en el año. Fuentes: 24/7 Wall St vía AroundPrague 10-dic, TradingView; corroboración parcial (ticker CoinCodex ~64 $). Fuente casi única: cifras intradía del jue."
+  },
+  "16:00": {
+   "estado": "parcial",
+   "detalle": "Historia 7 (estilo alerta, pub 17:00, Metricool 464067566): 'Bancos EEUU en mercado bajista' 8 de los 10 mayores bancos >20% bajo máximos: COF -35, GS -31, BAC -30, MS -30 (Yahoo Finance 11-dic 05:26 PST; Daily Caller 10-dic, datos cierre 10-dic). Vídeo D: pendiente."
   }
  },
  "noticias": [
@@ -86,6 +90,11 @@
   {
    "titular": "Strategy cae 8 % con Bitcoin; cripto en bolsa en rojo",
    "hora_pub": "16:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Bancos EEUU en mercado bajista (8 de 10)",
+   "hora_pub": "17:00",
    "tipo": "historia"
   }
  ],
