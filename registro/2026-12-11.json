@@ -48,6 +48,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 (estilo gigante, pub 18:00, Metricool 464151610): 'Petróleo se hunde 7%' WTI ~76 $ (-6,9/-7,17 %), Brent ~83-85 $ mínimo 4 meses (-5,3 a -5,9 %), Exxon -5,1 %; causa citada: Cámara aprueba 213-208 resolución para acabar con implicación militar EEUU en Irán salvo autorización del Congreso (Upstox). Fuentes: Yahoo Finance live 11-dic, AroundPrague/Upstox 11-dic, TheCompanyChronicle 11-dic. BTC 15 MIN tarde sorteado: hueco 19:00 (historia 10)."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (estilo noticia, pub 19:00, Metricool 464236064): 'Nvidia devuelve todo con Huang' cierre jue 10-dic 125,57 $ (-5,46 %) ≈ cierre 20-nov (125,53) previo a su vuelta como CEO (23-nov, +31,48 % a 165,05 $); -47,5 % vs récord 6-oct (239,24 $). Fuentes: 24/7 Wall St 11-dic 13:52 UTC, Yahoo Finance live 11-dic. Matiz: Yahoo dice mínimo intradía viernes bajo el del 20-nov; 24/7 que el mínimo anual 124,50 no se rompió: se usó solo el cierre."
   }
  },
  "noticias": [
@@ -109,6 +113,11 @@
   {
    "titular": "Petróleo se hunde 7 %: WTI 76 $, Brent mínimo de 4 meses",
    "hora_pub": "18:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Nvidia devuelve todo lo ganado desde la vuelta de Huang",
+   "hora_pub": "19:00",
    "tipo": "historia"
   }
  ],
