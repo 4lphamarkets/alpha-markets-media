@@ -28,6 +28,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 = BTC 15 MIN (estilo velas, pub 12:30, Metricool 463761951): BTC $46.247 a las 09:00 -> $46.808 a las 12:14 (+1,21 %), máx 46.929, mín 46.240, 24h -2,90 %. Fuente: CoinMarketCap 12:14 Madrid."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo tweet, pub 13:30, Metricool 463836256): 'Texas frena 18 proyectos de IA' — ERCOT saca 18 proyectos (~11,2 GW) de 362 del estudio Batch Zero tras auditoría ordenada por Abbott (344 pasan); decisión jue 10-dic, PUCT revisa 17-dic. Fuentes: Startup Fortune 11-dic, NewsLantern/TokenPost 11-dic, Bloomberg vía Yahoo Finance live. Descartado Tesla-SpaceX (7-dic, antigua)."
   }
  },
  "noticias": [
@@ -60,6 +64,11 @@
    "titular": "BITCOIN 15 MIN: +1,21 % desde las 09:00",
    "hora_pub": "12:30",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Texas frena 18 proyectos de IA (~11 GW) tras auditoría de Abbott",
+   "hora_pub": "13:30",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
