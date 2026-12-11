@@ -42,8 +42,8 @@
    "detalle": "Historia 6 (estilo noticia, pub 16:00, Metricool 463987472): 'Strategy cae 8 %' MSTR $64,48 (-8,02 %, 12:50 ET jue 10-dic), COIN $101,30 -6 %, BTC $47.637 -6 % 24h, HOOD $71,55 -4 %; MSTR -57 % en el año. Fuentes: 24/7 Wall St vía AroundPrague 10-dic, TradingView; corroboración parcial (ticker CoinCodex ~64 $). Fuente casi única: cifras intradía del jue."
   },
   "16:00": {
-   "estado": "parcial",
-   "detalle": "Historia 7 (estilo alerta, pub 17:00, Metricool 464067566): 'Bancos EEUU en mercado bajista' 8 de los 10 mayores bancos >20% bajo máximos: COF -35, GS -31, BAC -30, MS -30 (Yahoo Finance 11-dic 05:26 PST; Daily Caller 10-dic, datos cierre 10-dic). Vídeo D: pendiente."
+   "estado": "ok",
+   "detalle": "Historia 7 (estilo alerta, pub 17:00, Metricool 464067566): 'Bancos EEUU en mercado bajista' 8 de los 10 mayores bancos >20% bajo máximos: COF -35, GS -31, BAC -30, MS -30 (Yahoo Finance 11-dic 05:26 PST; Daily Caller 10-dic, cierre 10-dic). Vídeo D (pub 18:30 IG Reel + YT Short, Metricool 464082331): 'Oracle cae ~50% en 2026 y rinde cuentas el lun 14-dic tras el cierre'. Hechos: resultados T2 FY27 lun 14-dic tras cierre, webcast 16:00 CT = 23:00 Madrid (nota oficial Oracle IR); ORCL cierre jue 10-dic 96,84 $, -50% YTD (24/7 Wall St 11-dic); guía ingresos +30-34% y BPA 1,85-1,93 (ifyouspent 27-nov, FXLeaders 10-dic); RPO 664.000 M$ a 31-ago (ifyouspent, FXLeaders); deuda ~125.000 M$ a 31-ago (ifyouspent, FXLeaders); dependencia de OpenAI (24/7 Wall St, Yahoo Finance/Faber). Omitido: cita de Ellison en el Congreso (fuente única), máximo histórico 345 $ (fuente única), opciones ±15% (fuente única). Audio 38,9 s (x1,05 sobre 40,8 s), 347 créditos (~40.870 restantes). Fórmula: cifra + tensión (-50% + ancla lunes). Portada subida nº5 (diagonal blanca/oscura con logo Oracle; distinta de la alerta roja nº4 del vídeo C). 7 portadas v35 en Escritorio 2026_12_11_oracle_resultados_lunes_cae_50."
   }
  },
  "noticias": [
@@ -96,6 +96,11 @@
    "titular": "Bancos EEUU en mercado bajista (8 de 10)",
    "hora_pub": "17:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Oracle cae ~50% en 2026 y rinde cuentas el lunes",
+   "hora_pub": "18:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
