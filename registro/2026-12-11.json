@@ -20,6 +20,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "Historia 2 (pub 10:30, Metricool 463623739, diseño alerta): 'Shutdown esta noche' — Cámara aprobó 344-74 (mié 9-dic) plan hasta 19-mar; paquete Thune cayó 45-50 (necesita 60); plazo medianoche ET vie; Senado vota hoy. Fuentes: AP (copias live5news/WTOC 9-dic) y Aktiencheck 11-dic."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 (estilo gigante, pub 11:30, Metricool 463693668): 'ETFs de Bitcoin cortan racha' salidas netas spot -41,05 M$ el 10-dic tras 809 M$ de entradas lun-mié (FBTC -41,23, IBIT +40,8); BTC 46.918$ (CMC 11:14), Fear&Greed 4/100, caída con bolsas asiáticas. Fuentes: CryptoTicker 11-dic 07:16 UTC, crypto.news 11-dic 06:02 UTC. Omitido: liquidaciones 404 M$ (fuente única). BTC 15 MIN de la mañana sorteado: hueco 12:00 (historia 4)."
   }
  },
  "noticias": [
@@ -42,9 +46,15 @@
    "titular": "Shutdown esta noche: Senado vota plan de la Cámara (344-74)",
    "hora_pub": "10:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "ETFs de Bitcoin cortan racha: -41 M$",
+   "hora_pub": "11:30",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
-  "nota": "pendiente elegir: mañana hueco 11:00 o 12:00"
+  "manana": "12:00",
+  "nota": "sorteo 11-12 11:14 -> 12:00"
  }
 }
