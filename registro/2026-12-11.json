@@ -32,6 +32,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 5 (estilo tweet, pub 13:30, Metricool 463836256): 'Texas frena 18 proyectos de IA' — ERCOT saca 18 proyectos (~11,2 GW) de 362 del estudio Batch Zero tras auditoría ordenada por Abbott (344 pasan); decisión jue 10-dic, PUCT revisa 17-dic. Fuentes: Startup Fortune 11-dic, NewsLantern/TokenPost 11-dic, Bloomberg vía Yahoo Finance live. Descartado Tesla-SpaceX (7-dic, antigua)."
+  },
+  "14:00": {
+   "estado": "ok",
+   "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool 463922933): 'Trump acusa a la Fed de matar el mercado; Dow -1.586 pts (-3,1 %) el jue 10-dic'. Hechos: Dow cierra 49.148,59 (-1.586,58) jue 10-dic; Trump en Truth Social jue 10-dic 2:12 pm ET 'drove down the Stock Market 1500 points, or 2.3 Trillion Dollars', 'Interest Rate Policy is INSANE', 7:30 pm ET 'THE FED IS KILLING THE MARKET!!!'; 2,3 bn es cifra de Trump (no verificada); Fed +25 pb a 4,00-4,25 % el mié 9-dic, 12-0, presidente Kevin Warsh (elegido por Trump); Trump: cada punto menos ahorra 660.000 M$. Fuentes: 24/7 Wall St 11-dic, TipRanks 11-dic, Yahoo Finance 10-dic, MarketScreener/Dow Jones 11-dic. Fórmula: acusación con nombre propio + cifra. Audio 45,9 s acelerado x1,15 -> 40 s, 375 créditos (~41.200 restantes). Portada subida nº4 (alerta roja, distinta de la nº3 menta del vídeo B). 7 portadas v35 en Escritorio 2026_12_11_trump_fed_matando_mercado_dow_1586. Sin foto de Trump: logo Fed."
   }
  },
  "noticias": [
@@ -69,6 +73,11 @@
    "titular": "Texas frena 18 proyectos de IA (~11 GW) tras auditoría de Abbott",
    "hora_pub": "13:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Trump acusa a la Fed de matar el mercado (Dow -1.586)",
+   "hora_pub": "15:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
