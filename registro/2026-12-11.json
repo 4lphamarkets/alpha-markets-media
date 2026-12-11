@@ -12,12 +12,26 @@
   "06:00": {
    "estado": "ok",
    "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 463444912): 'Dow -1.587 pts (-3,13 %), Nvidia -5,5 %, S&P -2,91 % (9,9 % bajo récord 6-oct), Fed subió 25 pb a 4,00-4,25 % el mié 9-dic, Nscale frena centro de datos IA, BTC mínimo 47.170 $ (-6,5 %) el 10-dic; Wall Street abre hoy 15:30'. Fórmula: cifra + tensión. Fuentes: etf.net (cierre 10-dic, 11-dic 03:26 UTC), Wisevoter 11-dic (BTC, Fed), political.org/thedailyscout (Dow -1.586/-1.587). Omitido: titular 'Huang dimite' de Epoch Times (fuente dudosa, contradice testimonio de Huang el 10-dic), IPC (cifras discrepantes). Nvidia -5,5 % (etf.net; investing.com decía 5,6 %). Audio 40,5 s, 293 créditos (~42.000 restantes antes del audio: 42.181); vídeo 41,8 s. Portada subida nº1 (logo Nvidia sobre fondo de marca). 7 portadas en carpeta Escritorio 2026_12_11_wall_street_dow_1587_fed."
+  },
+  "09:00": {
+   "estado": "ok",
+   "detalle": "Historia 1 (pub 09:30, Metricool 463563367, diseño noticia): 'Asia se hunde tras Wall Street' Taiex -5,1 %, Kospi -4,3 %, Nikkei -3,0 % (AP vía Bitcoin Sistemi, IC Markets, Aktiencheck 11-dic). Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 463570679): '17 de 18 funcionarios de la Fed ven más subidas; dólar máx. 21 meses'. Hechos: Fed +25 pb a 4,00-4,25 % el 9-dic; dot plot 17/18 más alzas (9 +50 pb, 8 +75 pb en 2027) (FXStreet 10-dic); DXY 105,54-105,67 máx. 21 meses (FXStreet, ATFX); IPC nov 3,7 % (FXStreet, ATFX, Bitcoin Sistemi); >70 % subida enero (ATFX 76 %, Aktiencheck 80 %). Descartado Costco (fuentes dudosas/2025). Audio 32,6 s, 296 créditos (~41.600 restantes). Portada subida nº3 (menta brutalista, distinta de la nº1 con logo del vídeo A). Logo FED creado (img/logos/fed.png, no hay logo oficial offline). 7 portadas en Escritorio 2026_12_11_fed_17_de_18_mas_subidas_dolar."
   }
  },
  "noticias": [
   {
    "titular": "Dow -1.587 pts, Nvidia -5,5 %, Fed 4-4,25 %, BTC 47.000 $",
    "hora_pub": "09:00",
+   "tipo": "video"
+  },
+  {
+   "titular": "Asia se hunde tras Wall Street",
+   "hora_pub": "09:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "17 de 18 funcionarios de la Fed ven más subidas",
+   "hora_pub": "12:00",
    "tipo": "video"
   }
  ]
