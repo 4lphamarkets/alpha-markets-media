@@ -16,6 +16,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (pub 09:30, Metricool 463563367, diseño noticia): 'Asia se hunde tras Wall Street' Taiex -5,1 %, Kospi -4,3 %, Nikkei -3,0 % (AP vía Bitcoin Sistemi, IC Markets, Aktiencheck 11-dic). Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 463570679): '17 de 18 funcionarios de la Fed ven más subidas; dólar máx. 21 meses'. Hechos: Fed +25 pb a 4,00-4,25 % el 9-dic; dot plot 17/18 más alzas (9 +50 pb, 8 +75 pb en 2027) (FXStreet 10-dic); DXY 105,54-105,67 máx. 21 meses (FXStreet, ATFX); IPC nov 3,7 % (FXStreet, ATFX, Bitcoin Sistemi); >70 % subida enero (ATFX 76 %, Aktiencheck 80 %). Descartado Costco (fuentes dudosas/2025). Audio 32,6 s, 296 créditos (~41.600 restantes). Portada subida nº3 (menta brutalista, distinta de la nº1 con logo del vídeo A). Logo FED creado (img/logos/fed.png, no hay logo oficial offline). 7 portadas en Escritorio 2026_12_11_fed_17_de_18_mas_subidas_dolar."
+  },
+  "10:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (pub 10:30, Metricool 463623739, diseño alerta): 'Shutdown esta noche' — Cámara aprobó 344-74 (mié 9-dic) plan hasta 19-mar; paquete Thune cayó 45-50 (necesita 60); plazo medianoche ET vie; Senado vota hoy. Fuentes: AP (copias live5news/WTOC 9-dic) y Aktiencheck 11-dic."
   }
  },
  "noticias": [
@@ -33,6 +37,14 @@
    "titular": "17 de 18 funcionarios de la Fed ven más subidas",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Shutdown esta noche: Senado vota plan de la Cámara (344-74)",
+   "hora_pub": "10:30",
+   "tipo": "historia"
   }
- ]
+ ],
+ "btc15m": {
+  "nota": "pendiente elegir: mañana hueco 11:00 o 12:00"
+ }
 }
