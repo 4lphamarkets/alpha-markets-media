@@ -1,0 +1,17 @@
+{
+ "fecha": "2026-12-12",
+ "modo": "cripto (sábado, sin bolsa)",
+ "huecos": {
+  "07:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W1 (pub 09:00 IG Reel + YT Short, Metricool id 464890194): 'Ledger pide mover tus bitcoin: fallo Taproot'. Hechos: Ledger confirmó el vie 11-dic fallo en app Bitcoin antigua (<2.6.0, parche 12-nov) que podía exponer claves de direcciones Taproot bc1p (The Block 11-12, Decrypt 11-12, Cointelegraph/TradingView 11-12); Galaxy Research ~1.211 BTC en ~52.000 direcciones, 22 direcciones Taproot vaciadas 1-10 dic (~1,1 BTC) (Decrypt, Cointelegraph). Omitido: valor en $ (fuente única), discrepancia 'Ledger OS 2.6.0' vs 'app 2.6.0' (se dijo app). Audio 39,4 s, 302 créditos (~40.300 restantes). Vídeo 40,6 s. Portada subida nº1 (logo Ledger sobre fondo de marca; logo Ledger creado a mano, sin descarga oficial por red). 7 portadas en Escritorio carpeta 2026_12_12_ledger_fallo_taproot_mueve_bitcoin."
+  }
+ },
+ "noticias": [
+  {
+   "titular": "Ledger pide mover bitcoin: fallo Taproot",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ]
+}
