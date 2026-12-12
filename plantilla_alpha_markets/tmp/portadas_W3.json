@@ -1,0 +1,92 @@
+{
+ "slug": "2026_12_12_anthropic_desbloqueo_303m_lunes_nasdaq100",
+ "logo": "anthropic",
+ "fecha": "12 DIC 2026",
+ "fecha_num": "12-12-2026",
+ "pill": "LUNES · 15 DIC",
+ "kicker": "ANTHROPIC · DESBLOQUEO",
+ "t1": "ANTHROPIC",
+ "t2": "303 MILLONES",
+ "t3": "EL LUNES",
+ "pie1": "DESBLOQUEO DE ACCIONES · WALL STREET",
+ "q": [
+  "¿LLUEVEN",
+  "VENTAS EN",
+  "ANTHROPIC?"
+ ],
+ "sub2": "El lunes 15 se desbloquean 303 millones de acciones; el 21 entra en el Nasdaq-100.",
+ "fuentes": "MOTLEY FOOL · CRYPTO BRIEFING · NAI500 · YAHOO FINANCE",
+ "cifra": "303",
+ "cifra_txt": "MILLONES DE ACCIONES",
+ "cifra_sub": "SE PUEDEN VENDER<br>DESDE EL LUNES 15.",
+ "pie3": "ANTHROPIC · DESBLOQUEO · LUN 15 DIC",
+ "alerta0": "DESBLOQUEO",
+ "alerta1": "EL",
+ "alerta2": "LUNES",
+ "alerta_txt1": "303 MILLONES DE ACCIONES",
+ "alerta_txt2": "SE PUEDEN VENDER EL LUNES 15",
+ "alerta_sub": "Salió a 83 $ · hoy ronda 120 $",
+ "pie4": "ANTHROPIC · LUNES 15 DIC",
+ "diag_top": "ANTHROPIC · 15 DIC",
+ "diag1": "¿VENTAS O",
+ "diag2": "COMPRAS?",
+ "pie5": "DESBLOQUEO · LUNES 15 DIC",
+ "exp_no": "EXP. Nº 12-12-26",
+ "expediente": [
+  [
+   "EXPEDIENTE",
+   "ANTHROPIC"
+  ],
+  [
+   "EVENTO",
+   "DESBLOQUEO"
+  ],
+  [
+   "FECHA",
+   "LUNES 15 DIC"
+  ],
+  [
+   "ACCIONES",
+   "303 MILLONES"
+  ],
+  [
+   "IPO",
+   "83 $"
+  ],
+  [
+   "SIGUIENTE",
+   "5 ENERO"
+  ],
+  [
+   "NASDAQ-100",
+   "21 DIC"
+  ]
+ ],
+ "sello": "DESBLOQUEO",
+ "marker1": "¿Ventas",
+ "marker2": "o compras?",
+ "prompt": "ANTHROPIC@WALLSTREET:~$",
+ "cmd": "desbloqueo --lunes",
+ "term1": "DESBLOQUEO",
+ "term2": "EL LUNES",
+ "terminal": [
+  [
+   "LUN 15 DIC",
+   "303M ACCIONES ... LIBRES"
+  ],
+  [
+   "5 ENERO",
+   "OTRAS 303M ........ TRAMO"
+  ],
+  [
+   "FEBRERO",
+   "FLOAT MAS QUE X2 .. ALERTA"
+  ],
+  [
+   "21 DIC",
+   "ENTRA NASDAQ-100_"
+  ]
+ ],
+ "fin1": "¿LUNES DE",
+ "fin2": "VENTAS?"
+}
