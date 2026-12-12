@@ -17,6 +17,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo tweet con logo Adobe, pub 14:00, Metricool 465120857): 'ADOBE PREVÉ MENOS DE LO ESPERADO'. Hechos: 4T FY26 ingresos 6.870M$ vs 6.830M$ esperado (Finviz 10-dic, Stocktwits 9-dic); guía FY27 ~28.000M$ vs ~29.000M$ consenso (ambas); acción -5,7% el 9-dic (Finviz; Stocktwits ~-6%). Omitido: ARR +3% vs 8,2% y -41% YTD (fuente única), caída after-hours (discrepante). Noticia de hace 3 días (sin noticia más fresca verificada en 2 fuentes; pasa filtro de actualidad solo por ser tema de la semana). Bolsa (reparto 2 de 3)."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W3 (pub 18:30 IG Reel + YT Short, Metricool id 465238184): 'Anthropic: 303 M de acciones se pueden vender el lunes 15-dic'. Reparto: acciones (W1 cripto, W2 y W3 acciones). Hechos: desbloqueo 303 M acciones (174 M A + 129 M N) el 15-dic, otros 303 M el 5-ene, float 'más que se duplica en febrero' (Motley Fool 27-nov; Crypto Briefing 27-nov; NAI500 10-dic); IPO 83$ (Fool, Crypto Briefing), ANT ~119-122$ el 11-dic (+43% sobre IPO según NAI500); entrada Nasdaq-100 el 21-dic por Fast Entry (Yahoo Finance 3-4 dic; titulares CNBC/Startup Fortune). Omitido: valor en $ del desbloqueo (cifra de 26,9 mM$ con precio antiguo) y precio exacto (fuentes 119,18 vs 121,64). Audio 39,2 s, 298 créditos (~39.700 restantes). Vídeo 40,4 s. Portada subida nº1 (logo Anthropic grande, distinta de la nº5 del W2). 7 portadas en Escritorio carpeta 2026_12_12_anthropic_desbloqueo_303m_lunes_nasdaq100. Avisos: portadas 3 y 5 con texto algo cortado/solapado (no subidas). Tema ya cubierto en una historia de 10-dic; aquí es ángulo del lunes."
   }
  },
  "noticias": [
@@ -39,6 +43,11 @@
    "titular": "Adobe prevé ingresos FY27 ~28.000M$ vs ~29.000M$ esperados",
    "hora_pub": "14:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Anthropic: 303 M de acciones se pueden vender el lunes 15-dic; 21-dic entra en Nasdaq-100",
+   "hora_pub": "18:30",
+   "tipo": "video"
   }
  ]
 }
