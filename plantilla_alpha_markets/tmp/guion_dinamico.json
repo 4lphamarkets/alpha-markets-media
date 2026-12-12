@@ -1,333 +1,410 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "LEDGER · ALERTA",
+ "tag": "ANTHROPIC · LUNES",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "LEDGER · ALERTA",
+   "tag": "ANTHROPIC · LUNES",
    "mood": "red",
    "comps": [
     {
      "type": "logo",
-     "src": "img/logos/ledger.png",
-     "size": 620,
-     "y": 340,
+     "src": "img/logos/anthropic.png",
+     "size": 400,
+     "y": 320,
      "at": 0.05,
      "enter": "zoom"
     },
     {
-     "type": "coin",
-     "sym": "btc",
-     "size": 300,
-     "x": 780,
-     "y": 720,
-     "at": 0.8,
-     "mode": "spin",
-     "enter": "pop"
-    },
-    {
-     "type": "stamp",
-     "text": "MUEVE TUS BITCOIN",
-     "tone": "red",
-     "size": 104,
-     "y": 1030,
-     "at": 2.2,
-     "rot": -4
-    },
-    {
-     "type": "ticker",
-     "text": "ÚLTIMA HORA · LEDGER",
-     "y": 1300,
-     "at": 3.4
-    }
-   ],
-   "fx": [
-    {
-     "at": 3.7,
-     "type": "flash",
-     "color": "#FF3B48"
-    },
-    {
-     "at": 3.7,
-     "type": "shake",
-     "dur": 0.5,
-     "amp": 14
-    }
-   ],
-   "segs": [
-    [
-     0.16,
-     4.56,
-     "*Ledger* acaba de pedir a sus usuarios que #muevan sus bitcoin#. Hoy."
-    ]
-   ]
-  },
-  {
-   "id": "s2",
-   "a": 4.6,
-   "tag": "FALLO TAPROOT",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "warning",
-     "size": 380,
-     "y": 330,
-     "at": 0.1,
-     "enter": "down"
-    },
-    {
-     "type": "headline",
-     "text": "CLAVE PRIVADA EXPUESTA",
-     "size": 104,
-     "y": 780,
-     "at": 3.6
-    },
-    {
-     "type": "stamp",
-     "text": "bc1p · TAPROOT",
-     "tone": "gold",
-     "size": 112,
-     "y": 1100,
-     "at": 6.2,
-     "rot": -3
-    },
-    {
-     "type": "icon",
-     "name": "lock",
-     "size": 260,
-     "x": 820,
-     "y": 420,
-     "at": 8.4,
-     "enter": "slam"
-    },
-    {
-     "type": "coin",
-     "sym": "btc",
-     "size": 240,
-     "x": 260,
-     "y": 470,
-     "at": 1.8,
-     "enter": "pop",
-     "mode": "spin"
-    }
-   ],
-   "fx": [
-    {
-     "at": 8.4,
-     "type": "glitch",
-     "dur": 0.6
-    },
-    {
-     "at": 1.8,
-     "type": "flash"
-    },
-    {
-     "at": 5.2,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.05
-    }
-   ],
-   "segs": [
-    [
-     4.6,
-     15.3,
-     "El viernes confirmó un fallo en versiones antiguas de su app de Bitcoin: al firmar con *direcciones Taproot*, las que empiezan por *bc1p*, se podía exponer la #clave privada#."
-    ]
-   ]
-  },
-  {
-   "id": "s3",
-   "a": 15.35,
-   "tag": "GALAXY RESEARCH",
-   "comps": [
-    {
      "type": "odo",
-     "value": "1.211",
-     "suffix": " BTC",
+     "value": "303",
+     "suffix": " M",
      "size": 190,
-     "y": 330,
+     "y": 860,
      "at": 0.2,
-     "color": "#FFC93C",
-     "label": "EN RIESGO SEGÚN GALAXY"
+     "color": "#FF4D5E",
+     "label": "ACCIONES SE DESBLOQUEAN"
     },
     {
-     "type": "stat",
-     "text": "52.000 direcciones",
-     "y": 700,
-     "at": 2.6
+     "type": "rain",
+     "sym": "usd",
+     "n": 16,
+     "at": 1.4,
+     "spread": 3,
+     "dir": "down"
     },
     {
-     "type": "odo",
-     "value": "22",
-     "suffix": " VACIADAS",
-     "size": 170,
-     "y": 930,
-     "at": 6.0,
-     "color": "#FF3B48",
-     "label": "1 – 10 DIC"
-    },
-    {
-     "type": "candles",
-     "trend": "down",
-     "style": "area",
-     "h": 300,
-     "y": 1080,
-     "w": 900,
-     "at": 6.3,
-     "dur": 3.5,
-     "title": "TAPROOT · BTC"
+     "type": "stamp",
+     "text": "DESBLOQUEO",
+     "tone": "red",
+     "size": 110,
+     "y": 1130,
+     "at": 2.8,
+     "rot": -4
     }
+   ],
+   "segs": [
+    [
+     0.1,
+     4.45,
+     "Este *lunes* se pueden vender *303 millones* de acciones de *Anthropic*"
+    ]
    ],
    "fx": [
     {
-     "at": 6.1,
+     "at": 0.2,
      "type": "zoom",
      "dur": 0.5,
      "amt": 0.06
     },
     {
-     "at": 4.4,
-     "type": "flash"
+     "at": 0.3,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
     },
     {
-     "at": 8.0,
+     "at": 2.9,
      "type": "shake",
      "dur": 0.4,
-     "amp": 12
+     "amp": 10
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 4.5,
+   "tag": "IPO",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "vs",
+     "a": {
+      "label": "SALIDA A BOLSA",
+      "value": "83 $",
+      "sub": "PRECIO IPO",
+      "tone": "white"
+     },
+     "b": {
+      "label": "HOY RONDA",
+      "value": "~120 $",
+      "sub": "+43%",
+      "tone": "green"
+     },
+     "y": 330,
+     "at": 0.2,
+     "size": 100
     },
     {
-     "at": 8.4,
-     "type": "glitch",
-     "dur": 0.5
+     "type": "candles",
+     "trend": "pump",
+     "style": "area",
+     "title": "ANT · DESDE LA IPO",
+     "price0": 83,
+     "price1": 120,
+     "n": 24,
+     "dur": 3.0,
+     "h": 420,
+     "w": 900,
+     "y": 900,
+     "at": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "+43% SOBRE LA IPO",
+     "tone": "green",
+     "size": 84,
+     "y": 1300,
+     "at": 3.2,
+     "rot": -3
     }
    ],
    "segs": [
     [
-     15.36,
-     26.1,
-     "*Galaxy Research* calcula *1.211 bitcoin* en unas *52.000 direcciones* en riesgo, y detectó #22 direcciones# Taproot vaciadas entre el *1 y el 10 de diciembre*."
+     4.55,
+     7.9,
+     "Salió a bolsa a *83 dólares* y hoy ronda los *120*:"
+    ],
+    [
+     7.95,
+     10.8,
+     "un *43% más*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 8.8,
+     "type": "pump",
+     "dur": 1.2
+    },
+    {
+     "at": 6.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 10.9,
+   "tag": "DESBLOQUEO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 400,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "headline",
+     "text": "POR FIN PUEDEN VENDER",
+     "size": 104,
+     "y": 800,
+     "at": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "LUNES 15 DIC",
+     "tone": "red",
+     "size": 100,
+     "y": 1110,
+     "at": 2.4,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     10.95,
+     14.75,
+     "Desde el *lunes 15*, los primeros inversores pueden *por fin vender*"
     ]
    ]
   },
   {
    "id": "s4",
-   "a": 26.12,
-   "tag": "PARCHE 2.6.0",
-   "mood": "green",
+   "a": 14.8,
+   "tag": "MÁS TRAMOS",
+   "mood": "red",
    "comps": [
     {
      "type": "icon",
-     "name": "shield",
-     "size": 380,
+     "name": "clock",
+     "size": 300,
      "y": 330,
      "at": 0.1,
      "enter": "pop",
-     "anim": "pulse"
+     "anim": "wiggle"
     },
     {
      "type": "stamp",
-     "text": "VERSIÓN 2.6.0",
-     "tone": "green",
-     "size": 130,
-     "y": 830,
-     "at": 1.4,
-     "rot": -4
+     "text": "5 ENE · +303 M",
+     "tone": "red",
+     "size": 96,
+     "y": 780,
+     "at": 2.2,
+     "rot": -3
     },
     {
-     "type": "card",
-     "text": "Arreglo del *12 de noviembre*",
-     "size": 58,
-     "y": 1090,
-     "at": 2.4,
-     "tone": "green"
+     "type": "stamp",
+     "text": "FEB · FLOAT x2+",
+     "tone": "gold",
+     "size": 96,
+     "y": 1060,
+     "at": 5.4,
+     "rot": 2
+    },
+    {
+     "type": "ticker",
+     "text": "NUEVO TRAMO 5 ENERO",
+     "tone": "red",
+     "y": 1290,
+     "at": 4.0
     }
    ],
    "segs": [
     [
-     26.12,
-     30.64,
-     "El arreglo llegó el *12 de noviembre*, con la *versión 2.6.0*."
+     14.85,
+     18.0,
+     "Y es solo el *primer tramo*:"
+    ],
+    [
+     18.05,
+     19.7,
+     "otros *303 millones* llegan el *5 de enero*"
+    ],
+    [
+     19.75,
+     22.4,
+     "y en febrero el *float* más que se *duplica*"
     ]
+   ],
+   "fx": [
+    {
+     "at": 18.3,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    },
+    {
+     "at": 20.3,
+     "type": "flash",
+     "color": "#FF4D5E",
+     "a": 0.25
+    }
    ]
   },
   {
    "id": "s5",
-   "a": 30.7,
-   "tag": "¿Y TÚ?",
+   "a": 22.45,
+   "tag": "NASDAQ-100",
+   "mood": "green",
    "comps": [
     {
-     "type": "icon",
-     "name": "question",
-     "size": 420,
-     "y": 330,
+     "type": "logo",
+     "src": "img/logos/anthropic.png",
+     "size": 300,
+     "y": 320,
      "at": 0.1,
-     "enter": "zoom",
-     "anim": "bob"
+     "enter": "pop"
     },
     {
      "type": "headline",
-     "text": "¿HAS ACTUALIZADO?",
-     "size": 110,
-     "y": 850,
-     "at": 0.9
+     "text": "ENTRA EN EL NASDAQ-100",
+     "size": 104,
+     "y": 740,
+     "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "21 DIC",
+     "tone": "green",
+     "size": 130,
+     "y": 1060,
+     "at": 2.6,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 220,
+     "y": 1230,
+     "at": 5.2,
+     "enter": "pop",
+     "anim": "bob"
     }
    ],
    "segs": [
     [
-     30.72,
-     33.92,
-     "¿Has *actualizado* tu Ledger? Cuéntamelo en *comentarios*."
+     22.5,
+     26.7,
+     "Pero ojo: el *21 de diciembre* entra en el *Nasdaq-100*,"
+    ],
+    [
+     26.75,
+     30.55,
+     "y los *fondos del índice* tendrán que *ajustar sus carteras*"
     ]
+   ],
+   "fx": [
+    {
+     "at": 24.3,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
    ]
   },
   {
    "id": "s6",
+   "a": 30.6,
+   "tag": "¿Y TÚ?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 400,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "headline",
+     "text": "¿VENTAS O COMPRAS?",
+     "size": 112,
+     "y": 830,
+     "at": 0.6
+    }
+   ],
+   "segs": [
+    [
+     30.65,
+     32.4,
+     "¿Lunes de *ventas* o de *compras*?"
+    ],
+    [
+     32.45,
+     33.9,
+     "Cuéntamelo en *comentarios*"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
    "a": 33.95,
    "tag": "4LPHA MARKETS",
    "tagTone": "g",
    "comps": [
     {
-     "type": "coin",
-     "sym": "btc",
-     "size": 320,
-     "y": 340,
+     "type": "icon",
+     "name": "up",
+     "size": 300,
+     "y": 330,
      "at": 0.1,
-     "mode": "float",
-     "enter": "pop"
+     "enter": "pop",
+     "anim": "bob"
     },
     {
      "type": "follow",
      "y": 760,
-     "at": 0.4,
-     "tapAt": 3.4
+     "at": 0.6,
+     "tapAt": 3.0
     },
     {
      "type": "disc",
      "y": 990,
-     "at": 0.8
+     "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1180,
+     "at": 3.4,
+     "rot": -2
     }
    ],
    "segs": [
     [
-     33.96,
-     39.44,
+     34.0,
+     39.35,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
    ],
    "fx": [
     {
-     "at": 2.0,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.05
-    },
-    {
-     "at": 4.2,
+     "at": 4.0,
      "type": "flash",
-     "color": "#34F5B0"
+     "color": "#34F5B0",
+     "a": 0.3
     }
    ]
   }
