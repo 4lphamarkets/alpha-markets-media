@@ -1,428 +1,282 @@
 {
- "audio": "tmp/voz.mp3",
- "tag": "MICRON · RECOMPRA",
+ "audio": "tmp/voz_w2.mp3",
+ "tag": "ORACLE · LUNES",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "MICRON · MU",
-   "mood": "green",
+   "tag": "ORACLE · LUNES",
    "comps": [
     {
      "type": "logo",
-     "src": "img/logos/micron.png",
+     "src": "img/logos/oracle.png",
      "size": 420,
-     "y": 300,
+     "y": 320,
      "at": 0.05,
-     "enter": "pop"
+     "enter": "zoom"
     },
     {
-     "type": "odo",
-     "value": "35.160",
-     "suffix": " M$",
-     "size": 170,
-     "y": 800,
-     "at": 0.3,
-     "color": "#34F5B0",
-     "label": "RECOMPRA AUTORIZADA"
-    },
-    {
-     "type": "pill",
-     "text": "DESDE EL MIÉRCOLES 9 DIC",
-     "y": 1030,
-     "at": 1.6
-    },
-    {
-     "type": "icon",
-     "name": "money",
-     "size": 180,
-     "x": 800,
-     "y": 1170,
-     "at": 3.0,
-     "enter": "drop"
-    },
-    {
-     "type": "icon",
-     "name": "rocket",
-     "size": 180,
-     "x": 300,
-     "y": 1170,
-     "at": 4.5,
-     "enter": "pop"
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.2,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.06
-    },
-    {
-     "at": 2.4,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.25
+     "type": "stamp",
+     "text": "SU EXAMEN MÁS DURO",
+     "tone": "gold",
+     "size": 96,
+     "y": 900,
+     "at": 1.0,
+     "rot": -3
     }
    ],
    "segs": [
     [
      0.15,
-     6.05,
-     "*Micron* podrá recomprar hasta *35.160 millones* de dólares en acciones desde este miércoles"
+     3.2,
+     "*Oracle* se juega el *lunes* su examen más duro:"
     ]
+   ],
+   "mood": "gold",
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 0.3,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    }
    ]
   },
   {
    "id": "s2",
-   "a": 6.1,
-   "tag": "LEY CHIPS",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "question",
-     "size": 300,
-     "y": 330,
-     "at": 0.1,
-     "enter": "slam"
-    },
-    {
-     "type": "icon",
-     "name": "lock",
-     "size": 300,
-     "x": 540,
-     "y": 330,
-     "at": 1.2,
-     "enter": "slam"
-    },
-    {
-     "type": "stamp",
-     "text": "LEY CHIPS",
-     "tone": "red",
-     "size": 130,
-     "y": 850,
-     "at": 1.8,
-     "rot": -4
-    }
-   ],
-   "fx": [
-    {
-     "at": 1.2,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 9
-    }
-   ],
-   "segs": [
-    [
-     6.25,
-     9.3,
-     "¿Por qué ahora? La ley #CHIPS# le ataba las manos"
-    ]
-   ]
-  },
-  {
-   "id": "s3",
-   "a": 9.35,
-   "tag": "CASI CERO",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "vs",
-     "a": {
-      "label": "AÑO FISCAL 2026",
-      "value": "650 M$",
-      "sub": "2,5 M de acciones",
-      "tone": "r"
-     },
-     "b": {
-      "label": "AÑO FISCAL 2025",
-      "value": "0",
-      "sub": "ni una acción",
-      "tone": "r"
-     },
-     "y": 380,
-     "at": 0.2,
-     "size": 100
-    },
-    {
-     "type": "stamp",
-     "text": "RECOMPRAS FRENADAS",
-     "tone": "red",
-     "size": 84,
-     "y": 900,
-     "at": 2.3,
-     "rot": -3
-    },
-    {
-     "type": "icon",
-     "name": "down",
-     "size": 200,
-     "x": 540,
-     "y": 1130,
-     "at": 3.8,
-     "enter": "drop"
-    }
-   ],
-   "fx": [
-    {
-     "at": 2.3,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 8
-    }
-   ],
-   "segs": [
-    [
-     9.38,
-     14.4,
-     "Último año fiscal: solo *650 millones*. El anterior, #cero#"
-    ]
-   ]
-  },
-  {
-   "id": "s4",
-   "a": 14.45,
-   "tag": "MIÉ 9 DIC",
-   "mood": "green",
+   "a": 3.3,
+   "tag": "RESULTADOS",
    "comps": [
     {
      "type": "icon",
      "name": "clock",
-     "size": 340,
+     "size": 360,
      "y": 330,
      "at": 0.1,
-     "enter": "pop"
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "headline",
+     "text": "TRAS EL CIERRE",
+     "size": 120,
+     "y": 800,
+     "at": 0.6
     },
     {
      "type": "stamp",
-     "text": "MIÉRCOLES 9 DIC",
-     "tone": "green",
-     "size": 100,
+     "text": "LUNES 14 DIC",
+     "tone": "red",
+     "size": 96,
+     "y": 1090,
+     "at": 1.9,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     3.35,
+     6.85,
+     "presenta resultados justo *después del cierre* de Wall Street"
+    ]
+   ],
+   "mood": "red"
+  },
+  {
+   "id": "s3",
+   "a": 6.9,
+   "tag": "CAJA",
+   "comps": [
+    {
+     "type": "rain",
+     "sym": "usd",
+     "n": 18,
+     "at": 0.2,
+     "spread": 3,
+     "dir": "down"
+    },
+    {
+     "type": "odo",
+     "value": "5.000",
+     "prefix": "-$",
+     "suffix": "M",
+     "size": 200,
+     "y": 330,
+     "at": 0.3,
+     "color": "#FF4D5E",
+     "label": "DE CAJA QUEMADA"
+    },
+    {
+     "type": "icon",
+     "name": "fire",
+     "size": 300,
      "y": 820,
-     "at": 0.9,
+     "at": 3.0,
+     "enter": "slam",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "CAJA NEGATIVA",
+     "tone": "red",
+     "size": 100,
+     "y": 1120,
+     "at": 4.2,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     6.95,
+     10.6,
+     "El trimestre pasado quemó *5.000 millones* de dólares de caja,"
+    ],
+    [
+     10.65,
+     14.8,
+     "y aun así sigue construyendo centros de datos de *IA*"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 4.0,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 14.85,
+   "tag": "3 CLAVES",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "1 · CRECIMIENTO NUBE",
+     "tone": "green",
+     "size": 84,
+     "y": 380,
+     "at": 1.9,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "2 · GASTO",
+     "tone": "gold",
+     "size": 100,
+     "y": 680,
+     "at": 3.5,
      "rot": 2
     },
     {
      "type": "stamp",
-     "text": "FIN DE LÍMITES",
-     "tone": "gold",
-     "size": 84,
-     "y": 1080,
-     "at": 1.8,
-     "rot": -3
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.2,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.3
+     "text": "3 · FINANCIACIÓN",
+     "tone": "red",
+     "size": 100,
+     "y": 980,
+     "at": 5.2,
+     "rot": -2
     },
     {
-     "at": 1.8,
-     "type": "pump",
-     "dur": 1.0
+     "type": "icon",
+     "name": "eye",
+     "size": 280,
+     "y": 1180,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
     }
    ],
    "segs": [
     [
-     14.5,
-     17.3,
-     "El *miércoles 9 de diciembre* se acaban esos límites"
+     14.9,
+     17.0,
+     "Los inversores miran *tres cosas*:"
+    ],
+    [
+     17.05,
+     18.7,
+     "cuánto crece su *nube*,"
+    ],
+    [
+     18.75,
+     20.1,
+     "cuánto *gasta*"
+    ],
+    [
+     20.15,
+     21.3,
+     "y cómo lo *financia*"
     ]
-   ]
+   ],
+   "mood": "gold"
   },
   {
    "id": "s5",
-   "a": 17.35,
-   "tag": "MU -31%",
-   "mood": "red",
+   "a": 21.3,
+   "tag": "NVIDIA AVISA",
    "comps": [
     {
-     "type": "odo",
-     "value": "-31",
-     "suffix": "%",
-     "size": 230,
-     "y": 330,
-     "at": 0.2,
-     "color": "#ff4d5a",
-     "label": "ACCIÓN VS CIERRE 30 SEP"
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 380,
+     "y": 320,
+     "at": 0.05,
+     "enter": "zoom"
     },
     {
-     "type": "candles",
-     "trend": "crash",
-     "style": "candles",
-     "title": "MICRON · DESDE 30 SEP",
-     "h": 380,
-     "w": 900,
-     "y": 780,
-     "at": 0.9,
-     "dur": 3.0,
-     "price0": 1065,
-     "price1": 731.58
+     "type": "icon",
+     "name": "warning",
+     "size": 260,
+     "y": 800,
+     "at": 2.6,
+     "enter": "slam",
+     "anim": "pulse"
     },
     {
-     "type": "pill",
-     "text": "CIERRE 1 DIC: 731,58 $",
-     "y": 1250,
-     "at": 2.6
-    }
-   ],
-   "fx": [
-    {
-     "at": 1.2,
-     "type": "shake",
-     "dur": 0.5,
-     "amp": 10
-    },
-    {
-     "at": 1.2,
-     "type": "flash",
-     "color": "#ff4d5a",
-     "a": 0.3
+     "type": "stamp",
+     "text": "SOCIOS SIN FINANCIACIÓN",
+     "tone": "red",
+     "size": 84,
+     "y": 1120,
+     "at": 3.8,
+     "rot": -3
     }
    ],
    "segs": [
     [
-     17.38,
-     21.45,
-     "Y llega con la acción un #31%# por debajo de septiembre"
+     21.35,
+     24.3,
+     "Y esta semana *Nvidia* avisó de que sus *socios* luchan"
+    ],
+    [
+     24.35,
+     27.05,
+     "por conseguir *financiación* para esos proyectos"
     ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 2.7,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
    ]
   },
   {
    "id": "s6",
-   "a": 21.5,
-   "tag": "MARK MURPHY · CFO",
-   "mood": "green",
-   "comps": [
-    {
-     "type": "coin",
-     "sym": "usd",
-     "size": 260,
-     "y": 330,
-     "at": 0.1,
-     "mode": "float",
-     "enter": "pop"
-    },
-    {
-     "type": "stamp",
-     "text": "MARK MURPHY · CFO",
-     "tone": "gold",
-     "size": 84,
-     "y": 820,
-     "at": 0.8,
-     "rot": -3
-    },
-    {
-     "type": "ticker",
-     "text": "DEVOLVER TODO EL EXCESO DE CAJA",
-     "tone": "g",
-     "y": 1060,
-     "at": 2.6
-    },
-    {
-     "type": "icon",
-     "name": "bank",
-     "size": 180,
-     "x": 540,
-     "y": 1170,
-     "at": 4.0,
-     "enter": "pop"
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.2,
-     "type": "flash",
-     "color": "#FFC93C",
-     "a": 0.3
-    },
-    {
-     "at": 2.6,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.05
-    }
-   ],
-   "segs": [
-    [
-     21.55,
-     26.9,
-     "Su *CFO*, Mark Murphy, quiere devolver *todo el exceso de caja*"
-    ]
-   ]
-  },
-  {
-   "id": "s7",
-   "a": 26.95,
-   "tag": "PERO OJO",
-   "mood": "",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "warning",
-     "size": 300,
-     "y": 330,
-     "at": 0.1,
-     "enter": "slam"
-    },
-    {
-     "type": "stamp",
-     "text": "AUTORIZACIÓN ≠ OBLIGACIÓN",
-     "tone": "red",
-     "size": 74,
-     "y": 780,
-     "at": 1.0,
-     "rot": -3
-    },
-    {
-     "type": "ticker",
-     "text": "NO TIENE QUE GASTARLO TODO",
-     "tone": "r",
-     "y": 1060,
-     "at": 2.6
-    },
-    {
-     "type": "icon",
-     "name": "scales",
-     "size": 180,
-     "x": 540,
-     "y": 1170,
-     "at": 3.8,
-     "enter": "pop"
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.2,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.06
-    },
-    {
-     "at": 1.0,
-     "type": "flash",
-     "color": "#ff4d5a",
-     "a": 0.25
-    }
-   ],
-   "segs": [
-    [
-     27.0,
-     32.05,
-     "Ojo: es una *autorización*, no una obligación. No tiene que gastarlo todo"
-    ]
-   ]
-  },
-  {
-   "id": "s8",
-   "a": 32.1,
-   "tag": "¿Y AHORA?",
-   "mood": "",
+   "a": 27.1,
+   "tag": "¿BURBUJA?",
    "comps": [
     {
      "type": "icon",
@@ -430,74 +284,90 @@
      "size": 340,
      "y": 330,
      "at": 0.1,
-     "enter": "slam"
+     "enter": "pop",
+     "anim": "wiggle"
     },
     {
-     "type": "stamp",
-     "text": "¿SUELO O RUIDO?",
-     "tone": "gold",
-     "size": 100,
-     "y": 850,
-     "at": 0.9,
-     "rot": -3
-    }
-   ],
-   "fx": [
+     "type": "headline",
+     "text": "¿BURBUJA DE LA IA?",
+     "size": 120,
+     "y": 800,
+     "at": 0.5
+    },
     {
-     "at": 0.9,
-     "type": "flash",
-     "color": "#FFC93C",
-     "a": 0.3
+     "type": "logo",
+     "src": "img/logos/oracle.png",
+     "size": 260,
+     "y": 1080,
+     "at": 2.2,
+     "enter": "pop"
     }
    ],
    "segs": [
     [
-     32.15,
-     34.6,
-     "¿Será el *suelo* de la acción o solo #ruido#?"
+     27.15,
+     30.3,
+     "¿Es *Oracle* el termómetro de la *burbuja de la IA*?"
+    ],
+    [
+     30.35,
+     31.8,
+     "Cuéntamelo en *comentarios*"
     ]
-   ]
+   ],
+   "mood": "red"
   },
   {
-   "id": "s9",
-   "a": 34.65,
+   "id": "s7",
+   "a": 31.85,
    "tag": "4LPHA MARKETS",
-   "tagTone": "g",
-   "mood": "",
    "comps": [
     {
+     "type": "icon",
+     "name": "up",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
      "type": "follow",
-     "y": 560,
-     "at": 0.4,
+     "y": 760,
+     "at": 0.6,
      "tapAt": 3.0
     },
     {
      "type": "disc",
-     "y": 800,
-     "at": 1.0
-    }
-   ],
-   "fx": [
-    {
-     "at": 1.5,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.2
+     "y": 990,
+     "at": 1.2
     },
     {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1180,
      "at": 3.4,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.05
+     "rot": -2
     }
    ],
    "segs": [
     [
-     34.68,
-     39.4,
+     31.9,
+     37.3,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
-   ]
+   ],
+   "fx": [
+    {
+     "at": 4.0,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
   }
  ]
 }
