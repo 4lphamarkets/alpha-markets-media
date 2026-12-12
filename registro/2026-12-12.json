@@ -9,6 +9,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (estilo noticia, pub 10:00, Metricool 464952481): 'WALL STREET SEMANA NEGRA' cierre semanal 11-dic: S&P 500 7.066,17 (-3,16% semana, +0,28% día), Nasdaq 23.587,96 (-2,48%, +1,09%), Dow 48.993,88 (-3,48%, -0,31%). Fuentes: CEOeconomy NYSE close 11-dic 17:30 ET (cifras); titulares coincidentes Motley Fool 11-dic, MLQ, CNBC. Descartadas por ya cubiertas: Oracle, Micron, Anthropic lock-up, Lutnick."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W2 (pub 12:00 IG Reel + YT Short, Metricool id 465034155): 'Oracle se juega el lunes su examen más duro' (resultados lun 14-dic tras el cierre). Reparto 75/25: acciones. Hechos: Oracle informa lun 14-dic tras el cierre (Investing.com stocks to watch, Morningstar, Earnings Whispers 8-dic); caja libre -5.000 M$ trimestre pasado (Investing.com + Earnings Whispers); Nvidia avisó jue 10-dic de que socios luchan por financiación de centros de datos IA (Reuters 10-dic; etf.net). Omitido: RPO (664 vs 638 M M$ discrepante), consenso EPS/ingresos y -42% (fuente única), Micron (fuente única). Audio 37,2 s, 309 créditos (~40.000 restantes). Vídeo 38,4 s. Portada subida nº5 (diagonal ¿HAY BURBUJA?, distinta de la nº1 del W1). 7 portadas en carpeta Escritorio 2026_12_12_oracle_lunes_resultados_ia_financiacion. Avisos de retención menores (gancho sin cifra en 1ª frase)."
   }
  },
  "noticias": [
@@ -21,6 +25,11 @@
    "titular": "Wall Street cierra semana negra: S&P -3,16%",
    "hora_pub": "10:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Oracle se juega el lunes su examen: resultados tras el cierre",
+   "hora_pub": "12:00",
+   "tipo": "video"
   }
  ]
 }
