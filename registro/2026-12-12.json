@@ -25,6 +25,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 3 (estilo gigante, cripto; pub 18:00, Metricool 465339342): 'BITCOIN 9 SEMANAS EN ROJO'. Hechos: 9 semanas seguidas de caída; apertura semanal 46.390$ y BTC ~47.550$ sáb 12-dic 07:44 UTC (Cryptoticker 12-12, basado en Coinbase); CoinDesk 11-12 también cuenta nueve; Digital Today 7-12 (novena caída, -22,6% semana, vía The Defiant); Fear&Greed 7/100 (Cryptoticker/alternative.me); cierre semanal domingo 00:00 UTC. Omitido: 'récord' de 10 semanas (fuente única). Reparto: historia 3 cripto (2 de 3 de bolsa cumplido)."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Historia 'Cripto hoy' (pub 22:00, Metricool 465575408). Precios CMC leídos 21:34 Madrid: BTC $47,803 +2.69%, ETH $1,464 +1.70%, HYPE $59.47 +1.28%, SOL $57.57 +2.72%, BNB $450.24 +1.80%, LIT $1.97 +7.74%, Fear&Greed 5. Historia de bolsa omitida: sábado, mercado cerrado."
   }
  },
  "noticias": [
@@ -56,6 +60,11 @@
   {
    "titular": "Bitcoin: 9 semanas seguidas en rojo; cierre semanal el domingo",
    "hora_pub": "18:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Cripto hoy (precios)",
+   "hora_pub": "22:00",
    "tipo": "historia"
   }
  ]
