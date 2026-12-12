@@ -2,74 +2,86 @@ MONTAR · video · modo dinamico
 
 [1] Comprobar entorno
 == ENTORNO ==
-  ✔ todo correcto
+  ! AVISO : sherpa-onnx no instalado (solo hace falta para transcribir con scripts/transcribir.py: pip install sherpa-onnx)
+  ✔ sin errores (revisa los avisos)
     (0.5 s)
 
 [2] Preparar timeline (prep_dinamico.py)
-timeline.json OK · fin 35.8333 · 6 escenas · 21 subtítulos
+timeline.json OK · fin 40.5667 · 6 escenas · 23 subtítulos
     (0.3 s)
 
 [3] Validar timeline
-== TIMELINE (dinamico) · 6 escenas · 21 subtítulos · 35.8 s ==
-  ! AVISO : escena s4: 3.9 s sin pieza nueva entre 3.4 y 7.3 s (máx. ~3 s); añade un sticker/sello/flash
+== TIMELINE (dinamico) · 6 escenas · 23 subtítulos · 40.6 s ==
+  ! AVISO : escena s3: 4.5 s sin pieza nueva entre 6.3 y 10.8 s (máx. ~3 s); añade un sticker/sello/flash
+  ! AVISO : escena s6: 5.8 s sin pieza nueva entre 0.8 y 6.6 s (máx. ~3 s); añade un sticker/sello/flash
   ✔ sin errores (revisa los avisos)
     (0.0 s)
 
-[4] Generar index.html
+[4] Revisar gancho y retención (v33)
+== RETENCIÓN Y GANCHO ==
+  ✔ gancho y ritmo correctos
+    (0.0 s)
+
+[5] Generar index.html
 index.html ok · template_dinamico.html
     (0.0 s)
 
-[5] Fotogramas de revisión (12)
-    (6.8 s)
+[6] Fotogramas de revisión (12)
+    (7.9 s)
     hoja de contacto: out/hoja_contacto.jpg  (ábrela y busca texto cortado, solapes o piezas fuera de la zona segura)
 
-[6] Render del vídeo (PNG sin pérdida → H.264 CRF 12)
-workers: 4 · 35.83 s · 1075 fotogramas
-  render 0 %  (1/1075 fotogramas)
-  render 10 %  (108/1075 fotogramas)
-  render 20 %  (215/1075 fotogramas)
-  render 30 %  (323/1075 fotogramas)
-  render 40 %  (430/1075 fotogramas)
-  render 50 %  (538/1075 fotogramas)
-  render 60 %  (645/1075 fotogramas)
-  render 70 %  (753/1075 fotogramas)
-  render 80 %  (860/1075 fotogramas)
-  render 90 %  (968/1075 fotogramas)
-  render 100 %  (1075/1075 fotogramas)
-listo tmp/video.mp4 1075 frames
-    (283.3 s)
+[7] Render del vídeo (PNG sin pérdida → H.264 CRF 12)
+workers: 4 · 40.57 s · 1217 fotogramas
+  render 0 %  (1/1217 fotogramas)
+  render 10 %  (122/1217 fotogramas)
+  render 20 %  (244/1217 fotogramas)
+  render 30 %  (366/1217 fotogramas)
+  render 40 %  (487/1217 fotogramas)
+  render 50 %  (609/1217 fotogramas)
+  render 60 %  (731/1217 fotogramas)
+  render 70 %  (852/1217 fotogramas)
+  render 80 %  (974/1217 fotogramas)
+  render 90 %  (1096/1217 fotogramas)
+  render 100 %  (1217/1217 fotogramas)
+listo tmp/video.mp4 1217 frames
+    (348.7 s)
 
 (insertos.json vacío: sin insertos; recuerda que cada vídeo lleva 1-2 momentos dibujados, ver LEEME)
 
-[7] Eventos de sonido
-72 eventos
-    (1.2 s)
+[8] Eventos de sonido
+76 eventos
+    (1.1 s)
 
-[8] Efectos de sonido
-control de saturación: 64 efectos pedidos -> 23 se conservan (tope 43)
-ok 23 sonidos colocados
-    (1.2 s)
+[9] Efectos de sonido
+control de saturación: 60 efectos pedidos -> 30 se conservan (tope 48)
+ok 30 sonidos colocados
+    (0.2 s)
 
-[9] Mezcla final (voz + efectos, -16 LUFS)
-medido: -17.7 LUFS, pico -3.8 dBTP → objetivo -16 LUFS
+[10] Mezcla final (voz + efectos, -16 LUFS)
+medido: -17.8 LUFS, pico -3.9 dBTP → objetivo -16 LUFS
 exportado out/video_final.mp4
-    (4.4 s)
+    (5.3 s)
 
-[10] Control de calidad
-QA video_final.mp4: 1080x1920 · 30 fps · duración 35.8 s · -16.0 LUFS
+[11] Control de calidad
+QA video_final.mp4: 1080x1920 · 30 fps · duración 40.6 s · -16.0 LUFS
   ✔ listo para entregar
-    (2.1 s)
+    (2.4 s)
 
-✔ TERMINADO en 300 s
+✔ TERMINADO en 367 s
       0.5 s  Comprobar entorno
       0.3 s  Preparar timeline (prep_dinamico.py)
       0.0 s  Validar timeline
+      0.0 s  Revisar gancho y retención (v33)
       0.0 s  Generar index.html
-      6.8 s  Fotogramas de revisión (12)
-    283.3 s  Render del vídeo (PNG sin pérdida → H.264 CRF 12)
-      1.2 s  Eventos de sonido
-      1.2 s  Efectos de sonido
-      4.4 s  Mezcla final (voz + efectos, -16 LUFS)
-      2.1 s  Control de calidad
+      7.9 s  Fotogramas de revisión (12)
+    348.7 s  Render del vídeo (PNG sin pérdida → H.264 CRF 12)
+      1.1 s  Eventos de sonido
+      0.2 s  Efectos de sonido
+      5.3 s  Mezcla final (voz + efectos, -16 LUFS)
+      2.4 s  Control de calidad
 
 Siguiente paso: escribir entrega.json y  python scripts/entrega.py out/video_final.mp4
+
+real	6m6.778s
+user	7m37.535s
+sys	0m16.797s
