@@ -13,6 +13,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Vídeo W2 (pub 12:00 IG Reel + YT Short, Metricool id 465034155): 'Oracle se juega el lunes su examen más duro' (resultados lun 14-dic tras el cierre). Reparto 75/25: acciones. Hechos: Oracle informa lun 14-dic tras el cierre (Investing.com stocks to watch, Morningstar, Earnings Whispers 8-dic); caja libre -5.000 M$ trimestre pasado (Investing.com + Earnings Whispers); Nvidia avisó jue 10-dic de que socios luchan por financiación de centros de datos IA (Reuters 10-dic; etf.net). Omitido: RPO (664 vs 638 M M$ discrepante), consenso EPS/ingresos y -42% (fuente única), Micron (fuente única). Audio 37,2 s, 309 créditos (~40.000 restantes). Vídeo 38,4 s. Portada subida nº5 (diagonal ¿HAY BURBUJA?, distinta de la nº1 del W1). 7 portadas en carpeta Escritorio 2026_12_12_oracle_lunes_resultados_ia_financiacion. Avisos de retención menores (gancho sin cifra en 1ª frase)."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (estilo tweet con logo Adobe, pub 14:00, Metricool 465120857): 'ADOBE PREVÉ MENOS DE LO ESPERADO'. Hechos: 4T FY26 ingresos 6.870M$ vs 6.830M$ esperado (Finviz 10-dic, Stocktwits 9-dic); guía FY27 ~28.000M$ vs ~29.000M$ consenso (ambas); acción -5,7% el 9-dic (Finviz; Stocktwits ~-6%). Omitido: ARR +3% vs 8,2% y -41% YTD (fuente única), caída after-hours (discrepante). Noticia de hace 3 días (sin noticia más fresca verificada en 2 fuentes; pasa filtro de actualidad solo por ser tema de la semana). Bolsa (reparto 2 de 3)."
   }
  },
  "noticias": [
@@ -30,6 +34,11 @@
    "titular": "Oracle se juega el lunes su examen: resultados tras el cierre",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Adobe prevé ingresos FY27 ~28.000M$ vs ~29.000M$ esperados",
+   "hora_pub": "14:00",
+   "tipo": "historia"
   }
  ]
 }
