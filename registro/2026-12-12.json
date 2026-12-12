@@ -21,6 +21,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Vídeo W3 (pub 18:30 IG Reel + YT Short, Metricool id 465238184): 'Anthropic: 303 M de acciones se pueden vender el lunes 15-dic'. Reparto: acciones (W1 cripto, W2 y W3 acciones). Hechos: desbloqueo 303 M acciones (174 M A + 129 M N) el 15-dic, otros 303 M el 5-ene, float 'más que se duplica en febrero' (Motley Fool 27-nov; Crypto Briefing 27-nov; NAI500 10-dic); IPO 83$ (Fool, Crypto Briefing), ANT ~119-122$ el 11-dic (+43% sobre IPO según NAI500); entrada Nasdaq-100 el 21-dic por Fast Entry (Yahoo Finance 3-4 dic; titulares CNBC/Startup Fortune). Omitido: valor en $ del desbloqueo (cifra de 26,9 mM$ con precio antiguo) y precio exacto (fuentes 119,18 vs 121,64). Audio 39,2 s, 298 créditos (~39.700 restantes). Vídeo 40,4 s. Portada subida nº1 (logo Anthropic grande, distinta de la nº5 del W2). 7 portadas en Escritorio carpeta 2026_12_12_anthropic_desbloqueo_303m_lunes_nasdaq100. Avisos: portadas 3 y 5 con texto algo cortado/solapado (no subidas). Tema ya cubierto en una historia de 10-dic; aquí es ángulo del lunes."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 (estilo gigante, cripto; pub 18:00, Metricool 465339342): 'BITCOIN 9 SEMANAS EN ROJO'. Hechos: 9 semanas seguidas de caída; apertura semanal 46.390$ y BTC ~47.550$ sáb 12-dic 07:44 UTC (Cryptoticker 12-12, basado en Coinbase); CoinDesk 11-12 también cuenta nueve; Digital Today 7-12 (novena caída, -22,6% semana, vía The Defiant); Fear&Greed 7/100 (Cryptoticker/alternative.me); cierre semanal domingo 00:00 UTC. Omitido: 'récord' de 10 semanas (fuente única). Reparto: historia 3 cripto (2 de 3 de bolsa cumplido)."
   }
  },
  "noticias": [
@@ -48,6 +52,11 @@
    "titular": "Anthropic: 303 M de acciones se pueden vender el lunes 15-dic; 21-dic entra en Nasdaq-100",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Bitcoin: 9 semanas seguidas en rojo; cierre semanal el domingo",
+   "hora_pub": "18:00",
+   "tipo": "historia"
   }
  ]
 }
