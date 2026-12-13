@@ -25,6 +25,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 3 BTC 15 MIN (velas 9 h, ref 09:00: $48,631 -> $47,842, -1.62%), pub 18:00, Metricool 466399225. Datos CoinMarketCap leídos 17:14 Madrid. Elegida en vez de noticia cripto porque no se pudo verificar ninguna noticia cripto fresca con 2 fuentes (resultados de búsqueda sin fecha/obsoletos; CFX hard fork y Hylo sin confirmar). Estilo velas."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Historia precios 'Cripto hoy' (pub 22:00, Metricool 466662377). Datos CoinMarketCap 21:16 Madrid: BTC $47,864 +0.23%, ETH $1,473 +0.66%, HYPE $61.58 +3.80%, SOL $57.71 +0.20%, BNB $449.40 -0.14%, LIT $2.12 +7.73%, F&G 6 (miedo extremo). Domingo: sin Wall Street hoy."
   }
  },
  "noticias": [
@@ -57,6 +61,11 @@
    "titular": "BITCOIN 15 MIN: BTC baja 1.62% desde las 09:00",
    "hora_pub": "18:00",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Cripto hoy (precios)",
+   "hora_pub": "22:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
