@@ -21,6 +21,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Vídeo W3 (pub 18:30 IG Reel + YT Short, Metricool id 466285202): 'Oracle reporta mañana con la acción un 61 % bajo su máximo'. Reparto 75/25: W1 acciones, W2 cripto, W3 acciones. Hechos: resultados lun 14-dic tras el cierre (Investing.com/Chip Dispatch/Invezz); ORCL cerró vie 11 a 97,18$, ~61% bajo máx. 250,25$ del 1-jun (Chip Dispatch, rickorford; cálculo propio 97,18/250,25); opciones ~15% (CNBC/Cboe vía Chip Dispatch; rango 13-16,8%); deuda ~125,3 mM$ a 31-ago (rickorford + Invezz); CDS récord 4-dic (385-388 pb, dos fuentes); ingresos esperados 21,3 mM$ (3 fuentes). Omitido BPA (1,89 vs 1,53 discrepan). Aviso: ya hubo un vídeo de Oracle el 12-dic (otro ángulo: caja libre); este usa deuda/CDS/opciones. Título YT dice 'cae un 61 %' (mejorable: es 61 % bajo máximo, no caída diaria). S&P -3,16% semana (7.066,17; 9,63% bajo máx.) descartado como vídeo por falta de protagonista. Audio 41,4 s, 355 créditos (~38.340 restantes). Vídeo 42,6 s (--max 45). Portada subida nº4 (alerta roja; distinta de BTC verde y editorial anteriores). Carpeta + 7 portadas en Escritorio 2026_12_13_oracle_lunes_61_por_ciento_deuda_opciones."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 BTC 15 MIN (velas 9 h, ref 09:00: $48,631 -> $47,842, -1.62%), pub 18:00, Metricool 466399225. Datos CoinMarketCap leídos 17:14 Madrid. Elegida en vez de noticia cripto porque no se pudo verificar ninguna noticia cripto fresca con 2 fuentes (resultados de búsqueda sin fecha/obsoletos; CFX hard fork y Hylo sin confirmar). Estilo velas."
   }
  },
  "noticias": [
@@ -48,6 +52,14 @@
    "titular": "Oracle reporta lun 14 con acción 61% bajo máximo, deuda 125.000 M$",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "BITCOIN 15 MIN: BTC baja 1.62% desde las 09:00",
+   "hora_pub": "18:00",
+   "tipo": "btc15m"
   }
- ]
+ ],
+ "btc15m": {
+  "tarde": "17:00"
+ }
 }
