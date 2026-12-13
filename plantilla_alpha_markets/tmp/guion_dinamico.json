@@ -1,411 +1,378 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "ANTHROPIC · LUNES",
+ "tag": "ETF BITCOIN",
  "scenes": [
   {
    "id": "s1",
    "a": 0,
-   "tag": "ANTHROPIC · LUNES",
-   "mood": "red",
+   "tag": "ETF BITCOIN",
+   "mood": "green",
    "comps": [
     {
-     "type": "logo",
-     "src": "img/logos/anthropic.png",
-     "size": 400,
-     "y": 320,
-     "at": 0.05,
-     "enter": "zoom"
-    },
-    {
-     "type": "odo",
-     "value": "303",
-     "suffix": " M",
-     "size": 190,
-     "y": 860,
-     "at": 0.2,
-     "color": "#FF4D5E",
-     "label": "ACCIONES SE DESBLOQUEAN"
-    },
-    {
      "type": "rain",
-     "sym": "usd",
-     "n": 16,
-     "at": 1.4,
-     "spread": 3,
-     "dir": "down"
+     "sym": "btc",
+     "n": 24,
+     "at": 0.3,
+     "spread": 3
     },
     {
-     "type": "stamp",
-     "text": "DESBLOQUEO",
-     "tone": "red",
+     "type": "coin",
+     "sym": "btc",
+     "size": 430,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom",
+     "mode": "spin"
+    },
+    {
+     "type": "headline",
+     "text": "¿COMPRAN LOS GRANDES?",
      "size": 110,
-     "y": 1130,
-     "at": 2.8,
-     "rot": -4
+     "y": 830,
+     "at": 0.5
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 260,
+     "x": 820,
+     "y": 380,
+     "at": 1.6,
+     "enter": "slam"
     }
    ],
    "segs": [
     [
      0.1,
-     4.45,
-     "Este *lunes* se pueden vender *303 millones* de acciones de *Anthropic*"
+     2.8,
+     "¿Entran por fin los *grandes* a comprar *bitcoin*?"
     ]
-   ],
-   "fx": [
-    {
-     "at": 0.2,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
-    },
-    {
-     "at": 0.3,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.25
-    },
-    {
-     "at": 2.9,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 10
-    }
    ]
   },
   {
    "id": "s2",
-   "a": 4.5,
-   "tag": "IPO",
-   "mood": "green",
+   "a": 2.85,
+   "tag": "ETF EEUU",
    "comps": [
     {
-     "type": "vs",
-     "a": {
-      "label": "SALIDA A BOLSA",
-      "value": "83 $",
-      "sub": "PRECIO IPO",
-      "tone": "white"
-     },
-     "b": {
-      "label": "HOY RONDA",
-      "value": "~120 $",
-      "sub": "+43%",
-      "tone": "green"
-     },
+     "type": "icon",
+     "name": "bank",
+     "size": 330,
+     "x": 300,
      "y": 330,
-     "at": 0.2,
-     "size": 100
+     "at": 0.1,
+     "enter": "left"
     },
     {
-     "type": "candles",
-     "trend": "pump",
-     "style": "area",
-     "title": "ANT · DESDE LA IPO",
-     "price0": 83,
-     "price1": 120,
-     "n": 24,
-     "dur": 3.0,
-     "h": 420,
-     "w": 900,
-     "y": 900,
-     "at": 1.6
+     "type": "odo",
+     "value": "6",
+     "suffix": " SEMANAS",
+     "size": 150,
+     "x": 720,
+     "y": 400,
+     "at": 0.3,
+     "color": "#FF4D5E"
+    },
+    {
+     "type": "odo",
+     "value": "571",
+     "prefix": "+$",
+     "suffix": "M",
+     "size": 230,
+     "y": 780,
+     "at": 2.2,
+     "color": "#34F5B0",
+     "label": "ENTRADAS EN LA SEMANA"
     },
     {
      "type": "stamp",
-     "text": "+43% SOBRE LA IPO",
+     "text": "FIN DE LA RACHA",
      "tone": "green",
-     "size": 84,
-     "y": 1300,
-     "at": 3.2,
-     "rot": -3
+     "size": 100,
+     "y": 1120,
+     "at": 4.6,
+     "rot": -4
+    }
+   ],
+   "fx": [
+    {
+     "at": 2.2,
+     "type": "pump",
+     "dur": 1.0
     }
    ],
    "segs": [
     [
-     4.55,
-     7.9,
-     "Salió a bolsa a *83 dólares* y hoy ronda los *120*:"
-    ],
-    [
-     7.95,
-     10.8,
-     "un *43% más*"
+     2.9,
+     10.1,
+     "Los *ETF de EEUU* cortan *seis semanas* seguidas de salidas con *571 millones* de dólares de entradas"
     ]
-   ],
-   "fx": [
-    {
-     "at": 8.8,
-     "type": "pump",
-     "dur": 1.2
-    },
-    {
-     "at": 6.2,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
-    }
    ]
   },
   {
    "id": "s3",
-   "a": 10.9,
-   "tag": "DESBLOQUEO",
+   "a": 10.2,
+   "tag": "DICIEMBRE",
    "mood": "red",
    "comps": [
     {
      "type": "icon",
-     "name": "lock",
-     "size": 400,
+     "name": "warning",
+     "size": 340,
+     "x": 300,
      "y": 330,
      "at": 0.1,
-     "enter": "pop",
+     "enter": "slam",
      "anim": "wiggle"
     },
     {
-     "type": "headline",
-     "text": "POR FIN PUEDEN VENDER",
-     "size": 104,
-     "y": 800,
-     "at": 1.4
+     "type": "candles",
+     "trend": "down",
+     "style": "area",
+     "h": 520,
+     "y": 700,
+     "at": 0.5,
+     "dur": 3.5,
+     "title": "ETF BTC · SALIDAS",
+     "w": 920
+    },
+    {
+     "type": "odo",
+     "value": "800",
+     "prefix": "-$",
+     "suffix": "M",
+     "size": 190,
+     "x": 720,
+     "y": 380,
+     "at": 1.0,
+     "color": "#FF4D5E",
+     "label": "SALIDAS EN DICIEMBRE"
     },
     {
      "type": "stamp",
-     "text": "LUNES 15 DIC",
+     "text": "SIGUE EN ROJO",
      "tone": "red",
      "size": 100,
-     "y": 1110,
-     "at": 2.4,
+     "y": 1240,
+     "at": 3.4,
      "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 8
     }
    ],
    "segs": [
     [
-     10.95,
-     14.75,
-     "Desde el *lunes 15*, los primeros inversores pueden *por fin vender*"
+     10.2,
+     15.4,
+     "Pero ojo: lo que va de *diciembre* sigue #en rojo#, con unos *800 millones* de salidas"
     ]
    ]
   },
   {
    "id": "s4",
-   "a": 14.8,
-   "tag": "MÁS TRAMOS",
-   "mood": "red",
+   "a": 15.45,
+   "tag": "BALLENAS",
    "comps": [
     {
      "type": "icon",
-     "name": "clock",
-     "size": 300,
+     "name": "eye",
+     "size": 380,
+     "x": 300,
      "y": 330,
      "at": 0.1,
-     "enter": "pop",
-     "anim": "wiggle"
+     "enter": "zoom",
+     "anim": "pulse"
+    },
+    {
+     "type": "odo",
+     "value": "40.000",
+     "suffix": " BTC",
+     "size": 140,
+     "y": 330,
+     "x": 690,
+     "at": 1.0,
+     "color": "#fff"
+    },
+    {
+     "type": "rain",
+     "sym": "btc",
+     "n": 16,
+     "at": 2.0,
+     "dir": "down",
+     "spread": 3,
+     "floor": 1300
+    },
+    {
+     "type": "odo",
+     "value": "2.000",
+     "prefix": "≈$",
+     "suffix": "M",
+     "size": 190,
+     "y": 860,
+     "at": 4.2,
+     "color": "#FFC93C",
+     "label": "SEGÚN ALI MARTINEZ"
     },
     {
      "type": "stamp",
-     "text": "5 ENE · +303 M",
-     "tone": "red",
-     "size": 96,
-     "y": 780,
-     "at": 2.2,
-     "rot": -3
-    },
-    {
-     "type": "stamp",
-     "text": "FEB · FLOAT x2+",
+     "text": "BALLENAS EN MOVIMIENTO",
      "tone": "gold",
-     "size": 96,
-     "y": 1060,
-     "at": 5.4,
-     "rot": 2
-    },
+     "size": 84,
+     "y": 1180,
+     "at": 6.0,
+     "rot": -3
+    }
+   ],
+   "fx": [
     {
-     "type": "ticker",
-     "text": "NUEVO TRAMO 5 ENERO",
-     "tone": "red",
-     "y": 1290,
-     "at": 4.0
+     "at": 4.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
     }
    ],
    "segs": [
     [
-     14.85,
-     18.0,
-     "Y es solo el *primer tramo*:"
-    ],
-    [
-     18.05,
-     19.7,
-     "otros *303 millones* llegan el *5 de enero*"
-    ],
-    [
-     19.75,
-     22.4,
-     "y en febrero el *float* más que se *duplica*"
+     15.45,
+     23.7,
+     "Y según el analista *Ali Martinez*, las *ballenas* habrían movido unos *40.000 bitcoin*, casi *2.000 millones*, esta semana"
     ]
-   ],
-   "fx": [
-    {
-     "at": 18.3,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 10
-    },
-    {
-     "at": 20.3,
-     "type": "flash",
-     "color": "#FF4D5E",
-     "a": 0.25
-    }
    ]
   },
   {
    "id": "s5",
-   "a": 22.45,
-   "tag": "NASDAQ-100",
+   "a": 23.75,
+   "tag": "BTC",
    "mood": "green",
    "comps": [
     {
-     "type": "logo",
-     "src": "img/logos/anthropic.png",
-     "size": 300,
-     "y": 320,
+     "type": "coin",
+     "sym": "btc",
+     "size": 260,
+     "x": 260,
+     "y": 340,
      "at": 0.1,
-     "enter": "pop"
-    },
-    {
-     "type": "headline",
-     "text": "ENTRA EN EL NASDAQ-100",
-     "size": 104,
-     "y": 740,
-     "at": 1.2
-    },
-    {
-     "type": "stamp",
-     "text": "21 DIC",
-     "tone": "green",
-     "size": 130,
-     "y": 1060,
-     "at": 2.6,
-     "rot": -3
-    },
-    {
-     "type": "icon",
-     "name": "bank",
-     "size": 220,
-     "y": 1230,
-     "at": 5.2,
      "enter": "pop",
-     "anim": "bob"
+     "mode": "float"
+    },
+    {
+     "type": "odo",
+     "value": "48.000",
+     "prefix": "$",
+     "size": 190,
+     "x": 700,
+     "y": 380,
+     "at": 0.3,
+     "color": "#fff"
+    },
+    {
+     "type": "candles",
+     "trend": "chop",
+     "style": "candles",
+     "h": 520,
+     "y": 760,
+     "at": 0.8,
+     "dur": 2.2,
+     "title": "BITCOIN",
+     "w": 920,
+     "price0": 47000,
+     "price1": 48400
     }
    ],
    "segs": [
     [
-     22.5,
-     26.7,
-     "Pero ojo: el *21 de diciembre* entra en el *Nasdaq-100*,"
-    ],
-    [
-     26.75,
-     30.55,
-     "y los *fondos del índice* tendrán que *ajustar sus carteras*"
+     23.75,
+     26.95,
+     "Mientras, *bitcoin* ronda los *48.000 dólares*"
     ]
-   ],
-   "fx": [
-    {
-     "at": 24.3,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.3
-    }
    ]
   },
   {
    "id": "s6",
-   "a": 30.6,
-   "tag": "¿Y TÚ?",
+   "a": 27.0,
+   "tag": "¿GIRO O RESPIRO?",
    "mood": "gold",
    "comps": [
     {
      "type": "icon",
      "name": "scales",
-     "size": 400,
+     "size": 420,
      "y": 330,
      "at": 0.1,
-     "enter": "pop",
+     "enter": "slam",
      "anim": "wiggle"
     },
     {
      "type": "headline",
-     "text": "¿VENTAS O COMPRAS?",
-     "size": 112,
-     "y": 830,
-     "at": 0.6
+     "text": "¿GIRO O RESPIRO?",
+     "size": 120,
+     "y": 850,
+     "at": 0.9
+    },
+    {
+     "type": "stamp",
+     "text": "¿OTRA CAÍDA?",
+     "tone": "white",
+     "size": 96,
+     "y": 1100,
+     "at": 2.6,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#FFC93C"
     }
    ],
    "segs": [
     [
-     30.65,
-     32.4,
-     "¿Lunes de *ventas* o de *compras*?"
-    ],
-    [
-     32.45,
-     33.9,
-     "Cuéntamelo en *comentarios*"
+     27.0,
+     31.55,
+     "¿Giro de *verdad* o respiro antes de otra *caída*? Cuéntamelo en comentarios"
     ]
    ]
   },
   {
    "id": "s7",
-   "a": 33.95,
+   "a": 31.6,
    "tag": "4LPHA MARKETS",
    "tagTone": "g",
    "comps": [
     {
-     "type": "icon",
-     "name": "up",
-     "size": 300,
-     "y": 330,
+     "type": "coin",
+     "sym": "btc",
+     "size": 320,
+     "y": 340,
      "at": 0.1,
-     "enter": "pop",
-     "anim": "bob"
+     "mode": "float",
+     "enter": "pop"
     },
     {
      "type": "follow",
      "y": 760,
      "at": 0.6,
-     "tapAt": 3.0
+     "tapAt": 3.4
     },
     {
      "type": "disc",
      "y": 990,
      "at": 1.2
-    },
-    {
-     "type": "stamp",
-     "text": "@4LPHAMARKETS",
-     "tone": "green",
-     "size": 64,
-     "y": 1180,
-     "at": 3.4,
-     "rot": -2
     }
    ],
    "segs": [
     [
-     34.0,
-     39.35,
+     31.6,
+     37.0,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
-   ],
-   "fx": [
-    {
-     "at": 4.0,
-     "type": "flash",
-     "color": "#34F5B0",
-     "a": 0.3
-    }
    ]
   }
  ]
