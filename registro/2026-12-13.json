@@ -9,6 +9,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (estilo tweet con logo Nvidia, pub 10:00, Metricool 465996024): 'NVIDIA DEJA DE VENDER GPUs A NUBES REGIONALES' (las alquilará y seguirá siendo dueña; empieza con Vera Rubin). Hechos: Huang, en declaración preparada ante el comité de Inteligencia de la Cámara (10-dic), dijo que Nvidia suministrará sistemas completos reteniendo su propiedad (The Register 11-12; Yahoo/TIKR 12-12; TechTimes 11-12); NVDA cerró 10-dic a 125,57$ (TechCrunch 10-12; Crypto Briefing). Omitido: reacción CRWV/NVDA (sin fecha de medición), definición de 'regional' (inferencia). Bolsa (reparto 2 de 3). Descartadas por ya cubiertas: Huang bump (11-12), Oracle, Micron, Anthropic lock-up. Incidencia: raw.githubusercontent tardó en propagar, se renombró el temporal."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W2 cripto (pub 12:00 IG Reel + YT Short, Metricool id 466078509): 'ETF de bitcoin cortan 6 semanas de salidas con 571 M$'. Hechos: ETF spot BTC EEUU +570,9/571,3 M$ semana al 11-dic, fin de racha de 6 semanas de salidas (Yahoo Finance/SoSoValue 12-12; crypto.news 13-12); dic. acumulado ~-804 M$ hasta 11-dic (crypto.news); ballenas ~40.000 BTC (~2.000 M$) movidas según Ali Martinez, dicho en condicional (crypto.news, fuente única de la cifra); BTC ~48.000$ (crypto.news/Koin Bülteni 13-12). Audio 36,9 s, 287 créditos (~39.100 restantes). Portada subida nº1 (logo BTC sobre verde; distinta de la nº2 editorial del reel anterior). 7 portadas en Escritorio carpeta 2026_12_13_etf_bitcoin_corta_seis_semanas_salidas. Reparto del día: W1 acciones, W2 cripto, W3 acciones."
   }
  },
  "noticias": [
@@ -21,6 +25,11 @@
    "titular": "Nvidia deja de vender GPUs a nubes regionales: las alquilará",
    "hora_pub": "10:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "ETF de bitcoin cortan 6 semanas de salidas: +571 M$",
+   "hora_pub": "12:00",
+   "tipo": "video"
   }
  ]
 }
