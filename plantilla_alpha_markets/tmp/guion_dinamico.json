@@ -1,358 +1,443 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "ETF BITCOIN",
+ "tag": "ORACLE",
  "scenes": [
   {
    "id": "s1",
-   "a": 0,
-   "tag": "ETF BITCOIN",
-   "mood": "green",
+   "a": 0.0,
+   "tag": "ORACLE",
    "comps": [
     {
-     "type": "rain",
-     "sym": "btc",
-     "n": 24,
-     "at": 0.3,
-     "spread": 3
-    },
-    {
-     "type": "coin",
-     "sym": "btc",
-     "size": 430,
-     "y": 330,
+     "type": "logo",
+     "src": "img/logos/oracle.png",
+     "size": 480,
+     "y": 300,
      "at": 0.05,
-     "enter": "zoom",
-     "mode": "spin"
+     "enter": "zoom"
     },
     {
-     "type": "headline",
-     "text": "¿COMPRAN LOS GRANDES?",
-     "size": 110,
-     "y": 830,
-     "at": 0.5
-    },
-    {
-     "type": "icon",
-     "name": "question",
+     "type": "odo",
+     "value": "-61",
+     "suffix": " %",
      "size": 260,
-     "x": 820,
-     "y": 380,
-     "at": 1.6,
-     "enter": "slam"
-    }
-   ],
-   "segs": [
-    [
-     0.1,
-     2.8,
-     "¿Entran por fin los *grandes* a comprar *bitcoin*?"
-    ]
-   ]
-  },
-  {
-   "id": "s2",
-   "a": 2.85,
-   "tag": "ETF EEUU",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "bank",
-     "size": 330,
-     "x": 300,
-     "y": 330,
-     "at": 0.1,
-     "enter": "left"
-    },
-    {
-     "type": "odo",
-     "value": "6",
-     "suffix": " SEMANAS",
-     "size": 150,
-     "x": 720,
-     "y": 400,
-     "at": 0.3,
-     "color": "#FF4D5E"
-    },
-    {
-     "type": "odo",
-     "value": "571",
-     "prefix": "+$",
-     "suffix": "M",
-     "size": 230,
-     "y": 780,
-     "at": 2.2,
-     "color": "#34F5B0",
-     "label": "ENTRADAS EN LA SEMANA"
+     "y": 880,
+     "at": 0.5,
+     "color": "#ff4d4d",
+     "label": "VS SU MÁXIMO DE JUNIO"
     },
     {
      "type": "stamp",
-     "text": "FIN DE LA RACHA",
-     "tone": "green",
-     "size": 100,
-     "y": 1120,
-     "at": 4.6,
+     "text": "RESULTADOS MAÑANA",
+     "tone": "gold",
+     "size": 80,
+     "y": 1150,
+     "at": 3.6,
      "rot": -4
     }
    ],
    "fx": [
     {
-     "at": 2.2,
-     "type": "pump",
-     "dur": 1.0
+     "at": 0.8,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 2.4,
+     "type": "flash",
+     "color": "#ff3b3b",
+     "a": 0.25
     }
    ],
    "segs": [
     [
-     2.9,
-     10.1,
-     "Los *ETF de EEUU* cortan *seis semanas* seguidas de salidas con *571 millones* de dólares de entradas"
+     0.3,
+     6.1,
+     "*Oracle* presenta resultados *mañana* y su acción está un #61 %# por debajo de su máximo"
+    ]
+   ],
+   "mood": "red"
+  },
+  {
+   "id": "s2",
+   "a": 6.2,
+   "tag": "VIERNES",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "97,18",
+     "prefix": "$",
+     "size": 250,
+     "y": 420,
+     "at": 0.1,
+     "color": "#fff",
+     "label": "CIERRE DEL VIERNES 11"
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 300,
+     "y": 900,
+     "at": 1.0,
+     "enter": "drop",
+     "anim": "bob"
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ],
+   "segs": [
+    [
+     6.2,
+     8.9,
+     "Cerró el viernes en *97 dólares*"
     ]
    ]
   },
   {
    "id": "s3",
-   "a": 10.2,
-   "tag": "DICIEMBRE",
-   "mood": "red",
+   "a": 9.0,
+   "tag": "OPCIONES",
    "comps": [
     {
      "type": "icon",
-     "name": "warning",
+     "name": "bolt",
      "size": 340,
-     "x": 300,
-     "y": 330,
+     "y": 320,
      "at": 0.1,
      "enter": "slam",
      "anim": "wiggle"
     },
     {
-     "type": "candles",
-     "trend": "down",
-     "style": "area",
-     "h": 520,
-     "y": 700,
-     "at": 0.5,
-     "dur": 3.5,
-     "title": "ETF BTC · SALIDAS",
-     "w": 920
-    },
-    {
      "type": "odo",
-     "value": "800",
-     "prefix": "-$",
-     "suffix": "M",
-     "size": 190,
-     "x": 720,
-     "y": 380,
-     "at": 1.0,
-     "color": "#FF4D5E",
-     "label": "SALIDAS EN DICIEMBRE"
+     "value": "±15",
+     "suffix": " %",
+     "size": 260,
+     "y": 800,
+     "at": 0.6,
+     "color": "#ffd24a",
+     "label": "MOVIMIENTO DESCONTADO"
     },
-    {
-     "type": "stamp",
-     "text": "SIGUE EN ROJO",
-     "tone": "red",
-     "size": 100,
-     "y": 1240,
-     "at": 3.4,
-     "rot": -3
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.3,
-     "type": "shake",
-     "dur": 0.5,
-     "amp": 8
-    }
-   ],
-   "segs": [
-    [
-     10.2,
-     15.4,
-     "Pero ojo: lo que va de *diciembre* sigue #en rojo#, con unos *800 millones* de salidas"
-    ]
-   ]
-  },
-  {
-   "id": "s4",
-   "a": 15.45,
-   "tag": "BALLENAS",
-   "comps": [
     {
      "type": "icon",
      "name": "eye",
-     "size": 380,
-     "x": 300,
-     "y": 330,
-     "at": 0.1,
-     "enter": "zoom",
-     "anim": "pulse"
-    },
-    {
-     "type": "odo",
-     "value": "40.000",
-     "suffix": " BTC",
-     "size": 140,
-     "y": 330,
-     "x": 690,
-     "at": 1.0,
-     "color": "#fff"
-    },
-    {
-     "type": "rain",
-     "sym": "btc",
-     "n": 16,
-     "at": 2.0,
-     "dir": "down",
-     "spread": 3,
-     "floor": 1300
-    },
-    {
-     "type": "odo",
-     "value": "2.000",
-     "prefix": "≈$",
-     "suffix": "M",
-     "size": 190,
-     "y": 860,
-     "at": 4.2,
-     "color": "#FFC93C",
-     "label": "SEGÚN ALI MARTINEZ"
-    },
-    {
-     "type": "stamp",
-     "text": "BALLENAS EN MOVIMIENTO",
-     "tone": "gold",
-     "size": 84,
-     "y": 1180,
-     "at": 6.0,
-     "rot": -3
+     "size": 220,
+     "y": 1100,
+     "at": 2.4,
+     "enter": "pop",
+     "anim": "bob"
     }
    ],
    "fx": [
     {
-     "at": 4.2,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
+     "at": 0.6,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    },
+    {
+     "at": 2.6,
+     "type": "flash",
+     "color": "#ffd24a",
+     "a": 0.25
     }
    ],
    "segs": [
     [
-     15.45,
-     23.7,
-     "Y según el analista *Ali Martinez*, las *ballenas* habrían movido unos *40.000 bitcoin*, casi *2.000 millones*, esta semana"
+     9.0,
+     12.8,
+     "Las opciones descuentan un movimiento del *15 %*"
     ]
-   ]
+   ],
+   "mood": "gold"
   },
   {
-   "id": "s5",
-   "a": 23.75,
-   "tag": "BTC",
-   "mood": "green",
+   "id": "s4",
+   "a": 12.9,
+   "tag": "LA CLAVE",
    "comps": [
     {
-     "type": "coin",
-     "sym": "btc",
-     "size": 260,
-     "x": 260,
-     "y": 340,
+     "type": "stamp",
+     "text": "OJO",
+     "tone": "red",
+     "size": 170,
+     "y": 300,
      "at": 0.1,
-     "enter": "pop",
-     "mode": "float"
+     "rot": -5
     },
     {
      "type": "odo",
-     "value": "48.000",
-     "prefix": "$",
+     "value": "125.000",
+     "suffix": " M$",
      "size": 190,
-     "x": 700,
-     "y": 380,
-     "at": 0.3,
-     "color": "#fff"
+     "y": 760,
+     "at": 1.2,
+     "color": "#ff4d4d",
+     "label": "DEUDA · A 31 DE AGOSTO"
     },
     {
-     "type": "candles",
-     "trend": "chop",
-     "style": "candles",
-     "h": 520,
-     "y": 760,
-     "at": 0.8,
-     "dur": 2.2,
-     "title": "BITCOIN",
-     "w": 920,
-     "price0": 47000,
-     "price1": 48400
+     "type": "icon",
+     "name": "bank",
+     "size": 260,
+     "y": 1050,
+     "at": 2.8,
+     "enter": "pop",
+     "anim": "pulse"
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.07
+    },
+    {
+     "at": 3.5,
+     "type": "flash",
+     "color": "#ff3b3b",
+     "a": 0.3
     }
    ],
    "segs": [
     [
-     23.75,
-     26.95,
-     "Mientras, *bitcoin* ronda los *48.000 dólares*"
+     12.9,
+     18.9,
+     "Y ojo, la clave: arrastra unos #125.000 millones# de dólares de *deuda*"
+    ]
+   ],
+   "mood": "red"
+  },
+  {
+   "id": "s5",
+   "a": 19.0,
+   "tag": "SEGURO IMPAGO",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "shield",
+     "size": 340,
+     "y": 320,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "CDS EN RÉCORD",
+     "tone": "red",
+     "size": 120,
+     "y": 900,
+     "at": 1.1,
+     "rot": -4
+    },
+    {
+     "type": "pill",
+     "text": "4 DICIEMBRE",
+     "y": 1150,
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.1,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 10
+    }
+   ],
+   "segs": [
+    [
+     19.0,
+     22.7,
+     "y su seguro contra impago tocó *récord* el 4 de diciembre"
     ]
    ]
   },
   {
    "id": "s6",
-   "a": 27.0,
-   "tag": "¿GIRO O RESPIRO?",
-   "mood": "gold",
+   "a": 22.8,
+   "tag": "INGRESOS",
    "comps": [
     {
+     "type": "odo",
+     "value": "21.300",
+     "suffix": " M$",
+     "size": 210,
+     "y": 520,
+     "at": 0.2,
+     "color": "#2bd96b",
+     "label": "INGRESOS ESPERADOS"
+    },
+    {
      "type": "icon",
-     "name": "scales",
-     "size": 420,
-     "y": 330,
-     "at": 0.1,
-     "enter": "slam",
-     "anim": "wiggle"
-    },
-    {
-     "type": "headline",
-     "text": "¿GIRO O RESPIRO?",
-     "size": 120,
-     "y": 850,
-     "at": 0.9
-    },
-    {
-     "type": "stamp",
-     "text": "¿OTRA CAÍDA?",
-     "tone": "white",
-     "size": 96,
-     "y": 1100,
-     "at": 2.6,
-     "rot": -3
+     "name": "money",
+     "size": 300,
+     "y": 1000,
+     "at": 1.6,
+     "enter": "pop",
+     "anim": "bob"
     }
    ],
    "fx": [
     {
      "at": 0.2,
      "type": "flash",
-     "color": "#FFC93C"
+     "color": "#2bd96b",
+     "a": 0.25
     }
    ],
    "segs": [
     [
-     27.0,
-     31.55,
-     "¿Giro de *verdad* o respiro antes de otra *caída*? Cuéntamelo en comentarios"
+     22.8,
+     26.8,
+     "Los analistas esperan unos *21.300 millones* de ingresos"
+    ]
+   ],
+   "mood": "green"
+  },
+  {
+   "id": "s7",
+   "a": 26.9,
+   "tag": "¿IA?",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 400,
+     "y": 320,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "headline",
+     "text": "¿JUSTIFICA LA IA ESA DEUDA?",
+     "size": 90,
+     "y": 860,
+     "at": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     26.9,
+     29.8,
+     "¿La *inteligencia artificial* justifica esa deuda?"
     ]
    ]
   },
   {
-   "id": "s7",
-   "a": 31.6,
-   "tag": "4LPHA MARKETS",
-   "tagTone": "g",
+   "id": "s8",
+   "a": 29.9,
+   "tag": "LUNES 14",
    "comps": [
     {
-     "type": "coin",
-     "sym": "btc",
-     "size": 320,
-     "y": 340,
+     "type": "icon",
+     "name": "clock",
+     "size": 380,
+     "y": 320,
      "at": 0.1,
-     "mode": "float",
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "TRAS EL CIERRE",
+     "tone": "gold",
+     "size": 110,
+     "y": 900,
+     "at": 1.0,
+     "rot": -3
+    },
+    {
+     "type": "pill",
+     "text": "LUNES 14 DIC",
+     "y": 1150,
+     "at": 1.8
+    }
+   ],
+   "fx": [],
+   "segs": [
+    [
+     29.9,
+     32.6,
+     "Será *mañana*, después del cierre de Wall Street"
+    ]
+   ],
+   "mood": "gold"
+  },
+  {
+   "id": "s9",
+   "a": 32.7,
+   "tag": "DEBATE",
+   "comps": [
+    {
+     "type": "vs",
+     "a": {
+      "label": "REBOTE",
+      "value": "▲",
+      "tone": "green"
+     },
+     "b": {
+      "label": "HUNDIMIENTO",
+      "value": "▼",
+      "tone": "red"
+     },
+     "y": 330,
+     "at": 0.1,
+     "size": 90
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 300,
+     "y": 1000,
+     "at": 1.5,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ],
+   "segs": [
+    [
+     32.7,
+     36.0,
+     "¿*Rebote* o #hundimiento#? Cuéntamelo en comentarios"
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "a": 36.1,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/oracle.png",
+     "size": 220,
+     "x": 850,
+     "y": 400,
+     "at": 0.1,
      "enter": "pop"
     },
     {
@@ -365,12 +450,30 @@
      "type": "disc",
      "y": 990,
      "at": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 200,
+     "x": 250,
+     "y": 400,
+     "at": 2.2,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.4,
+     "type": "flash",
+     "color": "#2bd96b",
+     "a": 0.25
     }
    ],
    "segs": [
     [
-     31.6,
-     37.0,
+     36.1,
+     41.4,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
    ]
