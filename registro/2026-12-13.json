@@ -13,6 +13,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Vídeo W2 cripto (pub 12:00 IG Reel + YT Short, Metricool id 466078509): 'ETF de bitcoin cortan 6 semanas de salidas con 571 M$'. Hechos: ETF spot BTC EEUU +570,9/571,3 M$ semana al 11-dic, fin de racha de 6 semanas de salidas (Yahoo Finance/SoSoValue 12-12; crypto.news 13-12); dic. acumulado ~-804 M$ hasta 11-dic (crypto.news); ballenas ~40.000 BTC (~2.000 M$) movidas según Ali Martinez, dicho en condicional (crypto.news, fuente única de la cifra); BTC ~48.000$ (crypto.news/Koin Bülteni 13-12). Audio 36,9 s, 287 créditos (~39.100 restantes). Portada subida nº1 (logo BTC sobre verde; distinta de la nº2 editorial del reel anterior). 7 portadas en Escritorio carpeta 2026_12_13_etf_bitcoin_corta_seis_semanas_salidas. Reparto del día: W1 acciones, W2 cripto, W3 acciones."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (estilo noticia, pub 14:00, Metricool 466167640): 'SEMANA DE RESULTADOS' calendario Oracle lun 14 tras cierre; Micron y Nike jue 17 tras cierre. Fuentes: Nasdaq/StockTitan (calendario 14-18 dic), Startup Fortune 12-12, CMC Markets (Oracle lun 14). Omitido: consensos (Nike 0,36 vs 0,38 discrepan), retail sales mié 16 (fuente única), Accenture. Bolsa (reparto 2 de 3 del día: H1 y H2 bolsa). Añadido icono ORCL.png a plantilla-historias/assets/icons."
   }
  },
  "noticias": [
@@ -30,6 +34,11 @@
    "titular": "ETF de bitcoin cortan 6 semanas de salidas: +571 M$",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Semana de resultados: Oracle lun 14, Micron y Nike jue 17",
+   "hora_pub": "14:00",
+   "tipo": "historia"
   }
  ]
 }
