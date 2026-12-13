@@ -17,6 +17,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo noticia, pub 14:00, Metricool 466167640): 'SEMANA DE RESULTADOS' calendario Oracle lun 14 tras cierre; Micron y Nike jue 17 tras cierre. Fuentes: Nasdaq/StockTitan (calendario 14-18 dic), Startup Fortune 12-12, CMC Markets (Oracle lun 14). Omitido: consensos (Nike 0,36 vs 0,38 discrepan), retail sales mié 16 (fuente única), Accenture. Bolsa (reparto 2 de 3 del día: H1 y H2 bolsa). Añadido icono ORCL.png a plantilla-historias/assets/icons."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W3 (pub 18:30 IG Reel + YT Short, Metricool id 466285202): 'Oracle reporta mañana con la acción un 61 % bajo su máximo'. Reparto 75/25: W1 acciones, W2 cripto, W3 acciones. Hechos: resultados lun 14-dic tras el cierre (Investing.com/Chip Dispatch/Invezz); ORCL cerró vie 11 a 97,18$, ~61% bajo máx. 250,25$ del 1-jun (Chip Dispatch, rickorford; cálculo propio 97,18/250,25); opciones ~15% (CNBC/Cboe vía Chip Dispatch; rango 13-16,8%); deuda ~125,3 mM$ a 31-ago (rickorford + Invezz); CDS récord 4-dic (385-388 pb, dos fuentes); ingresos esperados 21,3 mM$ (3 fuentes). Omitido BPA (1,89 vs 1,53 discrepan). Aviso: ya hubo un vídeo de Oracle el 12-dic (otro ángulo: caja libre); este usa deuda/CDS/opciones. Título YT dice 'cae un 61 %' (mejorable: es 61 % bajo máximo, no caída diaria). S&P -3,16% semana (7.066,17; 9,63% bajo máx.) descartado como vídeo por falta de protagonista. Audio 41,4 s, 355 créditos (~38.340 restantes). Vídeo 42,6 s (--max 45). Portada subida nº4 (alerta roja; distinta de BTC verde y editorial anteriores). Carpeta + 7 portadas en Escritorio 2026_12_13_oracle_lunes_61_por_ciento_deuda_opciones."
   }
  },
  "noticias": [
@@ -39,6 +43,11 @@
    "titular": "Semana de resultados: Oracle lun 14, Micron y Nike jue 17",
    "hora_pub": "14:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Oracle reporta lun 14 con acción 61% bajo máximo, deuda 125.000 M$",
+   "hora_pub": "18:30",
+   "tipo": "video"
   }
  ]
 }

@@ -1,0 +1,92 @@
+{
+ "slug": "2026_12_13_oracle_lunes_61_por_ciento_deuda_opciones",
+ "logo": "oracle",
+ "fecha": "13 DIC 2026",
+ "fecha_num": "13-12-2026",
+ "pill": "LUNES · 14 DIC",
+ "kicker": "ORACLE · RESULTADOS",
+ "t1": "ORACLE",
+ "t2": "CAE UN 61 % Y",
+ "t3": "REPORTA MAÑANA",
+ "pie1": "RESULTADOS TRAS EL CIERRE · WALL STREET",
+ "q": [
+  "¿REBOTE",
+  "O",
+  "HUNDIMIENTO?"
+ ],
+ "sub2": "Presenta resultados el lunes 14 tras el cierre, con la acción un 61 % bajo su máximo de junio.",
+ "fuentes": "INVESTING.COM · CHIP DISPATCH · INVEZZ",
+ "cifra": "-61%",
+ "cifra_txt": "BAJO SU MÁXIMO",
+ "cifra_sub": "CERRÓ EL VIERNES A 97 $.<br>LAS OPCIONES DESCUENTAN ±15 %.",
+ "pie3": "ORACLE · RESULTADOS · LUN 14 DIC",
+ "alerta0": "RESULTADOS",
+ "alerta1": "MAÑANA",
+ "alerta2": "-61%",
+ "alerta_txt1": "ORACLE REPORTA",
+ "alerta_txt2": "CON 125.000 M$ DE DEUDA",
+ "alerta_sub": "Seguro contra impago en récord el 4 dic",
+ "pie4": "ORACLE · LUNES 14 DIC",
+ "diag_top": "ORACLE · 14 DIC",
+ "diag1": "¿AGUANTA",
+ "diag2": "LA DEUDA?",
+ "pie5": "RESULTADOS TRAS EL CIERRE · LUNES",
+ "exp_no": "EXP. Nº 13-12-26",
+ "expediente": [
+  [
+   "EXPEDIENTE",
+   "ORACLE"
+  ],
+  [
+   "EVENTO",
+   "RESULTADOS"
+  ],
+  [
+   "FECHA",
+   "LUNES 14 DIC"
+  ],
+  [
+   "MOMENTO",
+   "TRAS EL CIERRE"
+  ],
+  [
+   "DEUDA",
+   "125.000 M$"
+  ],
+  [
+   "OPCIONES",
+   "±15 %"
+  ],
+  [
+   "INGRESOS",
+   "21.300 M$"
+  ]
+ ],
+ "sello": "¿EXAMEN DE LA IA?",
+ "marker1": "¿Rebote",
+ "marker2": "o hundimiento?",
+ "prompt": "ORACLE@WALLSTREET:~$",
+ "cmd": "resultados --lunes",
+ "term1": "RESULTADOS",
+ "term2": "MAÑANA",
+ "terminal": [
+  [
+   "MÁXIMO 1 JUN",
+   "250 $ ............ REF"
+  ],
+  [
+   "4 DIC",
+   "CDS EN RÉCORD ..... ALERTA"
+  ],
+  [
+   "VIE 11 DIC",
+   "CIERRE 97 $"
+  ],
+  [
+   "LUN 14 DIC",
+   "RESULTADOS TRAS CIERRE_"
+  ]
+ ],
+ "fin1": "¿REBOTE O",
+ "fin2": "HUNDIMIENTO?"
+}
