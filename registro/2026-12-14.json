@@ -9,6 +9,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (estilo noticia, pub 09:30, Metricool 467254632): NVIDIA -8% vs BROADCOM +10,6% semana al 11-dic (Stocktwits 14-12, Money Morning 14-12, 24/7 Wall St 11-12). Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 467269134): 'Huang cobrará 1 dólar al año y su CFO, 20 millones por 11 días' (Benzinga 10-12 / 8-K Nvidia, 24/7 Wall St 11-12 vía Yahoo, Moneywise, Stocktwits -8% semana, Lutnick Senado esta semana). Reparto 75/25: acciones. Audio 43,4 s, 349 créditos (~37.700 restantes); vídeo 44,6 s (>40, audio ya generado). Portada subida nº1 (foto Huang en círculo, verde). Portada 3 con texto cortado (no subida). Carpeta en Escritorio 2026_12_14_huang_1_dolar_kress_20_millones_11_dias."
+  },
+  "10:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (estilo alerta, pub 10:30, Metricool 467326129, cripto): ETF spot Bitcoin -197 M$ viernes 11-dic (Farside vía Phemex 14-12; crypto.news 14-12; Analytics Insight titular), BTC $46.942 -2,64% 24h y Fear&Greed 6 (CoinMarketCap leído 10:14 Madrid; Analytics Insight F&G 6). Reparto: 1 bolsa + 1 cripto en historias; resto de la mañana bolsa. btc15m mañana (dado): 12:00; tarde: 16:00."
   }
  },
  "noticias": [
@@ -26,6 +30,15 @@
    "titular": "Huang cobrará 1 dólar al año; Kress 20 M$ por 11 días",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "ETF Bitcoin -197 M$ el viernes; BTC 46.9K, Fear&Greed 6",
+   "hora_pub": "10:30",
+   "tipo": "historia"
   }
- ]
+ ],
+ "btc15m": {
+  "manana": "12:00",
+  "tarde": "16:00"
+ }
 }
