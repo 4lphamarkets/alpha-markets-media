@@ -1,0 +1,17 @@
+{
+ "fecha": "2026-12-14",
+ "modo": "cripto+bolsa (lunes)",
+ "huecos": {
+  "06:00": {
+   "estado": "ok",
+   "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 467115723): 'Wall Street cae 2 semanas y se juega 4 citas' (semana clave: Oracle hoy tras cierre, PPI mar 15 14:30 Madrid, Micron y Lutnick-Senado jue 17). Reparto 75/25: A acciones. Hechos: S&P -3,2%/Dow -3,5%/Nasdaq -2,5% semana al 11-dic y 2ª semana a la baja (BeInCrypto 14-12, GazeWire 14-12, StocksDownUnder; semana previa cerró a la baja BusinessToday 6-12); Oracle lun 14 tras cierre (BeInCrypto, Reuters/BRecorder, Investing.com); PPI nov mar 15 8:30 ET=14:30 Madrid (BeInCrypto, GazeWire, StocksDownUnder); Micron jue 17 y Lutnick ante Senate Banking sobre control de exportación de chips jue 17 (StocksDownUnder, GazeWire, BeInCrypto); Fed +25pb a 4-4,25% mié 9-dic (StocksDownUnder, BeInCrypto, Reuters). Omitido: caída de Nvidia en semana (fuentes discrepan), Nscale/Anthropic (10-dic, antigua). Audio 38,1 s, 287 créditos (~38.050 restantes). Vídeo 39,3 s. Portada subida nº2 (editorial claro; distinta de la nº4 alerta roja del reel anterior). Portadas 3 y 7 con texto algo cortado (no subidas). 7 portadas en Escritorio carpeta 2026_12_14_wall_street_4_citas_semana_oracle_micron_lutnick."
+  }
+ },
+ "noticias": [
+  {
+   "titular": "Wall Street cae 2 semanas y se juega 4 citas (Oracle, PPI, Micron, Lutnick)",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ]
+}
