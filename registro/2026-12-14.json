@@ -5,12 +5,26 @@
   "06:00": {
    "estado": "ok",
    "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 467115723): 'Wall Street cae 2 semanas y se juega 4 citas' (semana clave: Oracle hoy tras cierre, PPI mar 15 14:30 Madrid, Micron y Lutnick-Senado jue 17). Reparto 75/25: A acciones. Hechos: S&P -3,2%/Dow -3,5%/Nasdaq -2,5% semana al 11-dic y 2ª semana a la baja (BeInCrypto 14-12, GazeWire 14-12, StocksDownUnder; semana previa cerró a la baja BusinessToday 6-12); Oracle lun 14 tras cierre (BeInCrypto, Reuters/BRecorder, Investing.com); PPI nov mar 15 8:30 ET=14:30 Madrid (BeInCrypto, GazeWire, StocksDownUnder); Micron jue 17 y Lutnick ante Senate Banking sobre control de exportación de chips jue 17 (StocksDownUnder, GazeWire, BeInCrypto); Fed +25pb a 4-4,25% mié 9-dic (StocksDownUnder, BeInCrypto, Reuters). Omitido: caída de Nvidia en semana (fuentes discrepan), Nscale/Anthropic (10-dic, antigua). Audio 38,1 s, 287 créditos (~38.050 restantes). Vídeo 39,3 s. Portada subida nº2 (editorial claro; distinta de la nº4 alerta roja del reel anterior). Portadas 3 y 7 con texto algo cortado (no subidas). 7 portadas en Escritorio carpeta 2026_12_14_wall_street_4_citas_semana_oracle_micron_lutnick."
+  },
+  "09:00": {
+   "estado": "ok",
+   "detalle": "Historia 1 (estilo noticia, pub 09:30, Metricool 467254632): NVIDIA -8% vs BROADCOM +10,6% semana al 11-dic (Stocktwits 14-12, Money Morning 14-12, 24/7 Wall St 11-12). Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 467269134): 'Huang cobrará 1 dólar al año y su CFO, 20 millones por 11 días' (Benzinga 10-12 / 8-K Nvidia, 24/7 Wall St 11-12 vía Yahoo, Moneywise, Stocktwits -8% semana, Lutnick Senado esta semana). Reparto 75/25: acciones. Audio 43,4 s, 349 créditos (~37.700 restantes); vídeo 44,6 s (>40, audio ya generado). Portada subida nº1 (foto Huang en círculo, verde). Portada 3 con texto cortado (no subida). Carpeta en Escritorio 2026_12_14_huang_1_dolar_kress_20_millones_11_dias."
   }
  },
  "noticias": [
   {
    "titular": "Wall Street cae 2 semanas y se juega 4 citas (Oracle, PPI, Micron, Lutnick)",
    "hora_pub": "09:00",
+   "tipo": "video"
+  },
+  {
+   "titular": "Nvidia -8% vs Broadcom +11% en la semana",
+   "hora_pub": "09:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Huang cobrará 1 dólar al año; Kress 20 M$ por 11 días",
+   "hora_pub": "12:00",
    "tipo": "video"
   }
  ]
