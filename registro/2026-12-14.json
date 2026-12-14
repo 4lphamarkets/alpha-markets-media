@@ -33,6 +33,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Historia 6 (estilo tweet, pub 16:00, Metricool 467775068, bolsa): Micron reporta el jueves 17-dic; consenso de ingresos ~62.000 M$ (Finviz 62,04 MM$ 11-12; Motley Fool 61,9 MM$ 7-12); S&P -3,2% semana (CNBC 14-12). Omitido: BPA/guía (una sola fuente), 'miércoles' de Finviz (CNBC y Fool dicen jueves 17). Cita de la semana (v37). Logo oficial Micron. Reparto: 4 bolsa/1 cripto en historias."
+  },
+  "16:00": {
+   "estado": "ok",
+   "detalle": "Historia 7 = BTC 15 MIN tarde (pub 17:00, Metricool 467879140): BTC $46,802 a las 15:30 -> $46,819 a las 16:14 (+0.04%), 24h -2.41% (CoinMarketCap 16:13 Madrid). Vídeo D (pub 18:30 IG Reel + YT Short, Metricool 467899442): 'Anthropic: Morgan Stanley fija 175$ y mañana se liberan 303M acciones'. Reparto 75/25: acciones (4 de 5 acciones si E es cripto). Hechos: quiet period termina lun 14-dic; Morgan Stanley Overweight top pick objetivo 175 (Investing.com, BigGo, Reuters/WHBL); Goldman Buy 164 (Investing, BigGo); Jefferies 165 (StockAnalysis, BigGo); TD Cowen 175 (StockAnalysis, Investing); cierre vie 121,64$, IPO 83$ (+47%) (StockAnalysis, Investing, Reuters); hasta 303M acciones vendibles desde mar 15-dic (Reuters, FinanceFeeds). Omitido: Barclays (fuentes discrepan), % float, 36,9 MM$ (una fuente), variación de hoy (tickers contradictorios). Audio 40,5 s, 287 créditos (~37.100 restantes); vídeo 41,7 s. Portada subida nº2 (editorial claro; distinta de la nº5 del reel anterior). Portadas 3, 5 y 7 con texto cortado/solapado (no subidas). Carpeta Escritorio 2026_12_14_anthropic_morgan_stanley_175_lockup_303m."
   }
  },
  "noticias": [
@@ -80,6 +84,16 @@
    "titular": "Micron reporta el jueves (ingresos esperados ~62.000 M$)",
    "hora_pub": "16:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "BITCOIN 15 MIN: BTC +0,04% desde las 15:30 (46.819$)",
+   "hora_pub": "17:00",
+   "tipo": "btc15m"
+  },
+  {
+   "titular": "Anthropic: Morgan Stanley fija 175$ y mañana se liberan 303M acciones",
+   "hora_pub": "18:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
