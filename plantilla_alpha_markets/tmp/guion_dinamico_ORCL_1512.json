@@ -1,0 +1,475 @@
+{
+ "audio": "tmp/voz_orcl_1512.mp3",
+ "tag": "ORACLE · RESULTADOS",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "ORACLE · RESULTADOS",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/oracle.png",
+     "size": 300,
+     "y": 290,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "odo",
+     "value": "22.100",
+     "prefix": "$",
+     "suffix": " M",
+     "size": 200,
+     "y": 700,
+     "at": 0.2,
+     "color": "#34F5B0",
+     "label": "INGRESOS TRIMESTRE",
+     "dur": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "BATE PREVISIONES",
+     "tone": "green",
+     "size": 90,
+     "y": 1130,
+     "at": 1.0,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "+38 %",
+     "tone": "gold",
+     "size": 120,
+     "y": 1260,
+     "at": 3.0,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     0.3,
+     2.0,
+     "*Oracle* bate previsiones:"
+    ],
+    [
+     2.04,
+     6.16,
+     "ingresos de *22.100* millones, un *38 %* más."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.25,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    },
+    {
+     "at": 0.3,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 2.6,
+     "type": "pump",
+     "dur": 1.2
+    },
+    {
+     "at": 4.9,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 6.2,
+   "tag": "LO ESPERADO",
+   "mood": "",
+   "comps": [
+    {
+     "type": "vs",
+     "y": 420,
+     "at": 0.1,
+     "size": 100,
+     "a": {
+      "label": "ESPERABAN",
+      "value": "21.300 M$",
+      "sub": "ANALISTAS",
+      "tone": "r"
+     },
+     "b": {
+      "label": "REAL",
+      "value": "22.100 M$",
+      "sub": "ORACLE",
+      "tone": "g"
+     }
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 240,
+     "y": 1000,
+     "at": 0.9,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     6.32,
+     8.4,
+     "*Esperaban* 21.300."
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 8.44,
+   "tag": "BENEFICIO POR ACCIÓN",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "vs",
+     "y": 400,
+     "at": 0.1,
+     "size": 100,
+     "a": {
+      "label": "PREVISTO",
+      "value": "$1,89",
+      "sub": "BPA AJUSTADO",
+      "tone": "r"
+     },
+     "b": {
+      "label": "REAL",
+      "value": "$2,04",
+      "sub": "BPA AJUSTADO",
+      "tone": "g"
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "BPA 2,04 $",
+     "tone": "green",
+     "size": 100,
+     "y": 1060,
+     "at": 2.2,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     8.48,
+     13.44,
+     "Beneficio por acción: *2,04* dólares frente a *1,89*."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 13.46,
+   "tag": "NUBE +80 %",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "80",
+     "suffix": " %",
+     "size": 380,
+     "y": 380,
+     "at": 0.05,
+     "color": "#34F5B0",
+     "label": "CRECIMIENTO DE LA NUBE",
+     "dur": 1.0
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 260,
+     "y": 1000,
+     "at": 0.8,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     13.48,
+     15.7,
+     "La *nube* crece un *80 %*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 14.3,
+     "type": "pump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 15.72,
+   "tag": "CAJA LIBRE",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 240,
+     "y": 300,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "shake"
+    },
+    {
+     "type": "odo",
+     "value": "-24.400",
+     "prefix": "$",
+     "suffix": " M",
+     "size": 190,
+     "y": 640,
+     "at": 0.9,
+     "color": "#FF5454",
+     "label": "CAJA LIBRE EN UN TRIMESTRE",
+     "dur": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "GASTO EN IA",
+     "tone": "red",
+     "size": 100,
+     "y": 1080,
+     "at": 3.6,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 200,
+     "y": 1230,
+     "at": 5.4,
+     "enter": "pop",
+     "anim": "pulse"
+    }
+   ],
+   "segs": [
+    [
+     15.73,
+     19.6,
+     "Pero #ojo#: la caja libre fue de menos *24.400* millones"
+    ],
+    [
+     19.68,
+     22.96,
+     "en un trimestre, por el gasto en centros de datos de #IA#."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 15.8,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 14
+    },
+    {
+     "at": 2.2,
+     "type": "crash",
+     "dur": 2.0,
+     "text": "-24.400 M$"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 22.98,
+   "tag": "CARTERA DE PEDIDOS",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "vs",
+     "y": 420,
+     "at": 0.15,
+     "size": 84,
+     "a": {
+      "label": "AGOSTO",
+      "value": "664.000 M$",
+      "sub": "CARTERA (RPO)",
+      "tone": "g"
+     },
+     "b": {
+      "label": "AHORA",
+      "value": "638.000 M$",
+      "sub": "CARTERA (RPO)",
+      "tone": "r"
+     }
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 220,
+     "y": 1080,
+     "at": 2.4,
+     "enter": "drop",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     23.0,
+     28.72,
+     "Y la cartera de pedidos baja de #664.000# a #638.000# millones."
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 28.74,
+   "tag": "EN BOLSA",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "pump",
+     "style": "candles",
+     "title": "ORACLE · FUERA DE HORARIO",
+     "dur": 3.0,
+     "y": 330,
+     "h": 520,
+     "big": "+3 %",
+     "nopr": true
+    },
+    {
+     "type": "stamp",
+     "text": "FUERA DE HORARIO",
+     "tone": "gold",
+     "size": 84,
+     "y": 1000,
+     "at": 1.6,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     28.76,
+     32.48,
+     "Aun así, la acción subía más de un *3 %* fuera de horario."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 29.2,
+     "type": "pump",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 32.5,
+   "tag": "¿IA O DEUDA?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 330,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿APUESTA O DEUDA?",
+     "tone": "gold",
+     "size": 90,
+     "y": 900,
+     "at": 0.8,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     32.52,
+     35.6,
+     "¿Apuesta valiente por la *IA*, o demasiada #deuda#?"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 32.6,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "a": 35.62,
+   "tag": "4LPHA MARKETS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.5,
+     "tapAt": 2.6
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 2.2,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 4.4,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     35.64,
+     41.2,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}
