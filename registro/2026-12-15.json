@@ -1,0 +1,17 @@
+{
+ "fecha": "2026-12-15",
+ "modo": "cripto+bolsa (martes)",
+ "huecos": {
+  "extra_00:18": {
+   "estado": "ok",
+   "detalle": "Vídeo EXTRA pedido por Antonio (chat): 'Oracle bate previsiones pero gasta más de lo que genera' (pub 00:23 IG Reel + YT Short, Metricool 468609898). Hechos: ingresos 22.100 M$ (+38%) vs 21.320 esperado, BPA aj 2,04 vs 1,89, nube +80%, FCF -24.400 M$, RPO 638.000 M$ (664.000 en agosto), acción +3% after-hours (Oracle IR, StockAnalysis, TradingKey; CNBC no accesible). Audio 40,8 s, 268 créditos (~36.530 restantes); vídeo 42,0 s. Portada subida nº5 (diagonal). Carpeta Escritorio 2026_12_15_oracle_resultados_bate_caja_libre_24400. Como este vídeo ya cubre resultados Oracle, el vídeo A de las 09:00 NO debe repetir Oracle: usar PPI u otra cita v37."
+  }
+ },
+ "noticias": [
+  {
+   "titular": "Oracle bate previsiones pero caja libre -24.400 M$",
+   "hora_pub": "00:23",
+   "tipo": "video"
+  }
+ ]
+}
