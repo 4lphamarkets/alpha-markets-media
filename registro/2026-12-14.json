@@ -37,6 +37,10 @@
   "16:00": {
    "estado": "ok",
    "detalle": "Historia 7 = BTC 15 MIN tarde (pub 17:00, Metricool 467879140): BTC $46,802 a las 15:30 -> $46,819 a las 16:14 (+0.04%), 24h -2.41% (CoinMarketCap 16:13 Madrid). Vídeo D (pub 18:30 IG Reel + YT Short, Metricool 467899442): 'Anthropic: Morgan Stanley fija 175$ y mañana se liberan 303M acciones'. Reparto 75/25: acciones (4 de 5 acciones si E es cripto). Hechos: quiet period termina lun 14-dic; Morgan Stanley Overweight top pick objetivo 175 (Investing.com, BigGo, Reuters/WHBL); Goldman Buy 164 (Investing, BigGo); Jefferies 165 (StockAnalysis, BigGo); TD Cowen 175 (StockAnalysis, Investing); cierre vie 121,64$, IPO 83$ (+47%) (StockAnalysis, Investing, Reuters); hasta 303M acciones vendibles desde mar 15-dic (Reuters, FinanceFeeds). Omitido: Barclays (fuentes discrepan), % float, 36,9 MM$ (una fuente), variación de hoy (tickers contradictorios). Audio 40,5 s, 287 créditos (~37.100 restantes); vídeo 41,7 s. Portada subida nº2 (editorial claro; distinta de la nº5 del reel anterior). Portadas 3, 5 y 7 con texto cortado/solapado (no subidas). Carpeta Escritorio 2026_12_14_anthropic_morgan_stanley_175_lockup_303m."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 8 (estilo alerta, pub 18:00, Metricool 467986538, cripto): primer ETF 3x de bitcoin (BITH, Volatility Shares) cae -16,5% a 41,77$ en su debut jue 10-dic; ETHK -6,2% a 46,90$ (Cointelegraph 11-12, GN Crypto 11-12, QUE.com). Aviso: noticia de hace 4 días (>12h, §5b) porque la búsqueda no halló cripto fresca verificable; etiqueta 'ETF APALANCADO', sin 'última hora'. Reparto historias: 4 bolsa/2 cripto + 2 btc15m."
   }
  },
  "noticias": [
@@ -94,6 +98,11 @@
    "titular": "Anthropic: Morgan Stanley fija 175$ y mañana se liberan 303M acciones",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Primer ETF 3x de bitcoin (BITH) -16,5% en su debut; ETHK -6,2%",
+   "hora_pub": "18:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
