@@ -21,6 +21,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 = BTC 15 MIN (pub 12:30, Metricool 467488457): BTC $47,302 a las 09:00 -> $46,842 a las 12:14 (-0.97%), máx $47,590 / mín $46,790 (CoinMarketCap 12:13 Madrid). Hueco btc15m de la mañana cumplido."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo tweet, pub 13:30, Metricool 467575793, bolsa): Oracle reporta esta noche tras el cierre; BPA esperado ~1,89 $, ingresos ~21,3 MM$ (Benzinga 14-12 5:12 ET; CoinCodex 14-12). Cifra de premercado +3% omitida (dato de las 5 ET, antiguo). Reparto: bolsa (3 bolsa/2 cripto en historias del día)."
   }
  },
  "noticias": [
@@ -53,6 +57,11 @@
    "titular": "BITCOIN 15 MIN: BTC -0,97% desde las 09:00 (46.842$)",
    "hora_pub": "12:30",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Oracle reporta esta noche (BPA esp. 1,89$, ingresos 21,3 MM$)",
+   "hora_pub": "13:30",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
