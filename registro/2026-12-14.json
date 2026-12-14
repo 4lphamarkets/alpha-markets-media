@@ -41,6 +41,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 (estilo alerta, pub 18:00, Metricool 467986538, cripto): primer ETF 3x de bitcoin (BITH, Volatility Shares) cae -16,5% a 41,77$ en su debut jue 10-dic; ETHK -6,2% a 46,90$ (Cointelegraph 11-12, GN Crypto 11-12, QUE.com). Aviso: noticia de hace 4 días (>12h, §5b) porque la búsqueda no halló cripto fresca verificable; etiqueta 'ETF APALANCADO', sin 'última hora'. Reparto historias: 4 bolsa/2 cripto + 2 btc15m."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (estilo gigante, pub 19:00, Metricool 468089596, bolsa): Goldman Sachs mantiene objetivo S&P 500 8.700 a fin de 2027 (+23,1% desde cierre vie 12-dic 7.066,17; -9,6% vs récord 7.818,93 del 6-oct) (24/7 Wall St 14-12 8:13 ET, PrimeXBT/FourWeekMBA; nota Goldman 11-dic). Omitido: BMS/J&J (sin fuente primaria), movimientos intradía (fuentes discrepantes). Reparto historias: 5 bolsa/2 cripto + 2 btc15m."
   }
  },
  "noticias": [
@@ -102,6 +106,11 @@
   {
    "titular": "Primer ETF 3x de bitcoin (BITH) -16,5% en su debut; ETHK -6,2%",
    "hora_pub": "18:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Goldman mantiene objetivo S&P 500 de 8.700 a fin de 2027 (+23%)",
+   "hora_pub": "19:00",
    "tipo": "historia"
   }
  ],
