@@ -1,0 +1,601 @@
+{
+ "audio": "tmp/voz_E_1412.mp3",
+ "tag": "ORACLE · HOY 23:00",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "ORACLE · ESTA NOCHE",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/oracle.png",
+     "size": 340,
+     "y": 300,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "odo",
+     "value": "23:00",
+     "size": 230,
+     "y": 760,
+     "at": 0.2,
+     "color": "#FFC93C",
+     "label": "HORA DE MADRID · HOY",
+     "dur": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "ESTA NOCHE",
+     "tone": "gold",
+     "size": 110,
+     "y": 1150,
+     "at": 1.2,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 0.3,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.25
+    }
+   ],
+   "segs": [
+    [
+     0.3,
+     3.05,
+     "Esta noche a las *23:00*, hora de Madrid,"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 3.1,
+   "tag": "RESULTADOS",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 380,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "RESULTADOS",
+     "tone": "white",
+     "size": 110,
+     "y": 900,
+     "at": 0.6,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     3.2,
+     5.2,
+     "*Oracle* enseña sus cartas."
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 5.22,
+   "tag": "4 CIFRAS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "4",
+     "size": 420,
+     "y": 380,
+     "at": 0.05,
+     "color": "#34F5B0",
+     "label": "CIFRAS CLAVE",
+     "dur": 0.9
+    },
+    {
+     "type": "stamp",
+     "text": "4 CIFRAS",
+     "tone": "green",
+     "size": 120,
+     "y": 1050,
+     "at": 0.5,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.05,
+     "type": "flash",
+     "a": 0.2
+    }
+   ],
+   "segs": [
+    [
+     5.24,
+     6.5,
+     "*Cuatro* cifras."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 6.54,
+   "tag": "1 · INGRESOS",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "21.300",
+     "prefix": "$",
+     "suffix": " M",
+     "size": 240,
+     "y": 420,
+     "at": 0.1,
+     "color": "#34F5B0",
+     "label": "INGRESOS ESPERADOS",
+     "dur": 1.6
+    },
+    {
+     "type": "icon",
+     "name": "money",
+     "size": 300,
+     "y": 1000,
+     "at": 1.4,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "TRIMESTRE",
+     "tone": "green",
+     "size": 96,
+     "y": 1330,
+     "at": 2.6,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     6.56,
+     11.05,
+     "Una: ingresos, unos *21.300 millones* de dólares."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 2.4,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    },
+    {
+     "at": 3.3,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 11.1,
+   "tag": "2 · BENEFICIO",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "1,89",
+     "prefix": "$",
+     "size": 330,
+     "y": 420,
+     "at": 0.1,
+     "color": "#34F5B0",
+     "label": "BENEFICIO POR ACCIÓN",
+     "dur": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "BPA AJUSTADO",
+     "tone": "green",
+     "size": 100,
+     "y": 1000,
+     "at": 1.3,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 1290,
+     "at": 2.3,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "pump",
+     "dur": 0.8
+    },
+    {
+     "at": 2.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    },
+    {
+     "at": 3.2,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.2
+    }
+   ],
+   "segs": [
+    [
+     11.12,
+     15.55,
+     "Dos: beneficio, unos *1,89 dólares* por acción."
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 15.6,
+   "tag": "3 · PEDIDOS",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "664.000",
+     "prefix": "$",
+     "suffix": " M",
+     "size": 220,
+     "y": 420,
+     "at": 0.1,
+     "color": "#FFC93C",
+     "label": "CARTERA DE PEDIDOS (31 AGO)",
+     "dur": 1.8
+    },
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 300,
+     "y": 1000,
+     "at": 1.6,
+     "enter": "left",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "PEDIDOS FUTUROS",
+     "tone": "gold",
+     "size": 92,
+     "y": 1330,
+     "at": 2.6,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     15.62,
+     20.25,
+     "Tres: su cartera de pedidos, *664.000 millones*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 2.4,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    },
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 20.3,
+   "tag": "PERO OJO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 400,
+     "y": 330,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "shake"
+    },
+    {
+     "type": "stamp",
+     "text": "LA CUARTA",
+     "tone": "red",
+     "size": 110,
+     "y": 900,
+     "at": 0.6,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ],
+   "segs": [
+    [
+     20.32,
+     23.0,
+     "Y #ojo# a la cuarta: las *inversiones*."
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 23.04,
+   "tag": "4 · INVERSIONES",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "vs",
+     "y": 420,
+     "at": 0.2,
+     "size": 100,
+     "a": {
+      "label": "MÍNIMO PREVISTO",
+      "value": "90.000 M$",
+      "sub": "INVERSIÓN",
+      "tone": "r"
+     },
+     "b": {
+      "label": "MÁXIMO PREVISTO",
+      "value": "95.000 M$",
+      "sub": "INVERSIÓN",
+      "tone": "r"
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "90-95 MIL M$",
+     "tone": "red",
+     "size": 110,
+     "y": 1090,
+     "at": 2.0,
+     "rot": -4
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     23.06,
+     27.65,
+     "Oracle ha previsto gastar entre *90.000 y 95.000 millones*."
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "a": 27.7,
+   "tag": "CIERRE VIERNES",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "97",
+     "prefix": "$",
+     "size": 330,
+     "y": 420,
+     "at": 0.1,
+     "color": "#FFC93C",
+     "label": "CIERRE DEL VIERNES",
+     "dur": 1.3
+    },
+    {
+     "type": "logo",
+     "src": "img/logos/oracle.png",
+     "size": 240,
+     "y": 900,
+     "at": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "segs": [
+    [
+     27.72,
+     30.7,
+     "La acción cerró el viernes en *97 dólares*."
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "a": 30.74,
+   "tag": "¿IA O DEUDA?",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 340,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "¿PREMIO A LA IA?",
+     "tone": "green",
+     "size": 84,
+     "y": 800,
+     "at": 0.3,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "¿CASTIGO A LA DEUDA?",
+     "tone": "red",
+     "size": 84,
+     "y": 1010,
+     "at": 1.8,
+     "rot": 3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ],
+   "segs": [
+    [
+     30.76,
+     34.6,
+     "¿Premiará el mercado su apuesta por la *IA*, o castigará la #deuda#?"
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "a": 34.64,
+   "tag": "¿SUBE O BAJA?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 380,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "¿SUBE O BAJA?",
+     "tone": "gold",
+     "size": 104,
+     "y": 900,
+     "at": 0.5,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "MAÑANA",
+     "tone": "white",
+     "size": 80,
+     "y": 1100,
+     "at": 1.4,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     34.66,
+     37.3,
+     "Tú qué dices: *¿sube o baja* mañana?"
+    ]
+   ]
+  },
+  {
+   "id": "s12",
+   "a": 37.34,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1180,
+     "at": 2.6,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1330,
+     "at": 4.6,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     37.36,
+     42.7,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    },
+    {
+     "at": 5.0,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}

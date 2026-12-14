@@ -1,0 +1,92 @@
+{
+ "slug": "2026_12_14_oracle_hoy_23h_4_cifras_resultados",
+ "logo": "oracle",
+ "fecha": "14 DIC 2026",
+ "fecha_num": "14-12-2026",
+ "pill": "HOY · 23:00",
+ "kicker": "ORACLE · RESULTADOS",
+ "t1": "ORACLE",
+ "t2": "REPORTA",
+ "t3": "A LAS 23:00",
+ "pie1": "RESULTADOS TRAS EL CIERRE · HORA DE MADRID",
+ "q": [
+  "¿PREMIO",
+  "A LA IA O",
+  "CASTIGO?"
+ ],
+ "sub2": "Hoy tras el cierre: ingresos ~21.300 M$, BPA ~1,89 $ y 90.000-95.000 M$ de inversión prevista.",
+ "fuentes": "CHIP DISPATCH · STARTUP FORTUNE · MONEY MORNING",
+ "cifra": "664.000M",
+ "cifra_txt": "CARTERA DE PEDIDOS (31 AGO)",
+ "cifra_sub": "ESTA NOCHE, 4 CIFRAS.<br>INGRESOS, BPA, PEDIDOS E INVERSIÓN.",
+ "pie3": "ORACLE · 14 DIC 2026",
+ "alerta0": "4 CIFRAS",
+ "alerta1": "HOY",
+ "alerta2": "23:00",
+ "alerta_txt1": "ORACLE ENSEÑA SUS CARTAS",
+ "alerta_txt2": "INVERSIÓN PREVISTA: 90.000-95.000 M$",
+ "alerta_sub": "Según Chip Dispatch y Startup Fortune",
+ "pie4": "ORACLE · LUNES 14 DIC",
+ "diag_top": "ORACLE · 14 DIC",
+ "diag1": "¿IA O",
+ "diag2": "DEUDA?",
+ "pie5": "RESULTADOS HOY · 23:00 MADRID",
+ "exp_no": "EXP. Nº 14-12-26",
+ "expediente": [
+  [
+   "EXPEDIENTE",
+   "ORACLE"
+  ],
+  [
+   "EVENTO",
+   "RESULTADOS 2T"
+  ],
+  [
+   "HORA",
+   "23:00 MADRID"
+  ],
+  [
+   "INGRESOS",
+   "~21.300 M$"
+  ],
+  [
+   "BPA AJ.",
+   "~1,89 $"
+  ],
+  [
+   "PEDIDOS",
+   "664.000 M$"
+  ],
+  [
+   "CIERRE VIE",
+   "97,18 $"
+  ]
+ ],
+ "sello": "ESTA NOCHE",
+ "marker1": "¿Sube",
+ "marker2": "o baja?",
+ "prompt": "ORCL@NYSE:~$",
+ "cmd": "resultados --hoy",
+ "term1": "23:00",
+ "term2": "RESULTADOS",
+ "terminal": [
+  [
+   "VIE 11",
+   "CIERRE 97,18 $"
+  ],
+  [
+   "LUN 14",
+   "23:00 RESULTADOS"
+  ],
+  [
+   "ESPERADO",
+   "BPA ~1,89 $"
+  ],
+  [
+   "ESPERADO",
+   "INGRESOS ~21.300 M$_"
+  ]
+ ],
+ "fin1": "¿PREMIO A LA IA",
+ "fin2": "O CASTIGO A LA DEUDA?"
+}
