@@ -13,6 +13,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo alerta, pub 10:30, Metricool 467326129, cripto): ETF spot Bitcoin -197 M$ viernes 11-dic (Farside vía Phemex 14-12; crypto.news 14-12; Analytics Insight titular), BTC $46.942 -2,64% 24h y Fear&Greed 6 (CoinMarketCap leído 10:14 Madrid; Analytics Insight F&G 6). Reparto: 1 bolsa + 1 cripto en historias; resto de la mañana bolsa. btc15m mañana (dado): 12:00; tarde: 16:00."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 (estilo gigante, pub 11:30, Metricool 467404948, bolsa): United +10,8% y American +9,3% el vie 11-dic con Brent -6% a 84,77$ (AP 13-12 vía clickondetroit; Yahoo Finance 14-12 Brent ~83$). Reparto: bolsa. btc15m: la de la mañana es la del hueco 12:00."
   }
  },
  "noticias": [
@@ -34,6 +38,11 @@
   {
    "titular": "ETF Bitcoin -197 M$ el viernes; BTC 46.9K, Fear&Greed 6",
    "hora_pub": "10:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Aerolíneas se disparan (United +10,8%) con Brent -6%",
+   "hora_pub": "11:30",
    "tipo": "historia"
   }
  ],
