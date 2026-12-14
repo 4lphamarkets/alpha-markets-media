@@ -17,6 +17,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Historia 3 (estilo gigante, pub 11:30, Metricool 467404948, bolsa): United +10,8% y American +9,3% el vie 11-dic con Brent -6% a 84,77$ (AP 13-12 vía clickondetroit; Yahoo Finance 14-12 Brent ~83$). Reparto: bolsa. btc15m: la de la mañana es la del hueco 12:00."
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 = BTC 15 MIN (pub 12:30, Metricool 467488457): BTC $47,302 a las 09:00 -> $46,842 a las 12:14 (-0.97%), máx $47,590 / mín $46,790 (CoinMarketCap 12:13 Madrid). Hueco btc15m de la mañana cumplido."
   }
  },
  "noticias": [
@@ -44,6 +48,11 @@
    "titular": "Aerolíneas se disparan (United +10,8%) con Brent -6%",
    "hora_pub": "11:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BITCOIN 15 MIN: BTC -0,97% desde las 09:00 (46.842$)",
+   "hora_pub": "12:30",
+   "tipo": "btc15m"
   }
  ],
  "btc15m": {
