@@ -1,0 +1,92 @@
+{
+ "slug": "2026_12_14_anthropic_morgan_stanley_175_lockup_303m",
+ "logo": "anthropic",
+ "fecha": "14 DIC 2026",
+ "fecha_num": "14-12-2026",
+ "pill": "HOY · 14 DIC",
+ "kicker": "ANTHROPIC · ANALISTAS",
+ "t1": "ANTHROPIC",
+ "t2": "OBJETIVO",
+ "t3": "175 $",
+ "pie1": "MORGAN STANLEY · GOLDMAN · JEFFERIES · TD COWEN",
+ "q": [
+  "¿LLUVIA DE",
+  "INFORMES O",
+  "DE VENTAS?"
+ ],
+ "sub2": "Los bancos de su salida a bolsa publican informes y mañana se liberan hasta 303 M de acciones.",
+ "fuentes": "Reuters · Investing.com · StockAnalysis",
+ "cifra": "303M",
+ "cifra_txt": "ACCIONES LIBRES MAÑANA",
+ "cifra_sub": "HOY, INFORMES DE COMPRA.<br>MAÑANA, FIN DEL LOCK-UP.",
+ "pie3": "ANTHROPIC · 14 DIC 2026",
+ "alerta0": "FIN DEL",
+ "alerta1": "LOCK",
+ "alerta2": "UP",
+ "alerta_txt1": "303 MILLONES DE ACCIONES",
+ "alerta_txt2": "PUEDEN VENDERSE MAÑANA",
+ "alerta_sub": "Según Reuters · hasta el martes 15 dic",
+ "pie4": "ANTHROPIC · LUNES 14 DIC",
+ "diag_top": "ANTHROPIC · 14 DIC",
+ "diag1": "¿INFORMES",
+ "diag2": "O VENTAS?",
+ "pie5": "MORGAN STANLEY · OBJETIVO 175 $",
+ "exp_no": "EXP. Nº 14-12-26",
+ "expediente": [
+  [
+   "EXPEDIENTE",
+   "ANTHROPIC"
+  ],
+  [
+   "BANCO",
+   "MORGAN STANLEY"
+  ],
+  [
+   "NOTA",
+   "SOBREPONDERAR"
+  ],
+  [
+   "OBJETIVO",
+   "175 $"
+  ],
+  [
+   "FECHA",
+   "LUNES 14 DIC"
+  ],
+  [
+   "CIERRE VIE",
+   "121,64 $"
+  ],
+  [
+   "LOCK-UP",
+   null
+  ]
+ ],
+ "sello": "FIN DEL SILENCIO",
+ "marker1": "¿Informes",
+ "marker2": "o ventas?",
+ "prompt": "ANT@NASDAQ:~$",
+ "cmd": "analistas --14dic",
+ "term1": "FIN DEL",
+ "term2": "SILENCIO",
+ "terminal": [
+  [
+   "19 NOV",
+   "ANTHROPIC DEBUTA A 83 $"
+  ],
+  [
+   "VIE 11",
+   "CIERRE 121,64 $ (+47 %)"
+  ],
+  [
+   "LUN 14",
+   "INFORMES: MORGAN S. 175 $"
+  ],
+  [
+   "MAR 15",
+   "LOCK-UP: 303 M ACCIONES_"
+  ]
+ ],
+ "fin1": "¿LLUVIA DE",
+ "fin2": "INFORMES O VENTAS?"
+}

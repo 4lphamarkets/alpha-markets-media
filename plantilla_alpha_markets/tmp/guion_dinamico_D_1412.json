@@ -1,0 +1,622 @@
+{
+ "audio": "tmp/voz_D.mp3",
+ "tag": "ANTHROPIC · ANALISTAS",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "ANTHROPIC · TOP PICK",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/anthropic.png",
+     "size": 360,
+     "y": 300,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "odo",
+     "value": "175",
+     "prefix": "$",
+     "size": 260,
+     "y": 800,
+     "at": 0.2,
+     "color": "#34F5B0",
+     "label": "OBJETIVO MORGAN STANLEY",
+     "dur": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "SU FAVORITA",
+     "tone": "green",
+     "size": 110,
+     "y": 1180,
+     "at": 1.3,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     0.15,
+     3.05,
+     "*Morgan Stanley* elige a *Anthropic* como su favorita,"
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 0.3,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 3.1,
+   "tag": "175 $",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 380,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "OBJETIVO 175 $",
+     "tone": "gold",
+     "size": 100,
+     "y": 900,
+     "at": 0.6,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     3.15,
+     6.1,
+     "con objetivo de *175 dólares*"
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "pump",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 6.15,
+   "tag": "FIN DEL SILENCIO",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 400,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "FIN DEL SILENCIO",
+     "tone": "gold",
+     "size": 100,
+     "y": 900,
+     "at": 0.8,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     6.2,
+     9.05,
+     "Hoy acaba el *silencio* tras su salida a bolsa"
+    ]
+   ],
+   "mood": "gold"
+  },
+  {
+   "id": "s4",
+   "a": 9.08,
+   "tag": "INFORMES",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 420,
+     "y": 330,
+     "at": 0.05,
+     "enter": "left",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "BANCOS PUBLICAN",
+     "tone": "white",
+     "size": 96,
+     "y": 900,
+     "at": 0.5,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     9.1,
+     11.05,
+     "los *bancos* publican informes"
+    ]
+   ],
+   "mood": "gold"
+  },
+  {
+   "id": "s5",
+   "a": 11.1,
+   "tag": "GOLDMAN",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "164",
+     "prefix": "$",
+     "size": 330,
+     "y": 420,
+     "at": 0.1,
+     "color": "#34F5B0",
+     "label": "GOLDMAN SACHS",
+     "dur": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "COMPRAR",
+     "tone": "green",
+     "size": 110,
+     "y": 1000,
+     "at": 1.2,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     11.12,
+     13.15,
+     "*Goldman*, 164"
+    ]
+   ],
+   "mood": "green"
+  },
+  {
+   "id": "s6",
+   "a": 13.18,
+   "tag": "JEFFERIES",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "165",
+     "prefix": "$",
+     "size": 330,
+     "y": 420,
+     "at": 0.1,
+     "color": "#34F5B0",
+     "label": "JEFFERIES",
+     "dur": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "COMPRAR",
+     "tone": "green",
+     "size": 110,
+     "y": 1000,
+     "at": 1.2,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     13.2,
+     15.2,
+     "*Jefferies*, 165"
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 15.22,
+   "tag": "TD COWEN",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "175",
+     "prefix": "$",
+     "size": 330,
+     "y": 420,
+     "at": 0.1,
+     "color": "#34F5B0",
+     "label": "TD COWEN",
+     "dur": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "COMPRAR",
+     "tone": "green",
+     "size": 110,
+     "y": 1000,
+     "at": 1.3,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     15.24,
+     17.6,
+     "*TD Cowen*, 175"
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "pump",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 17.64,
+   "tag": "TODOS: COMPRAR",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 420,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "TODOS COMPRAR",
+     "tone": "green",
+     "size": 100,
+     "y": 900,
+     "at": 0.5,
+     "rot": -3
+    },
+    {
+     "type": "ticker",
+     "text": "RECOMENDACIÓN: COMPRAR",
+     "tone": "green",
+     "y": 1250,
+     "at": 1.0
+    }
+   ],
+   "segs": [
+    [
+     17.68,
+     19.3,
+     "Todos recomiendan *comprar*"
+    ]
+   ],
+   "mood": "green"
+  },
+  {
+   "id": "s9",
+   "a": 19.34,
+   "tag": "CIERRE VIERNES",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "121",
+     "prefix": "$",
+     "size": 330,
+     "y": 420,
+     "at": 0.1,
+     "color": "#FFC93C",
+     "label": "CIERRE DEL VIERNES",
+     "dur": 1.3
+    },
+    {
+     "type": "logo",
+     "src": "img/logos/anthropic.png",
+     "size": 240,
+     "y": 900,
+     "at": 0.8,
+     "enter": "pop"
+    }
+   ],
+   "segs": [
+    [
+     19.36,
+     21.95,
+     "El viernes cerró a *121 dólares*,"
+    ]
+   ],
+   "mood": "gold"
+  },
+  {
+   "id": "s10",
+   "a": 22.0,
+   "tag": "+47 % SOBRE EL DEBUT",
+   "comps": [
+    {
+     "type": "vs",
+     "y": 420,
+     "at": 0.2,
+     "size": 100,
+     "a": {
+      "label": "SALIDA A BOLSA",
+      "value": "83$",
+      "sub": "NOVIEMBRE",
+      "tone": "v"
+     },
+     "b": {
+      "label": "CIERRE VIERNES",
+      "value": "121$",
+      "sub": "+47 %",
+      "tone": "v"
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "+47 %",
+     "tone": "green",
+     "size": 150,
+     "y": 1090,
+     "at": 2.0,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     22.0,
+     25.45,
+     "un *47 por ciento* sobre los *83* de su estreno"
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 2.0,
+     "type": "pump",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "a": 25.48,
+   "tag": "PERO OJO",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 420,
+     "y": 330,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "shake"
+    },
+    {
+     "type": "stamp",
+     "text": "MAÑANA MARTES",
+     "tone": "red",
+     "size": 104,
+     "y": 900,
+     "at": 0.5,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     25.5,
+     27.05,
+     "Pero #ojo#: mañana martes"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "a": 27.1,
+   "tag": "303 M ACCIONES",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "303",
+     "suffix": " M",
+     "size": 330,
+     "y": 420,
+     "at": 0.1,
+     "color": "#FF3B48",
+     "label": "ACCIONES LIBRES PARA VENDER",
+     "dur": 1.4
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 260,
+     "y": 960,
+     "at": 1.4,
+     "enter": "drop"
+    }
+   ],
+   "segs": [
+    [
+     27.12,
+     30.1,
+     "pueden venderse hasta *303 millones* de acciones"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "crash",
+     "dur": 1.6,
+     "text": "303 M"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "a": 30.12,
+   "tag": "LOCK-UP",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 400,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "shake"
+    },
+    {
+     "type": "stamp",
+     "text": "INVERSORES PREVIOS",
+     "tone": "red",
+     "size": 90,
+     "y": 900,
+     "at": 0.5,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     30.14,
+     32.73,
+     "de inversores *previos* a la salida a bolsa"
+    ]
+   ],
+   "mood": "red"
+  },
+  {
+   "id": "s14",
+   "a": 32.75,
+   "tag": "¿INFORMES O VENTAS?",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 340,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "¿LLUVIA DE INFORMES?",
+     "tone": "green",
+     "size": 80,
+     "y": 800,
+     "at": 0.3,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "¿O DE VENTAS?",
+     "tone": "red",
+     "size": 96,
+     "y": 1010,
+     "at": 1.4,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     32.77,
+     35.3,
+     "¿Lluvia de *informes* o lluvia de #ventas#?"
+    ]
+   ],
+   "mood": "gold"
+  },
+  {
+   "id": "s15",
+   "a": 35.34,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1180,
+     "at": 2.6,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     35.36,
+     40.9,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}
