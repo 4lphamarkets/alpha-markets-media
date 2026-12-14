@@ -25,6 +25,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 5 (estilo tweet, pub 13:30, Metricool 467575793, bolsa): Oracle reporta esta noche tras el cierre; BPA esperado ~1,89 $, ingresos ~21,3 MM$ (Benzinga 14-12 5:12 ET; CoinCodex 14-12). Cifra de premercado +3% omitida (dato de las 5 ET, antiguo). Reparto: bolsa (3 bolsa/2 cripto en historias del día)."
+  },
+  "14:00": {
+   "estado": "ok",
+   "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool id 467695714): 'La Casa Blanca juzga hoy a una gobernadora de la Fed (Lisa Cook no asiste)'. Reparto 75/25: acciones/Fed-macro. Hechos: audiencia lun 14-dic en Casa Blanca, comité Hassett+Lucas+Sonderling, Cook no asiste, abogado Lowell 'emboscada' para base de proceso penal, acusación fraude hipotecario (2 residencias principales 2021, lo niega, no acusada), Supremo 5-4 en junio mantiene a Cook, Trump culpó a la Fed de la caída del jueves (AP/Boston Globe 11-dic, Bloomberg Law 10-dic, Scotsman Guide 11-dic). Hora de la audiencia no confirmada: omitida. Omitido: Anthropic lock-up (ya cubierto 12-12 W3). Audio 38,1 s, 316 créditos (~37.390 restantes). Vídeo 39,3 s. Portada subida nº5 (diagonal; distinta de la nº1 del reel anterior). 7 portadas en Escritorio carpeta 2026_12_14_cook_audiencia_casa_blanca_fed. Foto de Cook no disponible: logo Fed."
   }
  },
  "noticias": [
@@ -62,6 +66,11 @@
    "titular": "Oracle reporta esta noche (BPA esp. 1,89$, ingresos 21,3 MM$)",
    "hora_pub": "13:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "La Casa Blanca juzga hoy a la gobernadora de la Fed Lisa Cook (no asiste)",
+   "hora_pub": "15:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
