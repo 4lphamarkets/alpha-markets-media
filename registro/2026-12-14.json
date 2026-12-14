@@ -45,6 +45,10 @@
   "18:00": {
    "estado": "ok",
    "detalle": "Historia 9 (estilo gigante, pub 19:00, Metricool 468089596, bolsa): Goldman Sachs mantiene objetivo S&P 500 8.700 a fin de 2027 (+23,1% desde cierre vie 12-dic 7.066,17; -9,6% vs récord 7.818,93 del 6-oct) (24/7 Wall St 14-12 8:13 ET, PrimeXBT/FourWeekMBA; nota Goldman 11-dic). Omitido: BMS/J&J (sin fuente primaria), movimientos intradía (fuentes discrepantes). Reparto historias: 5 bolsa/2 cripto + 2 btc15m."
+  },
+  "19:00": {
+   "estado": "ok",
+   "detalle": "Historia 10 (estilo noticia, pub 20:00, Metricool 468185727, bolsa): bancos en bear market (índice bancario S&P >20% bajo máx. de agosto, Money Morning 14-12) y regionales +0,5%/ETF bancario +0,6% a las 10:17 ET tras 10 caídas seguidas (AP vía GV Wire 14-12). Cifras intradía rotuladas con su hora. Vídeo E (pub 21:00 IG Reel + YT Short, Metricool id 468200966): 'Oracle reporta hoy a las 23:00: 4 cifras' (orden v37: E = Oracle reporta esta noche; ángulo distinto de W2 caja libre y W3 deuda/CDS/opciones; por v37 los 5 vídeos del día son de acciones en vez de 4+1). Hechos: resultados lun 14-dic tras el cierre, llamada 16:00 CT = 23:00 Madrid (Startup Fortune 14-12, Chip Dispatch 14-12, Money Morning 14-12); BPA aj. esperado ~1,89 $ (Chip Dispatch, Money Morning; Startup Fortune 1,88); ingresos ~21.300 M$ (Chip Dispatch, Startup Fortune, Money Morning); RPO 664.000 M$ a 31-ago (Chip Dispatch, Startup Fortune); capex previsto 90.000-95.000 M$ (Chip Dispatch, Startup Fortune); cierre vie 11 97,18 $ (Chip Dispatch, Money Morning). Omitido: -42%/-50% (fuentes discrepan), capex FY26 55.700 M$ (una fuente), +3,7% intradía (una fuente). Audio 42,6 s, 280 créditos (~36.800 restantes); vídeo 43,8 s (>40, audio ya generado). Portada subida nº1 (logo Oracle sobre verde; distinta de la nº2 del reel anterior). Portadas 3, 4 y 7 con texto cortado/solapado (no subidas). Carpeta Escritorio 2026_12_14_oracle_hoy_23h_4_cifras_resultados."
   }
  },
  "noticias": [
@@ -112,6 +116,16 @@
    "titular": "Goldman mantiene objetivo S&P 500 de 8.700 a fin de 2027 (+23%)",
    "hora_pub": "19:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Bancos en bear market (S&P Bancos -20% vs máx. agosto); regionales rebotan",
+   "hora_pub": "20:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Oracle reporta hoy a las 23:00: 4 cifras que mira el mercado",
+   "hora_pub": "21:00",
+   "tipo": "video"
   }
  ],
  "btc15m": {
