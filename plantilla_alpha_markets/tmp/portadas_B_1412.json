@@ -1,0 +1,9 @@
+{"slug":"2026_12_14_huang_1_dolar_kress_20_millones_11_dias","logo":"nvidia","persona":"jensen_huang",
+"fecha":"14 DIC 2026","fecha_num":"14-12-2026","pill":"NVIDIA · 14 DIC","kicker":"NVIDIA · SUELDO",
+"t1":"HUANG","t2":"COBRARÁ","t3":"1 DÓLAR AL AÑO","pie1":"SUELDO BASE HASTA EL AÑO FISCAL 2028",
+"q":["¿PREMIO","JUSTO O","CASTIGO?"],"sub2":"Su directora financiera cobra 20 M$ en acciones por 11 días como CEO interina.","fuentes":"Benzinga · 24/7 Wall St. · Stocktwits",
+"cifra":"20M$","cifra_txt":"POR 11 DÍAS","cifra_sub":"KRESS, CEO INTERINA.<br>HUANG, 1 $ AL AÑO.","pie3":"NVIDIA · HUANG · KRESS · 14 DIC 2026",
+"alerta0":"1 DÓLAR","alerta1":"AL","alerta2":"AÑO","alerta_txt1":"HUANG COBRARÁ","alerta_txt2":"1 $ DE SUELDO BASE","alerta_sub":"Renunció a unos 189 M$ en acciones tras dimitir en noviembre","pie4":"NVIDIA · LUNES 14 DIC",
+"diag_top":"NVIDIA · 14 DIC","diag1":"1 $ vs","diag2":"20 M$","pie5":"HUANG · KRESS · SUELDO Y ACCIONES",
+"exp_no":"EXP. Nº 14-12-26","expediente":[["EXPEDIENTE","NVIDIA"],["CEO","JENSEN HUANG"],["SUELDO BASE","1 $ AL AÑO"],["HASTA","AÑO FISCAL 2028"],["CEO INTERINA","COLETTE KRESS"],["DURACIÓN","11 DÍAS"],["PAGO","20 M$ ACCIONES"]],"sello":"1 $ AL AÑO","marker1":"¿Premio","marker2":"o castigo?",
+"prompt":"NVIDIA@SUELDOS:~$","cmd":"cobra --ceo --cfo","term1":"1 $","term2":"AL AÑO","terminal":[["NOV  ","HUANG DIMITE .......... OK"],["NOV  ","HUANG VUELVE .......... OK"],["DIC  ","189 M$ EN ACCIONES ... RENUNCIA"],["8-K  ","KRESS 20 M$ / 11 DÍAS_"]],"fin1":"¿PREMIO JUSTO","fin2":"O CASTIGO?"}

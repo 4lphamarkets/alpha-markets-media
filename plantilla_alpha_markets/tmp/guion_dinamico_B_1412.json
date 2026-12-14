@@ -1,0 +1,577 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "NVIDIA · CEO",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "CEO · NVIDIA",
+   "comps": [
+    {
+     "type": "photo",
+     "src": "img/personas/jensen_huang.png",
+     "size": 560,
+     "y": 300,
+     "at": 0.05,
+     "ring": "#34F5B0",
+     "glow": "rgba(52,245,176,.45)"
+    },
+    {
+     "type": "odo",
+     "value": "1",
+     "prefix": "$",
+     "size": 260,
+     "y": 930,
+     "at": 0.2,
+     "color": "#FFC93C",
+     "label": "SUELDO BASE AL AÑO",
+     "dur": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "1 DÓLAR AL AÑO",
+     "tone": "gold",
+     "size": 84,
+     "y": 1250,
+     "at": 1.4,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     0.15,
+     2.75,
+     "*Jensen Huang* cobrará #1 dólar# al año"
+    ]
+   ],
+   "mood": "gold",
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 0.3,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 2.8,
+   "tag": "CFO · 11 DÍAS",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 300,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "odo",
+     "value": "20",
+     "suffix": " M$",
+     "size": 300,
+     "y": 700,
+     "at": 0.2,
+     "color": "#34F5B0",
+     "label": "PARA SU DIRECTORA FINANCIERA",
+     "dur": 1.3
+    },
+    {
+     "type": "stamp",
+     "text": "11 DÍAS",
+     "tone": "white",
+     "size": 110,
+     "y": 1120,
+     "at": 2.4,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     2.85,
+     4.2,
+     "y su *directora financiera*,"
+    ],
+    [
+     4.25,
+     6.55,
+     "*20 millones* por #11 días#"
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "pump",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 6.6,
+   "tag": "NOVIEMBRE",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 360,
+     "y": 340,
+     "at": 0.05,
+     "enter": "zoom",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "DIMITIÓ",
+     "tone": "red",
+     "size": 120,
+     "y": 860,
+     "at": 0.5,
+     "rot": -4
+    },
+    {
+     "type": "stamp",
+     "text": "Y VOLVIÓ",
+     "tone": "gold",
+     "size": 100,
+     "y": 1060,
+     "at": 1.7,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     6.65,
+     8.95,
+     "Huang #dimitió# en noviembre,"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.5,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 9.0,
+   "tag": "189 M$",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "189",
+     "suffix": " M$",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "color": "#FF3B48",
+     "label": "ACCIONES QUE PERDIÓ",
+     "dur": 1.6
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 280,
+     "y": 820,
+     "at": 1.4,
+     "enter": "slam",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "RENUNCIÓ",
+     "tone": "red",
+     "size": 100,
+     "y": 1110,
+     "at": 2.2,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     9.05,
+     10.4,
+     "volvió y renunció"
+    ],
+    [
+     10.45,
+     12.65,
+     "a *189 millones* en acciones"
+    ]
+   ],
+   "mood": "red"
+  },
+  {
+   "id": "s5",
+   "a": 12.7,
+   "tag": "SUELDO",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "usd",
+     "size": 360,
+     "y": 320,
+     "at": 0.05,
+     "enter": "zoom",
+     "mode": "spin"
+    },
+    {
+     "type": "odo",
+     "value": "1",
+     "prefix": "$",
+     "suffix": " /AÑO",
+     "size": 240,
+     "y": 760,
+     "at": 0.4,
+     "color": "#FFC93C",
+     "label": "SUELDO BASE",
+     "dur": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "HASTA AÑO FISCAL 2028",
+     "tone": "gold",
+     "size": 70,
+     "y": 1120,
+     "at": 2.3,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     12.75,
+     14.55,
+     "Su sueldo base: *1 dólar*,"
+    ],
+    [
+     14.6,
+     16.95,
+     "hasta el año fiscal *2028*"
+    ]
+   ],
+   "mood": "gold"
+  },
+  {
+   "id": "s6",
+   "a": 17.0,
+   "tag": "KRESS · CEO INTERINA",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 420,
+     "y": 320,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "odo",
+     "value": "11",
+     "suffix": " DÍAS",
+     "size": 240,
+     "y": 850,
+     "at": 0.6,
+     "color": "#34F5B0",
+     "label": "COLETTE KRESS AL MANDO",
+     "dur": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 220,
+     "y": 1130,
+     "at": 2.4,
+     "enter": "pop",
+     "anim": "wiggle"
+    }
+   ],
+   "segs": [
+    [
+     17.05,
+     19.3,
+     "*Colette Kress* dirigió Nvidia"
+    ],
+    [
+     19.35,
+     21.95,
+     "como directora #interina# 11 días"
+    ]
+   ],
+   "mood": "green"
+  },
+  {
+   "id": "s7",
+   "a": 22.0,
+   "tag": "LO QUE COBRÓ",
+   "comps": [
+    {
+     "type": "vs",
+     "y": 420,
+     "at": 0.2,
+     "a": {
+      "label": "EN EFECTIVO",
+      "value": "250.000$",
+      "sub": "CASH",
+      "tone": "v"
+     },
+     "b": {
+      "label": "EN ACCIONES",
+      "value": "20 M$",
+      "sub": "A 2 AÑOS",
+      "tone": "v"
+     },
+     "size": 100
+    },
+    {
+     "type": "stamp",
+     "text": "PAGO POR 11 DÍAS",
+     "tone": "green",
+     "size": 84,
+     "y": 1080,
+     "at": 2.8,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     22.05,
+     24.55,
+     "*250.000 $* en efectivo,"
+    ],
+    [
+     24.6,
+     26.7,
+     "más acciones por *20 millones*"
+    ]
+   ],
+   "mood": "green",
+   "fx": [
+    {
+     "at": 2.8,
+     "type": "pump",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 26.75,
+   "tag": "Y OJO · -8 %",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "crash",
+     "style": "candles",
+     "title": "NVIDIA · SEMANA AL 11 DIC",
+     "price0": 138,
+     "price1": 127.5,
+     "n": 26,
+     "dur": 2.4,
+     "h": 400,
+     "w": 900,
+     "y": 330,
+     "at": 0.1
+    },
+    {
+     "type": "odo",
+     "value": "-8",
+     "suffix": " %",
+     "size": 260,
+     "y": 800,
+     "at": 0.9,
+     "color": "#FF3B48",
+     "label": "NVIDIA · SEMANA PASADA",
+     "dur": 1.1
+    },
+    {
+     "type": "stamp",
+     "text": "Y OJO",
+     "tone": "red",
+     "size": 110,
+     "y": 1130,
+     "at": 0.2,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     26.8,
+     28.4,
+     "Y ojo: *Nvidia* cayó"
+    ],
+    [
+     28.45,
+     30.4,
+     "un #8 %# la semana pasada"
+    ]
+   ],
+   "mood": "red",
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "crash",
+     "dur": 1.6,
+     "text": "-8 %"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "a": 30.45,
+   "tag": "SENADO",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 340,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "LUTNICK · SENADO",
+     "tone": "gold",
+     "size": 84,
+     "y": 850,
+     "at": 0.9,
+     "rot": -3
+    },
+    {
+     "type": "logo",
+     "src": "img/logos/nvidia.png",
+     "size": 240,
+     "y": 1020,
+     "at": 1.8,
+     "enter": "pop"
+    }
+   ],
+   "segs": [
+    [
+     30.5,
+     32.2,
+     "esta semana *Lutnick* declara"
+    ],
+    [
+     32.25,
+     33.95,
+     "en el *Senado* sobre Nvidia"
+    ]
+   ],
+   "mood": "gold"
+  },
+  {
+   "id": "s10",
+   "a": 34.0,
+   "tag": "¿PREMIO O CASTIGO?",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 320,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "¿PREMIO JUSTO?",
+     "tone": "green",
+     "size": 96,
+     "y": 830,
+     "at": 0.4,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "¿CASTIGO A MEDIAS?",
+     "tone": "red",
+     "size": 84,
+     "y": 1040,
+     "at": 1.6,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     34.05,
+     36.45,
+     "¿*Premio justo* o #castigo# a medias?"
+    ],
+    [
+     36.5,
+     37.9,
+     "Dímelo en *comentarios*"
+    ]
+   ],
+   "mood": "red"
+  },
+  {
+   "id": "s11",
+   "a": 37.95,
+   "tag": "4LPHA MARKETS",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.0
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1180,
+     "at": 2.6,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     38.0,
+     43.5,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}
