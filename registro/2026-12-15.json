@@ -37,6 +37,10 @@
   "15:00": {
    "estado": "ok",
    "detalle": "Historia 6 (estilo noticia, pub 16:00, Metricool 469526582, BOLSA/macro): PPI noviembre publicado 14:30 Madrid: general 5,7% a/a (prev. 5,9%), -0,1% m/m (prev. -0,2%); subyacente 4,9% a/a (prev. 5,1%), +0,4% m/m (prev. +0,2%) (FXStreet 15-12, Premarket Daily 15-12 / BLS). Omitida reacción de mercado (sin datos fiables)."
+  },
+  "16:00": {
+   "estado": "ok",
+   "detalle": "Historia 7 (estilo tweet, pub 17:00, Metricool 469631557, BOLSA): Oracle se dispara +9,26% a 107,73$ (cierre lun 98,60$) en la sesión del 15-dic tras batir previsiones; reaviva el trade de la IA pero el gasto en centros de datos consume caja (Reuters/Investing 'Wall St opens higher as Oracle results rekindle AI trade', Yahoo Finance; precio Investing.com 16:12 Madrid); S&P 500 -0,29%, Nasdaq +0,44% (Investing.com). Vídeo D (pub 18:30 IG Reel + YT Short, Metricool 469645535, CRIPTO 1/5 del reparto): 'Los ETF de bitcoin pierden 289 M$ y el BTC toca 43.600$'. Hechos: salidas netas ETF spot BTC EEUU lun 14-dic 289 M$ (Farside vía Bitcoin Magazine y The Block); BTC mínimo 43.629$ (1:54 ET mar 15-dic, Bitcoin Magazine; Yahoo ~43.641); Fed subió tipos el 9-dic y dólar fuerte (Bitcoin Magazine, Yahoo); 82,7% prob. subida 27-ene (Bitcoin Magazine, CME FedWatch en registro 06:00); BTC 44.667$ -4,63% 24h (CoinMarketCap 16:15 Madrid). Omitido: racha de salidas (2 vs 3 días, fuentes discrepan), liquidaciones 795 M$ y ETF de ETH (una fuente), 'primera vez en 2 años' (una fuente). Audio 36,1 s, 247 créditos (~35.440 restantes); vídeo 37,3 s. Portada subida nº4 (alerta roja; distinta de la nº1 del vídeo C). Portada 3 con texto cortado (no entregar). Carpeta Escritorio 2026_12_15_etf_bitcoin_salidas_289_millones. Temporales del repo ya borrados (media en static.metricool)."
   }
  },
  "noticias": [
@@ -89,6 +93,16 @@
    "titular": "PPI noviembre: general 5,7% a/a, core +0,4% m/m",
    "hora_pub": "16:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Oracle +9% (107,73$) reaviva el trade de la IA",
+   "hora_pub": "17:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "ETF de bitcoin pierden 289 M$; BTC toca 43.600$",
+   "hora_pub": "18:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
