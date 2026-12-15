@@ -1,0 +1,448 @@
+{
+ "audio": "tmp/voz_E_1512.mp3",
+ "tag": "MAÑANA EN WALL STREET",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "MAÑANA · MIÉ 16 DIC",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 230,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "odo",
+     "value": "3",
+     "size": 300,
+     "y": 600,
+     "at": 0.1,
+     "color": "#34F5B0",
+     "label": "CITAS EN UN SOLO DÍA",
+     "dur": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "WALL STREET",
+     "tone": "white",
+     "size": 90,
+     "y": 1050,
+     "at": 1.6,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "MIÉRCOLES 16 DIC",
+     "tone": "gold",
+     "size": 80,
+     "y": 1210,
+     "at": 2.6,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     0.16,
+     4.2,
+     "Mañana *miércoles*, Wall Street tiene #tres citas# en un solo día."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    },
+    {
+     "at": 0.15,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 4.28,
+   "tag": "VENTAS MINORISTAS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "14:30 MADRID",
+     "tone": "gold",
+     "size": 100,
+     "y": 330,
+     "at": 0.05,
+     "rot": -2
+    },
+    {
+     "type": "icon",
+     "name": "money",
+     "size": 220,
+     "y": 560,
+     "at": 0.5,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "odo",
+     "value": "0,0",
+     "suffix": " %",
+     "size": 230,
+     "y": 900,
+     "at": 1.2,
+     "color": "#FFFFFF",
+     "label": "PREVISIÓN · VENTAS NOV (MES A MES)",
+     "dur": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "LECTURA PLANA",
+     "tone": "white",
+     "size": 80,
+     "y": 1250,
+     "at": 3.2,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     4.28,
+     9.04,
+     "A las *14:30*, #ventas minoristas# de noviembre: se espera una *lectura plana*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.05,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 9.12,
+   "tag": "JABIL · ANTES DE ABRIR",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "JABIL",
+     "tone": "white",
+     "size": 150,
+     "y": 320,
+     "at": 0.05,
+     "rot": -2,
+     "until": 3.2
+    },
+    {
+     "type": "stamp",
+     "text": "ANTES DE ABRIR",
+     "tone": "gold",
+     "size": 70,
+     "y": 520,
+     "at": 0.4,
+     "rot": 2,
+     "until": 3.2
+    },
+    {
+     "type": "odo",
+     "value": "22.100",
+     "suffix": " M$",
+     "size": 210,
+     "y": 760,
+     "at": 1.5,
+     "color": "#34F5B0",
+     "label": "OBJETIVO VENTAS DE IA · AÑO FISCAL 2027",
+     "dur": 1.6
+    },
+    {
+     "type": "candles",
+     "trend": "pump",
+     "style": "candles",
+     "title": "IA · INFRAESTRUCTURA",
+     "dur": 3.0,
+     "y": 990,
+     "h": 300,
+     "nopr": true
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 200,
+     "y": 300,
+     "at": 3.3,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "IA · FY 2027",
+     "tone": "gold",
+     "size": 80,
+     "y": 560,
+     "at": 4.6,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     9.12,
+     16.56,
+     "Antes de abrir, *Jabil*, que apunta a *22.100 millones* en ventas de #inteligencia artificial# en su año fiscal 2027."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 1.4,
+     "type": "pump",
+     "dur": 1.2
+    },
+    {
+     "at": 3.4,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    },
+    {
+     "at": 5.0,
+     "type": "shake",
+     "dur": 0.3,
+     "amp": 8
+    },
+    {
+     "at": 6.3,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 16.6,
+   "tag": "BENEFICIO ESPERADO",
+   "mood": "",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "4",
+     "prefix": "~",
+     "suffix": " $",
+     "size": 300,
+     "y": 420,
+     "at": 0.05,
+     "color": "#FFFFFF",
+     "label": "POR ACCIÓN · CONSENSO JABIL",
+     "dur": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "BPA ESPERADO",
+     "tone": "gold",
+     "size": 90,
+     "y": 900,
+     "at": 1.0,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     16.6,
+     18.98,
+     "Se esperan unos *4 dólares* por acción."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.05,
+     "type": "shake",
+     "dur": 0.3,
+     "amp": 8
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 19.02,
+   "tag": "LENNAR · AL CIERRE",
+   "mood": "",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "LENNAR",
+     "tone": "white",
+     "size": 150,
+     "y": 320,
+     "at": 0.05,
+     "rot": 2
+    },
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 220,
+     "y": 560,
+     "at": 0.4,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "AL CIERRE",
+     "tone": "gold",
+     "size": 90,
+     "y": 900,
+     "at": 1.0,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "¿CÓMO ESTÁ LA VIVIENDA?",
+     "tone": "green",
+     "size": 70,
+     "y": 1080,
+     "at": 2.0,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     19.02,
+     22.24,
+     "Y *al cierre*, #Lennar#, que dirá cómo está la *vivienda*."
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 22.27,
+   "tag": "¿CUÁL TE PREOCUPA?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 320,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿VENTAS?",
+     "tone": "gold",
+     "size": 80,
+     "y": 800,
+     "at": 0.3,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "¿JABIL?",
+     "tone": "green",
+     "size": 80,
+     "y": 950,
+     "at": 0.9,
+     "rot": 2
+    },
+    {
+     "type": "stamp",
+     "text": "¿LENNAR?",
+     "tone": "white",
+     "size": 80,
+     "y": 1100,
+     "at": 1.4,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     22.27,
+     24.28,
+     "¿*Cuál* de las tres te #preocupa# más?"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.05,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 24.32,
+   "tag": "4LPHA MARKETS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.5,
+     "tapAt": 2.2
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 2.0,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 3.4,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     24.32,
+     29.7,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 2.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}
