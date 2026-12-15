@@ -5,12 +5,21 @@
   "extra_00:18": {
    "estado": "ok",
    "detalle": "Vídeo EXTRA pedido por Antonio (chat): 'Oracle bate previsiones pero gasta más de lo que genera' (pub 00:23 IG Reel + YT Short, Metricool 468609898). Hechos: ingresos 22.100 M$ (+38%) vs 21.320 esperado, BPA aj 2,04 vs 1,89, nube +80%, FCF -24.400 M$, RPO 638.000 M$ (664.000 en agosto), acción +3% after-hours (Oracle IR, StockAnalysis, TradingKey; CNBC no accesible). Audio 40,8 s, 268 créditos (~36.530 restantes); vídeo 42,0 s. Portada subida nº5 (diagonal). Carpeta Escritorio 2026_12_15_oracle_resultados_bate_caja_libre_24400. Como este vídeo ya cubre resultados Oracle, el vídeo A de las 09:00 NO debe repetir Oracle: usar PPI u otra cita v37."
+  },
+  "06:00": {
+   "estado": "ok",
+   "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 468900993): 'PPI hoy a las 14:30: ¿volverá la Fed a subir tipos en enero?'. Cita v37 (PPI); Oracle no repetido (ya salió 00:23). Reparto 75/25: acciones/macro. Hechos: PPI nov sale mar 15-dic 8:30 ET=14:30 Madrid (Schwab 14-12, Unusual Whales 13-12, TokenPost 14-12); previsión ~6 % a/a (TokenPost 5,9 %, Stocktwits/Dow Jones 6 %) vs 6,5 % octubre (TokenPost, Unusual Whales); subyacente prev. 5,1 % vs 5,0 % (TokenPost, Schwab); Fed +25 pb a 4-4,25 % en diciembre (Stocktwits 14-12 21:52 ET, registro 14-12); prob. subida en enero >75 % (Polymarket 77 % Unusual Whales; CME FedWatch 82,7 % Stocktwits). Omitido: previsión m/m (-0,1 % vs -0,2 % discrepan), cita de Musalem (una fuente), Nscale/Caterpillar (10-dic, antigua). Audio 43,7 s, 297 créditos (~36.250 restantes); vídeo 44,9 s (>40, audio ya generado). Portada subida nº2 (editorial claro; distinta de nº5 diagonal del reel Oracle y nº1 del E). Portada 3 con texto cortado (no subida). Carpeta Escritorio 2026_12_15_ppi_hoy_14_30_fed_subida_enero."
   }
  },
  "noticias": [
   {
    "titular": "Oracle bate previsiones pero caja libre -24.400 M$",
    "hora_pub": "00:23",
+   "tipo": "video"
+  },
+  {
+   "titular": "PPI hoy 14:30: ¿volverá la Fed a subir tipos en enero?",
+   "hora_pub": "09:00",
    "tipo": "video"
   }
  ]

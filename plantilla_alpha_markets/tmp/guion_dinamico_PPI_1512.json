@@ -1,0 +1,502 @@
+{
+ "audio": "tmp/voz_ppi_1512.mp3",
+ "tag": "PPI · HOY 14:30",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "PPI · HOY 14:30",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/fed.png",
+     "size": 300,
+     "y": 290,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "stamp",
+     "text": "HOY 14:30",
+     "tone": "red",
+     "size": 150,
+     "y": 720,
+     "at": 0.2,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "PPI",
+     "tone": "gold",
+     "size": 170,
+     "y": 930,
+     "at": 1.6,
+     "rot": 3
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 220,
+     "y": 1170,
+     "at": 3.0,
+     "enter": "pop",
+     "anim": "wiggle"
+    }
+   ],
+   "segs": [
+    [
+     0.1,
+     5.1,
+     "Hoy a las *14:30*, el *PPI* puede decidir si la #Fed# vuelve a subir tipos."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.15,
+     "type": "flash",
+     "color": "#FF5454",
+     "a": 0.25
+    },
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 3.4,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 5.15,
+   "tag": "INFLACIÓN MAYORISTA",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 260,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "INFLACIÓN MAYORISTA",
+     "tone": "white",
+     "size": 84,
+     "y": 820,
+     "at": 0.8,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "NOVIEMBRE",
+     "tone": "gold",
+     "size": 110,
+     "y": 1000,
+     "at": 2.0,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     5.2,
+     9.1,
+     "Es la inflación *mayorista* de noviembre, y sale *hoy*, hora de Madrid."
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 9.15,
+   "tag": "PPI INTERANUAL",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "vs",
+     "y": 400,
+     "at": 0.1,
+     "size": 100,
+     "a": {
+      "label": "OCTUBRE",
+      "value": "6,5 %",
+      "sub": "PPI INTERANUAL",
+      "tone": "r"
+     },
+     "b": {
+      "label": "PREVISIÓN",
+      "value": "≈ 6 %",
+      "sub": "PPI INTERANUAL",
+      "tone": "g"
+     }
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 230,
+     "y": 1050,
+     "at": 2.6,
+     "enter": "drop",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     9.2,
+     14.3,
+     "Se espera cerca del *6 %* interanual, frente al #6,5 %# de octubre."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 14.35,
+   "tag": "EL DATO SUBYACENTE",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 230,
+     "y": 300,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "shake"
+    },
+    {
+     "type": "vs",
+     "y": 600,
+     "at": 0.5,
+     "size": 96,
+     "a": {
+      "label": "OCTUBRE",
+      "value": "5 %",
+      "sub": "SUBYACENTE",
+      "tone": "g"
+     },
+     "b": {
+      "label": "PREVISIÓN",
+      "value": "5,1 %",
+      "sub": "SUBYACENTE",
+      "tone": "r"
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "PERO OJO",
+     "tone": "red",
+     "size": 110,
+     "y": 1130,
+     "at": 1.8,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 200,
+     "y": 1280,
+     "at": 3.8,
+     "enter": "pop",
+     "anim": "pulse"
+    }
+   ],
+   "segs": [
+    [
+     14.4,
+     20.15,
+     "Pero #ojo#: el dato *subyacente* subiría, del *5 %* al #5,1 %#."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 14.45,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 14
+    },
+    {
+     "at": 14.5,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.07
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 20.2,
+   "tag": "LA FED YA SUBIÓ",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 240,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "+25 PUNTOS BÁSICOS",
+     "tone": "red",
+     "size": 84,
+     "y": 640,
+     "at": 0.7,
+     "rot": -2
+    },
+    {
+     "type": "odo",
+     "value": "4,25",
+     "suffix": " %",
+     "size": 200,
+     "y": 850,
+     "at": 2.6,
+     "color": "#FF5454",
+     "label": "TIPOS FED · 4 % - 4,25 %",
+     "dur": 1.6
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 190,
+     "y": 1180,
+     "at": 4.6,
+     "enter": "pop",
+     "anim": "pulse"
+    }
+   ],
+   "segs": [
+    [
+     20.25,
+     27.1,
+     "Y la #Fed# ya subió *25* puntos básicos este mes, hasta el *4 %-4,25 %*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 4.6,
+     "type": "flash",
+     "color": "#FF5454",
+     "a": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 27.15,
+   "tag": "SUBIDA EN ENERO",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "75",
+     "prefix": "> ",
+     "suffix": " %",
+     "size": 210,
+     "y": 380,
+     "at": 0.1,
+     "color": "#FFC93C",
+     "label": "PROBABILIDAD DE SUBIDA EN ENERO",
+     "dur": 1.8
+    },
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 220,
+     "y": 900,
+     "at": 2.0,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "OTRA SUBIDA",
+     "tone": "gold",
+     "size": 100,
+     "y": 1160,
+     "at": 3.2,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     27.2,
+     32.05,
+     "El *mercado* da más del *75 %* de probabilidades a otra subida en *enero*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 27.3,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 32.1,
+   "tag": "¿Y LA BOLSA?",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "dip",
+     "style": "candles",
+     "title": "WALL STREET · PPI",
+     "dur": 2.8,
+     "y": 330,
+     "h": 520,
+     "nopr": true
+    },
+    {
+     "type": "stamp",
+     "text": "¿DATO CALIENTE?",
+     "tone": "red",
+     "size": 90,
+     "y": 1000,
+     "at": 1.4,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     32.15,
+     35.05,
+     "Si el dato sale #caliente#, la *bolsa* lo notará."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 33.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 35.1,
+   "tag": "¿SUBIRÁ LA FED?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 330,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿SUBIRÁ LA FED?",
+     "tone": "gold",
+     "size": 90,
+     "y": 900,
+     "at": 0.6,
+     "rot": 2
+    },
+    {
+     "type": "stamp",
+     "text": "COMENTA",
+     "tone": "green",
+     "size": 80,
+     "y": 1080,
+     "at": 2.0,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     35.15,
+     38.3,
+     "¿Subirá la *Fed* en enero? Cuéntamelo en *comentarios*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 35.2,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "a": 38.35,
+   "tag": "4LPHA MARKETS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.5,
+     "tapAt": 2.6
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 2.2,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 4.0,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     38.4,
+     43.7,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.4,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}
