@@ -29,6 +29,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 5 (estilo velas, BTC 15 MIN = historia de gráfica de la mañana, pub 13:30, Metricool 469347490): BTC 44.106$ a las 09:00 → 45.443$ a las 13:14 (+3,03%), máx 45.523, mín 43.655 (CoinMarketCap, lectura 13:14 Madrid)."
+  },
+  "14:00": {
+   "estado": "ok",
+   "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool id 469450123): 'Trump cena con Xi y la tregua comercial vence en 26 días'. Reparto 75/25: bolsa/macro (acciones). Hechos: cena Trump-Xi el martes 15-dic al cierre del G20 en Florida (Reuters 15-12 vía KFGO/JPost; AFP 13-12 vía Kuwait Times); tregua vence 10-ene (26 días; Reuters, AFP, investingLive 11-12); Casa Blanca no espera anuncios (AFP/Kuwait Times); Josh Lipsky (Atlantic Council): volver a aranceles del punto álgido 'would shock markets' (Reuters); S&P 500 -1,15% el lun 14-dic a 6.984,58 (registro 09:00). Omitido: hora/lugar de la cena (fuentes discrepan lunes/martes, Mar-a-Lago), caso Nvidia (ya en vídeo B). Audio 37,0 s, 299 créditos (~35.690 restantes); vídeo 38,2 s. Portada subida nº1 (banderas EEUU-China sobre verde de marca; distinta de la nº5 del vídeo B). Portada 3 con texto cortado (no entregada). Carpeta Escritorio 2026_12_15_trump_xi_tregua_comercial_26_dias. Media temporal en repo tmp/xi_1512_*: borrar tras PUBLISHED."
   }
  },
  "noticias": [
@@ -71,6 +75,11 @@
    "titular": "BTC 15 MIN: +3,03% desde las 09:00 (45.443$)",
    "hora_pub": "13:30",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Trump cena con Xi; tregua comercial vence en 26 días",
+   "hora_pub": "15:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
