@@ -17,6 +17,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo alerta, pub 10:30, Metricool 469113410, bolsa/IA): Anthropic (ANT) – 303M acciones (174M A + 129M N, ~25% del flotante, ≈36.000 M$) se desbloquean hoy 15-dic (primer lock-up); IPO 83$ (nov), ANT 123,21$ (Investing 10:30 Madrid), entra en Nasdaq-100 el 21-dic (StockAnalysis 14-12, FinanceFeeds 13-12)."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 (estilo gigante, pub 11:30, Metricool 469182097, CRIPTO): Bitcoin cae a ~45K: BTC 45.040$ (-3,94% 24h), ETH 1.379$ (-5,56%) (CoinMarketCap 11:14 Madrid); BTC cayó bajo 45.000$ en la madrugada tras la subida de tipos de la Fed y dólar fuerte (Yahoo Finance 15-12, Investing.com 15-12). Omitido: 'primer vez en 2 años' y -20% desde 2-dic (fuentes discrepan/una sola)."
   }
  },
  "noticias": [
@@ -44,6 +48,14 @@
    "titular": "Anthropic: 303M acciones se desbloquean hoy",
    "hora_pub": "10:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Bitcoin cae a 45K (-3,94%)",
+   "hora_pub": "11:30",
+   "tipo": "historia"
   }
- ]
+ ],
+ "btc15m": {
+  "manana": "13:00"
+ }
 }
