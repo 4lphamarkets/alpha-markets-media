@@ -25,6 +25,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 (estilo gigante, pub 12:30, Metricool 469265142, BOLSA): Trump Media (DJT) accionistas aprueban fusión con TAE (nuclear): 98,8% votos a favor (Reuters vía Longbridge, Yahoo Finance 14-12), 50/50 y cierre ~18-dic (Yahoo, Bitcoin Magazine/NYT). Omitido: precio DJT (fuentes discrepan 3,07/3,18), 293M acciones (una fuente), CNBC no accesible."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo velas, BTC 15 MIN = historia de gráfica de la mañana, pub 13:30, Metricool 469347490): BTC 44.106$ a las 09:00 → 45.443$ a las 13:14 (+3,03%), máx 45.523, mín 43.655 (CoinMarketCap, lectura 13:14 Madrid)."
   }
  },
  "noticias": [
@@ -62,9 +66,15 @@
    "titular": "Trump Media aprueba fusión con TAE (98,8%)",
    "hora_pub": "12:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BTC 15 MIN: +3,03% desde las 09:00 (45.443$)",
+   "hora_pub": "13:30",
+   "tipo": "btc15m"
   }
  ],
  "btc15m": {
-  "manana": "13:00"
+  "manana": "13:00",
+  "manana_hecha": "13:30"
  }
 }
