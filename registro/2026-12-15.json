@@ -33,6 +33,10 @@
   "14:00": {
    "estado": "ok",
    "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool id 469450123): 'Trump cena con Xi y la tregua comercial vence en 26 días'. Reparto 75/25: bolsa/macro (acciones). Hechos: cena Trump-Xi el martes 15-dic al cierre del G20 en Florida (Reuters 15-12 vía KFGO/JPost; AFP 13-12 vía Kuwait Times); tregua vence 10-ene (26 días; Reuters, AFP, investingLive 11-12); Casa Blanca no espera anuncios (AFP/Kuwait Times); Josh Lipsky (Atlantic Council): volver a aranceles del punto álgido 'would shock markets' (Reuters); S&P 500 -1,15% el lun 14-dic a 6.984,58 (registro 09:00). Omitido: hora/lugar de la cena (fuentes discrepan lunes/martes, Mar-a-Lago), caso Nvidia (ya en vídeo B). Audio 37,0 s, 299 créditos (~35.690 restantes); vídeo 38,2 s. Portada subida nº1 (banderas EEUU-China sobre verde de marca; distinta de la nº5 del vídeo B). Portada 3 con texto cortado (no entregada). Carpeta Escritorio 2026_12_15_trump_xi_tregua_comercial_26_dias. Media temporal en repo tmp/xi_1512_*: borrar tras PUBLISHED."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 (estilo noticia, pub 16:00, Metricool 469526582, BOLSA/macro): PPI noviembre publicado 14:30 Madrid: general 5,7% a/a (prev. 5,9%), -0,1% m/m (prev. -0,2%); subyacente 4,9% a/a (prev. 5,1%), +0,4% m/m (prev. +0,2%) (FXStreet 15-12, Premarket Daily 15-12 / BLS). Omitida reacción de mercado (sin datos fiables)."
   }
  },
  "noticias": [
@@ -80,6 +84,11 @@
    "titular": "Trump cena con Xi; tregua comercial vence en 26 días",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "PPI noviembre: general 5,7% a/a, core +0,4% m/m",
+   "hora_pub": "16:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
