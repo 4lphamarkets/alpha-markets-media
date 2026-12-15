@@ -53,6 +53,10 @@
   "19:00": {
    "estado": "ok",
    "detalle": "Historia 10 (BTC 15 MIN tarde, estilo velas, pub 20:00, Metricool 469920004): BTC 45.208$ a las 15:30 → 45.541$ a las 19:14 (+0,74%), máx 45.887, mín 44.656 (CoinMarketCap 19:13 Madrid). Vídeo E (pub 21:00 IG Reel + YT Short, Metricool 469935086): 'Mañana en Wall Street: 3 citas en un solo día' (acciones/macro). Hechos: ventas minoristas nov mié 16-dic 8:30 ET=14:30 Madrid, previsión plana/0,0% (HeyGoTrade 14-12; Wells Fargo 13-12 vía FXStreet); Jabil reporta antes de apertura 16-dic, BPA consenso ~4,0-4,05$ (Finviz/Earnings Whispers 8-12, Newsquawk, Kalkine), objetivo ventas IA 22.100 M$ año fiscal 2027 (Zacks, Tiger, Kalkine, Finviz); Lennar reporta tras el cierre 16-dic (Newsquawk, Kalkine). Omitido: ingresos Jabil (fuentes 11,01/11,03), margen Lennar (una fuente), caída 23% de Jabil (una fuente). Audio 29,6 s, 239 créditos (~35.200 restantes); vídeo 30,8 s. Sin logos de Jabil/Lennar (red bloqueada): icono de velas propio. Portada subida nº2 (editorial claro; distinta de la nº4 alerta del vídeo D); portadas 3 y 5 con texto cortado/solapado (no entregadas). Carpeta Escritorio 2026_12_15_manana_ventas_minoristas_jabil_lennar. Temporales tmp/e_1512_* en repo: borrar tras PUBLISHED."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Historias de precios: Cripto hoy 21:30 (Metricool 470097494): BTC 45.302$ -2,77%, ETH 1.405$ -2,53%, HYPE 64,03$ +3,02%, SOL 56,07$ -1,51%, BNB 437,37$ -1,24%, LIT 2,25$ +9,17%, F&G 5 (CoinMarketCap 21:14 Madrid). Wall Street hoy 21:31 (470097529): SPX 6.944,30 -0,58%, NDX 23.279,83 -0,12%, ANT 129,73 +5,29%, SPCX 148,31 +0,93%, AMZN 254,24 +0,38%, GOOGL 264,54 -0,77%, AAPL 329,85 -0,85%, NVDA 120,45 -2,56%, MSFT 425,89 -0,54% (Investing.com). PNG de stories/ y temporales tmp/e_1512_*, tmp/xi_1512_* borrados del repo."
   }
  },
  "noticias": [
@@ -135,6 +139,16 @@
    "titular": "Mañana en Wall Street: ventas minoristas, Jabil y Lennar",
    "hora_pub": "21:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Cripto hoy (precios)",
+   "hora_pub": "21:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Wall Street hoy (precios)",
+   "hora_pub": "21:31",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
