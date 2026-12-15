@@ -1,0 +1,467 @@
+{
+ "audio": "tmp/voz_xi_1512.mp3",
+ "tag": "TREGUA EEUU-CHINA",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "TREGUA EEUU-CHINA",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "26",
+     "size": 250,
+     "y": 330,
+     "at": 0.05,
+     "color": "#FF5454",
+     "label": "DÍAS PARA QUE CADUQUE LA TREGUA",
+     "dur": 1.4
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 230,
+     "y": 880,
+     "at": 1.8,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "EEUU vs CHINA",
+     "tone": "gold",
+     "size": 110,
+     "y": 1160,
+     "at": 3.0,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     0.1,
+     4.85,
+     "*Quedan 26 días* para que caduque la #tregua# comercial entre *Estados Unidos* y *China*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.15,
+     "type": "flash",
+     "color": "#FF5454",
+     "a": 0.25
+    },
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 3.1,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 4.9,
+   "tag": "TRUMP × XI",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "TRUMP × XI",
+     "tone": "white",
+     "size": 130,
+     "y": 340,
+     "at": 0.1,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "CENA HOY",
+     "tone": "gold",
+     "size": 150,
+     "y": 600,
+     "at": 1.1,
+     "rot": 3
+    },
+    {
+     "type": "stamp",
+     "text": "G20 · FLORIDA",
+     "tone": "green",
+     "size": 90,
+     "y": 850,
+     "at": 2.3,
+     "rot": -2
+    },
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 210,
+     "y": 1060,
+     "at": 2.9,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     4.95,
+     8.55,
+     "Hoy *Trump* cena con *Xi* al terminar el *G20* en Florida."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 4.95,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 8.6,
+   "tag": "SIN GRANDES ANUNCIOS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "doc",
+     "size": 250,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "CASA BLANCA",
+     "tone": "white",
+     "size": 110,
+     "y": 700,
+     "at": 0.5,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "SIN GRANDES ANUNCIOS",
+     "tone": "red",
+     "size": 84,
+     "y": 900,
+     "at": 2.0,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     8.65,
+     12.1,
+     "La *Casa Blanca* avisa: no esperen #grandes anuncios#."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 12.13,
+   "tag": "TREGUA · 10 ENE",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 230,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "ARANCELES",
+     "tone": "red",
+     "size": 120,
+     "y": 640,
+     "at": 0.6,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "MINERALES CRÍTICOS",
+     "tone": "white",
+     "size": 80,
+     "y": 840,
+     "at": 2.2,
+     "rot": 2
+    },
+    {
+     "type": "stamp",
+     "text": "VENCE 10 ENE",
+     "tone": "gold",
+     "size": 140,
+     "y": 1060,
+     "at": 4.0,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     12.18,
+     17.95,
+     "Pero esa *tregua* frena #aranceles# y exportaciones de *minerales críticos*, y vence el *10 de enero*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 16.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.07
+    },
+    {
+     "at": 16.25,
+     "type": "flash",
+     "color": "#FF5454",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 17.98,
+   "tag": "ATLANTIC COUNCIL",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "ATLANTIC COUNCIL",
+     "tone": "white",
+     "size": 84,
+     "y": 320,
+     "at": 0.1,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "GUERRA COMERCIAL",
+     "tone": "gold",
+     "size": 80,
+     "y": 1130,
+     "at": 2.3,
+     "rot": -2,
+     "until": 4.5
+    },
+    {
+     "type": "candles",
+     "trend": "dip",
+     "style": "candles",
+     "title": "MERCADOS · SI VUELVEN LOS ARANCELES",
+     "dur": 3.8,
+     "y": 500,
+     "h": 520,
+     "nopr": true
+    },
+    {
+     "type": "stamp",
+     "text": "SACUDIRÍA A LOS MERCADOS",
+     "tone": "red",
+     "size": 80,
+     "y": 1130,
+     "at": 4.7,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     18.0,
+     25.05,
+     "Un analista del *Atlantic Council* avisa: volver a los *aranceles* de lo más duro de la guerra comercial #sacudiría# a los *mercados*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 23.3,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 14
+    },
+    {
+     "at": 20.6,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 25.08,
+   "tag": "S&P 500 AYER",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "1,15",
+     "prefix": "-",
+     "suffix": " %",
+     "size": 230,
+     "y": 360,
+     "at": 0.1,
+     "color": "#FF5454",
+     "label": "S&P 500 · LUNES 14 DIC",
+     "dur": 1.4
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 220,
+     "y": 900,
+     "at": 1.6,
+     "enter": "drop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "6.984 PUNTOS",
+     "tone": "red",
+     "size": 100,
+     "y": 1150,
+     "at": 2.4,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     25.1,
+     28.85,
+     "Y el *S&P 500* ya cayó un #1,15%# ayer."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 25.2,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 12
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 28.88,
+   "tag": "¿SE PRORROGA?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 320,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿SE PRORROGA?",
+     "tone": "gold",
+     "size": 100,
+     "y": 880,
+     "at": 0.5,
+     "rot": 2
+    },
+    {
+     "type": "stamp",
+     "text": "COMENTA",
+     "tone": "green",
+     "size": 84,
+     "y": 1060,
+     "at": 1.8,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     28.9,
+     31.86,
+     "¿Se *prorroga* la tregua? Cuéntamelo en *comentarios*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 28.95,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 31.9,
+   "tag": "4LPHA MARKETS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.5,
+     "tapAt": 2.6
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 2.2,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 3.9,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     31.92,
+     37.2,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.0,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}
