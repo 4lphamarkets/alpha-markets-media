@@ -9,6 +9,10 @@
   "06:00": {
    "estado": "ok",
    "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 468900993): 'PPI hoy a las 14:30: ¿volverá la Fed a subir tipos en enero?'. Cita v37 (PPI); Oracle no repetido (ya salió 00:23). Reparto 75/25: acciones/macro. Hechos: PPI nov sale mar 15-dic 8:30 ET=14:30 Madrid (Schwab 14-12, Unusual Whales 13-12, TokenPost 14-12); previsión ~6 % a/a (TokenPost 5,9 %, Stocktwits/Dow Jones 6 %) vs 6,5 % octubre (TokenPost, Unusual Whales); subyacente prev. 5,1 % vs 5,0 % (TokenPost, Schwab); Fed +25 pb a 4-4,25 % en diciembre (Stocktwits 14-12 21:52 ET, registro 14-12); prob. subida en enero >75 % (Polymarket 77 % Unusual Whales; CME FedWatch 82,7 % Stocktwits). Omitido: previsión m/m (-0,1 % vs -0,2 % discrepan), cita de Musalem (una fuente), Nscale/Caterpillar (10-dic, antigua). Audio 43,7 s, 297 créditos (~36.250 restantes); vídeo 44,9 s (>40, audio ya generado). Portada subida nº2 (editorial claro; distinta de nº5 diagonal del reel Oracle y nº1 del E). Portada 3 con texto cortado (no subida). Carpeta Escritorio 2026_12_15_ppi_hoy_14_30_fed_subida_enero."
+  },
+  "09:00": {
+   "estado": "ok",
+   "detalle": "Historia 1 (estilo noticia, pub 09:30, Metricool 469038856, bolsa): S&P 500 cierra bajo 7.000 el lun 14-dic: 6.984,58 (-1,15%), Nasdaq 23.308,75 (-1,18%), Dow 48.499,55 (-1,01%) (GazeWire 15-12, TechFlow 15-12, Seoul Economic Daily 15-12). Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 469047334): 'Nvidia cae por debajo de los 3 billones: ¿y ahora el Senado?'. Reparto 75/25: acciones/IA/chips. Hechos: NVDA -3,1% el lun 14-dic a ~123,6$ (123,60 FNNews; 123,62 TechFlow), mínimo desde mayo 2025/19 meses (FNNews, Seoul Econ. Daily, Chip Dispatch, TechFlow); cap. 2,97 billones $ (<3) (Seoul Econ. Daily, Chip Dispatch); 4 senadores Warren, Kim (D), Banks, Kennedy (R) piden a Lutnick revocar/suspender licencias a intermediarios China/SE asiático (Seoul Econ. Daily, Chip Dispatch, FNNews); Lutnick ante Senate Banking jue 17-dic (las 3). Omitido: acusaciones personales a Huang (una fuente), SOX -39% (una), Intel/Qualcomm (una). Audio 34,2 s, 265 créditos (~35.990 restantes); vídeo 35,4 s. Portada subida nº5 (diagonal; distinta de la nº2 del vídeo A). Portadas 1 y 3 con texto cortado/solapado (no subidas). Carpeta Escritorio 2026_12_15_nvidia_bajo_3_billones_senadores_lutnick."
   }
  },
  "noticias": [
@@ -20,6 +24,16 @@
   {
    "titular": "PPI hoy 14:30: ¿volverá la Fed a subir tipos en enero?",
    "hora_pub": "09:00",
+   "tipo": "video"
+  },
+  {
+   "titular": "S&P 500 cierra bajo 7.000 (-1,15%)",
+   "hora_pub": "09:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Nvidia cae por debajo de 3 billones; 4 senadores piden frenar licencias; Lutnick jueves",
+   "hora_pub": "12:00",
    "tipo": "video"
   }
  ]
