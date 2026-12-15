@@ -41,6 +41,10 @@
   "16:00": {
    "estado": "ok",
    "detalle": "Historia 7 (estilo tweet, pub 17:00, Metricool 469631557, BOLSA): Oracle se dispara +9,26% a 107,73$ (cierre lun 98,60$) en la sesión del 15-dic tras batir previsiones; reaviva el trade de la IA pero el gasto en centros de datos consume caja (Reuters/Investing 'Wall St opens higher as Oracle results rekindle AI trade', Yahoo Finance; precio Investing.com 16:12 Madrid); S&P 500 -0,29%, Nasdaq +0,44% (Investing.com). Vídeo D (pub 18:30 IG Reel + YT Short, Metricool 469645535, CRIPTO 1/5 del reparto): 'Los ETF de bitcoin pierden 289 M$ y el BTC toca 43.600$'. Hechos: salidas netas ETF spot BTC EEUU lun 14-dic 289 M$ (Farside vía Bitcoin Magazine y The Block); BTC mínimo 43.629$ (1:54 ET mar 15-dic, Bitcoin Magazine; Yahoo ~43.641); Fed subió tipos el 9-dic y dólar fuerte (Bitcoin Magazine, Yahoo); 82,7% prob. subida 27-ene (Bitcoin Magazine, CME FedWatch en registro 06:00); BTC 44.667$ -4,63% 24h (CoinMarketCap 16:15 Madrid). Omitido: racha de salidas (2 vs 3 días, fuentes discrepan), liquidaciones 795 M$ y ETF de ETH (una fuente), 'primera vez en 2 años' (una fuente). Audio 36,1 s, 247 créditos (~35.440 restantes); vídeo 37,3 s. Portada subida nº4 (alerta roja; distinta de la nº1 del vídeo C). Portada 3 con texto cortado (no entregar). Carpeta Escritorio 2026_12_15_etf_bitcoin_salidas_289_millones. Temporales del repo ya borrados (media en static.metricool)."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 8 (estilo noticia, pub 18:00, Metricool 469732113, BOLSA/IA): Cloudflare (NET) +6,93% a 333,13$ (Investing.com 17:14 Madrid) tras anunciar el 14-dic contrato >8.600 M$ a 7 años con una gran empresa de IA de EEUU sin nombrar (8-K SEC: 7.900 M$ CPU + >750 M$ cloud, >1.200 M$ valor anual medio, capex incremental ~2.300 M$; BNN Bloomberg 15-dic: +5% off-hours). BTC15M tarde: sorteado hueco 10 (19:00), no este."
   }
  },
  "noticias": [
@@ -103,10 +107,16 @@
    "titular": "ETF de bitcoin pierden 289 M$; BTC toca 43.600$",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Cloudflare +7% por contrato de 8.600 M$ con una IA",
+   "hora_pub": "18:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
   "manana": "13:00",
-  "manana_hecha": "13:30"
+  "manana_hecha": "13:30",
+  "tarde": "19:00"
  }
 }
