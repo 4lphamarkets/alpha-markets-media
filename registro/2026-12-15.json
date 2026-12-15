@@ -45,6 +45,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 (estilo noticia, pub 18:00, Metricool 469732113, BOLSA/IA): Cloudflare (NET) +6,93% a 333,13$ (Investing.com 17:14 Madrid) tras anunciar el 14-dic contrato >8.600 M$ a 7 años con una gran empresa de IA de EEUU sin nombrar (8-K SEC: 7.900 M$ CPU + >750 M$ cloud, >1.200 M$ valor anual medio, capex incremental ~2.300 M$; BNN Bloomberg 15-dic: +5% off-hours). BTC15M tarde: sorteado hueco 10 (19:00), no este."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (estilo gigante, pub 19:00, Metricool 469828298, BOLSA): Tesla (TSLA) +1,86% a 369,32$ (Investing.com 18:25 Madrid; Benzinga +1,8% 11:22 ET; Business Upturn +4,1% intradía) tras votar los estados miembros de la UE (comité técnico, mayoría cualificada) a favor del sistema de asistencia a la conducción de Tesla; falta la publicación formal de la Comisión (Benzinga, Business Upturn, GuruFocus). Omitido: nombre FSD/países/fecha de despliegue (no confirmados). BTC15M tarde: hueco 10 (19:00). Temporal borrado."
   }
  },
  "noticias": [
@@ -111,6 +115,11 @@
   {
    "titular": "Cloudflare +7% por contrato de 8.600 M$ con una IA",
    "hora_pub": "18:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Tesla sube por el visto bueno de la UE a su sistema de asistencia",
+   "hora_pub": "19:00",
    "tipo": "historia"
   }
  ],
