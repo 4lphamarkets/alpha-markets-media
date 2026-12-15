@@ -21,6 +21,10 @@
   "11:00": {
    "estado": "ok",
    "detalle": "Historia 3 (estilo gigante, pub 11:30, Metricool 469182097, CRIPTO): Bitcoin cae a ~45K: BTC 45.040$ (-3,94% 24h), ETH 1.379$ (-5,56%) (CoinMarketCap 11:14 Madrid); BTC cayó bajo 45.000$ en la madrugada tras la subida de tipos de la Fed y dólar fuerte (Yahoo Finance 15-12, Investing.com 15-12). Omitido: 'primer vez en 2 años' y -20% desde 2-dic (fuentes discrepan/una sola)."
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 (estilo gigante, pub 12:30, Metricool 469265142, BOLSA): Trump Media (DJT) accionistas aprueban fusión con TAE (nuclear): 98,8% votos a favor (Reuters vía Longbridge, Yahoo Finance 14-12), 50/50 y cierre ~18-dic (Yahoo, Bitcoin Magazine/NYT). Omitido: precio DJT (fuentes discrepan 3,07/3,18), 293M acciones (una fuente), CNBC no accesible."
   }
  },
  "noticias": [
@@ -52,6 +56,11 @@
   {
    "titular": "Bitcoin cae a 45K (-3,94%)",
    "hora_pub": "11:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Trump Media aprueba fusión con TAE (98,8%)",
+   "hora_pub": "12:30",
    "tipo": "historia"
   }
  ],
