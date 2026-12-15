@@ -49,6 +49,10 @@
   "18:00": {
    "estado": "ok",
    "detalle": "Historia 9 (estilo gigante, pub 19:00, Metricool 469828298, BOLSA): Tesla (TSLA) +1,86% a 369,32$ (Investing.com 18:25 Madrid; Benzinga +1,8% 11:22 ET; Business Upturn +4,1% intradía) tras votar los estados miembros de la UE (comité técnico, mayoría cualificada) a favor del sistema de asistencia a la conducción de Tesla; falta la publicación formal de la Comisión (Benzinga, Business Upturn, GuruFocus). Omitido: nombre FSD/países/fecha de despliegue (no confirmados). BTC15M tarde: hueco 10 (19:00). Temporal borrado."
+  },
+  "19:00": {
+   "estado": "ok",
+   "detalle": "Historia 10 (BTC 15 MIN tarde, estilo velas, pub 20:00, Metricool 469920004): BTC 45.208$ a las 15:30 → 45.541$ a las 19:14 (+0,74%), máx 45.887, mín 44.656 (CoinMarketCap 19:13 Madrid). Vídeo E (pub 21:00 IG Reel + YT Short, Metricool 469935086): 'Mañana en Wall Street: 3 citas en un solo día' (acciones/macro). Hechos: ventas minoristas nov mié 16-dic 8:30 ET=14:30 Madrid, previsión plana/0,0% (HeyGoTrade 14-12; Wells Fargo 13-12 vía FXStreet); Jabil reporta antes de apertura 16-dic, BPA consenso ~4,0-4,05$ (Finviz/Earnings Whispers 8-12, Newsquawk, Kalkine), objetivo ventas IA 22.100 M$ año fiscal 2027 (Zacks, Tiger, Kalkine, Finviz); Lennar reporta tras el cierre 16-dic (Newsquawk, Kalkine). Omitido: ingresos Jabil (fuentes 11,01/11,03), margen Lennar (una fuente), caída 23% de Jabil (una fuente). Audio 29,6 s, 239 créditos (~35.200 restantes); vídeo 30,8 s. Sin logos de Jabil/Lennar (red bloqueada): icono de velas propio. Portada subida nº2 (editorial claro; distinta de la nº4 alerta del vídeo D); portadas 3 y 5 con texto cortado/solapado (no entregadas). Carpeta Escritorio 2026_12_15_manana_ventas_minoristas_jabil_lennar. Temporales tmp/e_1512_* en repo: borrar tras PUBLISHED."
   }
  },
  "noticias": [
@@ -121,11 +125,22 @@
    "titular": "Tesla sube por el visto bueno de la UE a su sistema de asistencia",
    "hora_pub": "19:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "BTC 15 MIN: +0,74% desde las 15:30 (45.541$)",
+   "hora_pub": "20:00",
+   "tipo": "btc15m"
+  },
+  {
+   "titular": "Mañana en Wall Street: ventas minoristas, Jabil y Lennar",
+   "hora_pub": "21:00",
+   "tipo": "video"
   }
  ],
  "btc15m": {
   "manana": "13:00",
   "manana_hecha": "13:30",
-  "tarde": "19:00"
+  "tarde": "19:00",
+  "tarde_hecha": "20:00"
  }
 }
