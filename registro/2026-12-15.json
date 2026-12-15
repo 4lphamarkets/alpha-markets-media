@@ -13,6 +13,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 (estilo noticia, pub 09:30, Metricool 469038856, bolsa): S&P 500 cierra bajo 7.000 el lun 14-dic: 6.984,58 (-1,15%), Nasdaq 23.308,75 (-1,18%), Dow 48.499,55 (-1,01%) (GazeWire 15-12, TechFlow 15-12, Seoul Economic Daily 15-12). Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 469047334): 'Nvidia cae por debajo de los 3 billones: ¿y ahora el Senado?'. Reparto 75/25: acciones/IA/chips. Hechos: NVDA -3,1% el lun 14-dic a ~123,6$ (123,60 FNNews; 123,62 TechFlow), mínimo desde mayo 2025/19 meses (FNNews, Seoul Econ. Daily, Chip Dispatch, TechFlow); cap. 2,97 billones $ (<3) (Seoul Econ. Daily, Chip Dispatch); 4 senadores Warren, Kim (D), Banks, Kennedy (R) piden a Lutnick revocar/suspender licencias a intermediarios China/SE asiático (Seoul Econ. Daily, Chip Dispatch, FNNews); Lutnick ante Senate Banking jue 17-dic (las 3). Omitido: acusaciones personales a Huang (una fuente), SOX -39% (una), Intel/Qualcomm (una). Audio 34,2 s, 265 créditos (~35.990 restantes); vídeo 35,4 s. Portada subida nº5 (diagonal; distinta de la nº2 del vídeo A). Portadas 1 y 3 con texto cortado/solapado (no subidas). Carpeta Escritorio 2026_12_15_nvidia_bajo_3_billones_senadores_lutnick."
+  },
+  "10:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (estilo alerta, pub 10:30, Metricool 469113410, bolsa/IA): Anthropic (ANT) – 303M acciones (174M A + 129M N, ~25% del flotante, ≈36.000 M$) se desbloquean hoy 15-dic (primer lock-up); IPO 83$ (nov), ANT 123,21$ (Investing 10:30 Madrid), entra en Nasdaq-100 el 21-dic (StockAnalysis 14-12, FinanceFeeds 13-12)."
   }
  },
  "noticias": [
@@ -35,6 +39,11 @@
    "titular": "Nvidia cae por debajo de 3 billones; 4 senadores piden frenar licencias; Lutnick jueves",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Anthropic: 303M acciones se desbloquean hoy",
+   "hora_pub": "10:30",
+   "tipo": "historia"
   }
  ]
 }
