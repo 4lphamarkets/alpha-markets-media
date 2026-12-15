@@ -1,0 +1,8 @@
+{"slug":"2026_12_15_etf_bitcoin_salidas_289_millones","logo":"bitcoin","fecha":"15 DIC 2026","fecha_num":"15-12-2026","pill":"HOY · 15 DIC","kicker":"BITCOIN · ETF",
+"t1":"ETF DE BITCOIN","t2":"SACAN 289 M$","t3":"BTC: 43.600$","pie1":"SALIDAS NETAS DEL LUNES 14 DIC · FARSIDE",
+"q":["¿SUSTO","PASAJERO O","MÁS CAÍDAS?"],"sub2":"Los ETF de bitcoin perdieron 289 M$ el lunes y el BTC tocó 43.600$ en la madrugada.","fuentes":"THE BLOCK · BITCOIN MAGAZINE · YAHOO FINANCE",
+"cifra":"289M","cifra_txt":"SALIDAS NETAS DE LOS ETF DE BITCOIN","cifra_sub":"LUNES 14 DIC · EEUU.<br>BTC TOCÓ 43.600$ EL MARTES.","pie3":"BITCOIN · ETF · 15 DIC 2026",
+"alerta0":"ETF","alerta1":"SALIDAS","alerta2":"289 M$","alerta_txt1":"BITCOIN CAE A 43.600$","alerta_txt2":"FED HAWKISH + DÓLAR FUERTE","alerta_sub":"El mercado da casi un 83 % a otra subida de tipos en enero","pie4":"BITCOIN · MARTES 15 DIC",
+"diag_top":"BITCOIN · 15 DIC","diag1":"¿SUSTO","diag2":"PASAJERO?","pie5":"ETF DE BITCOIN · SALIDAS NETAS",
+"exp_no":"EXP. Nº 15-12-26","expediente":[["EXPEDIENTE","ETF DE BITCOIN"],["DATO","SALIDAS NETAS"],["FECHA","LUNES 14 DIC"],["IMPORTE","289 M$"],["BTC MÍNIMO","43.600$"],["FED ENERO","≈ 83 %"],["VEREDICTO",null]],"sello":"-289 M$","marker1":"¿Susto pasajero","marker2":"o más caídas?",
+"prompt":"BTC@ETF:~$","cmd":"etf --flujos","term1":"ETF","term2":"-289 M$","terminal":[["09 DIC","FED SUBE TIPOS"],["14 DIC","ETF BTC ..... -289 M$"],["15 DIC","BTC MÍNIMO ..... 43.600$"],["27 ENE","REUNIÓN FED ..... ¿SUBE?_"]],"fin1":"¿SUSTO PASAJERO","fin2":"O MÁS CAÍDAS?"}

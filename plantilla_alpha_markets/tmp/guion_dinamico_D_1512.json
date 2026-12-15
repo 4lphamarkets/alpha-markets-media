@@ -1,0 +1,449 @@
+{
+ "audio": "tmp/voz_btcetf_1512.mp3",
+ "tag": "ETF DE BITCOIN",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "ETF DE BITCOIN",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 260,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "mode": "spin"
+    },
+    {
+     "type": "odo",
+     "value": "289",
+     "prefix": "-",
+     "suffix": " M$",
+     "size": 230,
+     "y": 700,
+     "at": 0.1,
+     "color": "#FF5454",
+     "label": "SALIDAS NETAS DE LOS ETF · LUN 14 DIC",
+     "dur": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "ETF SPOT EEUU",
+     "tone": "gold",
+     "size": 90,
+     "y": 1100,
+     "at": 3.0,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     0.16,
+     5.76,
+     "Los *ETF de bitcoin* sacaron #289 millones# de dólares en un solo día."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.15,
+     "type": "flash",
+     "color": "#FF5454",
+     "a": 0.25
+    },
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 2.2,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 5.8,
+   "tag": "BTC · MÍNIMO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "crash",
+     "style": "candles",
+     "title": "BITCOIN · MADRUGADA DEL MARTES",
+     "dur": 3.2,
+     "y": 340,
+     "h": 560,
+     "big": "43.600$",
+     "nopr": true
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 200,
+     "y": 960,
+     "at": 1.2,
+     "enter": "drop",
+     "mode": "float"
+    },
+    {
+     "type": "stamp",
+     "text": "MÍNIMO 43.600$",
+     "tone": "red",
+     "size": 90,
+     "y": 1190,
+     "at": 3.0,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     5.8,
+     10.4,
+     "Y el *bitcoin* cayó esta madrugada hasta los #43.600# dólares."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "crash",
+     "dur": 2.0,
+     "text": "CAÍDA"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 10.45,
+   "tag": "PERO OJO",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 300,
+     "y": 330,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "NO ES SOLO CRIPTO",
+     "tone": "gold",
+     "size": 100,
+     "y": 800,
+     "at": 0.6,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     10.45,
+     12.64,
+     "Pero *ojo*: no es #solo cripto#."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.05,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.3
+    },
+    {
+     "at": 0.1,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.07
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 12.68,
+   "tag": "FED + DÓLAR",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 240,
+     "y": 320,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "FED SUBE TIPOS",
+     "tone": "white",
+     "size": 90,
+     "y": 650,
+     "at": 0.5,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "9 DE DICIEMBRE",
+     "tone": "gold",
+     "size": 80,
+     "y": 830,
+     "at": 1.2,
+     "rot": 2
+    },
+    {
+     "type": "rain",
+     "sym": "usd",
+     "n": 22,
+     "dir": "down",
+     "spread": 1000
+    },
+    {
+     "type": "stamp",
+     "text": "DÓLAR FUERTE",
+     "tone": "green",
+     "size": 100,
+     "y": 1060,
+     "at": 2.6,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     12.68,
+     16.0,
+     "La *Fed* subió tipos el *9 de diciembre* y el *dólar* está #fuerte#."
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 16.2,
+   "tag": "SUBIDA EN ENERO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "83",
+     "suffix": " %",
+     "size": 260,
+     "y": 340,
+     "at": 0.1,
+     "color": "#FF5454",
+     "label": "PROBABILIDAD DE OTRA SUBIDA EN ENERO",
+     "dur": 1.5
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 200,
+     "y": 900,
+     "at": 1.8,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "REUNIÓN 27 ENE",
+     "tone": "gold",
+     "size": 90,
+     "y": 1150,
+     "at": 2.8,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     16.2,
+     20.45,
+     "El mercado da casi un #83 %# a otra subida en *enero*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 20.5,
+   "tag": "BTC HOY",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 240,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "mode": "beat"
+    },
+    {
+     "type": "odo",
+     "value": "44.700",
+     "prefix": "~",
+     "suffix": " $",
+     "size": 190,
+     "y": 660,
+     "at": 0.2,
+     "color": "#FFFFFF",
+     "label": "BITCOIN · A MEDIA TARDE",
+     "dur": 1.6
+    },
+    {
+     "type": "odo",
+     "value": "4,6",
+     "prefix": "-",
+     "suffix": " %",
+     "size": 200,
+     "y": 1000,
+     "at": 2.6,
+     "color": "#FF5454",
+     "label": "EN 24 HORAS",
+     "dur": 1.4
+    }
+   ],
+   "segs": [
+    [
+     20.5,
+     26.34,
+     "Hoy el *bitcoin* ronda los *44.700*, un #4,6 % menos# que ayer."
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 26.36,
+   "tag": "¿Y AHORA?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 320,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿SUSTO PASAJERO?",
+     "tone": "gold",
+     "size": 90,
+     "y": 860,
+     "at": 0.5,
+     "rot": 2
+    },
+    {
+     "type": "stamp",
+     "text": "¿O MÁS CAÍDAS?",
+     "tone": "red",
+     "size": 90,
+     "y": 1040,
+     "at": 2.0,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "COMENTA",
+     "tone": "green",
+     "size": 70,
+     "y": 1200,
+     "at": 3.4,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     26.36,
+     30.66,
+     "¿Susto *pasajero* o aviso de #más caídas#? Cuéntamelo en *comentarios*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.05,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 30.7,
+   "tag": "4LPHA MARKETS",
+   "mood": "",
+   "tagTone": "g",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.5,
+     "tapAt": 2.6
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 2.2,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 3.9,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     30.72,
+     36.2,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.0,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ]
+  }
+ ]
+}
