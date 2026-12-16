@@ -1,0 +1,471 @@
+{
+ "audio": "tmp/voz_coinbase_1612.mp3",
+ "tag": "COINBASE · CUÁNTICA",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "COINBASE · BITCOIN",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/coinbase.png",
+     "size": 260,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop"
+    },
+    {
+     "type": "odo",
+     "value": "19",
+     "suffix": " ENE",
+     "size": 260,
+     "y": 650,
+     "at": 0.1,
+     "color": "#FFC93C",
+     "label": "TODO SU BITCOIN, PROTEGIDO · 2027",
+     "dur": 1.6
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 220,
+     "y": 1040,
+     "at": 2.0,
+     "enter": "drop",
+     "mode": "spin"
+    }
+   ],
+   "segs": [
+    [
+     0.08,
+     4.92,
+     "*Coinbase* va a cambiar las *llaves* de todo su *bitcoin* antes del #19 de enero#."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.3
+    },
+    {
+     "at": 0.15,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 4.95,
+   "tag": "DIRECCIONES DE UN SOLO USO",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 300,
+     "y": 320,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "UN SOLO USO",
+     "tone": "green",
+     "size": 100,
+     "y": 760,
+     "at": 0.7,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "CLAVE PÚBLICA OCULTA",
+     "tone": "gold",
+     "size": 72,
+     "y": 960,
+     "at": 2.8,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     4.96,
+     10.48,
+     "Desde el *4 de diciembre* mueve su bitcoin a *direcciones de un solo uso*, con la clave pública #oculta#."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 10
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 10.5,
+   "tag": "CUÁNTICA",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "shield",
+     "size": 300,
+     "y": 320,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "COMPUTACIÓN CUÁNTICA",
+     "tone": "red",
+     "size": 84,
+     "y": 760,
+     "at": 0.6,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "SEGURIDAD",
+     "tone": "green",
+     "size": 90,
+     "y": 960,
+     "at": 1.6,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     10.52,
+     13.2,
+     "Por *seguridad* frente a la #computación cuántica#."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#FF5454",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 13.22,
+   "tag": "HOY 16 DIC",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 280,
+     "y": 320,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "HOY · 16 DIC",
+     "tone": "gold",
+     "size": 100,
+     "y": 760,
+     "at": 0.5,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "MÁS CARTERAS",
+     "tone": "green",
+     "size": 90,
+     "y": 960,
+     "at": 1.9,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     13.24,
+     16.64,
+     "*Hoy*, *16 de diciembre*, amplía esa #rotación#."
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 16.68,
+   "tag": "META 19 ENERO",
+   "mood": "",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 240,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "mode": "beat"
+    },
+    {
+     "type": "odo",
+     "value": "100",
+     "suffix": " %",
+     "size": 260,
+     "y": 640,
+     "at": 0.3,
+     "color": "#34F5B0",
+     "label": "BITCOIN EN CUSTODIA · 19 ENERO",
+     "dur": 1.5
+    },
+    {
+     "type": "stamp",
+     "text": "PROTEGIDO",
+     "tone": "green",
+     "size": 90,
+     "y": 1040,
+     "at": 2.6,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     16.72,
+     20.8,
+     "Su meta: todo el *bitcoin* en custodia #protegido# el *19 de enero*,"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 20.84,
+   "tag": "FINALES DE FEBRERO",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "85",
+     "suffix": " %",
+     "size": 300,
+     "y": 340,
+     "at": 0.1,
+     "color": "#FFC93C",
+     "label": "DE SUS ACTIVOS · FINALES DE FEBRERO",
+     "dur": 1.5
+    },
+    {
+     "type": "icon",
+     "name": "shield",
+     "size": 200,
+     "y": 900,
+     "at": 1.6,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "FEB 2027",
+     "tone": "gold",
+     "size": 84,
+     "y": 1150,
+     "at": 2.4,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     20.84,
+     24.48,
+     "y el #85 %# de sus *activos* a finales de *febrero*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 24.5,
+   "tag": "SIN VENDER NADA",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "money",
+     "size": 280,
+     "y": 320,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "SIN VENDER BITCOIN",
+     "tone": "green",
+     "size": 84,
+     "y": 760,
+     "at": 0.4,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "SIN PARAR SERVICIOS",
+     "tone": "white",
+     "size": 80,
+     "y": 950,
+     "at": 1.4,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     24.56,
+     26.8,
+     "*Sin vender* nada ni parar *servicios*."
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 26.9,
+   "tag": "¿Y TÚ QUÉ?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 320,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿PREVISIÓN?",
+     "tone": "green",
+     "size": 90,
+     "y": 860,
+     "at": 0.5,
+     "rot": 2
+    },
+    {
+     "type": "stamp",
+     "text": "¿O EXCESO DE PRUDENCIA?",
+     "tone": "gold",
+     "size": 74,
+     "y": 1040,
+     "at": 1.6,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "COMENTA",
+     "tone": "green",
+     "size": 70,
+     "y": 1200,
+     "at": 3.0,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     26.96,
+     30.96,
+     "¿*Previsión* o exceso de #prudencia#? Cuéntamelo en *comentarios*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.05,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "a": 31.0,
+   "tag": "4LPHA MARKETS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.5,
+     "tapAt": 2.6
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 2.2,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 3.9,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     31.0,
+     36.48,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.0,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ]
+  }
+ ]
+}
