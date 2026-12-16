@@ -45,6 +45,10 @@
   "18:00": {
    "estado": "ok",
    "detalle": "Historia 9 (estilo gigante, pub 19:00, Metricool 471504392, BOLSA/IA): 4 estados (Kentucky, New Hampshire, Nuevo México, Rhode Island) demandan el mié 16-dic en el tribunal federal de Rhode Island a Anthropic, OpenAI, Google/Alphabet, Meta y SpaceX para frenar modelos de IA de alto riesgo hasta que un monitor externo los dé por seguros (CBS News 16-12 11:11 ET; Yahoo Finance 16-12; titular CNBC). Omitido: % de ANT (cifras discrepan entre fuentes), probabilidad de catástrofe (una fuente), empresas chinas demandadas. Temporal borrado."
+  },
+  "19:00": {
+   "estado": "ok",
+   "detalle": "Historia 10 (estilo tweet, pub 20:00, Metricool 471595588, BOLSA): Nike reporta jue 17-dic tras el cierre; consenso BPA ~0,36$ e ingresos ~11.100 M$ (-10,6% interanual) (Nasdaq 15-12, TradingKey 16-12 7:32; fecha/hora comunicado Nike vía Morningstar/BusinessWire). Omitido: caída BPA % (fuentes discrepan 26-32%), precio. Sin logo Nike (proxy bloqueado): hero con texto. Vídeo E (pub 21:00 IG Reel + YT Short, Metricool 471607456, ACCIONES/IA): 'Micron reporta mañana: ¿cumplirá las cuentas?'. Hechos: reporta jue 17-12 tras cierre (Fool 4-12, HeyGoTrade/TipRanks); consenso ingresos ~62.000 M$ (Benzinga 16-12 62,07 mm; TipRanks 61,83 mm) vs 13.640 M$; BPA ~38,3$ vs 4,78$; MU +160% en 2026 (Benzinga); opciones ±8,5-9% (Benzinga); guía margen bruto 86,25% suelo FY27 (Fool, HeyGoTrade). Omitido: Nike en el vídeo, precio acción. Audio 39,2 s, 313 créditos (~33.745 restantes); vídeo 40,4 s. Portada subida nº1 (logo grande; la anterior fue nº2 editorial). Carpeta Escritorio 2026_12_16_micron_resultados_manana_62000."
   }
  },
  "noticias": [
