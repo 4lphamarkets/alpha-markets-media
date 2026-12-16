@@ -37,6 +37,10 @@
   "16:00": {
    "estado": "ok",
    "detalle": "Historia 7 (estilo gigante, pub 17:00, Metricool 471306226, BOLSA/macro): ventas minoristas EEUU nov 0,0% m/m en línea con lo previsto, octubre revisado +0,2%->+0,3% (Benzinga 16-12 9:40 ET, FXEmpire 16-12; Bloomberg titular 'flat'). Omitido: interanual +6,2% (una fuente), reacción de índices (cifras discrepan). Vídeo D (pub 18:30 IG Reel + YT Short, Metricool 471319908, CRIPTO 1/5 del reparto): 'Coinbase cambia las llaves de todo su bitcoin antes del 19 de enero'. Hechos: Coinbase (blog oficial 10-12) y Coinedition 16-12: desde 4-dic migra BTC a direcciones de un solo uso (clave pública oculta), nueva rotación hoy 16-dic, todo el BTC en custodia protegido ~19-ene-2027, 85% de activos a finales de feb-2027, sin vender BTC ni interrumpir servicios. Omitido: amenaza real/ataque cuántico (sin confirmar), nivel de precio de BTC. Audio 36,4 s, 288 créditos (~34.060 restantes); vídeo 37,6 s. Portada subida nº2 (editorial claro; la anterior, vídeo C, fue nº1). Portadas 3 y 5 con texto cortado (no entregadas). Carpeta Escritorio 2026_12_16_coinbase_bitcoin_claves_cuantica. Temporales tmp/2026-12-16_1616_d.* en repo: borrar tras PUBLISHED."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 8 (estilo noticia, pub 18:00, Metricool 471423628, BOLSA/IA-chips): Micron anuncia acuerdo de 8.500 M$ con Apple para fabricar en su fábrica de Virginia memoria LPDDR5X para el módem 5G del iPhone (ZeroHedge 16-12 10:15 ET con cita del CEO de Apple; titulares MarketWatch 16-12 vía Finviz; Investing.com MU 780,76$ +5,05% a las 17:14 Madrid). Omitido: inicio de producción 2028 y detalles (una sola fuente), % premarket. Temporal borrado."
   }
  },
  "noticias": [
@@ -94,6 +98,11 @@
    "titular": "Coinbase cambia las llaves de todo su bitcoin antes del 19 de enero",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Micron cierra 8.500 M$ con Apple (+5,05%)",
+   "hora_pub": "18:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
