@@ -7,8 +7,8 @@
    "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 470605247): 'Nvidia frena en seco sus envíos de chips a China'. Reparto 75/25: acciones/IA/chips. Hechos: Reuters (exclusiva 15-dic, vía TechCrunch, Benzinga, Tom's Hardware, Investing.com) Nvidia suspende 4 chips (L20, RTX Pro 5000, RTX Pro 6000D + uno sin nombrar) permitidos por reglas de EEUU y cancela envíos de diciembre del RTX Pro 5500; Nvidia no lo ha confirmado; ingresos China+HK 11.050 M$ vs 2.970 M$ hace un año (trim. a 25-oct; Benzinga, Shattered/BitcoinEast); Lutnick ante el Senado jue 17-dic (ZeroHedge 15-12, registro 15-12). Omitido: motivo (ninguna fuente lo confirma), plazos de pago a Amazon/Meta (una fuente FT no verificada), reacción bursátil. Audio 38,2 s, 290 créditos (~34.910 restantes); vídeo 39,4 s. Portada subida nº4 (alerta roja/amarilla; la anterior fue nº2 editorial); portadas 1 y 3 con texto cortado (no subidas). Carpeta Escritorio 2026_12_16_nvidia_frena_envios_chips_china. Fix: sfx.py ignora eventos fuera de duración. Temporales tmp/a_1612_* en repo: borrar tras PUBLISHED."
   },
   "09:00": {
-   "estado": "parcial",
-   "detalle": "Historia 1 = BTC 15 MIN (dado: mañana hueco 09:00; tarde hueco 15:00), estilo velas, pub 09:30, Metricool 470730968: BTC 44.556$ a las 03:00 -> 44.469$ a las 09:04 (-0,20%), máx 45.093, mín 43.898 (CoinMarketCap 09:04 Madrid). Vídeo A 09:00 ya PUBLISHED (tmp a_1612 borrado). Vídeo B en curso."
+   "estado": "ok",
+   "detalle": "Historia 1 = BTC 15 MIN (dado: mañana hueco 09:00; tarde hueco 15:00), estilo velas, pub 09:30, Metricool 470730968: BTC 44.556$ a las 03:00 -> 44.469$ a las 09:04 (-0,20%), máx 45.093, mín 43.898 (CoinMarketCap 09:04 Madrid). Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 470739396): 'El Dow borra todo lo de 2026: ¿rebote o sexta caída?' (acciones, 75/25). Hechos: Dow cierra mar 15-dic 47.713 (-1,6%), 5ª caída seguida y primer cierre bajo fin de 2025 (Saxo Morning Brew 16-12, ATFX 16-12, titulares Finviz); S&P 500 -1,3% a 6.893 (Saxo, ATFX); Oracle +9,9% (Saxo; Finviz ticker +9,86%); PPI subyacente +0,4% vs 0,2% previsto (Startup Fortune 15-12; ATFX: ex alimentos/energía/servicios comerciales +0,4%); prob. subida enero 85% CME FedWatch (Startup Fortune), 83% (ATFX) -> dicho '>80%'; ventas minoristas nov mié 16-12 14:30 Madrid (ATFX 21:30 GMT+8; registro 15-12). Omitido: consenso exacto de ventas minoristas en el guion, nivel de tipos. Audio 38,1 s, 306 créditos (~34.600 restantes); vídeo 39,3 s. Portada subida nº2 (editorial claro; la anterior, vídeo A, fue nº4 alerta roja). Portada 3 con cifra cortada (no subida). Carpeta Escritorio 2026_12_16_dow_borra_ganancias_2026_ventas_minoristas."
   }
  },
  "noticias": [
@@ -21,6 +21,11 @@
    "titular": "BTC 15 MIN 03:00-09:04",
    "hora_pub": "09:30",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "El Dow borra todo lo de 2026 (5 caídas)",
+   "hora_pub": "12:00",
+   "tipo": "video"
   }
  ],
  "btc15m": {
