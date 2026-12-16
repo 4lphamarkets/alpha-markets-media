@@ -13,6 +13,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "Historia 2 (estilo alerta, pub 10:30, Metricool 470797020, bolsa/Tesla): comité técnico de la UE (TCMV) aprueba el 15-dic Tesla Assisted Driving (antes FSD Supervised), sistema supervisado; decisión formal de la Comisión en enero (Teslant, Cryptobriefing, Ajupress 16-12; CNBC no accesible). Omitido: 15 de 27 estados (una fuente), movimiento de la acción (+1% solo XTB)."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 (estilo noticia, pub 11:30, Metricool 470871717, BOLSA/IA): Nvidia cierra el mar 15-dic a ~119$ (-3,6%; 119,13 Yahoo / 119,18 The National), -50% desde el récord de 239,24$ del 6-oct, ~2,9 billones $ de valor perdido (Yahoo Finance, The National 16-12). Omitido: asuntos personales de Huang (privado), precio premarket. Temporal borrado."
   }
  },
  "noticias": [
@@ -34,6 +38,11 @@
   {
    "titular": "Tesla: la UE aprueba Tesla Assisted Driving",
    "hora_pub": "10:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Nvidia cae 50% desde su récord (119$)",
+   "hora_pub": "11:30",
    "tipo": "historia"
   }
  ],
