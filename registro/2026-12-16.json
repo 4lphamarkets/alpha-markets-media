@@ -49,6 +49,10 @@
   "19:00": {
    "estado": "ok",
    "detalle": "Historia 10 (estilo tweet, pub 20:00, Metricool 471595588, BOLSA): Nike reporta jue 17-dic tras el cierre; consenso BPA ~0,36$ e ingresos ~11.100 M$ (-10,6% interanual) (Nasdaq 15-12, TradingKey 16-12 7:32; fecha/hora comunicado Nike vía Morningstar/BusinessWire). Omitido: caída BPA % (fuentes discrepan 26-32%), precio. Sin logo Nike (proxy bloqueado): hero con texto. Vídeo E (pub 21:00 IG Reel + YT Short, Metricool 471607456, ACCIONES/IA): 'Micron reporta mañana: ¿cumplirá las cuentas?'. Hechos: reporta jue 17-12 tras cierre (Fool 4-12, HeyGoTrade/TipRanks); consenso ingresos ~62.000 M$ (Benzinga 16-12 62,07 mm; TipRanks 61,83 mm) vs 13.640 M$; BPA ~38,3$ vs 4,78$; MU +160% en 2026 (Benzinga); opciones ±8,5-9% (Benzinga); guía margen bruto 86,25% suelo FY27 (Fool, HeyGoTrade). Omitido: Nike en el vídeo, precio acción. Audio 39,2 s, 313 créditos (~33.745 restantes); vídeo 40,4 s. Portada subida nº1 (logo grande; la anterior fue nº2 editorial). Carpeta Escritorio 2026_12_16_micron_resultados_manana_62000."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Historias de precios: Cripto hoy (pub 21:30, Metricool 471768529; BTC 43.711$ -3,81%, ETH 1.352$ -3,93%, HYPE 63,21$ -1,83%, SOL 53,73$ -4,22%, BNB 426,09$ -2,64%, LIT 2,28$ +1,33%, F&G 4/100 miedo extremo; CoinMarketCap 21:06) y Wall Street hoy (pub 21:31, Metricool 471768563; SPX 6.975,55 +1,19%, NDX 23.440,60 +1,45%, ANT +3,17%, SPCX -0,92%, AMZN -0,56%, GOOGL +1,27%, AAPL -0,09%, NVDA +3,37%, MSFT +0,80%; Investing 21:07). Vídeos A-E del día todos PUBLISHED. Temporales borrados. Créditos ElevenLabs ~33.745. Cola: sin carpetas atemporales PUBLISHED que borrar del Escritorio en este hueco."
   }
  },
  "noticias": [
@@ -115,6 +119,16 @@
   {
    "titular": "4 estados demandan a Anthropic, OpenAI, Google, Meta y SpaceX por IA de alto riesgo",
    "hora_pub": "19:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Cripto hoy 16-12",
+   "hora_pub": "21:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Wall Street hoy 16-12",
+   "hora_pub": "21:31",
    "tipo": "historia"
   }
  ],
