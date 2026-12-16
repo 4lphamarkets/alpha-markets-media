@@ -25,6 +25,10 @@
   "13:00": {
    "estado": "ok",
    "detalle": "Historia 5 (estilo tweet, pub 13:30, Metricool 471032362, BOLSA/CHIPS/China): Pekín (readout de Exteriores, vía Forbes 16-12 06:15 ET y CNBC/Xinhua) dice que Trump le dijo a Xi que EEUU está dispuesto a exportar más chips a China, en la cena privada del mar 15-dic en Doral (Miami); Nvidia cerró el 15-dic a 119,22$ (-3,56%). Omitido: % premarket (cifras discrepan), detalle de qué chips (Pekín no lo especifica), vida privada de Huang, Pfizer (fuente dudosa). Temporal borrado."
+  },
+  "14:00": {
+   "estado": "ok",
+   "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool 471132845): 'Jabil se dispara por la IA: guía 2027 a 50.400 M$' (acciones/IA, 75/25). Hechos: comunicado Jabil 8-K SEC 16-12 (ingresos 1T 12.546 M$ vs 8.305 hace un año = +51% calculado; BPA core 4,96 $; guía FY27 50.400 M$ y BPA 22,25 $; IA ~27.600 M$ +92%), Techi 16-12 (su previsión de septiembre: ingresos 10.600-11.400 M$, BPA core 3,80-4,20; guía anterior 44.500 M$; JBL +9,1% premarket 7:35 ET), Unusual Whales 16-12 (+12,8% a las 7:45 ET). Dicho '>9%' antes de la apertura; omitido el % exacto por discrepancia. Omitido: ventas minoristas (14:30, tema de B). Audio 42,8 s acelerado x1,08 (39,7 s), 262 créditos (~34.340 restantes); vídeo 40,8 s. Portada subida nº1 (logo-wordmark de texto 'JABIL': logo oficial no descargable, proxy bloqueado; la anterior, vídeo B, nº2 editorial). Portadas 3, 5 y 6 con texto cortado. Carpeta Escritorio 2026_12_16_jabil_se_dispara_ia_guia_2027. Temporales borrados."
   }
  },
  "noticias": [
@@ -62,6 +66,11 @@
    "titular": "Trump a Xi: EEUU dispuesto a exportar más chips a China",
    "hora_pub": "13:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Jabil se dispara por la IA: guía 2027 a 50.400 M$",
+   "hora_pub": "15:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
