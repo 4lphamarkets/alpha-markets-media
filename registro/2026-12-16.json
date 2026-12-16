@@ -41,6 +41,10 @@
   "17:00": {
    "estado": "ok",
    "detalle": "Historia 8 (estilo noticia, pub 18:00, Metricool 471423628, BOLSA/IA-chips): Micron anuncia acuerdo de 8.500 M$ con Apple para fabricar en su fábrica de Virginia memoria LPDDR5X para el módem 5G del iPhone (ZeroHedge 16-12 10:15 ET con cita del CEO de Apple; titulares MarketWatch 16-12 vía Finviz; Investing.com MU 780,76$ +5,05% a las 17:14 Madrid). Omitido: inicio de producción 2028 y detalles (una sola fuente), % premarket. Temporal borrado."
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (estilo gigante, pub 19:00, Metricool 471504392, BOLSA/IA): 4 estados (Kentucky, New Hampshire, Nuevo México, Rhode Island) demandan el mié 16-dic en el tribunal federal de Rhode Island a Anthropic, OpenAI, Google/Alphabet, Meta y SpaceX para frenar modelos de IA de alto riesgo hasta que un monitor externo los dé por seguros (CBS News 16-12 11:11 ET; Yahoo Finance 16-12; titular CNBC). Omitido: % de ANT (cifras discrepan entre fuentes), probabilidad de catástrofe (una fuente), empresas chinas demandadas. Temporal borrado."
   }
  },
  "noticias": [
@@ -102,6 +106,11 @@
   {
    "titular": "Micron cierra 8.500 M$ con Apple (+5,05%)",
    "hora_pub": "18:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "4 estados demandan a Anthropic, OpenAI, Google, Meta y SpaceX por IA de alto riesgo",
+   "hora_pub": "19:00",
    "tipo": "historia"
   }
  ],
