@@ -9,6 +9,10 @@
   "09:00": {
    "estado": "ok",
    "detalle": "Historia 1 = BTC 15 MIN (dado: mañana hueco 09:00; tarde hueco 15:00), estilo velas, pub 09:30, Metricool 470730968: BTC 44.556$ a las 03:00 -> 44.469$ a las 09:04 (-0,20%), máx 45.093, mín 43.898 (CoinMarketCap 09:04 Madrid). Vídeo B (pub 12:00 IG Reel + YT Short, Metricool 470739396): 'El Dow borra todo lo de 2026: ¿rebote o sexta caída?' (acciones, 75/25). Hechos: Dow cierra mar 15-dic 47.713 (-1,6%), 5ª caída seguida y primer cierre bajo fin de 2025 (Saxo Morning Brew 16-12, ATFX 16-12, titulares Finviz); S&P 500 -1,3% a 6.893 (Saxo, ATFX); Oracle +9,9% (Saxo; Finviz ticker +9,86%); PPI subyacente +0,4% vs 0,2% previsto (Startup Fortune 15-12; ATFX: ex alimentos/energía/servicios comerciales +0,4%); prob. subida enero 85% CME FedWatch (Startup Fortune), 83% (ATFX) -> dicho '>80%'; ventas minoristas nov mié 16-12 14:30 Madrid (ATFX 21:30 GMT+8; registro 15-12). Omitido: consenso exacto de ventas minoristas en el guion, nivel de tipos. Audio 38,1 s, 306 créditos (~34.600 restantes); vídeo 39,3 s. Portada subida nº2 (editorial claro; la anterior, vídeo A, fue nº4 alerta roja). Portada 3 con cifra cortada (no subida). Carpeta Escritorio 2026_12_16_dow_borra_ganancias_2026_ventas_minoristas."
+  },
+  "10:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (estilo alerta, pub 10:30, Metricool 470797020, bolsa/Tesla): comité técnico de la UE (TCMV) aprueba el 15-dic Tesla Assisted Driving (antes FSD Supervised), sistema supervisado; decisión formal de la Comisión en enero (Teslant, Cryptobriefing, Ajupress 16-12; CNBC no accesible). Omitido: 15 de 27 estados (una fuente), movimiento de la acción (+1% solo XTB)."
   }
  },
  "noticias": [
@@ -26,6 +30,11 @@
    "titular": "El Dow borra todo lo de 2026 (5 caídas)",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Tesla: la UE aprueba Tesla Assisted Driving",
+   "hora_pub": "10:30",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
