@@ -21,6 +21,10 @@
   "12:00": {
    "estado": "ok",
    "detalle": "Historia 4 (estilo gigante, pub 12:30, Metricool 470951276, BOLSA/CEO/IA): Trump, en rueda de prensa el mar 15-dic: si tratas mal a Huang «tiene derecho a trabajar para China» (Benzinga 15/16-12); Nvidia cerró 15-dic a 119,22$ (-3,56%) y premarket ~+1,5% (TipRanks 16-12 5:30 ET; Benzinga +1,6%). Omitido: vida privada de Huang, futuros (cifras discrepan). Temporal borrado."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (estilo tweet, pub 13:30, Metricool 471032362, BOLSA/CHIPS/China): Pekín (readout de Exteriores, vía Forbes 16-12 06:15 ET y CNBC/Xinhua) dice que Trump le dijo a Xi que EEUU está dispuesto a exportar más chips a China, en la cena privada del mar 15-dic en Doral (Miami); Nvidia cerró el 15-dic a 119,22$ (-3,56%). Omitido: % premarket (cifras discrepan), detalle de qué chips (Pekín no lo especifica), vida privada de Huang, Pfizer (fuente dudosa). Temporal borrado."
   }
  },
  "noticias": [
@@ -52,6 +56,11 @@
   {
    "titular": "Trump sobre Huang: puede irse a China; NVDA -3,56% cierre",
    "hora_pub": "12:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Trump a Xi: EEUU dispuesto a exportar más chips a China",
+   "hora_pub": "13:30",
    "tipo": "historia"
   }
  ],
