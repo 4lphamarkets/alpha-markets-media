@@ -1,0 +1,61 @@
+{"audio":"tmp/voz_nvda_1612.mp3","tag":"NVIDIA · CHINA",
+"scenes":[
+{"id":"s1","a":0,"tag":"NVIDIA · CHINA","mood":"red","comps":[
+ {"type":"logo","src":"img/logos/nvidia.png","size":300,"y":290,"at":0.05,"enter":"zoom"},
+ {"type":"stamp","text":"FRENA EN SECO","tone":"red","size":120,"y":720,"at":0.3,"rot":-3},
+ {"type":"icon","name":"lock","size":230,"y":960,"at":1.6,"enter":"slam","anim":"shake"}],
+ "segs":[[0.16,3.3,"*Nvidia* frena en seco sus envíos de chips a #China#."]],
+ "fx":[{"at":0.2,"type":"flash","color":"#FF5454","a":0.25},{"at":0.25,"type":"zoom","dur":0.5,"amt":0.06}]},
+{"id":"s2","a":3.4,"tag":"EXCLUSIVA REUTERS","mood":"red","comps":[
+ {"type":"icon","name":"doc","size":220,"y":300,"at":0.05,"enter":"pop","anim":"bob"},
+ {"type":"stamp","text":"SEGÚN REUTERS","tone":"white","size":90,"y":640,"at":0.4,"rot":-2},
+ {"type":"odo","value":"4","suffix":" CHIPS","size":220,"y":820,"at":1.2,"color":"#FF5454","label":"SUSPENDIDOS","dur":1.2},
+ {"type":"stamp","text":"PERMITIDOS POR EEUU","tone":"gold","size":66,"y":1150,"at":2.6,"rot":2}],
+ "segs":[[3.45,7.95,"Según *Reuters*, suspende #cuatro chips# que EEUU sí permite vender,"]]},
+{"id":"s3","a":8.0,"tag":"L20 · RTX PRO 6000D","mood":"red","comps":[
+ {"type":"logo","src":"img/logos/nvidia.png","size":200,"y":320,"at":0.05,"enter":"pop"},
+ {"type":"stamp","text":"L20","tone":"red","size":170,"y":640,"at":0.4,"rot":-3},
+ {"type":"stamp","text":"RTX PRO 6000D","tone":"white","size":84,"y":900,"at":1.6,"rot":2}],
+ "segs":[[8.04,11.25,"como el *L20* y el *RTX Pro 6000D*,"]],
+ "fx":[{"at":8.1,"type":"shake","dur":0.4,"amp":10}]},
+{"id":"s4","a":11.3,"tag":"CANCELA RTX PRO 5500","mood":"red","comps":[
+ {"type":"icon","name":"down","size":230,"y":300,"at":0.05,"enter":"drop","anim":"bob"},
+ {"type":"stamp","text":"CANCELA","tone":"red","size":140,"y":640,"at":0.5,"rot":-3},
+ {"type":"stamp","text":"RTX PRO 5500","tone":"white","size":96,"y":860,"at":1.5,"rot":2},
+ {"type":"stamp","text":"ENVÍOS DE DICIEMBRE","tone":"gold","size":70,"y":1050,"at":2.8,"rot":-2}],
+ "segs":[[11.35,15.85,"y #cancela# los envíos de diciembre del *RTX Pro 5500*."]],
+ "fx":[{"at":11.4,"type":"zoom","dur":0.4,"amt":0.06}]},
+{"id":"s5","a":15.9,"tag":"SIN CONFIRMAR","mood":"gold","comps":[
+ {"type":"icon","name":"question","size":300,"y":320,"at":0.05,"enter":"pop","anim":"wiggle"},
+ {"type":"stamp","text":"NO CONFIRMADO","tone":"gold","size":110,"y":880,"at":0.5,"rot":2}],
+ "segs":[[15.95,17.95,"Nvidia no lo ha ^confirmado^."]]},
+{"id":"s6","a":18.0,"tag":"CHINA Y HONG KONG","mood":"green","comps":[
+ {"type":"odo","value":"11.050","suffix":" M$","size":200,"y":330,"at":0.3,"color":"#34F5B0","label":"INGRESOS DE CHINA Y HONG KONG · TRIM. OCT","dur":2.0},
+ {"type":"icon","name":"money","size":230,"y":800,"at":1.8,"enter":"pop","anim":"bob"}],
+ "segs":[[18.0,22.6,"Y no es poca cosa: China y Hong Kong le aportaron *once mil millones* de dólares"]],
+ "fx":[{"at":18.05,"type":"flash","color":"#34F5B0","a":0.3},{"at":18.1,"type":"zoom","dur":0.4,"amt":0.06}]},
+{"id":"s7","a":22.65,"tag":"CASI 4 VECES MÁS","mood":"green","comps":[
+ {"type":"vs","y":380,"at":0.3,"size":100,"a":{"label":"HACE UN AÑO","value":"2.970","sub":"M$","tone":"r"},"b":{"label":"ÚLTIMO TRIM.","value":"11.050","sub":"M$","tone":"g"}},
+ {"type":"stamp","text":"CASI x4","tone":"gold","size":150,"y":1000,"at":2.0,"rot":-3}],
+ "segs":[[22.7,26.55,"el último trimestre, casi *cuatro veces* más que un año antes."]],
+ "fx":[{"at":24.4,"type":"pump","dur":1.0}]},
+{"id":"s8","a":26.6,"tag":"JUEVES 17 · SENADO","mood":"gold","comps":[
+ {"type":"icon","name":"bank","size":250,"y":300,"at":0.05,"enter":"pop","anim":"bob"},
+ {"type":"stamp","text":"JUEVES 17","tone":"gold","size":140,"y":700,"at":0.6,"rot":-3},
+ {"type":"stamp","text":"LUTNICK ANTE EL SENADO","tone":"white","size":66,"y":930,"at":1.6,"rot":2}],
+ "segs":[[26.65,29.65,"Y el *jueves*, *Lutnick* comparece ante el Senado."]],
+ "fx":[{"at":26.7,"type":"zoom","dur":0.4,"amt":0.05}]},
+{"id":"s9","a":29.7,"tag":"¿QUÉ HARÁ NVIDIA?","mood":"red","comps":[
+ {"type":"candles","trend":"dip","style":"candles","title":"NVIDIA · NVDA","dur":3.0,"y":330,"h":520,"nopr":true},
+ {"type":"stamp","text":"¿QUÉ HARÁ EN BOLSA?","tone":"gold","size":84,"y":1000,"at":1.0,"rot":2},
+ {"type":"stamp","text":"COMENTA","tone":"green","size":80,"y":1180,"at":2.2,"rot":-2}],
+ "segs":[[29.75,32.95,"¿Qué hará *Nvidia* en bolsa? Cuéntamelo en *comentarios*."]]},
+{"id":"s10","a":33.0,"tag":"4LPHA MARKETS","mood":"","comps":[
+ {"type":"icon","name":"up","size":260,"y":330,"at":0.1,"enter":"pop","anim":"bob"},
+ {"type":"follow","y":700,"at":0.5,"tapAt":2.4},
+ {"type":"disc","y":930,"at":1.0},
+ {"type":"stamp","text":"@4LPHAMARKETS","tone":"green","size":64,"y":1120,"at":2.0,"rot":-2},
+ {"type":"stamp","text":"ALERTAS ACTIVADAS","tone":"gold","size":64,"y":1270,"at":3.6,"rot":2}],
+ "segs":[[33.0,38.4,"Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"]],
+ "fx":[{"at":36.0,"type":"flash","color":"#34F5B0","a":0.3}],"tagTone":"g"}
+]}

@@ -155,6 +155,7 @@ for e in ev:
     s = s * g
     if start < 0:
         s = s[-start:]; start = 0
+    if start >= len(mix): continue
     end = min(len(mix), start + len(s))
     mix[start:end] += s[:end - start]; used += 1
 mix = mix[:int(DUR * R)]
