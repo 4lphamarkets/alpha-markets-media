@@ -5,6 +5,10 @@
   "06:00": {
    "estado": "ok",
    "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 470605247): 'Nvidia frena en seco sus envíos de chips a China'. Reparto 75/25: acciones/IA/chips. Hechos: Reuters (exclusiva 15-dic, vía TechCrunch, Benzinga, Tom's Hardware, Investing.com) Nvidia suspende 4 chips (L20, RTX Pro 5000, RTX Pro 6000D + uno sin nombrar) permitidos por reglas de EEUU y cancela envíos de diciembre del RTX Pro 5500; Nvidia no lo ha confirmado; ingresos China+HK 11.050 M$ vs 2.970 M$ hace un año (trim. a 25-oct; Benzinga, Shattered/BitcoinEast); Lutnick ante el Senado jue 17-dic (ZeroHedge 15-12, registro 15-12). Omitido: motivo (ninguna fuente lo confirma), plazos de pago a Amazon/Meta (una fuente FT no verificada), reacción bursátil. Audio 38,2 s, 290 créditos (~34.910 restantes); vídeo 39,4 s. Portada subida nº4 (alerta roja/amarilla; la anterior fue nº2 editorial); portadas 1 y 3 con texto cortado (no subidas). Carpeta Escritorio 2026_12_16_nvidia_frena_envios_chips_china. Fix: sfx.py ignora eventos fuera de duración. Temporales tmp/a_1612_* en repo: borrar tras PUBLISHED."
+  },
+  "09:00": {
+   "estado": "parcial",
+   "detalle": "Historia 1 = BTC 15 MIN (dado: mañana hueco 09:00; tarde hueco 15:00), estilo velas, pub 09:30, Metricool 470730968: BTC 44.556$ a las 03:00 -> 44.469$ a las 09:04 (-0,20%), máx 45.093, mín 43.898 (CoinMarketCap 09:04 Madrid). Vídeo A 09:00 ya PUBLISHED (tmp a_1612 borrado). Vídeo B en curso."
   }
  },
  "noticias": [
@@ -12,6 +16,16 @@
    "titular": "Nvidia frena envíos de 4 chips a China (Reuters)",
    "hora_pub": "09:00",
    "tipo": "video"
+  },
+  {
+   "titular": "BTC 15 MIN 03:00-09:04",
+   "hora_pub": "09:30",
+   "tipo": "btc15m"
   }
- ]
+ ],
+ "btc15m": {
+  "manana": "09:00",
+  "manana_hecha": "09:30",
+  "tarde": "15:00"
+ }
 }
