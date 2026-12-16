@@ -1,0 +1,9 @@
+{"slug":"2026_12_16_micron_resultados_manana_62000","logo":"micron",
+"fecha":"16 DIC 2026","fecha_num":"16-12-2026","pill":"MAÑANA · 17 DIC","kicker":"MICRON · RESULTADOS",
+"t1":"MICRON","t2":"REPORTA","t3":"MAÑANA","pie1":"1T FISCAL · TRAS EL CIERRE DE WALL STREET",
+"q":["¿CUMPLIRÁ","MICRON","LAS CUENTAS?"],"sub2":"Los analistas esperan unos 62.000 M$ de ingresos y 38,3$ por acción.","fuentes":"Benzinga · TipRanks · Motley Fool",
+"cifra":"X4","cifra_txt":"4 VECES MÁS","cifra_sub":"ESPERADO: 62.000 M$<br>HACE UN AÑO: 13.640 M$","pie3":"MICRON · MU · 16 DIC 2026",
+"alerta0":"RESULTADOS","alerta1":"MI","alerta2":"CRON","alerta_txt1":"MICRON REPORTA","alerta_txt2":"MAÑANA TRAS EL CIERRE","alerta_sub":"BPA esperado 38,3$ · opciones: ±9%","pie4":"MICRON · JUEVES 17 DIC",
+"diag_top":"MICRON · 17 DIC","diag1":"¿HABRÁ","diag2":"SUBIDA?","pie5":"+160% EN 2026 · RESULTADOS MAÑANA",
+"exp_no":"EXP. Nº 16-12-26","expediente":[["EXPEDIENTE","MICRON"],["EMPRESA","MU · NASDAQ"],["CITA","RESULTADOS 1T"],["FECHA","JUEVES 17 DIC"],["HORA",null],["BPA ESP.","38,3 $"],["INGRESOS",null]],"sello":"MAÑANA","marker1":"¿Superará","marker2":"las cuentas?",
+"prompt":"MICRON@WALLSTREET:~$","cmd":"resultados --mañana","term1":"RESULTADOS","term2":"MAÑANA","terminal":[["2026  ","MU +160% EN EL AÑO ....... OK"],["MARGEN","GUÍA 86,25% (SU SUELO)"],["OPCIONES","±9% ...... DESCONTADO"],["JUE 17","RESULTADOS 1T ..... PENDIENTE_"]],"fin1":"¿CUMPLIRÁ","fin2":"MICRON?"}

@@ -1,0 +1,496 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "MICRON · MAÑANA",
+ "tagTone": "y",
+ "fx": [],
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "MICRON · MAÑANA",
+   "tagTone": "y",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/micron.png",
+     "size": 430,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "stamp",
+     "text": "MAÑANA",
+     "tone": "gold",
+     "size": 170,
+     "y": 900,
+     "at": 0.35,
+     "rot": -4
+    },
+    {
+     "type": "ticker",
+     "text": "RESULTADOS TRAS EL CIERRE",
+     "y": 1250,
+     "at": 1.6
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 220,
+     "x": 850,
+     "y": 1080,
+     "at": 2.6,
+     "enter": "slam",
+     "anim": "pulse"
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 2.4,
+     "type": "flash",
+     "color": "#FFC531"
+    }
+   ],
+   "segs": [
+    [
+     0.22,
+     4.2,
+     "*Mañana*, tras el cierre de *Wall Street*, *Micron* presenta resultados"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 4.3,
+   "tag": "INGRESOS",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "62.000",
+     "suffix": " M$",
+     "size": 200,
+     "y": 420,
+     "at": 0.1,
+     "color": "#34F5B0",
+     "dur": 2.2,
+     "label": "INGRESOS ESPERADOS"
+    },
+    {
+     "type": "icon",
+     "name": "money",
+     "size": 300,
+     "y": 800,
+     "at": 1.4,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "pill",
+     "text": "CONSENSO DE ANALISTAS",
+     "y": 1200,
+     "at": 2.4
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "flash",
+     "color": "#34F5B0"
+    }
+   ],
+   "segs": [
+    [
+     4.32,
+     8.55,
+     "los *analistas* esperan unos *62.000 millones* de dólares de ingresos"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 8.6,
+   "tag": "BENEFICIO POR ACCIÓN",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "vs",
+     "a": {
+      "label": "HACE UN AÑO",
+      "value": "4,78$",
+      "sub": "BPA",
+      "tone": "r"
+     },
+     "b": {
+      "label": "ESPERADO",
+      "value": "38,3$",
+      "sub": "BPA",
+      "tone": "g"
+     },
+     "y": 520,
+     "at": 0.2,
+     "size": 96
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 260,
+     "y": 1000,
+     "at": 2.4,
+     "enter": "slam",
+     "anim": "rise"
+    }
+   ],
+   "fx": [
+    {
+     "at": 2.4,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.07
+    }
+   ],
+   "segs": [
+    [
+     8.6,
+     13.4,
+     "unos *38 dólares* de beneficio por acción, frente a menos de *cinco* hace un año"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 13.4,
+   "tag": "x4",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "x4",
+     "tone": "green",
+     "size": 420,
+     "y": 520,
+     "at": 0.1,
+     "rot": -5
+    },
+    {
+     "type": "rain",
+     "sym": "usd",
+     "n": 26,
+     "at": 0.2,
+     "dir": "up",
+     "spread": 3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "pump",
+     "dur": 1.4
+    }
+   ],
+   "segs": [
+    [
+     13.44,
+     14.95,
+     "¡*Cuatro* veces *más*!"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 15.0,
+   "tag": "MU · 2026",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "pump",
+     "style": "candles",
+     "title": "MICRON · 2026",
+     "h": 520,
+     "w": 920,
+     "y": 380,
+     "at": 0.1,
+     "dur": 4.2,
+     "big": "+160%"
+    },
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 240,
+     "x": 850,
+     "y": 1000,
+     "at": 3.6,
+     "enter": "slam",
+     "anim": "pulse"
+    },
+    {
+     "type": "pill",
+     "text": "MEMORIA PARA IA",
+     "y": 1220,
+     "at": 4.2
+    },
+    {
+     "type": "stamp",
+     "text": "MEMORIA = IA",
+     "tone": "gold",
+     "size": 110,
+     "y": 1040,
+     "at": 2.0,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     14.98,
+     21.05,
+     "La acción ya sube más de un *160%* este año por la fiebre de la *memoria* para *inteligencia artificial*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 2.0,
+     "type": "flash",
+     "color": "#FFC531"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 21.1,
+   "tag": "OJO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 300,
+     "y": 340,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "shake"
+    },
+    {
+     "type": "stamp",
+     "text": "±9%",
+     "tone": "red",
+     "size": 330,
+     "y": 690,
+     "at": 0.7,
+     "rot": -4
+    },
+    {
+     "type": "ticker",
+     "text": "LO QUE DESCUENTAN LAS OPCIONES",
+     "y": 1270,
+     "at": 2.4
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 200,
+     "x": 230,
+     "y": 960,
+     "at": 3.6,
+     "enter": "drop"
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 200,
+     "x": 850,
+     "y": 960,
+     "at": 4.2,
+     "enter": "pop"
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "shake",
+     "dur": 0.6,
+     "amp": 14
+    },
+    {
+     "at": 0.7,
+     "type": "flash",
+     "color": "#FF3B48"
+    }
+   ],
+   "segs": [
+    [
+     21.1,
+     26.9,
+     "Pero #ojo#: las *opciones* descuentan un movimiento de hasta un #9%#, para arriba o para abajo"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 26.95,
+   "tag": "MARGEN BRUTO",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "86",
+     "suffix": "%",
+     "size": 300,
+     "y": 400,
+     "at": 0.1,
+     "color": "#FFC531",
+     "dur": 2.2,
+     "label": "MARGEN BRUTO GUIADO"
+    },
+    {
+     "type": "icon",
+     "name": "shield",
+     "size": 260,
+     "y": 860,
+     "at": 1.8,
+     "enter": "pop",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "SU SUELO DEL AÑO",
+     "tone": "gold",
+     "size": 100,
+     "y": 1180,
+     "at": 3.0,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     26.95,
+     31.5,
+     "Y Micron prometió un margen bruto del *86%*, su ^suelo^ del año"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 31.55,
+   "tag": "¿Y AHORA?",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 380,
+     "y": 340,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "vs",
+     "a": {
+      "label": "SI NO LLEGA",
+      "value": "CASTIGO",
+      "sub": "",
+      "tone": "r"
+     },
+     "b": {
+      "label": "SI SUPERA",
+      "value": "SUBIDA",
+      "sub": "",
+      "tone": "g"
+     },
+     "y": 780,
+     "at": 0.8,
+     "size": 80
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.07
+    },
+    {
+     "at": 1.6,
+     "type": "flash",
+     "color": "#34F5B0"
+    }
+   ],
+   "segs": [
+    [
+     31.55,
+     34.05,
+     "¿*Castigo* si no llega? ¿O nueva *subida*?"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "a": 34.1,
+   "tag": "4LPHA MARKETS",
+   "tagTone": "g",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/micron.png",
+     "size": 300,
+     "y": 340,
+     "at": 0.1,
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.5,
+     "tapAt": 3.2
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.0
+    },
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 200,
+     "x": 850,
+     "y": 420,
+     "at": 2.2,
+     "enter": "slam",
+     "anim": "pulse"
+    }
+   ],
+   "segs": [
+    [
+     34.1,
+     39.3,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 2.2,
+     "type": "flash",
+     "color": "#34F5B0"
+    },
+    {
+     "at": 4.0,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.05
+    },
+    {
+     "at": 4.5,
+     "type": "flash",
+     "color": "#FFC531"
+    }
+   ]
+  }
+ ]
+}
