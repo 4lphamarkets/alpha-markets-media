@@ -29,6 +29,10 @@
   "14:00": {
    "estado": "ok",
    "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool 471132845): 'Jabil se dispara por la IA: guía 2027 a 50.400 M$' (acciones/IA, 75/25). Hechos: comunicado Jabil 8-K SEC 16-12 (ingresos 1T 12.546 M$ vs 8.305 hace un año = +51% calculado; BPA core 4,96 $; guía FY27 50.400 M$ y BPA 22,25 $; IA ~27.600 M$ +92%), Techi 16-12 (su previsión de septiembre: ingresos 10.600-11.400 M$, BPA core 3,80-4,20; guía anterior 44.500 M$; JBL +9,1% premarket 7:35 ET), Unusual Whales 16-12 (+12,8% a las 7:45 ET). Dicho '>9%' antes de la apertura; omitido el % exacto por discrepancia. Omitido: ventas minoristas (14:30, tema de B). Audio 42,8 s acelerado x1,08 (39,7 s), 262 créditos (~34.340 restantes); vídeo 40,8 s. Portada subida nº1 (logo-wordmark de texto 'JABIL': logo oficial no descargable, proxy bloqueado; la anterior, vídeo B, nº2 editorial). Portadas 3, 5 y 6 con texto cortado. Carpeta Escritorio 2026_12_16_jabil_se_dispara_ia_guia_2027. Temporales borrados."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 = BTC 15 MIN (tarde, dado: hueco 15:00), estilo velas, pub 16:00, Metricool 471211854: BTC 44.525$ a las 09:00 -> 43.741$ a las 15:04 (-1,76%), máx 6h 44.500, mín 43.569, 24h -4,45% (CoinMarketCap 15:04 Madrid). Temporal borrado."
   }
  },
  "noticias": [
@@ -71,11 +75,17 @@
    "titular": "Jabil se dispara por la IA: guía 2027 a 50.400 M$",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "BTC 15 MIN 09:00-15:04 (-1,76%)",
+   "hora_pub": "16:00",
+   "tipo": "btc15m"
   }
  ],
  "btc15m": {
   "manana": "09:00",
   "manana_hecha": "09:30",
-  "tarde": "15:00"
+  "tarde": "15:00",
+  "tarde_hecha": "16:00"
  }
 }
