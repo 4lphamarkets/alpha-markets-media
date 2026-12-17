@@ -103,9 +103,13 @@
    ]
   },
   "19:00": {
-   "estado": "parcial",
-   "detalle": "Historia 10 (noticia cripto, estilo tweet, pub 20:00, Metricool 473277063): cripto se dispara, BTC $46.225 +8,3% 24h, ETH +13,4%, SOL +10,1% (CoinMarketCap leído 19:05 Madrid; Cryptotimes 17-12 16:12 UTC: BTC +5,3%, ETH +10,7% a las 15:30 UTC, sin causa confirmada). Vídeo E en curso.",
+   "estado": "ok",
+   "detalle": "Historia 10 (noticia cripto, estilo tweet, pub 20:00, Metricool 473277063): cripto se dispara, BTC $46.225 +8,3% 24h, ETH +13,4%, SOL +10,1% (CoinMarketCap 19:05 Madrid; Cryptotimes 17-12 sin causa confirmada). Vídeo E (pub 21:00 IG Reel + YT Short, Metricool id 473290873): 'Anthropic entra al Nasdaq-100 el lunes 21-12: >12.000 M$ de compra pasiva (JPMorgan, estimación), probablemente al cierre del viernes; sale CoreWeave; vencimiento cuádruple viernes 18-12; Micron/Nike'. Hechos: Bloomberg/BloombergTax 4-12 (JPM >12.000 M$, entra 21-12 antes de apertura), Crypto Briefing 15-12 (JPM ~12.700 M$, fondos compran al cierre del 18-12; salen CoreWeave y Alnylam), Stock Titan 7-12 y Saxo 17-12 (vencimiento cuádruple vie 18-12, cambios S&P/Nasdaq-100 efectivos lun 21 apertura), Coinpaper (CoreWeave sale). Omitido: 7,7 billones de opciones (solo Benzinga/Citadel), estimación alternativa ~6.000 M$ (dealroom) mencionada solo como 'estimación'. Tema Anthropic distinto a vídeo A (deuda chips Nvidia); cuarto Anthropic de la semana en canal, aceptado por gancho calendario. Audio 38,5 s, 315 créditos (~32.275 restantes); vídeo 39,7 s. Portada subida nº5 (diagonal, logo Anthropic; D usó nº1). Carpeta Escritorio 2026_12_17_anthropic_nasdaq100_12000m_cierre_viernes con 7 portadas. Temporales tmp/2026-12-17_2000_e.* borrados.",
    "fuentes": [
+    "Bloomberg",
+    "Crypto Briefing",
+    "Stock Titan",
+    "Saxo",
     "CoinMarketCap",
     "Cryptotimes"
    ]
@@ -181,6 +185,11 @@
    "titular": "Cripto se dispara: BTC +8,3% ($46.225), ETH +13,4%, SOL +10,1% en 24 h",
    "hora_pub": "20:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Anthropic entra al Nasdaq-100 el lunes: JPMorgan estima >12.000 M$ de compra pasiva, al cierre del viernes",
+   "hora_pub": "21:00",
+   "tipo": "video"
   }
  ],
  "btc15m": {
