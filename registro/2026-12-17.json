@@ -63,6 +63,13 @@
     "Yahoo Finance",
     "Finviz/EarningsWhispers"
    ]
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Historia 6 = BITCOIN 15 MIN (sorteo tarde: 15:00), estilo velas, pub 16:00 (Metricool 472893519). BTC $45,172 a las 09:00 -> $45,378 a las 15:04 (+0,46%), máx $45,808, mín $44,795 (CoinMarketCap, leído 15:04 Madrid).",
+   "fuentes": [
+    "CoinMarketCap"
+   ]
   }
  },
  "noticias": [
@@ -105,9 +112,15 @@
    "titular": "Micron reporta hoy a las 22:00: opciones descuentan 8-10 %; ingresos previstos 62.000 M$",
    "hora_pub": "15:30",
    "tipo": "video"
+  },
+  {
+   "titular": "BITCOIN 15 MIN: BTC +0,46% desde las 09:00 ($45,378)",
+   "hora_pub": "16:00",
+   "tipo": "btc15m"
   }
  ],
  "btc15m": {
-  "manana": "11:00"
+  "manana": "11:00",
+  "tarde": "15:00"
  }
 }
