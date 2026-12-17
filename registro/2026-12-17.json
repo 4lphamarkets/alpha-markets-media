@@ -113,6 +113,14 @@
     "CoinMarketCap",
     "Cryptotimes"
    ]
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Historias de precios: Cripto hoy (pub 21:30, Metricool 473439429; datos CoinMarketCap 21:04: BTC $45,835 +4,83%, ETH $1.489 +10,26%, HYPE $64,96, SOL $57,69, BNB $444,34, LIT $2,48, F&G 5/100) y Wall Street hoy (pub 21:31, Metricool 473439451; Investing.com 21:06 con sesión aún abierta hasta 22:00: SPX 7.191,10 +3,12%, Nasdaq 24.410,85 +4,10%, NVDA +12,14%). PNG temporales borrados del repo.",
+   "fuentes": [
+    "CoinMarketCap",
+    "Investing.com"
+   ]
   }
  },
  "noticias": [
