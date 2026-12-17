@@ -1,0 +1,22 @@
+{
+ "fecha": "2026-12-17",
+ "modo": "cripto+bolsa (jueves)",
+ "huecos": {
+  "06:00": {
+   "estado": "ok",
+   "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 472283509): 'Anthropic pide 17.000 M$ para comprar chips de Nvidia' (acciones/IA, reparto 75/25). Hechos: Bloomberg 16-12 vía TNW (16:53 UTC), Yahoo Finance 16-12 9:49 PST, ZeroHedge 16-12: negocia ~17.000 M$ con Goldman Sachs, Apollo y Blackstone; fase inicial, tamaño/estructura pueden cambiar; sería la primera operación del marco de 500.000 M$ de Nvidia (agosto); Nvidia ofrecería respaldo de hasta 25% (Yahoo, ZH); NVDA +3,4% el 16-12 (Yahoo Finance; Investing 21:07 +3,37%). Omitido: IPO 107.000 M$ (una fuente), % de ANT (discrepan), escándalo personal de Huang. Micron/Nike tras cierre hoy ya cubiertos por vídeo E de ayer. Audio 37 s, 314 créditos (~33.430 restantes); vídeo 38,2 s. Portada subida nº4 (alerta roja; el anterior fue nº1); 1 y 3 con texto cortado. Carpeta Escritorio 2026_12_17_anthropic_17000m_deuda_chips_nvidia. Temporales tmp/2026-12-17_0615_a.* y _a_cover.jpg en repo: borrar tras PUBLISHED.",
+   "fuentes": [
+    "Bloomberg",
+    "Yahoo Finance",
+    "ZeroHedge"
+   ]
+  }
+ },
+ "noticias": [
+  {
+   "titular": "Anthropic negocia 17.000 M$ de deuda para comprar chips de Nvidia (Bloomberg)",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ]
+}
