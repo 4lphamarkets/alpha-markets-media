@@ -1,0 +1,433 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "NASDAQ-100",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0.0,
+   "tag": "MAÑANA 22:00",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/anthropic.png",
+     "size": 420,
+     "y": 300,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "odo",
+     "value": "12.000",
+     "suffix": " M$",
+     "size": 200,
+     "y": 830,
+     "at": 0.5,
+     "color": "#fff",
+     "label": "SEGÚN JPMORGAN"
+    },
+    {
+     "type": "stamp",
+     "text": "VIERNES 18 DIC",
+     "tone": "gold",
+     "size": 90,
+     "y": 1150,
+     "at": 3.6,
+     "rot": -4
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.8,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 4.2,
+     "type": "flash",
+     "color": "#ffd24a",
+     "a": 0.25
+    }
+   ],
+   "segs": [
+    [
+     0.2,
+     6.4,
+     "Mañana a las *22:00*, hora de Madrid, el mercado tiene una cita de *12.000 millones* de dólares"
+    ]
+   ],
+   "mood": "gold"
+  },
+  {
+   "id": "s2",
+   "a": 6.6,
+   "tag": "NASDAQ-100",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 380,
+     "y": 320,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "ANTHROPIC ENTRA",
+     "tone": "green",
+     "size": 100,
+     "y": 850,
+     "at": 1.0,
+     "rot": -3
+    },
+    {
+     "type": "pill",
+     "text": "LUNES 21 DIC",
+     "y": 1100,
+     "at": 2.0
+    },
+    {
+     "type": "icon",
+     "name": "magnet",
+     "size": 260,
+     "x": 850,
+     "y": 1180,
+     "at": 3.6,
+     "enter": "pop",
+     "anim": "wiggle"
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ],
+   "segs": [
+    [
+     6.6,
+     11.8,
+     "*Anthropic* entra en el *Nasdaq 100* el lunes, y los fondos que copian el índice tienen que comprar antes"
+    ]
+   ],
+   "mood": "green"
+  },
+  {
+   "id": "s3",
+   "a": 12.0,
+   "tag": "COMPRA PASIVA",
+   "comps": [
+    {
+     "type": "magnet",
+     "sym": "usd",
+     "n": 14,
+     "h": 620,
+     "y": 330,
+     "at": 0.1
+    },
+    {
+     "type": "odo",
+     "value": ">12.000",
+     "suffix": " M$",
+     "size": 190,
+     "y": 1000,
+     "at": 1.0,
+     "color": "#2bd96b",
+     "label": "ESTIMACIÓN JPMORGAN · ACCIONES DE ANT"
+    },
+    {
+     "type": "pill",
+     "text": "CIERRE DEL VIERNES",
+     "y": 1250,
+     "at": 4.3
+    },
+    {
+     "type": "icon",
+     "name": "bolt",
+     "size": 220,
+     "x": 170,
+     "y": 420,
+     "at": 3.0,
+     "enter": "pop",
+     "anim": "pulse"
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "pump",
+     "dur": 1.2
+    },
+    {
+     "at": 3.0,
+     "type": "flash",
+     "color": "#2bd96b",
+     "a": 0.2
+    }
+   ],
+   "segs": [
+    [
+     12.0,
+     18.2,
+     "según *JPMorgan*, más de *12.000 millones* en acciones de *ANT*, probablemente al *cierre del viernes*"
+    ]
+   ],
+   "mood": "green"
+  },
+  {
+   "id": "s4",
+   "a": 18.4,
+   "tag": "INDICE",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 360,
+     "y": 320,
+     "at": 0.1,
+     "enter": "drop",
+     "anim": "pulse"
+    },
+    {
+     "type": "stamp",
+     "text": "SALE COREWEAVE",
+     "tone": "red",
+     "size": 110,
+     "y": 820,
+     "at": 0.6,
+     "rot": -4
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 260,
+     "y": 1080,
+     "at": 2.6,
+     "enter": "pop",
+     "anim": "wiggle"
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.6,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ],
+   "segs": [
+    [
+     18.4,
+     22.3,
+     "Sale #CoreWeave#. Y ese mismo día vencen las *opciones trimestrales*"
+    ]
+   ],
+   "mood": "red"
+  },
+  {
+   "id": "s5",
+   "a": 22.4,
+   "tag": "VENCIMIENTO",
+   "comps": [
+    {
+     "type": "headline",
+     "text": "VENCIMIENTO CUÁDRUPLE",
+     "size": 96,
+     "y": 380,
+     "at": 0.1
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 300,
+     "y": 700,
+     "at": 0.8,
+     "until": 2.0,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "logo",
+     "src": "img/logos/micron.png",
+     "size": 300,
+     "y": 820,
+     "at": 2.0,
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "MICRON · NIKE",
+     "tone": "gold",
+     "size": 90,
+     "y": 1150,
+     "at": 2.8,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 2.0,
+     "type": "flash",
+     "color": "#ffd24a",
+     "a": 0.25
+    }
+   ],
+   "segs": [
+    [
+     22.4,
+     26.5,
+     "el famoso *vencimiento cuádruple*, con *Micron* y *Nike* recién publicadas"
+    ]
+   ],
+   "mood": "gold"
+  },
+  {
+   "id": "s6",
+   "a": 26.7,
+   "tag": "OJO",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 380,
+     "y": 320,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "ESTIMACIÓN",
+     "tone": "white",
+     "size": 130,
+     "y": 860,
+     "at": 0.8,
+     "rot": -3
+    },
+    {
+     "type": "pill",
+     "text": "NO SON FLUJOS CONFIRMADOS",
+     "y": 1130,
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.8,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     26.7,
+     30.1,
+     "Ojo: es una *estimación*, no flujos *confirmados*"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 30.3,
+   "tag": "DEBATE",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 400,
+     "y": 320,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "headline",
+     "text": "¿SUBE ANT O YA ESTÁ EN EL PRECIO?",
+     "size": 84,
+     "y": 860,
+     "at": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     30.3,
+     32.9,
+     "¿Subirá *ANT* o ya está en el *precio*?"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 33.0,
+   "tag": "ALPHA MARKETS",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/anthropic.png",
+     "size": 220,
+     "x": 850,
+     "y": 400,
+     "at": 0.1,
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.6,
+     "tapAt": 3.4
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.2
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 200,
+     "x": 250,
+     "y": 400,
+     "at": 2.2,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "ANT · NASDAQ-100",
+     "tone": "green",
+     "size": 80,
+     "y": 1230,
+     "at": 3.9,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.4,
+     "type": "flash",
+     "color": "#2bd96b",
+     "a": 0.25
+    }
+   ],
+   "segs": [
+    [
+     33.0,
+     38.6,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ]
+  }
+ ]
+}

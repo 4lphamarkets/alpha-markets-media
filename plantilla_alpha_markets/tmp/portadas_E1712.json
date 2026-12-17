@@ -1,0 +1,92 @@
+{
+ "slug": "2026_12_17_anthropic_nasdaq100_12000m_cierre_viernes",
+ "logo": "anthropic",
+ "fecha": "17 DIC 2026",
+ "fecha_num": "17-12-2026",
+ "pill": "MAÑANA · VIE 18 DIC",
+ "kicker": "ANTHROPIC · NASDAQ-100",
+ "t1": "ANTHROPIC",
+ "t2": "ENTRA AL",
+ "t3": "NASDAQ-100",
+ "pie1": "ESTIMACIÓN JPMORGAN · +12.000 M$ DE COMPRA PASIVA",
+ "q": [
+  "¿SUBIRÁ",
+  "ANT EL",
+  "LUNES?"
+ ],
+ "sub2": "Los fondos que copian el índice compran antes del lunes 21: JPMorgan estima más de 12.000 M$.",
+ "fuentes": "Bloomberg · Crypto Briefing · Stock Titan",
+ "cifra": "12",
+ "cifra_txt": "MIL MILLONES $",
+ "cifra_sub": "DE COMPRA PASIVA ESTIMADA POR JPMORGAN.<br>ENTRA EL LUNES 21 DIC.",
+ "pie3": "ANTHROPIC · NASDAQ-100 · 17 DIC 2026",
+ "alerta0": "VENCIMIENTO",
+ "alerta1": "MAÑANA",
+ "alerta2": "22:00",
+ "alerta_txt1": "ANT AL NASDAQ-100",
+ "alerta_txt2": "AL CIERRE EN WALL STREET",
+ "alerta_sub": "Estimación JPMorgan",
+ "pie4": "ANTHROPIC · JUEVES 17 DIC",
+ "diag_top": "ANT · 18 DIC",
+ "diag1": "¿SUBE O",
+ "diag2": "YA ESTÁ?",
+ "pie5": "NASDAQ-100 · ENTRA EL LUNES 21 DIC",
+ "exp_no": "EXP. Nº 17-12-26",
+ "expediente": [
+  [
+   "EXPEDIENTE",
+   "ANTHROPIC"
+  ],
+  [
+   "TICKER",
+   "ANT"
+  ],
+  [
+   "ÍNDICE",
+   "NASDAQ-100"
+  ],
+  [
+   "ENTRADA",
+   "LUNES 21 DIC"
+  ],
+  [
+   "COMPRA PASIVA",
+   null
+  ],
+  [
+   "ESTIMA",
+   "JPMORGAN"
+  ],
+  [
+   "SALE",
+   "COREWEAVE"
+  ]
+ ],
+ "sello": "ENTRA EL LUNES",
+ "marker1": "¿Sube ANT",
+ "marker2": "o ya está?",
+ "prompt": "ANT@NASDAQ100:~$",
+ "cmd": "entra --lunes",
+ "term1": "ANT",
+ "term2": "ENTRA",
+ "terminal": [
+  [
+   "04 DIC",
+   "ANUNCIA FAST ENTRY ... OK"
+  ],
+  [
+   "15 DIC",
+   "JPM: +12.000 M$ ... ESTIM."
+  ],
+  [
+   "18 DIC",
+   "CIERRE · FONDOS COMPRAN?"
+  ],
+  [
+   "21 DIC",
+   "ENTRA EN EL ÍNDICE_"
+  ]
+ ],
+ "fin1": "¿SUBIRÁ ANT",
+ "fin2": "O YA ESTÁ?"
+}
