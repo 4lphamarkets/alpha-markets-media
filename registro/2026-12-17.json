@@ -70,6 +70,10 @@
    "fuentes": [
     "CoinMarketCap"
    ]
+  },
+  "16:00": {
+   "estado": "parcial",
+   "detalle": "Historia 7 (noticia bolsa, estilo alerta, pub 17:00, Metricool 472993224): Lutnick en el Senado por chips Nvidia/China (CBS live 9:21 EST: mensaje de Huang '40.000 M$ de ventas perdidas por tus licencias' según Lutnick; PBS 9:43 EST: Kennedy 'Titanic', Lutnick llama 'falso' al informe de Axios). Vídeo D en curso (cripto: 5ª sesión de salidas ETF BTC)."
   }
  },
  "noticias": [
@@ -117,6 +121,11 @@
    "titular": "BITCOIN 15 MIN: BTC +0,46% desde las 09:00 ($45,378)",
    "hora_pub": "16:00",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Lutnick en el Senado: Huang, Kennedy 'Titanic', Axios 'falso'",
+   "hora_pub": "17:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
