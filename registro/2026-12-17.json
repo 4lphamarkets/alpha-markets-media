@@ -45,6 +45,14 @@
     "Honolulu Star-Advertiser",
     "WJLA"
    ]
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (noticia bolsa, estilo tweet, pub 13:30, Metricool 472715193): Accenture sube tras resultados T1 FY27 (publicados 17-12): ingresos 19.440 M$ (est. 19.330 M$, +4%), BPA 4,06 $ (est. 3,90 $), reservas 21.450 M$ (+2%); sube en premarket. Fuentes: nota oficial Accenture (SEC 8-K), AP vía Yahoo Finance 17-12, piqmarkets/Reuters-style (+7% premarket, cifra omitida por discrepancia con +3,2% de Yahoo). Guía BPA anual omitida (discrepan fuentes por efecto divisa).",
+   "fuentes": [
+    "Accenture (SEC)",
+    "AP / Yahoo Finance"
+   ]
   }
  },
  "noticias": [
@@ -76,6 +84,11 @@
   {
    "titular": "Lutnick declara hoy ante el Senado por chips de Nvidia; NVDA +4,25% premarket",
    "hora_pub": "12:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Accenture sube tras resultados: ingresos 19.440 M$ y BPA 4,06 $ sobre estimaciones",
+   "hora_pub": "13:30",
    "tipo": "historia"
   }
  ],
