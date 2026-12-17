@@ -53,6 +53,16 @@
     "Accenture (SEC)",
     "AP / Yahoo Finance"
    ]
+  },
+  "14:00": {
+   "estado": "ok",
+   "detalle": "Vídeo C (pub 15:30 IG Reel + YT Short, Metricool id 472814569): 'Micron se juega esta noche un movimiento del 8-10 %' (acciones, reparto 75/25). Hechos: Benzinga 17-12 6:38 ET (reporta tras cierre jueves 17-12; consenso BPA 38,44 $, ingresos 62.160 M$ vs 13.640 M$ hace un año [solo Benzinga]; Susquehanna, BofA, Wedbush, Cantor, Citi recortan objetivos manteniendo compra; MU cerró 801,79 $ +7,88% el 16-12), TradingKey 17-12 (21:00 GMT tras cierre = 22:00 Madrid; consenso ~61,8-62,0 mil M$, BPA ~38,28; guía 61.500±1.500 M$; opciones ~8,2 %), Diverzeent (opciones 9,77 %), Finviz/EarningsWhispers 11-12 (consenso 62,04 mil M$, guía 60-63 mil M$), Yahoo Finance 17-12 (MU +3,17% premarket; acuerdo ampliado con Apple). Omitido: cifra 8.500 M$ Apple (una fuente), caída de un tercio desde último informe (una fuente). Audio 36,6 s, 316 créditos (~32.850 restantes); vídeo 37,8 s. Portada subida nº2 (editorial claro; B usó nº1 logo AMD). Carpeta Escritorio 2026_12_17_micron_resultados_hoy_22h con 7 portadas. Temporales tmp/2026-12-17_1425_c.mp4 y _cover.jpg borrados (Metricool ya copió a static).",
+   "fuentes": [
+    "Benzinga",
+    "TradingKey",
+    "Yahoo Finance",
+    "Finviz/EarningsWhispers"
+   ]
   }
  },
  "noticias": [
@@ -90,6 +100,11 @@
    "titular": "Accenture sube tras resultados: ingresos 19.440 M$ y BPA 4,06 $ sobre estimaciones",
    "hora_pub": "13:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Micron reporta hoy a las 22:00: opciones descuentan 8-10 %; ingresos previstos 62.000 M$",
+   "hora_pub": "15:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
