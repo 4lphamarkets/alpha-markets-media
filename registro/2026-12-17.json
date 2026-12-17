@@ -29,6 +29,13 @@
     "Tekedia",
     "FX Leaders"
    ]
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 = BITCOIN 15 MIN (sorteo mañana: 11:00; la tarde se sortea en 15:00-19:00), estilo velas, pub 11:30 (Metricool 472551842). BTC $45,172 a las 09:00 -> $44,973 a las 11:03 (-0,44%), máx $45,267, mín $44,795 (CoinMarketCap, leído 11:03 Madrid).",
+   "fuentes": [
+    "CoinMarketCap"
+   ]
   }
  },
  "noticias": [
@@ -51,6 +58,14 @@
    "titular": "¿La Fed sube en enero? 82% según CME FedWatch",
    "hora_pub": "10:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BITCOIN 15 MIN: BTC -0,44% desde las 09:00 ($44,973)",
+   "hora_pub": "11:30",
+   "tipo": "btc15m"
   }
- ]
+ ],
+ "btc15m": {
+  "manana": "11:00"
+ }
 }
