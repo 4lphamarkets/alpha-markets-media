@@ -81,6 +81,15 @@
     "CBS News",
     "PBS NewsHour"
    ]
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 8 (noticia bolsa, estilo noticia, pub 18:00, Metricool 473091324): Wall Street se dispara a media sesión (10:48 ET): Nasdaq 100 +3,1%, S&P 500 +2,3%, SOX +6,2%, NVDA +8,8% antes de Micron/Nike tras cierre. Fuentes: StockAnalysis 17-12 10:56 ET, Yahoo Finance live 10:32 ET (S&P +2,13%, Nasdaq +2,80%, NVDA +7,81%), IBTimes 10:19 ET (NVDA casi +9%). Cifras redondeadas del primer dato; BTC15 de la tarde ya hecha en 15:00.",
+   "fuentes": [
+    "StockAnalysis",
+    "Yahoo Finance",
+    "IBTimes"
+   ]
   }
  },
  "noticias": [
@@ -138,6 +147,11 @@
    "titular": "5 días seguidos de salidas en los ETF de bitcoin (281,6 M$ el 16-12)",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Wall Street se dispara: Nasdaq 100 +3,1%, S&P +2,3%, Nvidia +8,8% (10:48 ET)",
+   "hora_pub": "18:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
