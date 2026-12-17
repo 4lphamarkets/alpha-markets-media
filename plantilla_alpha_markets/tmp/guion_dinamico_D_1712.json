@@ -1,0 +1,416 @@
+{
+ "audio": "tmp/voz_etf_1712.mp3",
+ "tag": "ETF BITCOIN · SALIDAS",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "ETF BITCOIN",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 420,
+     "y": 330,
+     "at": 0.05,
+     "enter": "zoom",
+     "mode": "spin"
+    },
+    {
+     "type": "odo",
+     "value": "5",
+     "suffix": " DÍAS",
+     "size": 190,
+     "y": 820,
+     "at": 0.5,
+     "color": "#FF3B48",
+     "label": "DE SALIDAS SEGUIDAS"
+    },
+    {
+     "type": "stamp",
+     "text": "SALIDAS",
+     "tone": "red",
+     "size": 150,
+     "y": 1090,
+     "at": 2.2,
+     "rot": -5
+    }
+   ],
+   "fx": [
+    {
+     "at": 2.3,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 14
+    }
+   ],
+   "segs": [
+    [
+     0.2,
+     3.8,
+     "*Cinco días seguidos* de salidas en los *ETF de bitcoin*"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 3.95,
+   "tag": "MIÉRCOLES 16 DIC",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "rain",
+     "sym": "usd",
+     "n": 18,
+     "dir": "down",
+     "at": 0.2,
+     "spread": 3,
+     "floor": 1300
+    },
+    {
+     "type": "odo",
+     "value": "281",
+     "prefix": "-$",
+     "suffix": "M",
+     "size": 230,
+     "y": 380,
+     "at": 0.4,
+     "color": "#FF3B48",
+     "label": "MILLONES EN UN DÍA"
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 300,
+     "y": 820,
+     "at": 3.4,
+     "enter": "slam"
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.6,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     4.0,
+     10.4,
+     "Ayer, *miércoles*, los fondos de EEUU perdieron más de #281 millones# de dólares"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 10.55,
+   "tag": "FIDELITY · BLACKROCK",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 300,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "vs",
+     "a": {
+      "label": "FIDELITY",
+      "value": "-138M",
+      "sub": "FBTC",
+      "tone": "r"
+     },
+     "b": {
+      "label": "BLACKROCK",
+      "value": "-121M",
+      "sub": "IBIT",
+      "tone": "r"
+     },
+     "y": 760,
+     "at": 0.8,
+     "size": 84
+    },
+    {
+     "type": "ticker",
+     "text": "LIDERARON LA RETIRADA",
+     "tone": "r",
+     "y": 1250,
+     "at": 3.4
+    }
+   ],
+   "segs": [
+    [
+     10.6,
+     16.4,
+     "*Fidelity* y *BlackRock* lideraron la retirada: unos #138# y #121 millones#"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 2.0,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    },
+    {
+     "at": 4.5,
+     "type": "flash",
+     "color": "#FF3B48",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 16.55,
+   "tag": "BTC · 45.000$",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 300,
+     "x": 230,
+     "y": 340,
+     "at": 0.1,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "odo",
+     "value": "45.000",
+     "prefix": "$",
+     "size": 170,
+     "x": 700,
+     "y": 400,
+     "at": 0.3,
+     "color": "#fff"
+    },
+    {
+     "type": "candles",
+     "trend": "chop",
+     "style": "candles",
+     "h": 520,
+     "y": 760,
+     "at": 0.6,
+     "dur": 2.4,
+     "title": "BTC · ZONA 45.000$",
+     "w": 920,
+     "price0": 44000,
+     "price1": 45000
+    }
+   ],
+   "segs": [
+    [
+     16.6,
+     19.5,
+     "Mientras, *bitcoin* ronda los *45.000 dólares*"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 19.65,
+   "tag": "MIEDO EXTREMO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "gauge",
+     "from": 6,
+     "to": 8,
+     "label": "MIEDO Y CODICIA"
+    },
+    {
+     "type": "icon",
+     "name": "skull",
+     "size": 240,
+     "x": 880,
+     "y": 330,
+     "at": 1.9,
+     "enter": "slam"
+    },
+    {
+     "type": "stamp",
+     "text": "MIEDO EXTREMO",
+     "tone": "red",
+     "size": 120,
+     "y": 1130,
+     "at": 3.2,
+     "rot": -4
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.5,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 12
+    },
+    {
+     "at": 3.3,
+     "type": "flash",
+     "color": "#FF3B48",
+     "a": 0.35
+    }
+   ],
+   "segs": [
+    [
+     19.7,
+     24.4,
+     "y el índice de *miedo y codicia* marca #8 sobre 100#: miedo extremo"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 24.5,
+   "tag": "SALEN LOS GRANDES",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 380,
+     "y": 330,
+     "at": 0.1,
+     "enter": "down"
+    },
+    {
+     "type": "card",
+     "text": "Los grandes fondos *salen* mientras el mercado *tiembla*",
+     "size": 64,
+     "y": 850,
+     "at": 0.9,
+     "tone": "red"
+    },
+    {
+     "type": "ticker",
+     "text": "ÚLTIMA HORA · ETF BTC",
+     "tone": "r",
+     "y": 1250,
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "glitch",
+     "dur": 0.6
+    }
+   ],
+   "segs": [
+    [
+     24.55,
+     27.4,
+     "Los grandes fondos *salen* mientras el mercado *tiembla*"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 27.45,
+   "tag": "DEBATE",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 380,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "headline",
+     "text": "¿CAPITULACIÓN O PAUSA?",
+     "size": 120,
+     "y": 820,
+     "at": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "CUÉNTAMELO",
+     "tone": "green",
+     "size": 100,
+     "y": 1150,
+     "at": 2.2,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     27.5,
+     31.1,
+     "¿*Capitulación* o simple *pausa*? Cuéntamelo en comentarios"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 31.1,
+   "tag": "4LPHA MARKETS",
+   "tagTone": "g",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 320,
+     "y": 340,
+     "at": 0.1,
+     "mode": "float",
+     "enter": "pop"
+    },
+    {
+     "type": "follow",
+     "y": 760,
+     "at": 0.5,
+     "tapAt": 2.4
+    },
+    {
+     "type": "disc",
+     "y": 990,
+     "at": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 2.0,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 3.6,
+     "rot": 2
+    }
+   ],
+   "fx": [
+    {
+     "at": 4.2,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     31.2,
+     36.7,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ]
+  }
+ ]
+}
