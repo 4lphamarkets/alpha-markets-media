@@ -10,6 +10,10 @@
     "Yahoo Finance",
     "ZeroHedge"
    ]
+  },
+  "09:00": {
+   "estado": "parcial",
+   "detalle": "Historia 1 (noticia, pub 09:30, Metricool 472418558): 'Rebote tech: Nasdaq +1,48%, S&P +1,17% cierre 16-12; MU +7,9%, NVDA +3,4%' (Kiplinger 16-12, TradingView/Stocktwits, Yahoo/heygotrade). Vídeo B en curso."
   }
  },
  "noticias": [
@@ -17,6 +21,11 @@
    "titular": "Anthropic negocia 17.000 M$ de deuda para comprar chips de Nvidia (Bloomberg)",
    "hora_pub": "09:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Rebote tech: Nasdaq +1,5% (cierre 16-12), Micron +7,9%, Nvidia +3,4%",
+   "hora_pub": "09:30",
+   "tipo": "historia"
   }
  ]
 }
