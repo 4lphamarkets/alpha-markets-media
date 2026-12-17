@@ -12,8 +12,14 @@
    ]
   },
   "09:00": {
-   "estado": "parcial",
-   "detalle": "Historia 1 (noticia, pub 09:30, Metricool 472418558): 'Rebote tech: Nasdaq +1,48%, S&P +1,17% cierre 16-12; MU +7,9%, NVDA +3,4%' (Kiplinger 16-12, TradingView/Stocktwits, Yahoo/heygotrade). Vídeo B en curso."
+   "estado": "ok",
+   "detalle": "Historia 1 (noticia, pub 09:30, Metricool 472418558): Rebote tech Nasdaq +1,48%/S&P +1,17% cierre 16-12, MU +7,9%, NVDA +3,4% (Kiplinger, TradingView/Stocktwits, Yahoo). Vídeo B (pub 12:00 IG Reel+YT Short, Metricool 472428782): 'AMD +9,3% por cena Trump-Xi (según Xinhua, sin confirmar)'. Hechos: Kiplinger 16-12 (AMD +9,3, NVDA +3,4, AVGO +3,1, Nasdaq +1,5, Trump-Xi acuerdan trabajar en exportación de chips, sin detalles), Motley Fool 16-12 (Xinhua: Trump dijo a Xi 'willing to export more chips'; cena martes noche, último día G20; Casa Blanca no confirma; no se dice qué chips), chipdispatch 16-12 (Xinhua, sin versión de Casa Blanca, Congreso revisa controles). Omitido: 52.000 M$ de capitalización, 22% ingresos China (una fuente). Audio 36,6 s, 265 créditos (~33.160 restantes); vídeo 37,8 s. Portada subida nº1 (logo AMD sobre verde de marca; A usó nº4 alerta roja). Carpeta Escritorio 2026_12_17_amd_9_por_ciento_cena_trump_xi_chips. Tema algo repetido de la historia 13:30 del 16-12 (Trump-Xi chips) pero ángulo y formato distintos.",
+   "fuentes": [
+    "Kiplinger",
+    "The Motley Fool",
+    "Yahoo Finance",
+    "Xinhua (vía terceros)"
+   ]
   }
  },
  "noticias": [
@@ -26,6 +32,11 @@
    "titular": "Rebote tech: Nasdaq +1,5% (cierre 16-12), Micron +7,9%, Nvidia +3,4%",
    "hora_pub": "09:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "AMD +9,3% por cena Trump-Xi sobre chips (Xinhua, sin confirmar)",
+   "hora_pub": "12:00",
+   "tipo": "video"
   }
  ]
 }
