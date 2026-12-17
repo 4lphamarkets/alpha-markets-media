@@ -20,6 +20,15 @@
     "Yahoo Finance",
     "Xinhua (vía terceros)"
    ]
+  },
+  "10:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (noticia, estilo alerta, pub 10:30, Metricool 472482621): '¿La Fed sube en enero?' CME FedWatch 82% de subida en enero; Goldman adelanta a enero la última subida del ciclo (desde marzo); tipos 4,00-4,25% tras subida de 25 pb de la semana pasada; Williams (Fed NY): inflación al 2% hacia 2029 (antes 2028). Fuentes: Reuters vía GlobalBankingAndFinance 16-12, Tekedia 16-12, FX Leaders 17-12. Titular en interrogante por ser probabilidad, no decisión.",
+   "fuentes": [
+    "Reuters",
+    "Tekedia",
+    "FX Leaders"
+   ]
   }
  },
  "noticias": [
@@ -37,6 +46,11 @@
    "titular": "AMD +9,3% por cena Trump-Xi sobre chips (Xinhua, sin confirmar)",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "¿La Fed sube en enero? 82% según CME FedWatch",
+   "hora_pub": "10:30",
+   "tipo": "historia"
   }
  ]
 }
