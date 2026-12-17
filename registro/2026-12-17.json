@@ -36,6 +36,15 @@
    "fuentes": [
     "CoinMarketCap"
    ]
+  },
+  "12:00": {
+   "estado": "ok",
+   "detalle": "Historia 4 (noticia bolsa, estilo gigante, pub 12:30, Metricool 472630422): Lutnick declara HOY (jue 17-12) ante el Comité Bancario del Senado por el desvío de chips de Nvidia a China; NVDA +4,25% premarket, futuros Nasdaq 100 +1,4%, MU +3,17% (Yahoo Finance 17-12 1:15 PST; Honolulu Star-Advertiser 15-12; WJLA 15-12). Hora exacta de la audiencia no indicada en fuentes.",
+   "fuentes": [
+    "Yahoo Finance",
+    "Honolulu Star-Advertiser",
+    "WJLA"
+   ]
   }
  },
  "noticias": [
@@ -63,6 +72,11 @@
    "titular": "BITCOIN 15 MIN: BTC -0,44% desde las 09:00 ($44,973)",
    "hora_pub": "11:30",
    "tipo": "btc15m"
+  },
+  {
+   "titular": "Lutnick declara hoy ante el Senado por chips de Nvidia; NVDA +4,25% premarket",
+   "hora_pub": "12:30",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
