@@ -90,6 +90,17 @@
     "Yahoo Finance",
     "IBTimes"
    ]
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (noticia macro/bolsa, estilo gigante, pub 19:00, Metricool 473186897): El BCE sube los tipos 25 pb, depósito 2,75% (3ª subida de 2026 tras junio y septiembre); inflación 3,1% en 2026 y 2027, vuelta al 2% en 2029; euro +0,3% (Kalkine, AOL/Lagarde, ING y CNBC titulares, Yahoo Finance live 17-12). Omitido: Moderna (fuentes encontradas eran de agosto), BoE.",
+   "fuentes": [
+    "Kalkine",
+    "AOL",
+    "ING",
+    "CNBC",
+    "Yahoo Finance"
+   ]
   }
  },
  "noticias": [
@@ -151,6 +162,11 @@
   {
    "titular": "Wall Street se dispara: Nasdaq 100 +3,1%, S&P +2,3%, Nvidia +8,8% (10:48 ET)",
    "hora_pub": "18:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "El BCE sube los tipos al 2,75% (3ª subida de 2026); inflación 3,1% hasta 2027",
+   "hora_pub": "19:00",
    "tipo": "historia"
   }
  ],
