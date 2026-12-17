@@ -72,8 +72,15 @@
    ]
   },
   "16:00": {
-   "estado": "parcial",
-   "detalle": "Historia 7 (noticia bolsa, estilo alerta, pub 17:00, Metricool 472993224): Lutnick en el Senado por chips Nvidia/China (CBS live 9:21 EST: mensaje de Huang '40.000 M$ de ventas perdidas por tus licencias' según Lutnick; PBS 9:43 EST: Kennedy 'Titanic', Lutnick llama 'falso' al informe de Axios). Vídeo D en curso (cripto: 5ª sesión de salidas ETF BTC)."
+   "estado": "ok",
+   "detalle": "Historia 7 (noticia bolsa, estilo alerta, pub 17:00, Metricool 472993224): Lutnick en el Senado por chips Nvidia/China (CBS live 9:21 EST: mensaje de Huang '40.000 M$ de ventas perdidas por tus licencias' según Lutnick; PBS 9:43 EST: Kennedy 'Titanic', Lutnick llama 'falso' al informe de Axios). Vídeo D (cripto, pub 18:30 IG Reel + YT Short, Metricool 473006485): '5 días seguidos de salidas en los ETF de bitcoin'. Hechos: miércoles 16-12 salidas netas 281,6 M$ (Farside vía TechBullion; SoSoValue vía FXStreet 17-12 11:11 UTC), 5ª sesión seguida; FBTC 137,9 M$, IBIT 120,8 M$ (Farside); BTC ~45.000$ (FXStreet, CoinGecko 44.882 a 09:23 UTC); Fear&Greed 8/100 (Alternative.me vía TechBullion y KuCoin). Omitidos: acumulado mensual (Farside 1.060 M$ del 10-16 vs SoSoValue >1.630 M$ en dic, discrepan), ataque criptográfico Ethereum Foundation (una fuente). Audio 36,6 s, 261 créditos (~32.590 restantes); vídeo 37,8 s. Portada subida nº1 (logo BTC grande, verde marca); portada 3 con cifra algo cortada. Carpeta Escritorio 2026_12_17_etf_bitcoin_cinco_dias_salidas.",
+   "fuentes": [
+    "Farside Investors",
+    "SoSoValue",
+    "FXStreet",
+    "CBS News",
+    "PBS NewsHour"
+   ]
   }
  },
  "noticias": [
@@ -126,6 +133,11 @@
    "titular": "Lutnick en el Senado: Huang, Kennedy 'Titanic', Axios 'falso'",
    "hora_pub": "17:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "5 días seguidos de salidas en los ETF de bitcoin (281,6 M$ el 16-12)",
+   "hora_pub": "18:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
