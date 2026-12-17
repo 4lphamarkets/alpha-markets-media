@@ -101,6 +101,14 @@
     "CNBC",
     "Yahoo Finance"
    ]
+  },
+  "19:00": {
+   "estado": "parcial",
+   "detalle": "Historia 10 (noticia cripto, estilo tweet, pub 20:00, Metricool 473277063): cripto se dispara, BTC $46.225 +8,3% 24h, ETH +13,4%, SOL +10,1% (CoinMarketCap leído 19:05 Madrid; Cryptotimes 17-12 16:12 UTC: BTC +5,3%, ETH +10,7% a las 15:30 UTC, sin causa confirmada). Vídeo E en curso.",
+   "fuentes": [
+    "CoinMarketCap",
+    "Cryptotimes"
+   ]
   }
  },
  "noticias": [
@@ -167,6 +175,11 @@
   {
    "titular": "El BCE sube los tipos al 2,75% (3ª subida de 2026); inflación 3,1% hasta 2027",
    "hora_pub": "19:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Cripto se dispara: BTC +8,3% ($46.225), ETH +13,4%, SOL +10,1% en 24 h",
+   "hora_pub": "20:00",
    "tipo": "historia"
   }
  ],
