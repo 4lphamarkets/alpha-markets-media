@@ -1,0 +1,49 @@
+{"audio":"tmp/voz_anthropic_1712.mp3","tag":"ANTHROPIC · NVIDIA",
+"scenes":[
+{"id":"s1","a":0,"tag":"ANTHROPIC · NVIDIA","mood":"red","comps":[
+ {"type":"logo","src":"img/logos/anthropic.png","size":240,"y":290,"at":0.05,"enter":"zoom"},
+ {"type":"odo","value":"17.000","suffix":" M$","size":210,"y":640,"at":0.3,"color":"#34F5B0","label":"DEUDA PARA COMPRAR CHIPS","dur":1.6},
+ {"type":"logo","src":"img/logos/nvidia.png","size":220,"y":1000,"at":2.6,"enter":"pop"}],
+ "segs":[[0.3,5.2,"*Anthropic* quiere pedir *17.000 millones* de dólares para comprar chips de *Nvidia*."]],
+ "fx":[{"at":0.2,"type":"flash","color":"#34F5B0","a":0.25},{"at":0.25,"type":"zoom","dur":0.5,"amt":0.06}]},
+{"id":"s2","a":5.25,"tag":"SEGÚN BLOOMBERG","mood":"green","comps":[
+ {"type":"icon","name":"bank","size":230,"y":300,"at":0.05,"enter":"pop","anim":"bob"},
+ {"type":"stamp","text":"SEGÚN BLOOMBERG","tone":"white","size":80,"y":620,"at":0.4,"rot":-2},
+ {"type":"stamp","text":"GOLDMAN SACHS","tone":"gold","size":84,"y":820,"at":1.8,"rot":2},
+ {"type":"stamp","text":"APOLLO · BLACKSTONE","tone":"gold","size":70,"y":1000,"at":2.9,"rot":-2}],
+ "segs":[[5.28,9.4,"Lo cuenta *Bloomberg*: negocia con Goldman Sachs, Apollo y Blackstone."]]},
+{"id":"s3","a":9.45,"tag":"PLAN DE 500.000 M$","mood":"gold","comps":[
+ {"type":"stamp","text":"¡OJO!","tone":"red","size":150,"y":320,"at":0.1,"rot":-3},
+ {"type":"odo","value":"500.000","suffix":" M$","size":200,"y":640,"at":1.4,"color":"#FFD54A","label":"PLAN DE NVIDIA · AGOSTO","dur":1.8},
+ {"type":"stamp","text":"SERÍA LA PRIMERA OPERACIÓN","tone":"white","size":64,"y":1000,"at":3.2,"rot":2}],
+ "segs":[[9.5,15.3,"Y ojo: sería la primera operación del plan de *500.000 millones* que Nvidia presentó en agosto."]],
+ "fx":[{"at":9.55,"type":"zoom","dur":0.4,"amt":0.07}]},
+{"id":"s4","a":15.35,"tag":"RESPALDO 25 %","mood":"green","comps":[
+ {"type":"icon","name":"shield","size":230,"y":300,"at":0.05,"enter":"pop","anim":"bob"},
+ {"type":"odo","value":"25","suffix":" %","size":260,"y":640,"at":0.6,"color":"#34F5B0","label":"RESPALDO QUE OFRECERÍA NVIDIA","dur":1.6}],
+ "segs":[[15.36,18.9,"Nvidia ofrecería respaldar hasta un *25 %*."]]},
+{"id":"s5","a":18.95,"tag":"FASE INICIAL","mood":"red","comps":[
+ {"type":"icon","name":"warning","size":240,"y":300,"at":0.05,"enter":"slam","anim":"shake"},
+ {"type":"stamp","text":"FASE INICIAL","tone":"red","size":130,"y":700,"at":0.5,"rot":-3},
+ {"type":"stamp","text":"LA CIFRA PUEDE CAMBIAR","tone":"gold","size":66,"y":930,"at":2.0,"rot":2}],
+ "segs":[[18.96,22.9,"Pero las conversaciones están en #fase inicial# y la cifra puede cambiar."]]},
+{"id":"s6","a":22.95,"tag":"NVIDIA +3,4 %","mood":"green","comps":[
+ {"type":"candles","trend":"pump","style":"candles","title":"NVIDIA · NVDA","dur":3.0,"y":330,"h":520,"nopr":true},
+ {"type":"odo","value":"3,4","prefix":"+","suffix":" %","size":200,"y":950,"at":1.0,"color":"#34F5B0","label":"AYER · CIERRE","dur":1.4}],
+ "segs":[[22.96,26.25,"Ayer, *Nvidia* subió un *3,4 %*."]],
+ "fx":[{"at":24.2,"type":"pump","dur":1.0}]},
+{"id":"s7","a":26.3,"tag":"¿IA O BURBUJA?","mood":"gold","comps":[
+ {"type":"icon","name":"question","size":280,"y":320,"at":0.05,"enter":"pop","anim":"wiggle"},
+ {"type":"stamp","text":"¿APUESTA POR LA IA?","tone":"green","size":80,"y":780,"at":0.6,"rot":-2},
+ {"type":"stamp","text":"¿O BURBUJA?","tone":"red","size":100,"y":980,"at":2.0,"rot":2},
+ {"type":"stamp","text":"COMENTA","tone":"gold","size":76,"y":1180,"at":3.6,"rot":-2}],
+ "segs":[[26.31,31.7,"¿Financiar chips con deuda: apuesta por la *IA* o #burbuja#? Cuéntamelo en *comentarios*."]]},
+{"id":"s8","a":31.75,"tag":"4LPHA MARKETS","mood":"","comps":[
+ {"type":"icon","name":"up","size":260,"y":330,"at":0.1,"enter":"pop","anim":"bob"},
+ {"type":"follow","y":700,"at":0.5,"tapAt":2.4},
+ {"type":"disc","y":930,"at":1.0},
+ {"type":"stamp","text":"@4LPHAMARKETS","tone":"green","size":64,"y":1120,"at":2.0,"rot":-2},
+ {"type":"stamp","text":"ALERTAS ACTIVADAS","tone":"gold","size":64,"y":1270,"at":3.6,"rot":2}],
+ "segs":[[31.76,37.2,"Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"]],
+ "fx":[{"at":35.0,"type":"flash","color":"#34F5B0","a":0.3}],"tagTone":"g"}
+]}
