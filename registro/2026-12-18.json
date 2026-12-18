@@ -90,6 +90,17 @@
     "Yahoo Finance",
     "Saxo"
    ]
+  },
+  "19:00": {
+   "estado": "ok",
+   "detalle": "Historia 10 = BTC 15 MIN (estilo velas, pub 20:00, Metricool 474894610): BTC $44.194 a las 15:30 -> $45.724 a las 19:05 (+3,46%), máx 6h $45.733, mín $43.882, 24h -1,11% (CoinMarketCap 19:03 Madrid). Vídeo E (pub 21:00 IG Reel + YT Short, Metricool 474906401): 'Vence hoy el mayor paquete de opciones de la historia: 7,6 billones' (acciones, reparto 75/25; calendario/cierre de hoy 22:00). Hechos: GazeWire 18-12 14:53 UTC y Coinpaper 18-12 15:41 UTC (Citigroup vía Bloomberg: ~7,6 billones $ nocional, vence vie 18-12, último triple witching; S&P 500 jueves 7.196,60 +3,2%), TheStreet 18-12 (mayor de la historia según Citi, cierre vie), Fool 18-12 (7,6 billones). Omitido: gamma Wells Fargo y rebalanceos (una fuente), Anthropic/Nasdaq-100 (repetido 4 veces). Audio 33,4 s, 263 créditos (~13.890 restantes); vídeo 34,6 s. Portada subida nº2 (editorial crema; D usó nº3). Carpeta Escritorio 2026_12_18_opciones_record_7_6_billones_triple_witching con 7 portadas. Temporales borrados del repo.",
+   "fuentes": [
+    "GazeWire",
+    "Coinpaper",
+    "TheStreet",
+    "Citigroup",
+    "Bloomberg"
+   ]
   }
  },
  "noticias": [
@@ -152,6 +163,16 @@
    "titular": "BCE y Banco de Japón suben tipos (2,75% y 1,50%)",
    "hora_pub": "19:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "BTC 15 MIN: Bitcoin sube 3,46% desde las 15:30 ($45.724)",
+   "hora_pub": "20:00",
+   "tipo": "btc15m"
+  },
+  {
+   "titular": "Vence hoy el mayor paquete de opciones de la historia: 7,6 billones",
+   "hora_pub": "21:00",
+   "tipo": "video"
   }
  ],
  "btc15m": {
