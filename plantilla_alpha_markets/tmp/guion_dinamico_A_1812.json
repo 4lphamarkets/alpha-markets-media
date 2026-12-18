@@ -1,0 +1,425 @@
+{
+ "audio": "tmp/voz_micron_1812.mp3",
+ "tag": "MICRON · RESULTADOS",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "MICRON · MU",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/micron.png",
+     "size": 240,
+     "y": 290,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "odo",
+     "value": "39,93",
+     "prefix": "$",
+     "size": 230,
+     "y": 640,
+     "at": 0.3,
+     "color": "#34F5B0",
+     "label": "BPA AJUSTADO · SUPERÓ EL 38,44",
+     "dur": 1.8
+    },
+    {
+     "type": "stamp",
+     "text": "Y AUN ASÍ CAE",
+     "tone": "red",
+     "size": 90,
+     "y": 1000,
+     "at": 3.2,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     0.2,
+     5.0,
+     "*Micron* ganó casi *40 dólares* por acción, y aun así la bolsa la #castiga#."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    },
+    {
+     "at": 0.25,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 5.05,
+   "tag": "INGRESOS +366 %",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "63.600",
+     "suffix": " M$",
+     "size": 220,
+     "y": 330,
+     "at": 0.2,
+     "color": "#34F5B0",
+     "label": "INGRESOS DEL TRIMESTRE",
+     "dur": 1.9
+    },
+    {
+     "type": "stamp",
+     "text": "+366 % EN UN AÑO",
+     "tone": "green",
+     "size": 96,
+     "y": 720,
+     "at": 3.0,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "POR ENCIMA DE LO PREVISTO",
+     "tone": "gold",
+     "size": 62,
+     "y": 960,
+     "at": 6.4,
+     "rot": 2
+    },
+    {
+     "type": "rain",
+     "sym": "usd",
+     "n": 22,
+     "dir": "down",
+     "at": 4.6
+    }
+   ],
+   "segs": [
+    [
+     5.1,
+     13.5,
+     "Ingresó *63.600 millones* de dólares: un *366 %* más que hace un año, y por encima de lo previsto."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.7,
+     "type": "pump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 13.5,
+   "tag": "GUÍA 68.000 M$",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 230,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "odo",
+     "value": "68.000",
+     "suffix": " M$",
+     "size": 210,
+     "y": 640,
+     "at": 0.4,
+     "color": "#FFD54A",
+     "label": "GUÍA PRÓXIMO TRIMESTRE",
+     "dur": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "MÁS QUE EL CONSENSO",
+     "tone": "gold",
+     "size": 70,
+     "y": 960,
+     "at": 2.0,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     13.52,
+     17.05,
+     "Para el próximo trimestre guía *68.000 millones*."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 17.08,
+   "tag": "MU -4 A -6 %",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "crash",
+     "style": "candles",
+     "title": "MICRON · MU · FUERA DE HORARIO",
+     "dur": 3.4,
+     "y": 330,
+     "h": 520,
+     "nopr": true
+    },
+    {
+     "type": "odo",
+     "value": "-6",
+     "suffix": " %",
+     "size": 230,
+     "y": 960,
+     "at": 1.4,
+     "color": "#FF4D5E",
+     "label": "TRAS PUBLICAR · AFTER-HOURS",
+     "dur": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "ANTES: +7 % EN SESIÓN",
+     "tone": "white",
+     "size": 60,
+     "y": 1250,
+     "at": 5.3,
+     "rot": 2
+    },
+    {
+     "type": "stamp",
+     "text": "-4 % A -6 %",
+     "tone": "red",
+     "size": 100,
+     "y": 1250,
+     "at": 3.6,
+     "rot": -3,
+     "until": 5.1
+    }
+   ],
+   "segs": [
+    [
+     17.1,
+     25.15,
+     "Pero tras publicar, la acción #cayó# entre un *4 y un 6 %* fuera de horario, después de subir más de un *7 %* en la sesión."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 1.6,
+     "type": "crash",
+     "dur": 2.0,
+     "text": "MICRON CAE"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 25.2,
+   "tag": "EXPECTATIVAS",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 240,
+     "y": 300,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "shake"
+    },
+    {
+     "type": "stamp",
+     "text": "MUCHAS EXPECTATIVAS",
+     "tone": "gold",
+     "size": 84,
+     "y": 720,
+     "at": 0.5,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "NI ASÍ BASTÓ",
+     "tone": "red",
+     "size": 110,
+     "y": 950,
+     "at": 1.8,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     25.22,
+     28.1,
+     "Con tantas *expectativas*, ni así #bastó#."
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 28.12,
+   "tag": "TRIPLE WITCHING · HOY",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 240,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "HOY VENCEN OPCIONES",
+     "tone": "white",
+     "size": 76,
+     "y": 700,
+     "at": 0.4,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "TRIPLE WITCHING",
+     "tone": "gold",
+     "size": 96,
+     "y": 930,
+     "at": 1.6,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     28.14,
+     31.25,
+     "Y hoy vencen *opciones*, el *triple witching*."
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 31.28,
+   "tag": "¿RUMOR O NOTICIA?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 280,
+     "y": 320,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "¿COMPRA EL RUMOR?",
+     "tone": "green",
+     "size": 80,
+     "y": 780,
+     "at": 0.5,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "¿VENDE LA NOTICIA?",
+     "tone": "red",
+     "size": 84,
+     "y": 980,
+     "at": 1.6,
+     "rot": 2
+    },
+    {
+     "type": "stamp",
+     "text": "COMENTA",
+     "tone": "gold",
+     "size": 76,
+     "y": 1180,
+     "at": 3.0,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     31.3,
+     35.4,
+     "¿Compra con el *rumor*, #vende# con la noticia? Cuéntamelo en *comentarios*."
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 35.45,
+   "tag": "4LPHA MARKETS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.5,
+     "tapAt": 2.4
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 2.0,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 3.6,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     35.48,
+     40.7,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.0,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{"slug":"2026_12_18_micron_resultados_ingresos_366_cae","logo":"micron",
+"fecha":"18 DIC 2026","fecha_num":"18-12-2026","pill":"RESULTADOS 1T","kicker":"MICRON · RESULTADOS",
+"t1":"MICRON","t2":"GANA Y CAE","t3":"-4 A -6 %",
+"pie1":"TRAS PUBLICAR · FUERA DE HORARIO · 17 DIC",
+"q":["¿COMPRA","EL RUMOR","Y VENDE?"],"sub2":"Ingresos de 63.600 M$ (+366 %) y guía de 68.000 M$, pero la acción cae fuera de horario.","fuentes":"STOCKANALYSIS · FX LEADERS · REPUTE TODAY",
+"cifra":"x4,7","cifra_txt":"INGRESOS (+366 %)","cifra_sub":"63.600 M$ EN EL TRIMESTRE<br>GUÍA PRÓXIMO: 68.000 M$","pie3":"MICRON · MU · 18 DIC 2026",
+"alerta0":"MICRON","alerta1":"-4","alerta2":"A -6 %","alerta_txt1":"MICRON BATE PREVISIONES","alerta_txt2":"Y LA ACCIÓN CAE","alerta_sub":"BPA 39,93 $ vs 38,44 $ esperado","pie4":"MICRON · VIERNES 18 DIC",
+"diag_top":"MICRON · 18 DIC","diag1":"¿GANA","diag2":"Y CAE?","pie5":"RESULTADOS 1T FISCAL 2027",
+"exp_no":"EXP. Nº 18-12-26","expediente":[["EXPEDIENTE","MICRON"],["INGRESOS","63.600 M$"],["VS AÑO ANT.","+366 %"],["BPA AJ.","39,93 $"],["GUÍA 2T","68.000 M$"],["REACCIÓN","-4 A -6 %"],["HOY","VENCEN OPCIONES"]],"sello":"BATE Y CAE","marker1":"¿Compra el rumor,","marker2":"vende la noticia?",
+"prompt":"MU@WALLSTREET:~$","cmd":"resultados --1T","term1":"RESULTADOS","term2":"1T FY27","terminal":[["17 DIC","MU +7% EN SESIÓN ....... OK"],["TRAS CIERRE","INGRESOS 63.600 M$ ... +366%"],["GUÍA","68.000 M$ ........ SUPERA"],["AFTER-HRS","-4 A -6% .......... CAE_"]],"fin1":"¿GANA","fin2":"Y CAE?"}
