@@ -101,6 +101,10 @@
     "Citigroup",
     "Bloomberg"
    ]
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Historias de precios: Cripto hoy 21:30 (Metricool 475070371) y Wall Street hoy 21:31 (475070399). Datos leídos 21:06 (CoinMarketCap / Investing.com). BTC 45.644 -0,40%, F&G 6; SPX 7.304,31 +1,49%. GitHub dio 503/502 intermitentes; se resolvió tras reintentos."
   }
  },
  "noticias": [
@@ -173,6 +177,16 @@
    "titular": "Vence hoy el mayor paquete de opciones de la historia: 7,6 billones",
    "hora_pub": "21:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Cripto hoy (precios)",
+   "hora_pub": "21:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Wall Street hoy (precios)",
+   "hora_pub": "21:31",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
