@@ -10,12 +10,33 @@
     "FX Leaders",
     "Repute Today"
    ]
+  },
+  "09:00": {
+   "estado": "ok",
+   "detalle": "Historia 1 (noticia bolsa, estilo noticia, pub 09:30, Metricool 474068320): Wall Street arrasa el jueves 17-12: Nasdaq +4,1% (24.420), S&P 500 +3,2% (7.197), Dow +2,2%, Nvidia +12%, SOX +8,7% (Yahoo Finance, CEO Economy, MLQ/TechFlow). Vídeo B (pub 12:00 IG Reel+YT Short, Metricool 474081273): 'Nike vende un 11% menos y China se hunde un 29%' (acciones, 75/25; cita semana: Nike). Hechos: FX Leaders 17-12 22:09 UTC, Yahoo Finance snapshot, Startup Fortune: ingresos 11.020 M$ (-11%, est ~11.100), BPA 0,37 $ (est 0,36-0,39), China 1.010 M$ -29%, Norteamérica -8%, EMEA -12%, after-hours ~-2% (StockAnalysis). Omitido: margen bruto y guía FY27 (fuentes discrepan/una fuente), cierre en $. Audio 32,9 s, 272 créditos (~31.700 restantes); vídeo 34,1 s. Portada subida nº4 (alerta roja; A de hoy usó nº1). Logo Nike creado desde Simple Icons (img/logos/nike.png/svg) y fix de portadas_v35 (logo_blanco). Carpeta Escritorio 2026_12_18_nike_ingresos_11_china_29. Temporales ya borrados del repo. Pendiente para otros vídeos: Anthropic entra al Nasdaq-100 el lunes 21-12 (compra pasiva al cierre de hoy).",
+   "fuentes": [
+    "FX Leaders",
+    "Yahoo Finance",
+    "Startup Fortune",
+    "CEO Economy",
+    "MLQ"
+   ]
   }
  },
  "noticias": [
   {
    "titular": "Micron gana casi 40 $ por acción y aun así cae",
    "hora_pub": "09:00",
+   "tipo": "video"
+  },
+  {
+   "titular": "Wall Street arrasa el jueves: Nasdaq +4,1%, S&P +3,2%, Nvidia +12%",
+   "hora_pub": "09:30",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Nike vende un 11% menos y China se hunde un 29%",
+   "hora_pub": "12:00",
    "tipo": "video"
   }
  ]
