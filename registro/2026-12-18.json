@@ -59,6 +59,17 @@
     "SoSoValue",
     "Farside"
    ]
+  },
+  "16:00": {
+   "estado": "ok",
+   "detalle": "Historia 7 (noticia bolsa, estilo alerta, pub 17:00, Metricool 474621534): chips frenan el rally del jueves: Micron ~-10% a la apertura, SanDisk ~-10%, AMD -2,4%, Nvidia -1,6%; Dow +0,38%, S&P +0,04%, Nasdaq -0,08% (Reuters vía Investing.com 9:35 ET, Sunday Guardian, WHBL/Reuters premarket). Vídeo D (pub 18:30 IG Reel + YT Short, Metricool 474636947): 'Cash App admite fallos contra el blanqueo: Block paga 964 M$' (acciones/cripto; Anthropic/Nasdaq-100 descartado por repetido 4 veces esta semana). Hechos: StockAnalysis 18-12 5:45 ET, FinScans 18-12, Cryptonomist 18-12: acuerdo 964,4 M$ anunciado jue 17-12 (200 M$ multa penal + 764,4 M$ decomiso, crédito 200 M$ por sanciones 2025), nov 2019-mar 2023 sin programa AML eficaz, DPA 3 años, muestra ene 2021: 53% cuentas BTC con ID falsa/no verificable. Omitido: +1,1% de la acción el jueves (una fuente), 47%/424 M$ (cifras discrepantes). Washington Times no accesible. Audio ElevenLabs 48,2 s -> acelerado x1,15 (ffmpeg atempo) = 42 s; vídeo 43,1 s (--max 45); 347 créditos (~14.150 restantes). Portada subida nº3 (menta brutalista 53 %; B usó nº4, A nº1); 7 portadas en carpeta Escritorio 2026_12_18_cash_app_block_964m_blanqueo. Logo Cash App creado desde Simple Icons (img/logos/cashapp.*). Temporales borrados. Nota: huecos 14:00 (vídeo C) y 15:00 (historia 6) no constan en el registro.",
+   "fuentes": [
+    "StockAnalysis",
+    "FinScans",
+    "Cryptonomist",
+    "Reuters",
+    "Investing.com"
+   ]
   }
  },
  "noticias": [
@@ -101,6 +112,16 @@
    "titular": "Bitcoin: 6 sesiones seguidas con salidas de ETF (>1.150 M$); ETH +49,2 M$",
    "hora_pub": "13:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Micron -10% y SanDisk -10% frenan el rally de chips; Nasdaq plano",
+   "hora_pub": "17:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "Cash App admite fallos contra el blanqueo: Block paga 964 M$",
+   "hora_pub": "18:30",
+   "tipo": "video"
   }
  ],
  "btc15m": {
