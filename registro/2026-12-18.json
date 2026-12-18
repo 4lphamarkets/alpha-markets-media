@@ -45,6 +45,10 @@
     "Yahoo Finance",
     "GazeWire"
    ]
+  },
+  "extra_12:20": {
+   "estado": "ok",
+   "detalle": "A petición de Antonio: vídeo atemporal_02_halving_bitcoin (cola PENDIENTES DE SUBIR) programado IG Reel + YT Short a las 13:00, Metricool 474304254, portada nº4 (elegida por Antonio). Limpieza de PENDIENTES: borradas hyperliquid_strategies_cftc, atemporal_09_liquidaciones, atemporal_26_mercado_alcista (ya PUBLISHED). Al comprobar tras el borrado ya no estaban BTC Y HYPE, ETF VS FONDO, FISALIDAD ETF VS FONDO, RAINBOW, strategy_compra_bitcoin, TXFLOW ni SATOSHI NAKAMOTO MISTERIO (los 6 primeros publicados; SATOSHI está programado 19-12 20:00 pero su carpeta ya no aparece). Pendiente: borrar atemporal_02 cuando salga PUBLISHED."
   }
  },
  "noticias": [
@@ -77,6 +81,11 @@
    "titular": "Banco de Japón sube tipos a 1,50% y Wall Street duda: futuros en rojo, triple witching",
    "hora_pub": "12:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "Atemporal: Halving de bitcoin (50 -> 3,125 BTC por bloque)",
+   "hora_pub": "13:00",
+   "tipo": "video"
   }
  ],
  "btc15m": {
