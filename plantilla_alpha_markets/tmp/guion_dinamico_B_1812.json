@@ -1,0 +1,380 @@
+{
+ "audio": "tmp/voz_nike_1812.mp3",
+ "tag": "NIKE · RESULTADOS",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "NIKE · NKE",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/nike.png",
+     "size": 300,
+     "y": 280,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "odo",
+     "value": "-11",
+     "suffix": " %",
+     "size": 230,
+     "y": 700,
+     "at": 0.3,
+     "color": "#FF4D5E",
+     "label": "VENTAS DE NIKE · AÑO A AÑO",
+     "dur": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "CHINA -29 %",
+     "tone": "red",
+     "size": 120,
+     "y": 1050,
+     "at": 2.6,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     0.2,
+     5.4,
+     "*Nike* vende un #11 %# menos, y su *China* se hunde un #29 %#."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#FF3B48",
+     "a": 0.25
+    },
+    {
+     "at": 0.25,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 2.7,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 8
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 5.45,
+   "tag": "NIKE · RESULTADOS",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "11.020",
+     "suffix": " M$",
+     "size": 220,
+     "y": 330,
+     "at": 0.1,
+     "color": "#FFFFFF",
+     "label": "INGRESOS DEL TRIMESTRE",
+     "dur": 1.7
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 200,
+     "y": 690,
+     "at": 1.2,
+     "enter": "drop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "BAJO LO PREVISTO",
+     "tone": "red",
+     "size": 90,
+     "y": 1000,
+     "at": 3.0,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     5.5,
+     10.1,
+     "Ingresó *11.020 millones* de dólares, algo por #debajo# de lo previsto."
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "id": "s3",
+   "a": 10.12,
+   "tag": "NIKE · BENEFICIO",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "0,37",
+     "prefix": "$",
+     "size": 230,
+     "y": 330,
+     "at": 0.1,
+     "color": "#FFD54A",
+     "label": "BENEFICIO POR ACCIÓN",
+     "dur": 1.5
+    },
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 220,
+     "y": 700,
+     "at": 0.8,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "stamp",
+     "text": "EN LÍNEA CON LO ESPERADO",
+     "tone": "gold",
+     "size": 70,
+     "y": 1000,
+     "at": 2.0,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     10.15,
+     14.2,
+     "Ganó *37 centavos* por acción, en línea con lo *esperado*."
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "id": "s4",
+   "a": 14.2,
+   "tag": "NIKE · REGIONES",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 210,
+     "y": 300,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "bob"
+    },
+    {
+     "type": "odo",
+     "value": "-8",
+     "suffix": " %",
+     "size": 200,
+     "y": 620,
+     "at": 0.1,
+     "color": "#FF4D5E",
+     "label": "NORTEAMÉRICA",
+     "dur": 1.2
+    },
+    {
+     "type": "odo",
+     "value": "-12",
+     "suffix": " %",
+     "size": 200,
+     "y": 1000,
+     "at": 1.9,
+     "color": "#FF4D5E",
+     "label": "EUROPA, ORIENTE MEDIO Y ÁFRICA",
+     "dur": 1.2
+    }
+   ],
+   "segs": [
+    [
+     14.22,
+     17.62,
+     "*Norteamérica* cae un #8 %# y *Europa* un #12#."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 1.9,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 8
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 17.62,
+   "tag": "NIKE · AFTER-HOURS",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "crash",
+     "style": "candles",
+     "title": "NIKE · NKE · FUERA DE HORARIO",
+     "dur": 3.2,
+     "y": 330,
+     "h": 520,
+     "nopr": true
+    },
+    {
+     "type": "odo",
+     "value": "-2",
+     "suffix": " %",
+     "size": 230,
+     "y": 960,
+     "at": 1.4,
+     "color": "#FF4D5E",
+     "label": "TRAS PUBLICAR · AFTER-HOURS",
+     "dur": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "CERCA DE -2 %",
+     "tone": "red",
+     "size": 96,
+     "y": 1250,
+     "at": 3.2,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     17.65,
+     22.3,
+     "Y tras publicar, la acción #cede# cerca de un *2 %* fuera de horario."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 1.6,
+     "type": "crash",
+     "dur": 1.8,
+     "text": "NIKE CAE"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 22.34,
+   "tag": "NIKE · DEBATE",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 240,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "¿CHINA?",
+     "tone": "red",
+     "size": 110,
+     "y": 700,
+     "at": 0.5,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "¿O NIKE?",
+     "tone": "gold",
+     "size": 110,
+     "y": 950,
+     "at": 1.9,
+     "rot": 2
+    },
+    {
+     "type": "stamp",
+     "text": "COMENTA",
+     "tone": "green",
+     "size": 70,
+     "y": 1230,
+     "at": 3.6,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     22.36,
+     27.45,
+     "¿Es *China* el problema de Nike, o es *Nike* el problema? Cuéntamelo en *comentarios*."
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "id": "s7",
+   "a": 27.48,
+   "tag": "4LPHA MARKETS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.5,
+     "tapAt": 2.4
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 2.0,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 3.6,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     27.5,
+     33.0,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.0,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}

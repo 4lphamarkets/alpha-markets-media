@@ -14,6 +14,7 @@ BG = R / 'plantilla-historias/assets/fondo_historia.png'
 LOGO = f'file://{D}/img/logo_alpha_wordmark.png'
 E = json.load(open(sys.argv[1], encoding='utf-8-sig')); OUT = pathlib.Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
 NV = f'file://{D}/img/logos/{E["logo"]}.png'
+INV = 'invert(1) ' if E.get('logo_blanco') else ''  # logo blanco: se invierte sobre fondos claros
 HERO = f'file://{D}/img/personas/{E["persona"]}.png' if E.get('persona') else None
 F = f"""@font-face{{font-family:Anton;src:url(file://{D}/fonts/anton-latin-400-normal.woff2)}}
 @font-face{{font-family:Mont;src:url(file://{D}/fonts/montserrat-latin-wght-normal.woff2);font-weight:100 900}}
@@ -37,7 +38,7 @@ P.append(pg(f"""<div style="position:absolute;inset:0 0 auto 0;height:190px;back
 <div class=A style="position:absolute;left:70px;right:70px;top:390px;font-size:176px;color:#0a1a14;line-height:1.02;white-space:nowrap">{q[0]}<br>{q[1]}<br><span style="color:#D91F2E">{q[2]}</span></div>
 <div style="position:absolute;left:70px;top:1290px;width:300px;height:14px;background:#34F5B0"></div>
 <div style="position:absolute;left:70px;right:360px;top:1340px;font:600 46px/1.35 Mont;color:#0a1a14">{E['sub2']}</div>
-<div style="position:absolute;right:70px;top:1330px;width:250px;height:250px;background:#fff;border-radius:30px;box-shadow:0 20px 50px #0003;display:flex;align-items:center;justify-content:center"><img src="{NV}" style="width:200px"></div>
+<div style="position:absolute;right:70px;top:1330px;width:250px;height:250px;background:#fff;border-radius:30px;box-shadow:0 20px 50px #0003;display:flex;align-items:center;justify-content:center"><img src="{NV}" style="width:200px;filter:{INV}"></div>
 <div style="position:absolute;left:70px;bottom:70px;font:italic 500 32px Mont;color:#0a1a1488">Fuentes: {E['fuentes']}</div>""", "body{background:#F3EFE6 radial-gradient(#0a1a1414 2px,transparent 2px) 0 0/34px 34px}"))
 # 3
 P.append(pg(f"""<div style="position:absolute;top:60px;left:60px;background:#04120d;border-radius:60px;padding:22px 44px"><img src="{LOGO}" style="height:78px;display:block"></div>
@@ -56,7 +57,7 @@ P.append(pg(f"""<div style="position:absolute;left:-200px;right:-200px;top:0;hei
 # 5
 P.append(pg(f"""<div style="position:absolute;inset:0;background:#fff;clip-path:polygon(0 0,100% 0,100% 52%,0 70%)"></div>
 <div style="position:absolute;top:60px;left:60px;background:#04120d;border-radius:20px;padding:16px 34px"><img src="{LOGO}" style="height:72px;display:block"></div>
-<img src="{NV}" style="position:absolute;left:230px;top:210px;width:620px;filter:drop-shadow(0 20px 40px #0004)">
+<img src="{NV}" style="position:absolute;left:230px;top:210px;width:620px;filter:{INV}drop-shadow(0 20px 40px #0004)">
 <div class=A style="position:absolute;left:0;right:0;top:840px;text-align:center;font-size:150px;color:#04120d;transform:rotate(-4deg)">{E['diag_top']}</div>
 <div class=A style="position:absolute;left:0;right:0;top:1130px;text-align:center;font-size:300px;color:#fff;text-shadow:0 0 60px #34F5B0aa">{E['diag1']}</div>
 <div class=A style="position:absolute;left:0;right:0;top:1420px;text-align:center;font-size:240px;color:#34F5B0;text-shadow:0 0 60px #34F5B0aa">{E['diag2']}</div>
@@ -69,7 +70,7 @@ P.append(pg(f"""<div style="position:absolute;top:60px;left:60px;background:#111
 <div style="position:absolute;left:80px;right:80px;top:270px;font:700 46px/1.6 'Courier New',monospace;color:#1a1208">{rows}</div>
 <div style="position:absolute;left:40px;top:1050px;transform:rotate(-6deg);border:14px solid #C1182A;color:#C1182A;border-radius:24px;padding:10px 36px;font:400 118px Anton;background:#c9b48acc;white-space:nowrap">{E['sello']}</div>
 <div style="position:absolute;left:80px;right:80px;top:1400px;font:400 120px/1.0 Mark;color:#1a1208;transform:rotate(-2deg)">{E['marker1']}<br>{E['marker2']}</div>
-<img src="{NV}" style="position:absolute;right:70px;bottom:70px;width:210px;filter:drop-shadow(0 10px 20px #0006)">""", "body{background:#c9b48a linear-gradient(135deg,#d6c299,#bba47a)}"))
+<img src="{NV}" style="position:absolute;right:70px;bottom:70px;width:210px;filter:{INV}drop-shadow(0 10px 20px #0006)">""", "body{background:#c9b48a linear-gradient(135deg,#d6c299,#bba47a)}"))
 # 7
 tl = '<br>'.join(f'<span style="color:#ffffff88">{d}</span>  {t}' for d, t in E['terminal'])
 P.append(pg(f"""<div style="position:absolute;inset:0;background:repeating-linear-gradient(0deg,#34F5B008 0 3px,transparent 3px 6px)"></div>
