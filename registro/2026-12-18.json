@@ -32,6 +32,10 @@
     "dealroom",
     "tbreak"
    ]
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 = BTC 15 MIN (estilo velas, pub 11:30, Metricool 474202770). BTC $44.779 a las 09:00 -> $44.319 ahora (-1,03%), máx 6h $44.983, mín $44.319, 24h -1,31%. Datos CoinMarketCap 11:04 Madrid. Temporal borrado."
   }
  },
  "noticias": [
@@ -54,6 +58,15 @@
    "titular": "Anthropic entra al Nasdaq-100 el lunes 21-12; sale CoreWeave",
    "hora_pub": "10:30",
    "tipo": "historia"
+  },
+  {
+   "titular": "BTC 15 MIN: Bitcoin baja 1,03% desde las 09:00 ($44.319)",
+   "hora_pub": "11:30",
+   "tipo": "btc15m"
   }
- ]
+ ],
+ "btc15m": {
+  "manana": "11:00",
+  "tarde": "por decidir"
+ }
 }
