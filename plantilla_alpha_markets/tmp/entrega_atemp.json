@@ -1,0 +1,64 @@
+{
+ "slug": "atemporal_95_ordenes_mercado_limite_stop",
+ "titulo_seo": "Órdenes de mercado, límite y stop: cómo comprar una acción sin sorpresas",
+ "descripcion": "La misma compra puede salir a precios distintos según la orden que uses 🧾\n\nLa orden de mercado compra ya al mejor precio disponible, pero el precio final puede sorprenderte. La límite fija el precio máximo que aceptas, aunque quizá nunca se ejecute. La stop se activa al llegar a un precio y se convierte en orden de mercado, así que puede ejecutarse peor que tu precio stop.\n\n¿Prefieres asegurar la compra o asegurar el precio? Te leo en comentarios 👇\n\n👉 Sígueme en @4lphamarkets para no perderte nada de los mercados financieros.\n\n⚠️ Esto no es consejo financiero.",
+ "hashtags": [
+  "ordenesdebolsa",
+  "ordenlimite",
+  "ordenstop",
+  "ordendemercado",
+  "bolsa",
+  "wallstreet",
+  "acciones",
+  "slippage",
+  "inversion",
+  "4lphamarkets"
+ ],
+ "palabras_clave": [
+  "Órdenes de mercado, límite y stop: cómo comprar una acción sin sorpresas"
+ ],
+ "portada": {
+  "t1": "TIPOS DE ORDEN",
+  "t2": "3 ÓRDENES",
+  "tag": "TIPOS DE ORDEN",
+  "sub": "<b>Mercado</b>, <b>límite</b> y <b>stop</b>: tres formas de comprar.",
+  "rows": [
+   {
+    "n": "TIPOS DE ORDEN",
+    "s": "",
+    "p": "3 ÓRDENES",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "down",
+  "iconos": [
+   "doc"
+  ],
+  "estilos": [
+   "gigante",
+   "poster"
+  ]
+ },
+ "portada4": {
+  "kicker": "TIPOS DE ORDEN",
+  "cifra": "3 ÓRDENES",
+  "cifra_unidad": "MERCADO · LÍMITE · STOP",
+  "sub": "<b>Mercado</b>, <b>límite</b> y <b>stop</b>: tres formas de comprar.",
+  "icono": "doc",
+  "fecha": "ALPHA MARKETS",
+  "fuente": "Datos públicos",
+  "t1": "TIPOS DE ORDEN",
+  "t2": "3 ÓRDENES MERCADO · LÍMITE · STOP",
+  "rows": [
+   {
+    "n": "TIPOS DE ORDEN",
+    "s": "",
+    "p": "3 ÓRDENES",
+    "c": "",
+    "cc": "r"
+   }
+  ],
+  "dir": "down"
+ }
+}

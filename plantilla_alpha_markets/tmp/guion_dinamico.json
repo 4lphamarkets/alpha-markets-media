@@ -1,443 +1,376 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "ORACLE",
+ "tag": "ÓRDENES",
  "scenes": [
   {
    "id": "s1",
    "a": 0.0,
-   "tag": "ORACLE",
+   "tag": "ÓRDENES",
+   "mood": "",
    "comps": [
     {
      "type": "logo",
-     "src": "img/logos/oracle.png",
-     "size": 480,
-     "y": 300,
-     "at": 0.05,
+     "src": "img/logos/wallstreet_velas.png",
+     "size": 360,
+     "y": 330,
+     "at": 0.1,
      "enter": "zoom"
     },
     {
-     "type": "odo",
-     "value": "-61",
-     "suffix": " %",
-     "size": 260,
-     "y": 880,
-     "at": 0.5,
-     "color": "#ff4d4d",
-     "label": "VS SU MÁXIMO DE JUNIO"
-    },
-    {
      "type": "stamp",
-     "text": "RESULTADOS MAÑANA",
+     "text": "PRECIOS DISTINTOS",
      "tone": "gold",
-     "size": 80,
-     "y": 1150,
-     "at": 3.6,
-     "rot": -4
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.8,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.06
-    },
-    {
-     "at": 2.4,
-     "type": "flash",
-     "color": "#ff3b3b",
-     "a": 0.25
-    }
-   ],
-   "segs": [
-    [
-     0.3,
-     6.1,
-     "*Oracle* presenta resultados *mañana* y su acción está un #61 %# por debajo de su máximo"
-    ]
-   ],
-   "mood": "red"
-  },
-  {
-   "id": "s2",
-   "a": 6.2,
-   "tag": "VIERNES",
-   "comps": [
-    {
-     "type": "odo",
-     "value": "97,18",
-     "prefix": "$",
-     "size": 250,
-     "y": 420,
-     "at": 0.1,
-     "color": "#fff",
-     "label": "CIERRE DEL VIERNES 11"
-    },
-    {
-     "type": "icon",
-     "name": "down",
-     "size": 300,
-     "y": 900,
-     "at": 1.0,
-     "enter": "drop",
-     "anim": "bob"
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.2,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.05
-    }
-   ],
-   "segs": [
-    [
-     6.2,
-     8.9,
-     "Cerró el viernes en *97 dólares*"
-    ]
-   ]
-  },
-  {
-   "id": "s3",
-   "a": 9.0,
-   "tag": "OPCIONES",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "bolt",
-     "size": 340,
-     "y": 320,
-     "at": 0.1,
-     "enter": "slam",
-     "anim": "wiggle"
-    },
-    {
-     "type": "odo",
-     "value": "±15",
-     "suffix": " %",
-     "size": 260,
-     "y": 800,
-     "at": 0.6,
-     "color": "#ffd24a",
-     "label": "MOVIMIENTO DESCONTADO"
-    },
-    {
-     "type": "icon",
-     "name": "eye",
-     "size": 220,
-     "y": 1100,
-     "at": 2.4,
-     "enter": "pop",
-     "anim": "bob"
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.6,
-     "type": "shake",
-     "dur": 0.4,
-     "amp": 8
-    },
-    {
-     "at": 2.6,
-     "type": "flash",
-     "color": "#ffd24a",
-     "a": 0.25
-    }
-   ],
-   "segs": [
-    [
-     9.0,
-     12.8,
-     "Las opciones descuentan un movimiento del *15 %*"
-    ]
-   ],
-   "mood": "gold"
-  },
-  {
-   "id": "s4",
-   "a": 12.9,
-   "tag": "LA CLAVE",
-   "comps": [
-    {
-     "type": "stamp",
-     "text": "OJO",
-     "tone": "red",
-     "size": 170,
-     "y": 300,
-     "at": 0.1,
-     "rot": -5
-    },
-    {
-     "type": "odo",
-     "value": "125.000",
-     "suffix": " M$",
-     "size": 190,
-     "y": 760,
-     "at": 1.2,
-     "color": "#ff4d4d",
-     "label": "DEUDA · A 31 DE AGOSTO"
-    },
-    {
-     "type": "icon",
-     "name": "bank",
-     "size": 260,
-     "y": 1050,
-     "at": 2.8,
-     "enter": "pop",
-     "anim": "pulse"
-    }
-   ],
-   "fx": [
-    {
-     "at": 1.2,
-     "type": "zoom",
-     "dur": 0.5,
-     "amt": 0.07
-    },
-    {
-     "at": 3.5,
-     "type": "flash",
-     "color": "#ff3b3b",
-     "a": 0.3
-    }
-   ],
-   "segs": [
-    [
-     12.9,
-     18.9,
-     "Y ojo, la clave: arrastra unos #125.000 millones# de dólares de *deuda*"
-    ]
-   ],
-   "mood": "red"
-  },
-  {
-   "id": "s5",
-   "a": 19.0,
-   "tag": "SEGURO IMPAGO",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "shield",
-     "size": 340,
-     "y": 320,
-     "at": 0.1,
-     "enter": "slam",
-     "anim": "wiggle"
-    },
-    {
-     "type": "stamp",
-     "text": "CDS EN RÉCORD",
-     "tone": "red",
-     "size": 120,
-     "y": 900,
-     "at": 1.1,
-     "rot": -4
-    },
-    {
-     "type": "pill",
-     "text": "4 DICIEMBRE",
-     "y": 1150,
-     "at": 2.2
-    }
-   ],
-   "fx": [
-    {
-     "at": 1.1,
-     "type": "shake",
-     "dur": 0.5,
-     "amp": 10
-    }
-   ],
-   "segs": [
-    [
-     19.0,
-     22.7,
-     "y su seguro contra impago tocó *récord* el 4 de diciembre"
-    ]
-   ]
-  },
-  {
-   "id": "s6",
-   "a": 22.8,
-   "tag": "INGRESOS",
-   "comps": [
-    {
-     "type": "odo",
-     "value": "21.300",
-     "suffix": " M$",
-     "size": 210,
-     "y": 520,
-     "at": 0.2,
-     "color": "#2bd96b",
-     "label": "INGRESOS ESPERADOS"
-    },
-    {
-     "type": "icon",
-     "name": "money",
-     "size": 300,
-     "y": 1000,
-     "at": 1.6,
-     "enter": "pop",
-     "anim": "bob"
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.2,
-     "type": "flash",
-     "color": "#2bd96b",
-     "a": 0.25
-    }
-   ],
-   "segs": [
-    [
-     22.8,
-     26.8,
-     "Los analistas esperan unos *21.300 millones* de ingresos"
-    ]
-   ],
-   "mood": "green"
-  },
-  {
-   "id": "s7",
-   "a": 26.9,
-   "tag": "¿IA?",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "question",
-     "size": 400,
-     "y": 320,
-     "at": 0.1,
-     "enter": "pop",
-     "anim": "bob"
-    },
-    {
-     "type": "headline",
-     "text": "¿JUSTIFICA LA IA ESA DEUDA?",
-     "size": 90,
-     "y": 860,
-     "at": 0.6
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.1,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.06
-    }
-   ],
-   "segs": [
-    [
-     26.9,
-     29.8,
-     "¿La *inteligencia artificial* justifica esa deuda?"
-    ]
-   ]
-  },
-  {
-   "id": "s8",
-   "a": 29.9,
-   "tag": "LUNES 14",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "clock",
-     "size": 380,
-     "y": 320,
-     "at": 0.1,
-     "enter": "slam",
-     "anim": "wiggle"
-    },
-    {
-     "type": "stamp",
-     "text": "TRAS EL CIERRE",
-     "tone": "gold",
-     "size": 110,
-     "y": 900,
-     "at": 1.0,
+     "size": 96,
+     "y": 930,
+     "at": 0.7,
      "rot": -3
     },
     {
-     "type": "pill",
-     "text": "LUNES 14 DIC",
-     "y": 1150,
-     "at": 1.8
+     "type": "stamp",
+     "text": "SEGÚN LA ORDEN",
+     "tone": "white",
+     "size": 80,
+     "y": 1090,
+     "at": 1.8,
+     "rot": 2
     }
    ],
    "fx": [],
    "segs": [
     [
-     29.9,
-     32.6,
-     "Será *mañana*, después del cierre de Wall Street"
-    ]
-   ],
-   "mood": "gold"
-  },
-  {
-   "id": "s9",
-   "a": 32.7,
-   "tag": "DEBATE",
-   "comps": [
-    {
-     "type": "vs",
-     "a": {
-      "label": "REBOTE",
-      "value": "▲",
-      "tone": "green"
-     },
-     "b": {
-      "label": "HUNDIMIENTO",
-      "value": "▼",
-      "tone": "red"
-     },
-     "y": 330,
-     "at": 0.1,
-     "size": 90
-    },
-    {
-     "type": "icon",
-     "name": "question",
-     "size": 300,
-     "y": 1000,
-     "at": 1.5,
-     "enter": "pop",
-     "anim": "bob"
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.1,
-     "type": "zoom",
-     "dur": 0.4,
-     "amt": 0.05
-    }
-   ],
-   "segs": [
-    [
-     32.7,
-     36.0,
-     "¿*Rebote* o #hundimiento#? Cuéntamelo en comentarios"
+     0.05,
+     4.14,
+     "La misma compra puede salir a *precios distintos* según la orden que uses."
     ]
    ]
   },
   {
-   "id": "s10",
-   "a": 36.1,
-   "tag": "4LPHA MARKETS",
+   "id": "s2",
+   "a": 4.24,
+   "tag": "MERCADO",
+   "mood": "green",
    "comps": [
     {
-     "type": "logo",
-     "src": "img/logos/oracle.png",
-     "size": 220,
-     "x": 850,
-     "y": 400,
+     "type": "icon",
+     "name": "bolt",
+     "size": 380,
+     "y": 340,
      "at": 0.1,
+     "enter": "slam",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "MERCADO",
+     "tone": "green",
+     "size": 130,
+     "y": 900,
+     "at": 0.6,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "COMPRA YA",
+     "tone": "white",
+     "size": 80,
+     "y": 1080,
+     "at": 1.6,
+     "rot": -3
+    }
+   ],
+   "fx": [],
+   "segs": [
+    [
+     4.24,
+     7.98,
+     "La orden de *mercado* compra ya, al mejor precio disponible."
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 8.08,
+   "tag": "EL PRECIO SORPRENDE",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "crash",
+     "style": "candles",
+     "title": "",
+     "y": 360,
+     "h": 520,
+     "w": 900,
+     "at": 0.2,
+     "dur": 2.4
+    },
+    {
+     "type": "stamp",
+     "text": "¡SORPRESA!",
+     "tone": "red",
+     "size": 120,
+     "y": 960,
+     "at": 0.9,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.4,
+     "type": "zoom",
+     "dur": 0.8,
+     "amt": 1.1
+    }
+   ],
+   "segs": [
+    [
+     8.08,
+     12.82,
+     "Es rápida, pero el precio final puede #sorprenderte# si el mercado se mueve deprisa."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 12.92,
+   "tag": "LÍMITE",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "lock",
+     "size": 380,
+     "y": 340,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "LÍMITE",
+     "tone": "gold",
+     "size": 140,
+     "y": 900,
+     "at": 0.6,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "PRECIO MÁXIMO",
+     "tone": "white",
+     "size": 80,
+     "y": 1080,
+     "at": 1.6,
+     "rot": -3
+    }
+   ],
+   "fx": [],
+   "segs": [
+    [
+     12.92,
+     16.42,
+     "La orden *límite* fija el precio máximo que aceptas pagar."
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 16.52,
+   "tag": "QUIZÁ NO SE EJECUTA",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 340,
+     "y": 340,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "QUIZÁ NUNCA",
+     "tone": "red",
+     "size": 110,
+     "y": 900,
+     "at": 0.7,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "SE EJECUTE",
+     "tone": "red",
+     "size": 110,
+     "y": 1050,
+     "at": 1.4,
+     "rot": 2
+    }
+   ],
+   "fx": [],
+   "segs": [
+    [
+     16.52,
+     19.71,
+     "Controlas el precio, pero quizá #nunca se ejecute#."
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 19.81,
+   "tag": "STOP",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "siren",
+     "size": 340,
+     "y": 340,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "STOP",
+     "tone": "red",
+     "size": 160,
+     "y": 880,
+     "at": 0.6,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "SE CONVIERTE EN MERCADO",
+     "tone": "white",
+     "size": 66,
+     "y": 1080,
+     "at": 1.8,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 2.7,
+     "type": "flash",
+     "color": "#34F5B0"
+    }
+   ],
+   "segs": [
+    [
+     19.81,
+     25.22,
+     "La orden *stop* se activa al llegar a un precio y entonces se convierte en orden de mercado."
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 25.32,
+   "tag": "PEOR QUE EL STOP",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "crash",
+     "style": "candles",
+     "title": "",
+     "y": 340,
+     "h": 520,
+     "w": 900,
+     "at": 0.2,
+     "dur": 2.4
+    },
+    {
+     "type": "vs",
+     "a": {
+      "label": "TU STOP",
+      "value": "PRECIO A",
+      "tone": "g"
+     },
+     "b": {
+      "label": "EJECUCIÓN",
+      "value": "PEOR",
+      "tone": "r"
+     },
+     "y": 900,
+     "at": 0.8
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "crash",
+     "dur": 1.6,
+     "text": "GAP"
+    }
+   ],
+   "segs": [
+    [
+     25.32,
+     29.63,
+     "En un movimiento brusco puede ejecutarse #bastante peor# que tu precio stop."
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 29.73,
+   "tag": "¿COMPRA O PRECIO?",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 340,
+     "y": 340,
+     "at": 0.1,
+     "enter": "slam",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "¿COMPRA O PRECIO?",
+     "tone": "gold",
+     "size": 92,
+     "y": 930,
+     "at": 0.8,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 200,
+     "y": 1080,
+     "at": 1.8,
+     "enter": "slam",
+     "anim": "bob",
+     "x": 830
+    }
+   ],
+   "fx": [],
+   "segs": [
+    [
+     29.73,
+     32.87,
+     "¿Prefieres asegurar la compra o asegurar el precio?"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "a": 32.97,
+   "tag": "4LPHA MARKETS",
+   "tagTone": "g",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 320,
+     "y": 340,
+     "at": 0.1,
+     "mode": "float",
      "enter": "pop"
     },
     {
@@ -453,27 +386,26 @@
     },
     {
      "type": "icon",
-     "name": "rocket",
+     "name": "bolt",
      "size": 200,
-     "x": 250,
-     "y": 400,
-     "at": 2.2,
-     "enter": "pop",
-     "anim": "bob"
+     "y": 420,
+     "at": 3.6,
+     "enter": "slam",
+     "anim": "bob",
+     "x": 850
     }
    ],
    "fx": [
     {
-     "at": 3.4,
+     "at": 3.0,
      "type": "flash",
-     "color": "#2bd96b",
-     "a": 0.25
+     "color": "#34F5B0"
     }
    ],
    "segs": [
     [
-     36.1,
-     41.4,
+     32.97,
+     38.24,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
    ]

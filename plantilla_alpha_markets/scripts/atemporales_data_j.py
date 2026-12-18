@@ -14,13 +14,13 @@ V = {}
 
 # ---------------------------------------------------------------- 67 NVIDIA
 V[67] = dict(slug="atemporal_67_nvidia_de_gpu_a_ia", audio="v67", frases=[
- "Una empresa de *tarjetas gráficas* para videojuegos acabó mandando en la *inteligencia artificial*.",
+ "Una empresa de *tarjetas gráficas* acabó mandando en la *inteligencia artificial*.",
  "*Nvidia* nació en *1993* para fabricar chips gráficos en ordenadores.",
  "En *1999* lanzó la GeForce 256 y popularizó el término *GPU*.",
- "En *2006* presentó *CUDA*, que permitió usar esos chips para cálculo general.",
- "Y en *2012*, la red neuronal *AlexNet* se entrenó con solo *dos* GPU de Nvidia.",
- "Aquel experimento encendió la era moderna de la *IA*.",
- "Chips pensados para dibujar píxeles resultaron ideales para entrenar redes neuronales.",
+ "En *2006* presentó *CUDA*, para usar esos chips en cálculo general.",
+ "Y en *2012*, la red *AlexNet* se entrenó con solo *dos* GPU de Nvidia.",
+ "Aquello encendió la era moderna de la *IA*.",
+ "Chips para dibujar píxeles resultaron ideales para entrenar redes neuronales.",
  "¿Fue *visión* o *casualidad*?"],
  escenas=[
   sc([0], "NVIDIA", [logo(L + 'nvidia.png', 400, 330, 0.1), st('DE JUEGOS A LA IA', 'gold', 84, 930, 0.8), ic('rocket', 240, 840, 1100, 1.8)], 'green'),
@@ -187,12 +187,12 @@ V[76] = dict(slug="atemporal_76_musk_compra_twitter_44000_millones", audio="v76"
 
 # ---------------------------------------------------------------- 77 MICROSOFT
 V[77] = dict(slug="atemporal_77_microsoft_de_windows_a_la_nube_y_la_ia", audio="v77", frases=[
- "Una empresa nacida para vender *software* se reinventó para sobrevivir.",
+ "Una empresa de *software* se reinventó para sobrevivir.",
  "*Microsoft* se fundó en *1975* y su sistema *Windows* llegó a millones de ordenadores.",
  "En *2014*, *Satya Nadella* sustituyó a Steve Ballmer como consejero delegado.",
  "Su gran apuesta fue la *nube*: *Azure*, disponible comercialmente desde *2010*.",
  "En *enero de 2023* amplió su alianza con *OpenAI* con una inversión multimillonaria.",
- "Azure se convirtió en la plataforma en la nube de OpenAI.",
+ "Azure pasó a ser la nube de OpenAI.",
  "Del software que se compra una vez, a servicios que se pagan cada mes.",
  "¿Reinvención *genial* o dependencia de *un socio*?"],
  escenas=[

@@ -203,9 +203,9 @@ V[88] = dict(slug="atemporal_88_free_cash_flow_dinero_real", audio="v88", frases
 # ---------------------------------------------------------------- 89 Oracle
 V[89] = dict(slug="atemporal_89_oracle_bases_de_datos_a_centros_ia", audio="v89", frases=[
  "*Oracle* nació vendiendo bases de datos y acabó construyendo centros de datos para la *IA*.",
- "La fundaron en ^1977^ *Larry Ellison*, *Bob Miner* y *Ed Oates*, como *Software Development Laboratories*.",
+ "La fundaron en ^1977^ *Larry Ellison*, *Bob Miner* y *Ed Oates*.",
  "Cambió su nombre a *Oracle* en ^1982^ y salió a bolsa en ^1986^.",
- "Su negocio: guardar los *datos* de otras empresas.",
+ "Su negocio: guardar *datos* ajenos.",
  "En ^2010^ compró *Sun Microsystems* por más de ^7.000 millones^ de dólares.",
  "En ^2025^ se unió a *OpenAI*, *SoftBank* y *MGX* en *Stargate*, el proyecto de centros de datos de IA.",
  "¿Puede una empresa de *1977* reinventarse para la era de la *IA*?"],
@@ -233,8 +233,8 @@ V[89] = dict(slug="atemporal_89_oracle_bases_de_datos_a_centros_ia", audio="v89"
 V[90] = dict(slug="atemporal_90_once_sectores_sp500", audio="v90", frases=[
  "El *S&P 500* se divide en ^11^ sectores, y no se mueven igual.",
  "El estándar se llama *GICS* y lo crearon *MSCI* y *S&P* en ^1999^.",
- "Hay sectores *cíclicos*, como consumo discrecional o industriales, que dependen del ciclo económico.",
- "Y otros *defensivos*, como consumo básico, salud o servicios públicos, que tienden a sufrir menos en las caídas.",
+ "Hay sectores *cíclicos*, como consumo discrecional o industriales.",
+ "Y otros *defensivos*, como consumo básico, salud o servicios públicos, que sufren menos en las caídas.",
  "En ^2016^ nació *inmobiliario*; en ^2018^, *comunicación*, con telecomunicaciones y medios.",
  "Energía, materiales, tecnología y financieras completan los once.",
  "¿Sabrías decir en qué *sectores* está repartida tu cartera de verdad?"],
