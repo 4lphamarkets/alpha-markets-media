@@ -80,6 +80,16 @@
     "Roic.ai",
     "Bloomberg"
    ]
+  },
+  "18:00": {
+   "estado": "ok",
+   "detalle": "Historia 9 (noticia bolsa/macro, estilo noticia, pub 19:00, Metricool 474812060): BCE sube 25 pb (depósito 2,75%, jue 17-12; Reuters vía Euronext + Yahoo Finance) y Banco de Japón 1,50% hoy 18-12 (máx. desde 1995; Saxo). Omitido: Brent y previsión inflación 2027 (una fuente), BoE (una fuente). Temporal borrado. Notas: huecos 14:00 y 15:00 sin registro; BTC 15 MIN tarde en hueco 19:00.",
+   "fuentes": [
+    "Reuters",
+    "Euronext",
+    "Yahoo Finance",
+    "Saxo"
+   ]
   }
  },
  "noticias": [
@@ -136,6 +146,11 @@
   {
    "titular": "Confianza del consumidor Michigan sube a 56,4, máximo en 10 meses; inflación esperada baja",
    "hora_pub": "18:00",
+   "tipo": "historia"
+  },
+  {
+   "titular": "BCE y Banco de Japón suben tipos (2,75% y 1,50%)",
+   "hora_pub": "19:00",
    "tipo": "historia"
   }
  ],
