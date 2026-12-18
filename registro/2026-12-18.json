@@ -21,6 +21,17 @@
     "CEO Economy",
     "MLQ"
    ]
+  },
+  "10:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (noticia bolsa, estilo alerta, pub 10:30, Metricool 474134425): Anthropic (ANT) entra en el Nasdaq-100 el lunes 21-12 antes de la apertura y sale CoreWeave (Bloomberg vía Bloomberg Tax/dealroom 5-12 con estimación JPMorgan >12.000 M$ y otras ~6.000 M$ incl. ~4.500 M$ QQQ, peso ~0,8%; Reuters vía Finimize; tbreak 14-12 CoreWeave sale). Cifras marcadas como estimaciones. Sin precio en vivo.",
+   "fuentes": [
+    "Bloomberg",
+    "Reuters",
+    "Nasdaq",
+    "dealroom",
+    "tbreak"
+   ]
   }
  },
  "noticias": [
@@ -38,6 +49,11 @@
    "titular": "Nike vende un 11% menos y China se hunde un 29%",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Anthropic entra al Nasdaq-100 el lunes 21-12; sale CoreWeave",
+   "hora_pub": "10:30",
+   "tipo": "historia"
   }
  ]
 }
