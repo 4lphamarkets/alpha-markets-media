@@ -49,6 +49,16 @@
   "extra_12:20": {
    "estado": "ok",
    "detalle": "A petición de Antonio: vídeo atemporal_02_halving_bitcoin (cola PENDIENTES DE SUBIR) programado IG Reel + YT Short a las 13:00, Metricool 474304254, portada nº4 (elegida por Antonio). Limpieza de PENDIENTES: borradas hyperliquid_strategies_cftc, atemporal_09_liquidaciones, atemporal_26_mercado_alcista (ya PUBLISHED). Al comprobar tras el borrado ya no estaban BTC Y HYPE, ETF VS FONDO, FISALIDAD ETF VS FONDO, RAINBOW, strategy_compra_bitcoin, TXFLOW ni SATOSHI NAKAMOTO MISTERIO (los 6 primeros publicados; SATOSHI está programado 19-12 20:00 pero su carpeta ya no aparece). Pendiente: borrar atemporal_02 cuando salga PUBLISHED."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 5 (noticia cripto, estilo tweet, pub 13:30, Metricool 474363998): Bitcoin suma 6 sesiones seguidas con salidas de ETF spot (jue 17-12: -89,4 M$; >1.150 M$ desde el 10-12) mientras ETH ganó +49,2 M$ (mayor entrada desde 4-nov). Fuentes: GazeWire 18-12, CryptoTicker 18-12 (datos SoSoValue/Farside). Omitido: ETH supera a USDT (una cifra de CoinGecko). Temporal borrado.",
+   "fuentes": [
+    "GazeWire",
+    "CryptoTicker",
+    "SoSoValue",
+    "Farside"
+   ]
   }
  },
  "noticias": [
@@ -86,6 +96,11 @@
    "titular": "Atemporal: Halving de bitcoin (50 -> 3,125 BTC por bloque)",
    "hora_pub": "13:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Bitcoin: 6 sesiones seguidas con salidas de ETF (>1.150 M$); ETH +49,2 M$",
+   "hora_pub": "13:30",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
