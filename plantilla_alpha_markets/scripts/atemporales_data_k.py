@@ -1,0 +1,343 @@
+"""Vídeos atemporales (lote K): 57 triple witching, 58 OPV, 59 lock-up, 60 índices, 62 VIX, 64 pre-market, 65 BPA, 66 guía, 75 pago CEO, 79 informe de resultados."""
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from atemporales_data import ic, st, co, rain, odo, vs, logo, sc
+
+def cd(trend, title, y=330, h=520, dur=3.0, at=0.1): return {"type": "candles", "trend": trend, "style": "candles", "title": title, "dur": dur, "y": y, "h": h, "nopr": True, "at": at}
+
+def v35(slug, **k):
+    d = dict(slug=slug, fecha="ALPHA MARKETS", fecha_num="@4LPHAMARKETS")
+    d.update(k); return d
+
+V = {}
+
+# ---------------------------------------------------------------- 57
+V[57] = dict(slug="atemporal_57_triple_witching_vencimiento_opciones", audio="v57", frases=[
+ "*Cuatro viernes al año* vencen a la vez tres tipos de contratos.",
+ "Opciones sobre acciones, opciones sobre índices y futuros de índices.",
+ "Ocurre el *tercer viernes* de marzo, junio, septiembre y diciembre, y se llama *triple witching*.",
+ "Los operadores deben cerrar, renovar o ejercer sus posiciones, y se dispara el *volumen*.",
+ "Ese día suelen *rebalancearse* índices como el *S&P 500*, y los fondos ajustan sus carteras.",
+ "Con menos liquidez, los #diferenciales# se ensanchan y el precio puede saltar sin noticias.",
+ "¿Es un día de #caos# o solo de mucho ruido y mucho volumen?"],
+ escenas=[
+  sc([0], "TRIPLE WITCHING", [odo('4', ' VIERNES AL AÑO', 150, 760, 0.3, '#ffd24a', 1.2), ic('clock', 330, None, 330, 0.1), st('VENCEN A LA VEZ', 'gold', 90, 1060, 1.6)]),
+  sc([1], "3 CONTRATOS", [ic('doc', 360), st('OPCIONES ACCIONES', 'white', 80, 900, 0.7), st('OPCIONES ÍNDICES', 'white', 80, 1030, 1.6, 2), st('FUTUROS ÍNDICES', 'gold', 80, 1160, 2.5, -2)]),
+  sc([2], "3.ER VIERNES", [ic('clock', 340), st('MAR · JUN · SEP · DIC', 'white', 74, 880, 0.8), st('TRIPLE WITCHING', 'gold', 100, 1080, 2.6)]),
+  sc([3], "SE DISPARA EL VOLUMEN", [cd('pump', 'VOLUMEN'), ic('up', 220, 820, 400, 1.6), st('MÁS VOLUMEN', 'green', 100, 1000, 1.0)], 'green', [{"at": 0.3, "type": "pump", "dur": 1.6}]),
+  sc([4], "REBALANCEO S&P 500", [ic('scales', 360), st('S&P 500', 'green', 120, 900, 0.8), st('FONDOS AJUSTAN', 'white', 80, 1080, 2.4, 2)]),
+  sc([5], "MENOS LIQUIDEZ", [cd('crash', 'SIN NOTICIAS'), ic('warning', 220, 820, 400, 1.4), st('SALTOS SIN NOTICIAS', 'red', 80, 1000, 1.0)], 'red', [{"at": 0.3, "type": "crash", "dur": 1.6, "text": "SALTOS"}]),
+  sc([6], "¿CAOS O RUIDO?", [ic('question', 420), st('¿CAOS O RUIDO?', 'white', 90, 960, 0.8)])],
+ titulo="Triple witching: qué es y por qué se mueve el mercado cuando vencen las opciones",
+ desc="Cuatro viernes al año vencen a la vez tres tipos de contratos 🧙\n\nEs el triple witching: opciones sobre acciones, opciones sobre índices y futuros de índices vencen el tercer viernes de marzo, junio, septiembre y diciembre. Se dispara el volumen, los índices como el S&P 500 suelen rebalancearse y, con menos liquidez, el precio puede dar saltos sin noticias.\n\n¿Es un día de caos o solo de mucho ruido? Te leo en comentarios 👇",
+ tags=["triplewitching", "opciones", "futuros", "vencimiento", "sp500", "wallstreet", "bolsa", "aprendebolsa", "finanzas", "4lphamarkets"],
+ p=dict(kicker="TRIPLE WITCHING", cifra="4", cifra_unidad="VIERNES AL AÑO VENCEN OPCIONES Y FUTUROS", pregunta="¿Por qué se mueve el mercado cuando *vencen* las opciones?", sub="Opciones y futuros vencen a la vez el <b>tercer viernes</b> de marzo, junio, septiembre y diciembre.", icono="clock", pie_icono="TRIPLE WITCHING", frase="Cuatro viernes al año vencen a la vez tres tipos de contratos"),
+ v35=v35("atemporal_57_triple_witching_vencimiento_opciones", logo="wallstreet_velas", pill="CURIOSIDAD", kicker="OPCIONES · BOLSA",
+  t1="TRIPLE", t2="WITCHING", t3="4 VIERNES", pie1="VENCEN OPCIONES Y FUTUROS A LA VEZ",
+  q=["¿POR QUÉ SE", "MUEVE EL", "MERCADO?"], sub2="Cuatro viernes al año vencen a la vez opciones y futuros.", fuentes="NASDAQ · AXIOS",
+  cifra="4", cifra_txt="VIERNES AL AÑO", cifra_sub="MAR · JUN · SEP · DIC.<br>VENCEN A LA VEZ.", pie3="TRIPLE WITCHING · MECÁNICA",
+  alerta0="VENCEN", alerta1="TRIPLE", alerta2="WITCH", alerta_txt1="OPCIONES Y FUTUROS", alerta_txt2="EL TERCER VIERNES", alerta_sub="Marzo · junio · septiembre · diciembre", pie4="ALPHA MARKETS · TRIPLE WITCHING",
+  diag_top="OPCIONES · FUTUROS", diag1="¿CAOS", diag2="O RUIDO?", pie5="VENCIMIENTO TRIMESTRAL",
+  exp_no="EXP. Nº 57", expediente=[["EXPEDIENTE", "OPCIONES"], ["CONTRATOS", "3 TIPOS"], ["FRECUENCIA", "4 AL AÑO"], ["DÍA", "3.ER VIERNES"], ["HORA", None], ["EFECTO", "+ VOLUMEN"], ["TESTIMONIO", None]], sello="VENCIMIENTO", marker1="¿Caos o", marker2="solo ruido?",
+  prompt="WITCHING@BOLSA:~$", cmd="vencen --4/año", term1="VENCEN", term2="A LA VEZ", terminal=[["MAR", "OPCIONES ....... VENCEN"], ["JUN", "FUTUROS ........ VENCEN"], ["SEP", "ÍNDICES ....... REBALANCEO"], ["DIC", "VOLUMEN ........ ALTO_"]], fin1="¿CAOS O", fin2="SOLO RUIDO?"))
+
+# ---------------------------------------------------------------- 58
+V[58] = dict(slug="atemporal_58_como_funciona_una_opv_salida_a_bolsa", audio="v58", frases=[
+ "Facebook recaudó *16.000 millones* de dólares al salir a bolsa en 2012.",
+ "Así funciona una *OPV*: la empresa contrata *bancos de inversión* que preparan el registro ante la *SEC*.",
+ "Luego hacen un *roadshow* para presentar la empresa a grandes inversores.",
+ "Con esa respuesta, empresa y bancos fijan el *precio* justo antes de cotizar.",
+ "Facebook salió a *38 dólares* por acción, con una valoración de unos *104.000 millones*.",
+ "Ese primer día cerró en *38,23*: apenas *23 céntimos* más.",
+ "Salir a bolsa no garantiza subidas. ¿Es una ventana para #crecer# o para que los primeros accionistas vendan?"],
+ escenas=[
+  sc([0], "FACEBOOK · 2012", [logo('img/logos/facebook.svg', 340, 330), odo('16.000', ' M$', 160, 780, 0.6, '#ffd24a'), st('RECAUDADOS EN SU OPV', 'gold', 70, 1060, 1.8)], 'green'),
+  sc([1], "OPV · BANCOS", [ic('bank', 380), st('BANCOS DE INVERSIÓN', 'gold', 80, 920, 0.8), st('REGISTRO ANTE LA SEC', 'white', 66, 1090, 2.6, 2)]),
+  sc([2], "ROADSHOW", [ic('eye', 380), st('ROADSHOW', 'white', 120, 920, 0.8), st('GRANDES INVERSORES', 'gold', 70, 1090, 2.4, 2)]),
+  sc([3], "SE FIJA EL PRECIO", [ic('scales', 380), st('PRECIO DE SALIDA', 'gold', 90, 930, 0.8)]),
+  sc([4], "38 $ · 104.000 M$", [logo('img/logos/facebook.svg', 240, 330), vs(dict(label="POR ACCIÓN", value="38 $", tone="y"), dict(label="VALORACIÓN", value="104.000 M$", tone="g"), 640, 0.5)], 'green'),
+  sc([5], "PRIMER DÍA", [cd('chop', 'FACEBOOK · 2012'), st('CIERRE: 38,23 $', 'white', 90, 930, 1.0), st('+23 CÉNTIMOS', 'red', 80, 1090, 2.4, 2)], 'red'),
+  sc([6], "¿CRECER O VENDER?", [ic('question', 420), st('¿CRECER O VENDER?', 'white', 84, 960, 0.8)])],
+ titulo="Cómo funciona una salida a bolsa (OPV): de empresa privada al Nasdaq",
+ desc="Facebook recaudó 16.000 millones de dólares al salir a bolsa en 2012 🔔\n\nAsí funciona una OPV: bancos de inversión, registro ante la SEC, roadshow con grandes inversores y precio fijado justo antes de cotizar. Facebook salió a 38 dólares, con una valoración de unos 104.000 millones, y cerró su primer día en 38,23.\n\nSalir a bolsa no garantiza subidas. ¿Es una ventana para crecer o para que vendan los primeros accionistas? Te leo en comentarios 👇",
+ tags=["opv", "ipo", "salidaabolsa", "facebook", "nasdaq", "wallstreet", "bolsa", "aprendebolsa", "finanzas", "4lphamarkets"],
+ p=dict(kicker="SALIR A BOLSA", cifra="16.000M $", cifra_unidad="RECAUDÓ FACEBOOK EN 2012", pregunta="¿Cómo sale una empresa *a bolsa*?", sub="<b>Bancos</b>, <b>SEC</b>, <b>roadshow</b> y precio: el camino de una OPV.", icono="bank", pie_icono="OPV · NASDAQ", frase="Facebook recaudó 16.000 millones al salir a bolsa en 2012"),
+ v35=v35("atemporal_58_como_funciona_una_opv_salida_a_bolsa", logo="facebook", pill="CURIOSIDAD", kicker="OPV · NASDAQ",
+  t1="SALIR", t2="A BOLSA", t3="PASO A PASO", pie1="DE EMPRESA PRIVADA A COTIZADA",
+  q=["¿CÓMO SE", "SALE A", "BOLSA?"], sub2="Bancos, SEC, roadshow y precio: así se hace una OPV.", fuentes="CNBC · KIPLINGER · HISTORY",
+  cifra="38 $", cifra_txt="PRECIO DE SALIDA", cifra_sub="FACEBOOK, 2012.<br>VALORACIÓN: 104.000 M$.", pie3="OPV · FACEBOOK 2012",
+  alerta0="FACEBOOK", alerta1="SALE A", alerta2="BOLSA", alerta_txt1="RECAUDÓ 16.000M $", alerta_txt2="EN SU OPV DE 2012", alerta_sub="38 $ por acción · valoración de 104.000 M$", pie4="ALPHA MARKETS · OPV",
+  diag_top="OPV · BOLSA", diag1="¿SALIR", diag2="A BOLSA?", pie5="DE PRIVADA A COTIZADA",
+  exp_no="EXP. Nº 58", expediente=[["EXPEDIENTE", "FACEBOOK"], ["CASO", "OPV 2012"], ["PRECIO", "38 DÓLARES"], ["PASO 2", "ROADSHOW"], ["HORA", None], ["BANCOS", "UNDERWRITERS"], ["TESTIMONIO", None]], sello="OPV 2012", marker1="¿Para crecer", marker2="o para vender?",
+  prompt="OPV@NASDAQ:~$", cmd="sale --a-bolsa", term1="SALIDA", term2="A BOLSA", terminal=[["S-1", "REGISTRO SEC ......... OK"], ["ROAD", "GIRA INVERSORES ..... OK"], ["PREC", "38 $ POR ACCIÓN ...... OK"], ["DÍA 1", "CIERRE 38,23 ........_"]], fin1="¿CRECER O", fin2="VENDER?"))
+
+# ---------------------------------------------------------------- 59
+V[59] = dict(slug="atemporal_59_lock_up_por_que_cae_una_accion", audio="v59", frases=[
+ "*180 días*: ese es el reloj que cuentan los accionistas de una OPV.",
+ "Es el *lock-up*, un acuerdo que impide vender a empleados, directivos y grandes accionistas.",
+ "Dura entre *90 y 180 días*, y sus condiciones constan en el folleto.",
+ "Cuando termina, de golpe pueden salir a la venta *muchas más acciones*.",
+ "Los estudios académicos han visto #caídas medias# y más volumen alrededor de esa fecha.",
+ "Pero ojo: si el mercado ya lo descontaba, el efecto puede ser pequeño.",
+ "¿Es el lock-up una #trampa# para el comprador o ya está en el precio?"],
+ escenas=[
+  sc([0], "LOCK-UP", [odo('180', ' DÍAS', 200, 760, 0.3, '#ffd24a', 1.2), ic('clock', 330, None, 330, 0.1), st('EL RELOJ DE LA OPV', 'gold', 80, 1050, 1.6)]),
+  sc([1], "ACUERDO DE BLOQUEO", [ic('lock', 380), st('NO PUEDEN VENDER', 'red', 90, 920, 0.8), st('INSIDERS', 'white', 80, 1090, 2.4, 2)], 'red'),
+  sc([2], "90-180 DÍAS", [ic('doc', 360), st('90 A 180 DÍAS', 'gold', 100, 920, 0.8), st('EN EL FOLLETO', 'white', 70, 1090, 2.4, 2)]),
+  sc([3], "MÁS ACCIONES", [rain('usd', 22, 'down'), ic('boom', 340), st('MÁS ACCIONES A LA VENTA', 'red', 70, 960, 0.8)], 'red', [{"at": 0.2, "type": "crash", "dur": 1.6, "text": "FIN DEL LOCK-UP"}]),
+  sc([4], "LOS ESTUDIOS", [cd('dip', 'CAÍDA MEDIA'), st('CAÍDA MEDIA + VOLUMEN', 'red', 70, 960, 1.0)], 'red'),
+  sc([5], "YA DESCONTADO", [ic('scales', 360), st('¿YA ESTABA EN EL PRECIO?', 'green', 66, 930, 0.8)], 'green'),
+  sc([6], "¿TRAMPA?", [ic('question', 420), st('¿TRAMPA O DESCONTADO?', 'white', 70, 960, 0.8)])],
+ titulo="Lock-up: por qué cae una acción cuando se liberan acciones tras una OPV",
+ desc="180 días: ese es el reloj que cuentan los accionistas de una OPV ⏳\n\nEl lock-up es un acuerdo que impide vender a empleados, directivos y grandes accionistas. Dura entre 90 y 180 días; cuando termina, pueden salir a la venta muchas más acciones y los estudios han visto caídas medias y más volumen alrededor de esa fecha. Si el mercado ya lo descontaba, el efecto puede ser pequeño.\n\n¿Trampa para el comprador o ya está en el precio? Te leo en comentarios 👇",
+ tags=["lockup", "opv", "ipo", "insiders", "acciones", "wallstreet", "bolsa", "aprendebolsa", "finanzas", "4lphamarkets"],
+ p=dict(kicker="LOCK-UP DE UNA OPV", cifra="180", cifra_unidad="DÍAS: LO HABITUAL DE UN LOCK-UP", pregunta="¿Por qué *cae* una acción cuando acaba el lock-up?", sub="Al acabar el bloqueo, los insiders pueden vender y sale <b>más oferta</b> al mercado.", icono="lock", pie_icono="LOCK-UP · OPV", frase="Cuando acaba el lock-up pueden salir muchas más acciones"),
+ v35=v35("atemporal_59_lock_up_por_que_cae_una_accion", logo="wallstreet_velas", pill="ANÁLISIS", kicker="LOCK-UP · OPV",
+  t1="LOCK-UP", t2="180 DÍAS", t3="Y LA CAÍDA", pie1="CUANDO LOS INSIDERS PUEDEN VENDER",
+  q=["¿CAE LA", "ACCIÓN AL", "LIBERARSE?"], sub2="Al acabar el bloqueo pueden salir muchas acciones a la venta.", fuentes="INVESTOR.GOV · CFI · J. OF FINANCE",
+  cifra="180", cifra_txt="DÍAS DE BLOQUEO", cifra_sub="ES LO HABITUAL.<br>ENTRE 90 Y 180.", pie3="LOCK-UP · OPV",
+  alerta0="BLOQUEO", alerta1="LOCK", alerta2="UP", alerta_txt1="NADIE DENTRO PUEDE", alerta_txt2="VENDER HASTA ENTONCES", alerta_sub="Empleados, directivos y grandes accionistas", pie4="ALPHA MARKETS · LOCK-UP",
+  diag_top="OPV · LOCK-UP", diag1="¿CAE", diag2="LA ACCIÓN?", pie5="FIN DEL BLOQUEO · MÁS OFERTA",
+  exp_no="EXP. Nº 59", expediente=[["EXPEDIENTE", "LOCK-UP"], ["AFECTA A", "INSIDERS"], ["DURACIÓN", "90-180 DÍAS"], ["EVENTO", "FIN BLOQUEO"], ["HORA", None], ["EFECTO", "MÁS OFERTA"], ["TESTIMONIO", None]], sello="BLOQUEADO", marker1="¿Ya estaba", marker2="en el precio?",
+  prompt="LOCKUP@OPV:~$", cmd="vender --espera", term1="BLOQUEO", term2="ACTIVO", terminal=[["DÍA 0", "OPV · COTIZA .......... OK"], ["DÍA 1", "INSIDERS BLOQUEADOS .. OK"], ["~180", "FIN DEL LOCK-UP .. ALERTA"], ["DÍA +", "¿MÁS OFERTA? ........_"]], fin1="¿YA ESTABA", fin2="EN EL PRECIO?"))
+
+# ---------------------------------------------------------------- 60
+V[60] = dict(slug="atemporal_60_como_entra_una_empresa_en_el_sp500", audio="v60", frases=[
+ "Entrar en el *S&P 500* obliga a los fondos indexados a *comprar* la acción.",
+ "Decide un *comité* de S&P Dow Jones Indices, no una votación.",
+ "Pide empresa de EE. UU., grande, líquida y con *beneficios* recientes.",
+ "El *Nasdaq-100* reúne a las *100* mayores no financieras del Nasdaq, y se revisa cada diciembre.",
+ "En 2020, *Tesla* entró en el S&P 500 y los fondos tuvieron que comprar *decenas de miles de millones*.",
+ "Fue la mayor entrada por valor de mercado de su historia.",
+ "¿Sube por ser buena empresa o por ser la que *toca comprar*?"],
+ escenas=[
+  sc([0], "S&P 500", [ic('magnet', 380), st('LOS FONDOS COMPRAN', 'green', 90, 930, 0.8), st('S&P 500', 'white', 100, 1100, 2.2, 2)], 'green'),
+  sc([1], "EL COMITÉ", [ic('scales', 380), st('DECIDE UN COMITÉ', 'gold', 90, 930, 0.8)]),
+  sc([2], "REQUISITOS", [ic('doc', 330), st('EMPRESA DE EE. UU.', 'white', 70, 860, 0.7), st('LÍQUIDA Y GRANDE', 'white', 70, 990, 1.7, 2), st('BENEFICIOS 4 TRIMESTRES', 'gold', 62, 1120, 2.8, -2)]),
+  sc([3], "NASDAQ-100", [odo('100', ' EMPRESAS', 170, 760, 0.4, '#34F5B0', 1.4), ic('bolt', 240, 820, 330, 0.1), st('NO FINANCIERAS · REVISIÓN EN DICIEMBRE', 'gold', 54, 1060, 1.8)], 'green'),
+  sc([4], "TESLA · 2020", [logo('img/logos/tesla.png', 300, 330), rain('usd', 20, 'down', 1.0), st('FONDOS COMPRAN', 'green', 100, 900, 0.8), st('DECENAS DE MILES DE M$', 'gold', 62, 1070, 2.4, 2)], 'green', [{"at": 1.2, "type": "pump", "dur": 1.8}]),
+  sc([5], "MAYOR ENTRADA", [ic('trophy', 380), st('LA MAYOR ENTRADA DEL ÍNDICE', 'gold', 66, 930, 0.8)]),
+  sc([6], "¿TOCA COMPRAR?", [ic('question', 420), st('¿TOCA COMPRAR?', 'white', 100, 960, 0.8)])],
+ titulo="Cómo entra una empresa en el S&P 500 o el Nasdaq-100 y por qué mueve el precio",
+ desc="Entrar en el S&P 500 obliga a los fondos indexados a comprar la acción 🧲\n\nNo es una votación: decide un comité de S&P Dow Jones Indices. Pide una empresa de EE. UU., grande, líquida y con beneficios; el Nasdaq-100 agrupa las 100 mayores no financieras del Nasdaq y se revisa cada diciembre. En 2020, Tesla entró en el S&P 500 y los fondos tuvieron que comprar decenas de miles de millones de dólares.\n\n¿Sube por ser buena empresa o por ser la que toca comprar? Te leo en comentarios 👇",
+ tags=["sp500", "nasdaq100", "indices", "fondosindexados", "tesla", "wallstreet", "bolsa", "aprendebolsa", "finanzas", "4lphamarkets"],
+ p=dict(kicker="S&P 500 · NASDAQ-100", cifra="DECENAS DE MM$", cifra_unidad="COMPRARON LOS FONDOS CON TESLA EN 2020", pregunta="¿Por qué *sube* una acción al entrar en un índice?", sub="Los <b>fondos indexados</b> tienen que comprar lo que entra en el índice.", icono="magnet", pie_icono="S&P 500 · TESLA 2020", frase="Entrar en el S&P 500 obliga a los fondos a comprar"),
+ v35=v35("atemporal_60_como_entra_una_empresa_en_el_sp500", logo="tesla", pill="CURIOSIDAD", kicker="ÍNDICES · FONDOS",
+  t1="ENTRAR", t2="EN EL", t3="S&P 500", pie1="CÓMO ENTRA UNA EMPRESA Y POR QUÉ MUEVE",
+  q=["¿QUIÉN", "DECIDE LA", "ENTRADA?"], sub2="Un comité elige y los fondos indexados tienen que comprar.", fuentes="FORTUNE · BLOOMBERG · NASDAQ",
+  cifra="TESLA", cifra_txt="MAYOR ENTRADA JAMÁS", cifra_sub="DICIEMBRE DE 2020.<br>LOS FONDOS COMPRARON.", pie3="S&P 500 · TESLA 2020",
+  alerta0="ENTRA", alerta1="EN EL", alerta2="ÍNDICE", alerta_txt1="LOS FONDOS INDEXADOS", alerta_txt2="TIENEN QUE COMPRAR", alerta_sub="S&P 500 y Nasdaq-100 · cambios de composición", pie4="ALPHA MARKETS · ÍNDICES",
+  diag_top="S&P 500 · NASDAQ-100", diag1="¿QUIÉN", diag2="ENTRA?", pie5="COMITÉ · BENEFICIOS · LIQUIDEZ",
+  exp_no="EXP. Nº 60", expediente=[["EXPEDIENTE", "S&P 500"], ["DECIDE", "COMITÉ"], ["REQUISITO", "BENEFICIOS"], ["CASO", "TESLA 2020"], ["HORA", None], ["EFECTO", "COMPRAN"], ["TESTIMONIO", None]], sello="ENTRA", marker1="¿Buena empresa", marker2="o compra forzada?",
+  prompt="INDICES@FONDOS:~$", cmd="añade --empresa", term1="ENTRA EN", term2="EL ÍNDICE", terminal=[["COMITÉ", "ELIGE A LA EMPRESA .. OK"], ["ANUNCIO", "SE PUBLICA EL CAMBIO OK"], ["CIERRE", "FONDOS COMPRAN ...... OK"], ["DÍA 1", "YA ES MIEMBRO ........_"]], fin1="¿BUENA O", fin2="FORZADA?"))
+
+# ---------------------------------------------------------------- 62
+V[62] = dict(slug="atemporal_62_vix_el_indice_del_miedo", audio="v62", frases=[
+ "El *VIX* cerró en *82,69* el 16 de marzo de 2020, un récord.",
+ "Lo llaman el *índice del miedo* de Wall Street.",
+ "Mide la #volatilidad# que el mercado espera para el S&P 500 en los próximos *30 días*.",
+ "Se calcula con los precios de las *opciones* sobre el S&P 500.",
+ "Cuando los inversores pagan más por protegerse, el VIX *sube*.",
+ "Por eso se dispara en los momentos de pánico, como la crisis financiera de *2008* o la de 2020.",
+ "¿Mide de verdad el miedo o solo el precio de los #seguros#?"],
+ escenas=[
+  sc([0], "VIX · MARZO 2020", [odo('82', ',69', 230, 700, 0.3, '#ff4d5a', 1.4), ic('skull', 300, None, 330, 0.1), st('RÉCORD DE CIERRE', 'red', 90, 1040, 1.6)], 'red', [{"at": 0.2, "type": "crash", "dur": 1.6, "text": "PÁNICO"}]),
+  sc([1], "ÍNDICE DEL MIEDO", [ic('eye', 380), st('EL ÍNDICE DEL MIEDO', 'gold', 84, 930, 0.8)]),
+  sc([2], "30 DÍAS", [odo('30', ' DÍAS', 200, 760, 0.4, '#ffd24a', 1.2), ic('clock', 260, None, 330, 0.1), st('VOLATILIDAD ESPERADA', 'white', 72, 1040, 1.6)]),
+  sc([3], "OPCIONES S&P 500", [ic('doc', 360), st('PRECIOS DE LAS OPCIONES', 'green', 70, 930, 0.8), st('S&P 500', 'white', 90, 1100, 2.2, 2)], 'green'),
+  sc([4], "PROTECCIÓN", [ic('shield', 360), ic('up', 220, 840, 400, 1.6), st('MÁS PROTECCIÓN, VIX ARRIBA', 'red', 62, 960, 0.9)], 'red'),
+  sc([5], "2008 · 2020", [cd('crash', 'PÁNICO'), st('2008', 'red', 100, 900, 0.9), st('2020', 'red', 100, 1060, 2.0, 2)], 'red', [{"at": 0.2, "type": "crash", "dur": 1.6, "text": "PÁNICO"}]),
+  sc([6], "¿MIEDO O SEGURO?", [ic('question', 420), st('¿MIEDO O SEGUROS?', 'white', 84, 960, 0.8)])],
+ titulo="El VIX, el índice del miedo: qué mide y por qué se dispara en los pánicos",
+ desc="El VIX cerró en 82,69 el 16 de marzo de 2020, un récord 😨\n\nLo llaman el índice del miedo de Wall Street: mide la volatilidad que el mercado espera para el S&P 500 en los próximos 30 días y se calcula con los precios de las opciones. Cuando los inversores pagan más por protegerse, sube; por eso se dispara en pánicos como 2008 o 2020.\n\n¿Mide de verdad el miedo o solo el precio de los seguros? Te leo en comentarios 👇",
+ tags=["vix", "indicedelmiedo", "volatilidad", "sp500", "opciones", "wallstreet", "bolsa", "aprendebolsa", "finanzas", "4lphamarkets"],
+ p=dict(kicker="EL VIX", cifra="82,69", cifra_unidad="RÉCORD DE CIERRE · MARZO 2020", pregunta="¿Qué *mide* el índice del miedo?", sub="El <b>VIX</b> mide la volatilidad que espera el mercado para el S&P 500 a <b>30 días</b>.", icono="eye", pie_icono="VIX · ÍNDICE DEL MIEDO", frase="El VIX cerró en 82,69 en marzo de 2020, un récord"),
+ v35=v35("atemporal_62_vix_el_indice_del_miedo", logo="wallstreet_velas", pill="CURIOSIDAD", kicker="VIX · MIEDO",
+  t1="EL VIX", t2="ÍNDICE DEL", t3="MIEDO", pie1="VOLATILIDAD ESPERADA DEL S&P 500 A 30 DÍAS",
+  q=["¿CUÁNTO", "MIEDO HAY", "EN BOLSA?"], sub2="Mide la volatilidad que espera el mercado a 30 días.", fuentes="CNBC · INVESTMENTNEWS · S&P DJI",
+  cifra="82,69", cifra_txt="RÉCORD DE CIERRE", cifra_sub="16 DE MARZO DE 2020.<br>NUNCA HABÍA CERRADO MÁS ALTO.", pie3="VIX · MARZO 2020",
+  alerta0="PÁNICO", alerta1="VIX", alerta2="RÉCORD", alerta_txt1="CERRÓ EN 82,69", alerta_txt2="EN MARZO DE 2020", alerta_sub="Récord de cierre del índice del miedo", pie4="ALPHA MARKETS · VIX",
+  diag_top="VIX · S&P 500", diag1="¿MIEDO", diag2="O SEGURO?", pie5="OPCIONES · 30 DÍAS",
+  exp_no="EXP. Nº 62", expediente=[["EXPEDIENTE", "VIX"], ["MIDE", "VOLATILIDAD"], ["BASE", "S&P 500"], ["HORIZONTE", "30 DÍAS"], ["HORA", None], ["RÉCORD", "82,69"], ["TESTIMONIO", None]], sello="MIEDO", marker1="¿Miedo real o", marker2="precio del seguro?",
+  prompt="VIX@MERCADO:~$", cmd="mide --miedo", term1="ÍNDICE", term2="DEL MIEDO", terminal=[["2008", "CRISIS FINANCIERA .. ALTO"], ["2020", "PANDEMIA ....... 82,69"], ["VIX", "OPCIONES S&P 500 .. 30D"], ["SIEMPRE", "¿CUÁNTO MIEDO? ....._"]], fin1="¿MIEDO O", fin2="SEGURO CARO?"))
+
+# ---------------------------------------------------------------- 64
+V[64] = dict(slug="atemporal_64_pre_market_after_hours_por_que_reaccionan", audio="v64", frases=[
+ "En enero de 2019, *Apple* cayó más de un *7 %* con la bolsa ya cerrada.",
+ "Fue en el *after-hours*, la sesión posterior al cierre.",
+ "La sesión regular va de *9:30 a 16:00*, hora de Nueva York.",
+ "En muchos brókeres, el *pre-market* abre hacia las *4:00* y el after-hours llega a las *20:00*.",
+ "Muchos resultados salen fuera de horario, y la reacción llega *antes*.",
+ "Pero con #pocos compradores# y vendedores, los saltos son más bruscos.",
+ "Pueden no mantenerse al abrir la sesión normal.",
+ "¿Es una señal fiable o puro ruido de poca liquidez?"],
+ escenas=[
+  sc([0], "APPLE · 2019", [logo('img/logos/apple.png', 320, 330), odo('7', ' %', 200, 760, 0.5, '#ff4d5a', 1.3), st('CAYÓ CON LA BOLSA CERRADA', 'red', 62, 1040, 1.6)], 'red', [{"at": 0.4, "type": "crash", "dur": 1.6, "text": "AFTER-HOURS"}]),
+  sc([1], "AFTER-HOURS", [ic('clock', 380), st('AFTER-HOURS', 'gold', 110, 930, 0.8)]),
+  sc([2], "9:30 - 16:00", [vs(dict(label="ABRE", value="9:30", tone="g"), dict(label="CIERRA", value="16:00", tone="y"), 700, 0.5), st('HORA DE NUEVA YORK', 'white', 70, 1060, 1.8)], 'green'),
+  sc([3], "PRE-MARKET · AFTER", [vs(dict(label="PRE-MARKET", value="4:00", tone="g"), dict(label="AFTER-HOURS", value="20:00", tone="y"), 700, 0.5), st('SEGÚN EL BRÓKER', 'white', 70, 1060, 2.0)]),
+  sc([4], "RESULTADOS", [ic('doc', 380), st('RESULTADOS FUERA DE HORARIO', 'gold', 60, 930, 0.8)]),
+  sc([5], "POCA LIQUIDEZ", [cd('chop', 'POCOS COMPRADORES'), ic('warning', 220, 820, 400, 1.4), st('POCA LIQUIDEZ', 'red', 90, 1000, 1.0)], 'red'),
+  sc([6], "AL ABRIR", [ic('eye', 380), st('PUEDEN NO MANTENERSE', 'white', 66, 930, 0.8)]),
+  sc([7], "¿SEÑAL O RUIDO?", [ic('question', 420), st('¿SEÑAL O RUIDO?', 'white', 90, 960, 0.8)])],
+ titulo="Pre-market y after-hours: por qué reaccionan las acciones fuera de horario",
+ desc="En enero de 2019, Apple cayó más de un 7 % con la bolsa ya cerrada 🌙\n\nFue en el after-hours. El mercado regular va de 9:30 a 16:00 (hora de Nueva York) y, en muchos brókeres, el pre-market empieza hacia las 4:00 y el after-hours llega hasta las 20:00. Las empresas publican resultados fuera de horario, pero con pocos compradores y vendedores los saltos son más bruscos y pueden no mantenerse al abrir.\n\n¿Señal fiable o ruido de poca liquidez? Te leo en comentarios 👇",
+ tags=["premarket", "afterhours", "resultados", "wallstreet", "apple", "liquidez", "bolsa", "aprendebolsa", "finanzas", "4lphamarkets"],
+ p=dict(kicker="PRE-MARKET · AFTER", cifra="7 %", cifra_unidad="CAYÓ APPLE EN AFTER-HOURS EN 2019", pregunta="¿Por qué se *mueven* las acciones fuera de horario?", sub="Con <b>poca liquidez</b>, los saltos de <b>pre-market</b> y <b>after-hours</b> son más bruscos.", icono="clock", pie_icono="SESIÓN EXTENDIDA", frase="Apple cayó más de un 7 % con la bolsa ya cerrada"),
+ v35=v35("atemporal_64_pre_market_after_hours_por_que_reaccionan", logo="apple", pill="ANÁLISIS", kicker="PRE-MARKET",
+  t1="FUERA DE", t2="HORARIO", t3="AFTER-HOURS", pie1="PRE-MARKET Y AFTER-HOURS · POCA LIQUIDEZ",
+  q=["¿ES FIABLE", "EL SALTO", "DE FUERA?"], sub2="Con pocos compradores y vendedores, los saltos se exageran.", fuentes="FINRA · INVESTOR.GOV · REUTERS",
+  cifra="-7 %", cifra_txt="APPLE EN AFTER-HOURS", cifra_sub="ENERO DE 2019.<br>TRAS RECORTAR SU PREVISIÓN.", pie3="APPLE · ENERO 2019",
+  alerta0="SESIÓN", alerta1="EXTEN", alerta2="DIDA", alerta_txt1="POCA LIQUIDEZ", alerta_txt2="SALTOS MÁS BRUSCOS", alerta_sub="Pre-market desde las 4:00 · after-hours hasta las 20:00", pie4="ALPHA MARKETS · SESIÓN EXTENDIDA",
+  diag_top="PRE-MARKET · AFTER", diag1="¿SEÑAL", diag2="O RUIDO?", pie5="9:30-16:00 · SESIÓN REGULAR",
+  exp_no="EXP. Nº 64", expediente=[["EXPEDIENTE", "AFTER-HOURS"], ["CASO", "APPLE 2019"], ["EXTENDIDA", "4:00-20:00"], ["REGULAR", "9:30-16:00"], ["HORA", None], ["RIESGO", "ILIQUIDEZ"], ["TESTIMONIO", None]], sello="FUERA DE HORA", marker1="¿Aguantará", marker2="al abrir?",
+  prompt="AFTER@WALLST:~$", cmd="abre --fuera", term1="SESIÓN", term2="EXTENDIDA", terminal=[["04:00", "PRE-MARKET ABRE ....... OK"], ["09:30", "SESIÓN REGULAR ......... OK"], ["16:00", "RESULTADOS · AFTER . ALERTA"], ["20:00", "CIERRA EL AFTER-HOURS_"]], fin1="¿SEÑAL O", fin2="RUIDO?"))
+
+# ---------------------------------------------------------------- 65
+V[65] = dict(slug="atemporal_65_bpa_por_que_gana_y_la_accion_cae", audio="v65", frases=[
+ "Una empresa gana *millones* y su acción #cae#. Pasa cada trimestre.",
+ "El *BPA* es el beneficio por acción: beneficio neto entre número de acciones.",
+ "Antes, los analistas fijan una estimación media: el *consenso*.",
+ "Si el BPA la supera, la empresa *bate*; si no llega, *falla*.",
+ "Pero el precio ya descuenta lo esperado.",
+ "Imagina que esperan *1,00 dólar* y ganan *1,05*: es un beat, pero la acción puede caer si esperaban más.",
+ "Y si *ventas* o previsiones decepcionan, el BPA pasa a segundo plano.",
+ "¿Importa más lo que ganó o lo que *prometen* ganar?"],
+ escenas=[
+  sc([0], "GANA Y CAE", [ic('money', 300, None, 330, 0.1), st('GANA MILLONES', 'green', 90, 760, 0.5), ic('down', 260, None, 960, 1.4), st('¿Y LA ACCIÓN CAE?', 'red', 80, 1160, 1.6)], 'red', [{"at": 0.3, "type": "crash", "dur": 1.6, "text": "CAE"}]),
+  sc([1], "QUÉ ES EL BPA", [ic('doc', 360), st('BPA', 'gold', 150, 880, 0.7), st('BENEFICIO POR ACCIÓN', 'white', 66, 1080, 1.8)]),
+  sc([2], "EL CONSENSO", [ic('eye', 360), st('CONSENSO DE ANALISTAS', 'gold', 70, 930, 0.8)]),
+  sc([3], "BEAT O MISS", [vs(dict(label="SUPERA", value="BEAT", tone="g"), dict(label="NO LLEGA", value="MISS", tone="r"), 700, 0.5)], 'green'),
+  sc([4], "YA DESCONTADO", [ic('scales', 380), st('YA ESTABA EN EL PRECIO', 'white', 70, 930, 0.8)]),
+  sc([5], "EJEMPLO", [vs(dict(label="ESPERADO", value="1,00 $", tone="y"), dict(label="REAL", value="1,05 $", tone="g"), 700, 0.5), st('BEAT... Y CAE', 'red', 90, 1060, 2.0)], 'red', [{"at": 2.4, "type": "crash", "dur": 1.4, "text": "CAE"}]),
+  sc([6], "VENTAS Y GUÍA", [ic('warning', 360), st('VENTAS Y PREVISIÓN', 'red', 80, 930, 0.8)], 'red'),
+  sc([7], "¿QUÉ IMPORTA?", [ic('question', 420), st('¿GANADO O PROMETIDO?', 'white', 70, 960, 0.8)])],
+ titulo="BPA: por qué una empresa gana millones y la acción cae (beat y miss)",
+ desc="Una empresa gana millones y su acción cae. Pasa cada trimestre 📉\n\nEl BPA es el beneficio por acción. Los analistas fijan antes una estimación media, el consenso: si el BPA la supera hay beat, si no llega, miss. Pero el precio ya descuenta lo esperado, y si las ventas o las previsiones decepcionan, el BPA pasa a segundo plano.\n\n¿Importa más lo que ganó o lo que prometen ganar? Te leo en comentarios 👇",
+ tags=["bpa", "eps", "resultados", "beat", "consenso", "wallstreet", "bolsa", "aprendebolsa", "finanzas", "4lphamarkets"],
+ p=dict(kicker="BPA Y EXPECTATIVAS", cifra="BPA", cifra_unidad="VS EL CONSENSO DE ANALISTAS", pregunta="¿Por qué *cae* si gana millones?", sub="El <b>BPA</b> se compara con lo que esperaba el mercado: el <b>consenso</b>.", icono="down", pie_icono="BPA · RESULTADOS", frase="Gana millones y la acción cae: el BPA se mide contra lo esperado"),
+ v35=v35("atemporal_65_bpa_por_que_gana_y_la_accion_cae", logo="wallstreet_velas", pill="ANÁLISIS", kicker="BPA · RESULTADOS",
+  t1="GANA", t2="MILLONES", t3="Y CAE", pie1="BENEFICIO POR ACCIÓN VS EXPECTATIVAS",
+  q=["¿POR QUÉ", "CAE SI", "GANA?"], sub2="El mercado compara el BPA con lo que esperaba, no con cero.", fuentes="BENZINGA · SCHWAB · NASDAQ",
+  cifra="BPA", cifra_txt="VS CONSENSO", cifra_sub="NO IMPORTA SOLO LO QUE GANA.<br>IMPORTA LO ESPERADO.", pie3="BPA · EXPECTATIVAS",
+  alerta0="GANA", alerta1="PERO", alerta2="CAE", alerta_txt1="BENEFICIO ALTO", alerta_txt2="ACCIÓN A LA BAJA", alerta_sub="El precio ya descontaba lo esperado", pie4="ALPHA MARKETS · BPA",
+  diag_top="BPA · CONSENSO", diag1="¿BEAT", diag2="O MISS?", pie5="RESULTADOS VS EXPECTATIVAS",
+  exp_no="EXP. Nº 65", expediente=[["EXPEDIENTE", "BPA"], ["FÓRMULA", "BENEF./ACC."], ["COMPARA", "CONSENSO"], ["RESULTADO", "BEAT O MISS"], ["HORA", None], ["CLAVE", "EXPECTATIVAS"], ["TESTIMONIO", None]], sello="BEAT ≠ SUBE", marker1="¿Importa lo que", marker2="gana o lo esperado?",
+  prompt="BPA@RESULTADOS:~$", cmd="compara --consenso", term1="BEAT", term2="Y CAE", terminal=[["ANTES", "ANALISTAS FIJAN BPA .. OK"], ["PUBLICA", "BPA SUPERA CONSENSO . OK"], ["VENTAS", "BAJO LO ESPERADO . ALERTA"], ["ACCIÓN", "CAE IGUAL ..........._"]], fin1="¿GANAR O", fin2="SUPERAR?"))
+
+# ---------------------------------------------------------------- 66
+V[66] = dict(slug="atemporal_66_guia_de_resultados_guidance", audio="v66", frases=[
+ "En 2019, *Apple* rebajó su previsión de *89.000-93.000 millones* a unos *84.000 millones*.",
+ "Eso es la *guía de resultados* o *guidance*: la previsión de la empresa para los próximos trimestres.",
+ "La bolsa mira hacia delante y la guía puede pesar *más* que el trimestre cerrado.",
+ "Las acciones de Apple cayeron más de un *7 %* fuera de horario.",
+ "Al revés, una guía por encima del consenso puede *sostener* la acción.",
+ "Mira ingresos previstos, BPA previsto y el *tono* de la dirección.",
+ "¿Qué pesa más: lo que ya se hizo o lo que se #promete#?"],
+ escenas=[
+  sc([0], "APPLE · ENERO 2019", [logo('img/logos/apple.png', 260, 330), vs(dict(label="ANTES", value="89-93 MIL M$", tone="g"), dict(label="DESPUÉS", value="~84 MIL M$", tone="r"), 640, 0.5)], 'red', [{"at": 0.3, "type": "crash", "dur": 1.6, "text": "RECORTE"}]),
+  sc([1], "GUIDANCE", [ic('doc', 380), st('GUIDANCE', 'gold', 120, 930, 0.8), st('LA PREVISIÓN DE LA EMPRESA', 'white', 60, 1100, 2.4, 2)]),
+  sc([2], "MIRA ADELANTE", [ic('eye', 380), st('LA BOLSA MIRA ADELANTE', 'white', 70, 930, 0.8)]),
+  sc([3], "-7 % AFTER", [cd('crash', 'APPLE · AFTER-HOURS'), odo('7', ' %', 160, 900, 0.8, '#ff4d5a', 1.2)], 'red', [{"at": 0.2, "type": "crash", "dur": 1.6, "text": "-7 %"}]),
+  sc([4], "AL REVÉS", [ic('rocket', 380), st('GUÍA ALTA SOSTIENE', 'green', 80, 930, 0.8)], 'green', [{"at": 0.3, "type": "pump", "dur": 1.6}]),
+  sc([5], "3 COSAS", [ic('scales', 320), st('INGRESOS PREVISTOS', 'white', 70, 860, 0.7), st('BPA PREVISTO', 'white', 70, 990, 1.7, 2), st('TONO DE LA DIRECCIÓN', 'gold', 70, 1120, 2.7, -2)]),
+  sc([6], "¿PASADO O FUTURO?", [ic('question', 420), st('¿PASADO O PROMESA?', 'white', 84, 960, 0.8)])],
+ titulo="La guía de resultados (guidance): lo que de verdad mueve la acción",
+ desc="En enero de 2019, Apple rebajó su previsión de 89.000-93.000 millones a unos 84.000 millones 🔮\n\nEso es la guía de resultados, o guidance: la previsión de la empresa para los próximos trimestres. La bolsa mira hacia delante y la guía puede pesar más que el trimestre ya cerrado; tras el aviso de Apple, la acción cayó más de un 7 % fuera de horario.\n\n¿Qué pesa más: lo que ya se hizo o lo que se promete? Te leo en comentarios 👇",
+ tags=["guidance", "guiaderesultados", "resultados", "apple", "prevision", "wallstreet", "bolsa", "aprendebolsa", "finanzas", "4lphamarkets"],
+ p=dict(kicker="LA GUÍA", cifra="84.000M $", cifra_unidad="NUEVA PREVISIÓN DE APPLE EN 2019", pregunta="¿Qué mueve *más* la acción: el pasado o la guía?", sub="La <b>guía</b> es lo que prevé la empresa; la bolsa mira <b>hacia delante</b>.", icono="doc", pie_icono="GUIDANCE · RESULTADOS", frase="La guía puede pesar más que el trimestre cerrado"),
+ v35=v35("atemporal_66_guia_de_resultados_guidance", logo="apple", pill="ANÁLISIS", kicker="GUÍA · GUIDANCE",
+  t1="LA GUÍA", t2="MUEVE", t3="LA ACCIÓN", pie1="PREVISIÓN DE LA EMPRESA PARA LOS PRÓXIMOS TRIMESTRES",
+  q=["¿PESA MÁS", "LO HECHO", "O LO FUTURO?"], sub2="Apple rebajó su previsión en 2019 y la bolsa reaccionó.", fuentes="REUTERS · BUSINESSTECH · SCHWAB",
+  cifra="84.000M$", cifra_txt="NUEVA PREVISIÓN", cifra_sub="ANTES: 89.000-93.000 M$.<br>APPLE, ENERO DE 2019.", pie3="GUIDANCE · APPLE 2019",
+  alerta0="GUIDANCE", alerta1="A LA", alerta2="BAJA", alerta_txt1="APPLE RECORTA", alerta_txt2="SU PREVISIÓN EN 2019", alerta_sub="De 89.000-93.000 M$ a unos 84.000 M$", pie4="ALPHA MARKETS · GUIDANCE",
+  diag_top="GUIDANCE · RESULTADOS", diag1="¿PASADO", diag2="O FUTURO?", pie5="LO QUE PREVÉ LA EMPRESA",
+  exp_no="EXP. Nº 66", expediente=[["EXPEDIENTE", "GUIDANCE"], ["CASO", "APPLE 2019"], ["ANTES", "89-93 MIL M$"], ["DESPUÉS", "84 MIL M$"], ["HORA", None], ["REACCIÓN", "-7 % AFTER"], ["TESTIMONIO", None]], sello="RECORTE", marker1="¿Pesa más lo", marker2="que prometen?",
+  prompt="GUIDANCE@APPLE:~$", cmd="recorta --previsión", term1="PREVISIÓN", term2="A LA BAJA", terminal=[["ANTES", "89.000-93.000 M$ ...... OK"], ["ENE 19", "RECORTA A ~84.000 M$ ALERTA"], ["AFTER", "ACCIÓN CAE +7 % ... ALERTA"], ["CLAVE", "LA BOLSA MIRA ADELANTE_"]], fin1="¿PASADO O", fin2="FUTURO?"))
+
+# ---------------------------------------------------------------- 75
+V[75] = dict(slug="atemporal_75_cuanto_cobra_un_ceo_acciones_opciones_bonus", audio="v75", frases=[
+ "El CEO mediano del S&P 500 cobró *17,1 millones* de dólares en 2024.",
+ "Casi nunca es solo *sueldo*: el salario fijo es una parte pequeña.",
+ "La mayor parte llega en *acciones* y paquetes a largo plazo.",
+ "Las *opciones* permiten comprar a un precio fijado, y solo valen si la acción sube.",
+ "Las acciones restringidas se *consolidan* con el tiempo o al cumplir objetivos.",
+ "El *bonus* anual se paga si se alcanzan metas de ventas o beneficios.",
+ "¿Cobra por hacer bien su trabajo o por subir con el #mercado#?"],
+ escenas=[
+  sc([0], "CEO · S&P 500", [ic('money', 300, None, 330, 0.1), odo('17,1', ' M$', 190, 760, 0.4, '#ffd24a', 1.3), st('CEO MEDIANO · 2024', 'gold', 70, 1040, 1.6)], 'green'),
+  sc([1], "SALARIO FIJO", [ic('doc', 360), st('SALARIO: PARTE PEQUEÑA', 'white', 66, 930, 0.8)]),
+  sc([2], "ACCIONES", [co('usd', 300, None, 330, 0.1, 'float'), rain('usd', 18, 'down', 0.3), st('LA MAYOR PARTE: ACCIONES', 'green', 66, 960, 0.9)], 'green'),
+  sc([3], "OPCIONES", [ic('rocket', 360), st('OPCIONES', 'gold', 120, 920, 0.8), st('SOLO VALEN SI SUBE', 'white', 66, 1090, 2.2, 2)]),
+  sc([4], "RESTRINGIDAS", [ic('clock', 360), st('SE CONSOLIDAN CON EL TIEMPO', 'gold', 62, 930, 0.8)]),
+  sc([5], "BONUS", [ic('trophy', 360), st('BONUS ANUAL', 'green', 100, 930, 0.8), st('POR OBJETIVOS', 'white', 70, 1100, 2.0, 2)], 'green'),
+  sc([6], "¿MÉRITO O MERCADO?", [ic('question', 420), st('¿MÉRITO O MERCADO?', 'white', 84, 960, 0.8)])],
+ titulo="Cuánto cobra un CEO: acciones, opciones y bonus (S&P 500)",
+ desc="El CEO mediano del S&P 500 cobró 17,1 millones de dólares en 2024 💼\n\nCasi nunca es solo sueldo: el salario fijo es una parte pequeña y la mayor parte llega en acciones y paquetes a largo plazo. Las opciones solo valen si la acción sube, las acciones restringidas se consolidan con el tiempo y el bonus anual depende de objetivos.\n\n¿Cobra por hacer bien su trabajo o por subir con el mercado? Te leo en comentarios 👇",
+ tags=["ceo", "sueldoceo", "acciones", "opciones", "bonus", "sp500", "wallstreet", "bolsa", "finanzas", "4lphamarkets"],
+ p=dict(kicker="LA PAGA DE UN CEO", cifra="17,1M $", cifra_unidad="CEO MEDIANO DEL S&P 500 EN 2024", pregunta="¿De qué *cobra* realmente un CEO?", sub="<b>Salario</b>, <b>bonus</b> y, sobre todo, <b>acciones</b> y opciones.", icono="money", pie_icono="CEO · S&P 500", frase="El CEO mediano del S&P 500 cobró 17,1 millones en 2024"),
+ v35=v35("atemporal_75_cuanto_cobra_un_ceo_acciones_opciones_bonus", logo="wallstreet_velas", pill="CURIOSIDAD", kicker="SUELDO DE UN CEO",
+  t1="CUÁNTO", t2="COBRA", t3="UN CEO", pie1="SALARIO, BONUS, ACCIONES Y OPCIONES",
+  q=["¿SUELDO", "O ACCIONES?", "¿CÓMO COBRA?"], sub2="El CEO mediano del S&P 500 cobró 17,1 millones en 2024.", fuentes="AP/EQUILAR · PBS · HARVARD LAW",
+  cifra="17,1M$", cifra_txt="CEO MEDIANO · 2024", cifra_sub="S&P 500, SEGÚN EQUILAR.<br>LA MAYOR PARTE, EN ACCIONES.", pie3="CEO · S&P 500 · 2024",
+  alerta0="PAGA", alerta1="EN", alerta2="ACCIONES", alerta_txt1="17,1 MILLONES", alerta_txt2="CEO MEDIANO EN 2024", alerta_sub="Salario · bonus · acciones · opciones", pie4="ALPHA MARKETS · CEO",
+  diag_top="CEO · S&P 500", diag1="¿SUELDO", diag2="O MÉRITO?", pie5="SALARIO · BONUS · ACCIONES",
+  exp_no="EXP. Nº 75", expediente=[["EXPEDIENTE", "PAGA DE CEO"], ["MEDIANA", "17,1 M$"], ["AÑO", "2024"], ["SALARIO", "PARTE PEQUEÑA"], ["HORA", None], ["GRAN PARTE", "ACCIONES"], ["TESTIMONIO", None]], sello="ACCIONES", marker1="¿Cobra por", marker2="resultados?",
+  prompt="CEO@PAGA:~$", cmd="cobra --acciones", term1="SUELDO", term2="EN ACCIONES", terminal=[["BASE", "SALARIO FIJO ......... OK"], ["BONUS", "POR OBJETIVOS ....... OK"], ["ACC.", "RSU Y OPCIONES ...... OK"], ["TOTAL", "17,1 M$ MEDIANA 2024_"]], fin1="¿RESULTADOS", fin2="O MERCADO?"))
+
+# ---------------------------------------------------------------- 79
+V[79] = dict(slug="atemporal_79_como_leer_un_informe_de_resultados_60_segundos", audio="v79", frases=[
+ "Un informe de resultados se lee en *60 segundos* si sabes dónde mirar.",
+ "Uno: los *ingresos*; ¿crecen y superan lo que esperaban los analistas?",
+ "Dos: el *BPA*, el beneficio por acción, frente al consenso.",
+ "Tres: los *márgenes*; si el margen baja, la empresa gana menos por cada dólar vendido.",
+ "Cuatro: la *guía*, la previsión de la dirección para el próximo trimestre.",
+ "Cinco: el *flujo de caja libre*, el dinero que de verdad queda.",
+ "El detalle viene en el *10-Q* ante la SEC.",
+ "¿Cuál de los cinco miras tú primero?"],
+ escenas=[
+  sc([0], "60 SEGUNDOS", [odo('60', ' SEGUNDOS', 190, 760, 0.3, '#ffd24a', 1.2), ic('clock', 300, None, 330, 0.1), st('INFORME DE RESULTADOS', 'gold', 62, 1040, 1.6)]),
+  sc([1], "1 · INGRESOS", [ic('up', 360), st('1 · INGRESOS', 'green', 100, 930, 0.8)], 'green'),
+  sc([2], "2 · BPA", [ic('doc', 360), st('2 · BPA VS CONSENSO', 'gold', 80, 930, 0.8)]),
+  sc([3], "3 · MÁRGENES", [ic('scales', 360), st('3 · MÁRGENES', 'white', 100, 930, 0.8), st('¿GANA MENOS POR CADA $?', 'red', 56, 1100, 2.6, 2)], 'red'),
+  sc([4], "4 · LA GUÍA", [ic('eye', 360), st('4 · LA GUÍA', 'gold', 100, 930, 0.8)]),
+  sc([5], "5 · CAJA LIBRE", [ic('money', 360), st('5 · CAJA LIBRE', 'green', 100, 930, 0.8)], 'green'),
+  sc([6], "EL 10-Q", [ic('bank', 360), st('10-Q ANTE LA SEC', 'white', 84, 930, 0.8)]),
+  sc([7], "¿CUÁL PRIMERO?", [ic('question', 420), st('¿CUÁL MIRAS PRIMERO?', 'white', 76, 960, 0.8)])],
+ titulo="Cómo leer un informe de resultados en 60 segundos: 5 cosas que mirar",
+ desc="Un informe de resultados se lee en 60 segundos si sabes dónde mirar ⏱️\n\nUno: los ingresos. Dos: el BPA frente al consenso. Tres: los márgenes. Cuatro: la guía, la previsión de la dirección. Cinco: el flujo de caja libre. El detalle completo viene en el 10-Q, que se presenta ante la SEC.\n\n¿Cuál de los cinco miras tú primero? Te leo en comentarios 👇",
+ tags=["resultados", "informederesultados", "bpa", "margenes", "guidance", "flujodecaja", "wallstreet", "aprendebolsa", "finanzas", "4lphamarkets"],
+ p=dict(kicker="LEE RESULTADOS", cifra="60 S", cifra_unidad="PARA LEER UN INFORME DE RESULTADOS", pregunta="¿Qué *mirar* primero en unos resultados?", sub="<b>Ingresos</b>, <b>BPA</b>, <b>márgenes</b>, <b>guía</b> y <b>caja libre</b>.", icono="doc", pie_icono="INFORME DE RESULTADOS", frase="Cinco cosas para leer un informe en 60 segundos"),
+ v35=v35("atemporal_79_como_leer_un_informe_de_resultados_60_segundos", logo="wallstreet_velas", pill="CURIOSIDAD", kicker="RESULTADOS",
+  t1="LEE UN", t2="INFORME", t3="EN 60 S", pie1="5 COSAS QUE MIRAR EN UN INFORME DE RESULTADOS",
+  q=["¿POR DÓNDE", "SE EMPIEZA", "A LEER?"], sub2="Ingresos, BPA, márgenes, guía y caja libre.", fuentes="SCHWAB · BENZINGA · INVESTOR.GOV",
+  cifra="5", cifra_txt="COSAS EN 60 SEGUNDOS", cifra_sub="INGRESOS · BPA · MÁRGENES<br>GUÍA · CAJA LIBRE", pie3="INFORME DE RESULTADOS",
+  alerta0="INFORME", alerta1="EN 60", alerta2="SEG", alerta_txt1="INGRESOS · BPA · MÁRGENES", alerta_txt2="GUÍA Y CAJA LIBRE", alerta_sub="Cinco números que cuentan la historia", pie4="ALPHA MARKETS · RESULTADOS",
+  diag_top="RESULTADOS", diag1="¿QUÉ", diag2="MIRAS?", pie5="5 CHECKS EN 60 SEGUNDOS",
+  exp_no="EXP. Nº 79", expediente=[["EXPEDIENTE", "RESULTADOS"], ["1", "INGRESOS"], ["2", "BPA"], ["3", "MÁRGENES"], ["HORA", None], ["4 Y 5", "GUÍA · CAJA"], ["TESTIMONIO", None]], sello="CHECKLIST", marker1="¿Cuál miras", marker2="primero?",
+  prompt="RESULTADOS@5:~$", cmd="lee --60s", term1="INFORME", term2="EN 60 S", terminal=[["01", "INGRESOS CRECEN? .... OK"], ["02", "BPA VS CONSENSO .... OK"], ["03", "MÁRGENES SUBEN? .... OK"], ["04", "GUÍA Y CAJA LIBRE ..._"]], fin1="¿CUÁL MIRAS", fin2="PRIMERO?"))
+
+FUENTES = {
+ 57: ["Nasdaq: Triple Witching - the market's quarterly rollercoaster (https://www.nasdaq.com/articles/triple-witching-markets-quarterly-rollercoaster)", "Axios: When triple witching day comes to the market (https://www.axios.com/2025/12/19/stock-market-triple-witching)"],
+ 58: ["History.com: Facebook raises $16 billion (https://www.history.com/this-day-in-history/may-18/facebook-raises-16-billion-in-largest-tech-ipo-in-u-s-history)", "CNBC: Facebook's IPO, what we know now (https://www.cnbc.com/id/47043815)", "CNBC explains IPO (https://www.cnbc.com/2013/09/13/initial-public-offering-cnbc-explains.html)", "Kiplinger: What is an IPO (https://www.kiplinger.com/investing/605125/what-is-an-initial-public-offering-ipo)"],
+ 59: ["Investor.gov: IPO lockup agreements (https://www.investor.gov/introduction-investing/investing-basics/glossary/initial-public-offerings-lockup-agreements)", "Corporate Finance Institute: Lock-up period (https://corporatefinanceinstitute.com/resources/capital-markets/lock-up-period/)", "Field & Hanka 2001, The Expiration of IPO Share Lockups, J. of Finance (https://ideas.repec.org/a/bla/jfinan/v56y2001i2p471-500.html)"],
+ 60: ["Bloomberg: Tesla's S&P 500 entry puts $70 billion of passive trades in play (https://www.bloomberg.com/news/articles/2020-12-01/tesla-s-s-p-500-entry-puts-70-billion-of-passive-trades-in-play)", "Fortune: Tesla S&P 500 (https://fortune.com/2020/12/20/tesla-stock-tsla-share-price-sp-500-berkshire-hathaway-procter-gamble-johnson-johnson-spx/) y (https://fortune.com/2020/12/21/tesla-shares-trading-on-sp-500-index/)", "Chase: why companies move in and out of the S&P 500 (https://www.chase.com/personal/investments/learning-and-insights/article/why-do-companies-move-in-and-out-of-sp-500)", "Motley Fool: How are S&P 500 stocks chosen (https://www.fool.com/investing/2019/02/09/how-are-sp-500-stocks-chosen.aspx)", "Nasdaq: Nasdaq-100 Index (https://www.nasdaq.com/articles/global-indexes/nasdaq-100-index)"],
+ 62: ["CNBC: Wall Street's fear gauge hits highest level ever (https://www.cnbc.com/2020/03/16/wall-streets-fear-gauge-hits-highest-level-ever.html)", "InvestmentNews: Stock market volatility tops level seen in financial crisis (https://www.investmentnews.com/equities/stock-market-volatility-tops-level-seen-in-financial-crisis/190102)", "S&P Dow Jones Indices: VIX intro (https://spglobal.com/spdji/en/vix-intro)"],
+ 64: ["FINRA: Extended hours trading (https://www.finra.org/investors/insights/extended-hours-trading)", "Investor.gov: Extended-hours trading bulletin (https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/extended-hours-trading-investor-bulletin)", "Reuters vía Business Standard: Apple cuts revenue forecast (https://www.business-standard.com/amp/article/reuters/apple-cuts-revenue-forecast-on-weak-china-sales-119010300073_1.html)", "BusinessTech: Apple cuts revenue outlook (https://businesstech.co.za/news/mobile/292116/apple-cuts-revenue-outlook-for-the-first-time-in-almost-20-years/)"],
+ 65: ["Benzinga: What is EPS (https://www.benzinga.com/learn/equities/what-is-earnings-per-share-eps)", "Motley Fool: What is EPS (https://www.fool.com/investing/stock-market/basics/earnings-per-share/)", "Schwab: Why stocks sometimes ignore good or bad news (https://www.schwab.com/learn/story/why-stocks-sometimes-ignore-good-or-bad-news)", "Nasdaq: 4 reasons a stock may pull back after earnings (https://www.nasdaq.com/articles/4-reasons-why-stock-may-pull-back-after-earnings)"],
+ 66: ["Reuters vía Business Standard (https://www.business-standard.com/amp/article/reuters/apple-cuts-revenue-forecast-on-weak-china-sales-119010300073_1.html)", "BusinessTech (https://businesstech.co.za/news/mobile/292116/apple-cuts-revenue-outlook-for-the-first-time-in-almost-20-years/)", "Apple Newsroom: Letter from Tim Cook to Apple investors, 2-1-2019 (https://www.apple.com/newsroom/2019/01/letter-from-tim-cook-to-apple-investors/)", "Schwab (https://www.schwab.com/learn/story/why-stocks-sometimes-ignore-good-or-bad-news) y Benzinga (https://www.benzinga.com/learn/equities/what-is-earnings-per-share-eps): la guía puede pesar más que el trimestre"],
+ 75: ["PBS NewsHour / AP-Equilar: CEO pay jumped nearly 10% in 2024 (https://www.pbs.org/newshour/nation/ceo-pay-jumped-nearly-10-in-2024-as-profits-and-stock-prices-soared)", "Harvard Law School Forum on Corporate Governance: CEO Pay Study (https://corpgov.law.harvard.edu/2025/06/08/ceo-pay-study/)", "Salary.com: Executive compensation 101 (https://www.salary.com/resources/comp-101/executive-compensation)", "Carta: Executive compensation (https://carta.com/learn/startups/compensation/executive-compensation/)"],
+ 79: ["Schwab: How to read an earnings report (https://www.schwab.com/learn/story/how-to-read-an-earnings-report)", "Benzinga: What is EPS / consenso / guía (https://www.benzinga.com/learn/equities/what-is-earnings-per-share-eps)", "Investor.gov: Form 10-Q (https://www.investor.gov/introduction-investing/investing-basics/glossary/form-10-q)"],
+}
+
+OMITIDO = {
+ 57: "Quité cualquier cifra de contratos que vencen (p. ej. los 7,1 billones de dólares de Citi, solo en Axios) y la frase de 'bajo volatilidad intradía' (una sola fuente). Cuidado: según Axios/Citi el día es de mucho volumen y volatilidad intradía más baja que otros vencimientos; el guion dice solo que el precio 'puede' dar saltos.",
+ 58: "Los 16.000 M$ y 104.000 M$ de Facebook proceden de History y CNBC (CNBC habla de lo 'esperado'); otras fuentes (Wikipedia, Reuters) coinciden en torno a 16.000 M$ pero no las leí. Omití los fallos técnicos del Nasdaq (una sola fuente leída) y que el apertura fue a 42,05 $.",
+ 59: "Quité la cifra del estudio Field & Hanka (2001): -1,5 % a tres días y +40 % de volumen: solo leí una fuente (el abstract); el guion dice solo 'caídas medias y más volumen' (estudios + CFI). Duración: 'entre 90 y 180 días' (CFI) y 'lo habitual 180' (Investor.gov).",
+ 60: "No pongo el umbral de capitalización del S&P 500 (cambia con el tiempo: 6.100 M$ en 2019, 22.700 M$ en 2026). Importe de compra de los fondos con Tesla: Bloomberg 'hasta 70.000 M$' y Fortune 'más de 70.000 M$' / 'casi 60.000 M$ negociados', por eso solo 'decenas de miles de millones'. Quité el aumento de precio de Tesla tras el anuncio (no verificado).",
+ 62: "Quité el récord anterior del VIX: CNBC dice 80,74 (21-nov-2008) y InvestmentNews 80,86 (20-nov-2008); el guion solo dice 2008 como crisis. No pongo año de creación del VIX (no confirmado en S&P DJI). Frase 'cuando pagan más por protegerse, sube' es explicación de mecánica (precios de opciones), no cifra.",
+ 64: "Apple cayó 7,7 % (Reuters) y 'hasta 8,5 %' (BusinessTech) fuera de horario: uso 'más de un 7 %'. Los horarios 4:00-9:30 y 16:00-20:00 vienen de FINRA y varían según bróker (Investor.gov): el guion lo dice 'en muchos brókeres'. No leí la página de Nasdaq (límite de peticiones).",
+ 65: "Ejemplo de 1,00 $ vs 1,05 $ es hipotético y está dicho como 'imagina'. Quité cualquier caso de empresa concreta (Verizon, Visa, etc. de Benzinga son de 2026: caducan).",
+ 66: "Apple: previsión original 89.000-93.000 M$ y nueva ~84.000 M$ (Reuters y BusinessTech; la carta de Apple solo da el 84.000). Quité 'primer recorte en casi 20 años' (solo BusinessTech). Caída: 'más de 7 %' tras el cierre (Reuters 7,7 %, BusinessTech hasta 8,5 %).",
+ 75: "Cifra 17,1 M$ (mediana CEO S&P 500 en 2024, Equilar/AP) confirmada en PBS y Harvard Law Forum. Quité el % de acciones sobre el total: Harvard dice 71,6 % pero sus 10,3 M$ equivalen a ~60 % de 17,1 M$ (inconsistente). Quité casos individuales (Musk, Cook).",
+ 79: "Sin cifras de plazos de presentación del 10-Q (no confirmados en Investor.gov). El 10-Q cubre los tres primeros trimestres; el cuarto va en el 10-K: el guion dice solo 'el detalle viene en el 10-Q'.",
+}

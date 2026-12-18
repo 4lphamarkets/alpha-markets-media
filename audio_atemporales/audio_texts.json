@@ -1,0 +1,252 @@
+{
+ "41": {
+  "slug": "atemporal_41_ftx_quiebra_exchange",
+  "text": "Llegó a valer 32.000 millones de dólares y quebró en días. Era FTX, uno de los mayores exchanges del mundo. En noviembre de 2022, tras una avalancha de retiradas, presentó su quiebra. Binance iba a comprarla, pero se echó atrás al revisar sus cuentas. Después se probó que dinero de los clientes se usó para tapar pérdidas de Alameda, la firma de trading de su fundador. Sam Bankman-Fried fue condenado a 25 años de prisión en 2024. Los clientes perdieron miles de millones. ¿Quién vigila de verdad el dinero que dejas en un exchange? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 107
+ },
+ "42": {
+  "slug": "atemporal_42_mt_gox_bitcoin_perdido",
+  "text": "Más de 800.000 bitcoin se esfumaron de un solo sitio. Mt. Gox, con sede en Tokio, era la mayor casa de cambio de bitcoin del mundo. En febrero de 2014 frenó las retiradas, alegando problemas técnicos. A finales de ese mes se declaró en quiebra. Dijo que había perdido cientos de miles de bitcoin, buena parte de sus clientes. La confianza en los exchanges quedó tocada. Aquel caso enseñó la lección más repetida de cripto: tus claves, tus monedas. ¿Dejarías tu dinero en un sitio que no puedes auditar? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 102
+ },
+ "43": {
+  "slug": "atemporal_43_silk_road_mercado_negro",
+  "text": "Un mercado negro donde solo se aceptaba bitcoin. Se llamaba Silk Road y nació en 2011. Funcionaba dentro de Tor, una red que oculta la dirección de sus usuarios. Vendía drogas y otros productos ilegales entre miles de vendedores. En octubre de 2013, el FBI lo cerró y detuvo a su creador, Ross Ulbricht. En 2015 fue condenado a cadena perpetua. El caso mostró que bitcoin no es anónimo: deja un rastro público que ayuda a los investigadores. ¿Es bitcoin una herramienta neutral o un refugio para lo ilegal? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 102
+ },
+ "44": {
+  "slug": "atemporal_44_disco_duro_bitcoin_vertedero",
+  "text": "Miles de bitcoin tirados a la basura por un simple error. En 2013, el informático británico James Howells se deshizo de un disco duro viejo. Dentro estaban las claves de miles de bitcoin. Acabó en un vertedero de Newport, en Gales. Desde entonces pide permiso para excavar y recuperarlo. El ayuntamiento se niega: alega riesgos ambientales y costes. Sin la clave privada, los bitcoin siguen en la blockchain, pero nadie puede moverlos. Es una de las historias más famosas de claves perdidas. ¿Cuántos bitcoin habrá perdidos para siempre? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 101
+ },
+ "46": {
+  "slug": "atemporal_46_the_merge_ethereum",
+  "text": "Una sola actualización recortó cerca de un 99,95 % el consumo de energía de Ethereum. Se llamó The Merge y llegó el 15 de septiembre de 2022. Antes, Ethereum funcionaba con minería: ordenadores compitiendo, y gastando electricidad, por validar bloques. Después pasó a proof of stake: validadores que bloquean ETH como garantía. Si hacen trampa, pueden perder parte de lo bloqueado. Ya no hay carrera de potencia: casi no hace falta energía extra. Cifra de la Fundación Ethereum; varias fuentes confirman más del 99 %. ¿Debería bitcoin dar el mismo paso? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 104
+ },
+ "47": {
+  "slug": "atemporal_47_staking_rentabilidad",
+  "text": "Hay quien cobra por bloquear sus criptomonedas. ¿De dónde sale ese dinero? En redes proof of stake, los validadores bloquean monedas como garantía para validar bloques. Por ello cobran recompensas de la propia red y las comisiones que pagan los usuarios. O sea: parte de la rentabilidad es moneda nueva, creada por el protocolo. Y esa rentabilidad no está garantizada: varía según la red. Si un validador incumple las reglas, pierde parte de lo bloqueado: es el slashing. Y lo bloqueado no se puede gastar mientras tanto. ¿Rentabilidad real o reparto de moneda nueva? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 107
+ },
+ "48": {
+  "slug": "atemporal_48_lightning_network",
+  "text": "Pagar con bitcoin en segundos y con comisiones muy bajas: es posible. Se llama Lightning Network y funciona encima de la cadena de bitcoin. Usa canales de pago: dos personas bloquean fondos en la blockchain. Después se pagan entre sí tantas veces como quieran, fuera de la cadena, ajustando saldos. Solo al cerrar el canal se registra el resultado final. Los canales se enlazan: un pago salta por varios nodos hasta su destino. Así se logran pagos en milisegundos o segundos y comisiones mínimas. ¿Será el futuro de los pagos con bitcoin? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 105
+ },
+ "50": {
+  "slug": "atemporal_50_exchange_centralizado_vs_descentralizado",
+  "text": "En un exchange confías en una empresa. En otro, en un código. Binance es centralizado: una empresa hace de intermediaria y tú le depositas tus fondos. Uniswap es descentralizado: operas directamente desde tu propia wallet. No hay libro de órdenes: compras y vendes contra pools de liquidez que aportan otros usuarios. Quienes aportan liquidez cobran una parte de las comisiones. En uno, el riesgo es la empresa; en el otro, los fallos del contrato y tus propios errores. En los pools, una operación grande mueve mucho el precio. ¿Prefieres comodidad o control? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 105
+ },
+ "51": {
+  "slug": "atemporal_51_capitalizacion_mercado_cripto",
+  "text": "Una moneda puede «valer» miles de millones y no poder venderse a ese precio. La capitalización se calcula multiplicando el precio por las monedas en circulación. Pero ese precio es el de la última operación, aunque se haya movido muy poco volumen. Si todos vendieran a la vez, el precio caería mucho antes. Además cuenta monedas perdidas para siempre, con claves que nadie recuerda. Y los tokens bloqueados o pendientes de liberar pueden distorsionar la cifra. Por eso conviene mirar también el volumen y la liquidez. ¿Capitalización o espejismo? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 102
+ },
+ "52": {
+  "slug": "atemporal_52_dominancia_bitcoin",
+  "text": "Hay un número que dice cuánto pesa bitcoin dentro de todo el mercado cripto. Se llama dominancia: la capitalización de bitcoin dividida entre la de todas las criptomonedas. Si sube, bitcoin gana peso frente al resto. Si baja, las demás monedas ganan terreno. Muchos la leen como termómetro del apetito por el riesgo, no como señal segura. Ojo: las stablecoins cuentan en el total y pueden mover la cifra sin que bitcoin haga nada. Es un porcentaje relativo: no dice si bitcoin sube o baja. ¿Termómetro útil o simple ruido? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 103
+ },
+ "53": {
+  "slug": "atemporal_53_ballenas_una_cartera_mueve_mercado",
+  "text": "Una sola cartera puede mover el precio de bitcoin. A esas carteras gigantes se las llama ballenas. Suele considerarse ballena a quien guarda 1.000 bitcoin o más. Si una ballena lanza una venta enorme, se come las ofertas del libro de órdenes y el precio cae. Cuanto menos volumen tiene una moneda, más se nota su impacto. Por eso muchas operan por mercados OTC, sin hacer ruido. Aun así, el precio de cada día depende de mucho más que una sola cartera. ¿Quién manda de verdad: las ballenas o la masa? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 104
+ },
+ "54": {
+  "slug": "atemporal_54_futuros_perpetuos_tasa_financiacion",
+  "text": "Un futuro cripto que nunca vence, pero te cobra cada pocas horas. Se popularizó en los exchanges cripto desde 2016. Como no vence, necesita algo que lo ate al precio real: la tasa de financiación. Normalmente cada 8 horas, los traders se pagan entre ellos, no al exchange. Si la tasa es positiva, los largos pagan a los cortos; si es negativa, al revés. Con apalancamiento alto, un pequeño movimiento en contra te liquida. Entender la tasa es entender el riesgo del apalancamiento. ¿Es la tasa una señal de euforia o solo un coste más? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 108
+ },
+ "91": {
+  "slug": "atemporal_91_smart_contract_que_es",
+  "text": "Un contrato que se cumple solo, sin abogados, sin bancos y sin intermediarios. Es un smart contract: código guardado en una blockchain. Funciona con lógica simple: si ocurre esto, entonces se ejecuta aquello, de forma automática. La idea la planteó Nick Szabo en los años noventa. Pero no despegó de verdad hasta que Ethereum se lanzó en 2015. Desde entonces nacieron las finanzas descentralizadas y los NFT. Eso sí: el código no entiende de excepciones, y un error puede costar millones. ¿Confiarías en un contrato que nadie puede cambiar? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 102
+ },
+ "92": {
+  "slug": "atemporal_92_ataque_51_por_ciento_bitcoin",
+  "text": "¿Se puede hackear bitcoin? Solo con más de la mitad del poder de minado. Es el llamado ataque del 51 %. Con esa mayoría, el atacante reescribe los últimos bloques y gasta las mismas monedas dos veces. Bitcoin Gold sufrió uno en 2018: los exchanges perdieron más de 18 millones de dólares. Ethereum Classic también fue atacada en 2019 y en 2020. Cuanto más pequeña es la red, más barato resulta reunir esa mayoría. Seguridad que se mide en potencia de cálculo. ¿Qué protege más a bitcoin: su código o su tamaño? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 105
+ },
+ "93": {
+  "slug": "atemporal_93_the_dao_hackeo_ethereum",
+  "text": "En 2016, un fallo de código drenó 3,6 millones de ether de golpe. The DAO era un fondo sin jefes, gestionado por smart contracts. Había recaudado unos 150 millones de dólares de miles de inversores. El 17 de junio de 2016 un atacante explotó un error del contrato. La comunidad votó una bifurcación: el 20 de julio de 2016 se revirtió el robo. Una parte mantuvo la cadena original: nació Ethereum Classic. Ethereum se partió en dos: una cadena que corrigió el robo y otra que no. ¿Pesa más el código o la justicia? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 107
+ },
+ "94": {
+  "slug": "atemporal_94_dogecoin_chiste_criptomoneda",
+  "text": "Nació como un chiste y en 2021 valió más de 70.000 millones de dólares. Lo crearon en 2013 dos ingenieros: Billy Markus y Jackson Palmer. Se inspiraron en el meme del perro Shiba Inu, el famoso «doge». Era una parodia de bitcoin, en broma. En mayo de 2021, con el apoyo de Elon Musk, se disparó hasta casi 0,74 dólares. Días después, Musk presentó Saturday Night Live y la moneda cayó cerca de un 30 %. Demostró cuánto pesa la atención en cripto. ¿Fue un negocio de verdad o solo la fuerza de un meme? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 108
+ },
+ "61": {
+  "slug": "atemporal_61_opciones_call_put",
+  "text": "Un contrato que te da un derecho, no una obligación: la opción. La call es el derecho a comprar una acción a un precio pactado. La put es el derecho a vender a ese precio, aunque la acción se hunda. Ese precio es el strike, y el derecho caduca en el vencimiento. Cada contrato suele cubrir 100 acciones, y su precio es la prima. El comprador pierde, como máximo, la prima; el vendedor puede perder mucho más. Conviene entender bien el contrato antes de usarlo. ¿Cobertura o apuesta: para qué usarías tú una opción? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 107
+ },
+ "63": {
+  "slug": "atemporal_63_bid_ask_spread_precio_accion",
+  "text": "En bolsa, cada acción tiene dos precios a la vez. El bid es lo máximo que alguien está dispuesto a pagar. El ask es lo mínimo que alguien pide por vender. La diferencia entre bid y ask es el spread, el coste invisible de operar. Si compras al instante, pagas el ask; si vendes al instante, cobras el bid. Entre los dos suelen estar los creadores de mercado, que cobran por esa diferencia. Un spread estrecho suele indicar mucha actividad; uno ancho, pocas ganas de operar. Y tú, ¿miras el spread antes de comprar? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 107
+ },
+ "95": {
+  "slug": "atemporal_95_ordenes_mercado_limite_stop",
+  "text": "La misma compra puede salir a precios distintos según la orden que uses. La orden de mercado compra ya, al mejor precio disponible. Es rápida, pero el precio final puede sorprenderte si el mercado se mueve deprisa. La orden límite fija el precio máximo que aceptas pagar. Controlas el precio, pero quizá nunca se ejecute. La orden stop se activa al llegar a un precio y entonces se convierte en orden de mercado. En un movimiento brusco puede ejecutarse bastante peor que tu precio stop. ¿Prefieres asegurar la compra o asegurar el precio? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 106
+ },
+ "96": {
+  "slug": "atemporal_96_comprar_rumor_vender_noticia",
+  "text": "Una empresa publica resultados excelentes y su acción cae. No es una paradoja: el mercado ya había comprado esas buenas noticias. Se llama comprar el rumor, vender la noticia. Antes del anuncio, los inversores compran esperando buenos datos y el precio sube. Cuando la noticia llega, ya está descontada en el precio. Entonces algunos venden para recoger beneficios y el precio retrocede. Lo que importa no es si los resultados son buenos, sino si superan lo que se esperaba. ¿Es la bolsa un juego de noticias o de expectativas? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 102
+ },
+ "67": {
+  "slug": "atemporal_67_nvidia_de_gpu_a_ia",
+  "text": "Una empresa de tarjetas gráficas para videojuegos acabó mandando en la inteligencia artificial. Nvidia nació en 1993 para fabricar chips gráficos en ordenadores. En 1999 lanzó la GeForce 256 y popularizó el término GPU. En 2006 presentó CUDA, que permitió usar esos chips para cálculo general. Y en 2012, la red neuronal AlexNet se entrenó con solo dos GPU de Nvidia. Aquel experimento encendió la era moderna de la IA. Chips pensados para dibujar píxeles resultaron ideales para entrenar redes neuronales. ¿Fue visión o casualidad? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 98
+ },
+ "68": {
+  "slug": "atemporal_68_apple_de_casi_quebrar_a_gigante",
+  "text": "En 1997, Apple estuvo cerca de la quiebra. Aquel verano, Steve Jobs tomó las riendas y recortó productos. En agosto, Microsoft invirtió 150 millones de dólares en la compañía. En 1998 llegó el iMac, un ordenador de colores que devolvió la ilusión. En 2001, el iPod. En 2007, el iPhone, que cambió cómo usamos el móvil. Y en 2008 abrió la App Store, la tienda de aplicaciones del iPhone. Pasó de fabricar solo ordenadores a un ecosistema de dispositivos y servicios. ¿Qué pesó más: el rescate o los productos? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 102
+ },
+ "69": {
+  "slug": "atemporal_69_amazon_por_que_tardo_en_dar_beneficios",
+  "text": "Una de las empresas más grandes del mundo tardó años en ganar dinero. Amazon aceptó perder dinero para crecer y sobrevivió a la burbuja puntocom. Su primer trimestre con beneficio llegó a finales de 2001. Y su primer año completo en positivo, en 2003, con unos 35 millones de dólares. Mientras tanto, en 2006 lanzó AWS, servicios de nube para otras empresas. En 2015 los mostró por separado: casi 8.000 millones de dólares de ingresos. Una tienda online que acabó viviendo de alquilar tecnología. ¿Es Amazon una tienda o una empresa de nube con tienda? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 108
+ },
+ "70": {
+  "slug": "atemporal_70_tesla_como_sobrevivio_a_la_crisis_de_2008",
+  "text": "En 2008, Tesla estuvo a días de quedarse sin dinero. Vendía un deportivo eléctrico, el Roadster, y la crisis financiera cerró el grifo del crédito. Elon Musk puso su propio dinero y, en diciembre, cerró una ronda de 40 millones de dólares. Un préstamo público de 465 millones ayudó después a levantar su fábrica de Fremont. En 2010 salió a bolsa en Nasdaq a 17 dólares por acción, recaudando unos 226 millones. La compañía sobrevivió por muy poco, y aquella apuesta lo cambió todo. ¿Fue genialidad o simplemente suerte? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 102
+ },
+ "76": {
+  "slug": "atemporal_76_musk_compra_twitter_44000_millones",
+  "text": "44.000 millones de dólares por una red social. En abril de 2022, Elon Musk ofreció 54,20 dólares por acción de Twitter y la junta aceptó. En julio intentó cancelar la compra, alegando que había más cuentas falsas de lo declarado. Twitter lo demandó en Delaware para obligarle a cerrar el trato. El 27 de octubre de 2022 se completó la operación y salieron varios altos directivos. En julio de 2023, Twitter pasó a llamarse X. Los bancos aportaron miles de millones en deuda. ¿Fue un error carísimo o una apuesta a largo plazo? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 106
+ },
+ "77": {
+  "slug": "atemporal_77_microsoft_de_windows_a_la_nube_y_la_ia",
+  "text": "Una empresa nacida para vender software se reinventó para sobrevivir. Microsoft se fundó en 1975 y su sistema Windows llegó a millones de ordenadores. En 2014, Satya Nadella sustituyó a Steve Ballmer como consejero delegado. Su gran apuesta fue la nube: Azure, disponible comercialmente desde 2010. En enero de 2023 amplió su alianza con OpenAI con una inversión multimillonaria. Azure se convirtió en la plataforma en la nube de OpenAI. Del software que se compra una vez, a servicios que se pagan cada mes. ¿Reinvención genial o dependencia de un socio? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 104
+ },
+ "78": {
+  "slug": "atemporal_78_meta_del_metaverso_a_la_apuesta_por_la_ia",
+  "text": "Una empresa cambió de nombre por una visión que aún no existía. En octubre de 2021, Facebook pasó a llamarse Meta para centrarse en el metaverso. Su división Reality Labs gastaba miles de millones al año. En noviembre de 2022 recortó 11.000 empleos, el 13% de la plantilla. En julio de 2023 lanzó Llama 2, un modelo de IA gratuito incluso para uso comercial. Su dinero seguía viniendo sobre todo de la publicidad. Del metaverso a la IA: Meta cambió el foco. ¿Cambió de apuesta o juega a todo a la vez? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 105
+ },
+ "84": {
+  "slug": "atemporal_84_alphabet_google_como_gana_dinero_mas_alla_de_las_busquedas",
+  "text": "Google no gana dinero solo con las búsquedas. En 2015 nació Alphabet, la empresa matriz de Google y de otros proyectos. La publicidad sigue siendo la mayor parte del negocio, también la de YouTube. Una plataforma que compró en 2006 por 1.650 millones de dólares. Y tiene Google Cloud: en el primer trimestre de 2023 logró su primer beneficio operativo, de 191 millones. También está Waymo, su división de conducción autónoma. Muchas de estas apuestas tardaron años en ser rentables. ¿Será la nube su segundo gran motor? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 100
+ },
+ "98": {
+  "slug": "atemporal_98_disenar_vs_fabricar_chips_nvidia_amd_tsmc",
+  "text": "Nvidia y AMD diseñan chips, pero ellas no los fabrican. Se llaman empresas fabless: crean el diseño y encargan la producción a otras. La fabricante es TSMC, fundada en 1987 por Morris Chang. Fue de las primeras fundiciones dedicadas solo a fabricar para otros. Entre sus clientes están Nvidia, Apple, AMD y Broadcom. Diseñar exige talento y software; fabricar exige fábricas carísimas y años de experiencia. Por eso unas empresas diseñan y otra fabrica para casi todas. ¿Quién tiene más poder: el que diseña o el que fabrica? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 101
+ },
+ "99": {
+  "slug": "atemporal_99_la_nube_amazon_microsoft_google",
+  "text": "El negocio que une a tres gigantes no es una tienda ni un buscador: es la nube. En 2006, Amazon lanzó AWS: alquilar almacenamiento y potencia de cálculo por internet. En 2015 mostró sus cifras por separado: casi 8.000 millones de dólares de ingresos. Microsoft respondió con Azure, disponible comercialmente en 2010. Y Google Cloud tardó hasta el primer trimestre de 2023 en lograr su primer beneficio operativo. Las tres venden lo mismo: alquilar ordenadores en lugar de comprarlos. ¿Es mejor vender la tecnología o alquilarla? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 99
+ },
+ "57": {
+  "slug": "atemporal_57_triple_witching_vencimiento_opciones",
+  "text": "Cuatro viernes al año vencen a la vez tres tipos de contratos. Opciones sobre acciones, opciones sobre índices y futuros de índices. Ocurre el tercer viernes de marzo, junio, septiembre y diciembre, y se llama triple witching. Los operadores deben cerrar, renovar o ejercer sus posiciones, y se dispara el volumen. Ese día suelen rebalancearse índices como el S&P 500, y los fondos ajustan sus carteras. Con menos liquidez, los diferenciales se ensanchan y el precio puede saltar sin noticias. ¿Es un día de caos o solo de mucho ruido y mucho volumen? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 106
+ },
+ "58": {
+  "slug": "atemporal_58_como_funciona_una_opv_salida_a_bolsa",
+  "text": "Facebook recaudó 16.000 millones de dólares al salir a bolsa en 2012. Así funciona una OPV: la empresa contrata bancos de inversión que preparan el registro ante la SEC. Luego hacen un roadshow para presentar la empresa a grandes inversores. Con esa respuesta, empresa y bancos fijan el precio justo antes de cotizar. Facebook salió a 38 dólares por acción, con una valoración de unos 104.000 millones. Ese primer día cerró en 38,23: apenas 23 céntimos más. Salir a bolsa no garantiza subidas. ¿Es una ventana para crecer o para que los primeros accionistas vendan? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 108
+ },
+ "59": {
+  "slug": "atemporal_59_lock_up_por_que_cae_una_accion",
+  "text": "180 días: ese es el reloj que cuentan los accionistas de una OPV. Es el lock-up, un acuerdo que impide vender a empleados, directivos y grandes accionistas. Dura entre 90 y 180 días, y sus condiciones constan en el folleto. Cuando termina, de golpe pueden salir a la venta muchas más acciones. Los estudios académicos han visto caídas medias y más volumen alrededor de esa fecha. Pero ojo: si el mercado ya lo descontaba, el efecto puede ser pequeño. ¿Es el lock-up una trampa para el comprador o ya está en el precio? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 106
+ },
+ "60": {
+  "slug": "atemporal_60_como_entra_una_empresa_en_el_sp500",
+  "text": "Entrar en el S&P 500 obliga a los fondos indexados a comprar la acción. Decide un comité de S&P Dow Jones Indices, no una votación. Pide empresa de EE. UU., grande, líquida y con beneficios recientes. El Nasdaq-100 reúne a las 100 mayores no financieras del Nasdaq, y se revisa cada diciembre. En 2020, Tesla entró en el S&P 500 y los fondos tuvieron que comprar decenas de miles de millones. Fue la mayor entrada por valor de mercado de su historia. ¿Sube por ser buena empresa o por ser la que toca comprar? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 107
+ },
+ "62": {
+  "slug": "atemporal_62_vix_el_indice_del_miedo",
+  "text": "El VIX cerró en 82,69 el 16 de marzo de 2020, un récord. Lo llaman el índice del miedo de Wall Street. Mide la volatilidad que el mercado espera para el S&P 500 en los próximos 30 días. Se calcula con los precios de las opciones sobre el S&P 500. Cuando los inversores pagan más por protegerse, el VIX sube. Por eso se dispara en los momentos de pánico, como la crisis financiera de 2008 o la de 2020. ¿Mide de verdad el miedo o solo el precio de los seguros? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 104
+ },
+ "64": {
+  "slug": "atemporal_64_pre_market_after_hours_por_que_reaccionan",
+  "text": "En enero de 2019, Apple cayó más de un 7 % con la bolsa ya cerrada. Fue en el after-hours, la sesión posterior al cierre. La sesión regular va de 9:30 a 16:00, hora de Nueva York. En muchos brókeres, el pre-market abre hacia las 4:00 y el after-hours llega a las 20:00. Muchos resultados salen fuera de horario, y la reacción llega antes. Pero con pocos compradores y vendedores, los saltos son más bruscos. Pueden no mantenerse al abrir la sesión normal. ¿Es una señal fiable o puro ruido de poca liquidez? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 106
+ },
+ "65": {
+  "slug": "atemporal_65_bpa_por_que_gana_y_la_accion_cae",
+  "text": "Una empresa gana millones y su acción cae. Pasa cada trimestre. El BPA es el beneficio por acción: beneficio neto entre número de acciones. Antes, los analistas fijan una estimación media: el consenso. Si el BPA la supera, la empresa bate; si no llega, falla. Pero el precio ya descuenta lo esperado. Imagina que esperan 1,00 dólar y ganan 1,05: es un beat, pero la acción puede caer si esperaban más. Y si ventas o previsiones decepcionan, el BPA pasa a segundo plano. ¿Importa más lo que ganó o lo que prometen ganar? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 106
+ },
+ "66": {
+  "slug": "atemporal_66_guia_de_resultados_guidance",
+  "text": "En 2019, Apple rebajó su previsión de 89.000-93.000 millones a unos 84.000 millones. Eso es la guía de resultados o guidance: la previsión de la empresa para los próximos trimestres. La bolsa mira hacia delante y la guía puede pesar más que el trimestre cerrado. Las acciones de Apple cayeron más de un 7 % fuera de horario. Al revés, una guía por encima del consenso puede sostener la acción. Mira ingresos previstos, BPA previsto y el tono de la dirección. ¿Qué pesa más: lo que ya se hizo o lo que se promete? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 107
+ },
+ "75": {
+  "slug": "atemporal_75_cuanto_cobra_un_ceo_acciones_opciones_bonus",
+  "text": "El CEO mediano del S&P 500 cobró 17,1 millones de dólares en 2024. Casi nunca es solo sueldo: el salario fijo es una parte pequeña. La mayor parte llega en acciones y paquetes a largo plazo. Las opciones permiten comprar a un precio fijado, y solo valen si la acción sube. Las acciones restringidas se consolidan con el tiempo o al cumplir objetivos. El bonus anual se paga si se alcanzan metas de ventas o beneficios. ¿Cobra por hacer bien su trabajo o por subir con el mercado? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 101
+ },
+ "79": {
+  "slug": "atemporal_79_como_leer_un_informe_de_resultados_60_segundos",
+  "text": "Un informe de resultados se lee en 60 segundos si sabes dónde mirar. Uno: los ingresos; ¿crecen y superan lo que esperaban los analistas? Dos: el BPA, el beneficio por acción, frente al consenso. Tres: los márgenes; si el margen baja, la empresa gana menos por cada dólar vendido. Cuatro: la guía, la previsión de la dirección para el próximo trimestre. Cinco: el flujo de caja libre, el dinero que de verdad queda. El detalle viene en el 10-Q ante la SEC. ¿Cuál de los cinco miras tú primero? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 102
+ },
+ "71": {
+  "slug": "atemporal_71_tsmc_fabrica_ia",
+  "text": "Nvidia, Apple y AMD diseñan chips, pero no los fabrican. Los fabrica TSMC, en Taiwán. La fundó Morris Chang en 1987 con una idea nueva: fabricar solo para otros. Se llama modelo foundry: tú diseñas, ella produce. Y para los chips más avanzados usa máquinas EUV de la holandesa ASML, casi sin rival. Una sola fábrica y una sola máquina clave sostienen buena parte de la industria de la IA y de los móviles. ¿Es esa concentración el mayor riesgo oculto de la inteligencia artificial? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 98
+ },
+ "80": {
+  "slug": "atemporal_80_sp500_ponderacion_capitalizacion",
+  "text": "El S&P 500 tiene 500 empresas, pero no pesan lo mismo. Nació en 1957 y pondera por capitalización: precio por acciones en circulación. Cuanto más vale una empresa, más peso tiene en el índice. Si una gigante sube un 10%, mueve el índice mucho más que una pequeña. Por eso unas pocas empresas pueden arrastrar a todo el índice. Existe la alternativa: dar a todas el mismo peso, la ponderación igualada. Y al revés: si las grandes caen, el índice cae con ellas. ¿Comprar el índice es diversificar de verdad? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 103
+ },
+ "81": {
+  "slug": "atemporal_81_vender_en_panico_sesgo",
+  "text": "En 2020, el S&P 500 se hundió un 34% en poco más de un mes. Quien vendió en el suelo convirtió la pérdida en definitiva. Porque el índice marcó un récord en agosto de 2020, unos seis meses después. Se llama aversión a la pérdida: según Kahneman y Tversky, en 1979, perder duele más que ganar alegra. Vender tras la caída fija la pérdida y te deja fuera del rebote. Nadie sabe con certeza cuándo llega el suelo. ¿Venderías en el peor momento por miedo? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 98
+ },
+ "82": {
+  "slug": "atemporal_82_dca_vs_entrar_de_golpe",
+  "text": "Invertir de golpe gana a hacerlo poco a poco dos de cada tres veces. Lo midió Vanguard en 2023 con datos de 1976 a 2022. Comparó invertir todo el primer día con repartirlo en tres meses. Resultado: entrar de golpe ganó un 68% de las veces, en periodos de un año. Porque el dinero que espera se pierde las subidas cuando las hay. Pero en el otro 32%, repartir amortiguó el golpe de una caída. El DCA no gana en rentabilidad media: gana en tranquilidad. ¿Qué pesa más para ti: rentabilidad o dormir tranquilo? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 107
+ },
+ "83": {
+  "slug": "atemporal_83_etf_apalancados_destruyen_dinero",
+  "text": "El índice cae un 10% y luego sube un 10%: pierdes solo un 1%. Pero un ETF apalancado x2 en esos dos días pierde un 4%. ¿Por qué? Porque reinicia el apalancamiento cada día. Día uno: 100 euros caen un 20% y quedan en 80. Día dos: suben un 20%, pero sobre 80, y llegan solo a 96. Es la composición diaria: las subidas se aplican sobre una base más pequeña. FINRA advierte que estos productos están pensados para un solo día. ¿Aguantarías un producto así más de un día? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 103
+ },
+ "88": {
+  "slug": "atemporal_88_free_cash_flow_dinero_real",
+  "text": "Una empresa puede ganar millones en el papel y tener poca caja. El beneficio neto incluye criterios contables; el efectivo, no. El free cash flow es el dinero que queda tras pagar lo necesario para seguir funcionando. Fórmula básica: flujo de caja operativo menos inversiones en equipos y fábricas. Ejemplo: entran 100 y mantener la empresa cuesta 30: quedan 70. Ese dinero puede ir a dividendos, recompras, deuda o crecimiento. Si es negativo durante años, puede hacer falta financiación externa. ¿Miras el beneficio o el efectivo real? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 100
+ },
+ "89": {
+  "slug": "atemporal_89_oracle_bases_de_datos_a_centros_ia",
+  "text": "Oracle nació vendiendo bases de datos y acabó construyendo centros de datos para la IA. La fundaron en 1977 Larry Ellison, Bob Miner y Ed Oates, como Software Development Laboratories. Cambió su nombre a Oracle en 1982 y salió a bolsa en 1986. Su negocio: guardar los datos de otras empresas. En 2010 compró Sun Microsystems por más de 7.000 millones de dólares. En 2025 se unió a OpenAI, SoftBank y MGX en Stargate, el proyecto de centros de datos de IA. ¿Puede una empresa de 1977 reinventarse para la era de la IA? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 107
+ },
+ "90": {
+  "slug": "atemporal_90_once_sectores_sp500",
+  "text": "El S&P 500 se divide en 11 sectores, y no se mueven igual. El estándar se llama GICS y lo crearon MSCI y S&P en 1999. Hay sectores cíclicos, como consumo discrecional o industriales, que dependen del ciclo económico. Y otros defensivos, como consumo básico, salud o servicios públicos, que tienden a sufrir menos en las caídas. En 2016 nació inmobiliario; en 2018, comunicación, con telecomunicaciones y medios. Energía, materiales, tecnología y financieras completan los once. ¿Sabrías decir en qué sectores está repartida tu cartera de verdad? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 100
+ },
+ "97": {
+  "slug": "atemporal_97_ceo_compra_acciones_senal",
+  "text": "Un CEO vende acciones por mil motivos, pero comprar suele tener uno. Vender puede ser pagar una casa, impuestos o diversificar. Comprar con su propio dinero suele indicar confianza. Estas operaciones son públicas: los directivos deben comunicarlas a la SEC. Los economistas Lakonishok y Lee lo estudiaron en 2001. Concluyeron que las compras de directivos aportan más información que las ventas. Pero no es una garantía: el directivo puede equivocarse, y una compra pequeña o aislada dice poco. ¿Seguirías a un directivo que pone su propio dinero? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 100
+ },
+ "100": {
+  "slug": "atemporal_100_margen_bruto_vs_neto",
+  "text": "Dos empresas con los mismos ingresos pueden ganar muy distinto. El margen bruto es lo que queda tras restar el coste directo de producir. El margen neto, lo que queda tras todos los gastos, intereses e impuestos. Ejemplo: ingresos de 100, coste directo de 40: margen bruto del 60%. Pero tras gastos, intereses e impuestos solo quedan 8: margen neto del 8%. Un bruto alto con neto bajo apunta a gastos pesados. Y cada sector tiene sus márgenes normales: comparar entre sectores engaña. ¿Qué miras tú primero: el bruto o el neto? Sígueme para no perderte nada de los mercados financieros, esto es... 4LPHA MARKETS",
+  "words": 105
+ }
+}
