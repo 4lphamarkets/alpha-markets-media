@@ -1,0 +1,8 @@
+{"slug":"2026_12_18_opciones_record_7_6_billones_triple_witching","logo":"wallstreet_velas",
+"fecha":"18 DIC 2026","fecha_num":"18-12-2026","pill":"HOY · 18 DIC","kicker":"OPCIONES · WALL STREET","t1":"7,6","t2":"BILLONES","t3":"VENCEN HOY","pie1":"MAYOR VENCIMIENTO DE LA HISTORIA · CIERRE 22:00",
+"q":["¿COBERTURA","O DEMANDA","REAL?"],"sub2":"Último triple witching del año: se liquida hoy al cierre.","fuentes":"CITI · GAZEWIRE · COINPAPER · THESTREET",
+"cifra":"7,6","cifra_txt":"BILLONES $","cifra_sub":"EN OPCIONES QUE VENCEN HOY<br>VALOR NOCIONAL, SEGÚN CITI","pie3":"WALL STREET · VIERNES 18 DIC 2026",
+"alerta0":"OPCIONES","alerta1":"7,6","alerta2":"BILLONES","alerta_txt1":"VENCIMIENTO RÉCORD","alerta_txt2":"HOY AL CIERRE · 22:00 MADRID","alerta_sub":"Último triple witching del año","pie4":"WALL STREET · VIERNES 18 DIC",
+"diag_top":"OPCIONES · 18 DIC","diag1":"¿QUIÉN","diag2":"MANDA HOY?","pie5":"TRIPLE WITCHING · 18 DIC 2026",
+"exp_no":"EXP. Nº 18-12-26","expediente":[["EXPEDIENTE","OPCIONES"],["VALOR NOCIONAL","7,6 BILLONES $"],["ESTIMACIÓN","CITIGROUP"],["TIPO","TRIPLE WITCHING"],["FECHA","VIE 18 DIC"],["LIQUIDACIÓN","AL CIERRE"],["HORA","22:00 MADRID"]],"sello":"7,6 BILL. $","marker1":"¿Cobertura","marker2":"o demanda?",
+"prompt":"OPCIONES@WALLST:~$","cmd":"vence --hoy","term1":"OPCIONES","term2":"RÉCORD","terminal":[["JUE 17","S&P 500 ....... 7.196"],["VIE 18","7,6 BILL. $ ..... VENCEN"],["22:00","CIERRE · MADRID"],["LUN 21","NASDAQ-100 CAMBIA_"]],"fin1":"¿COBERTURA","fin2":"O DEMANDA?"}

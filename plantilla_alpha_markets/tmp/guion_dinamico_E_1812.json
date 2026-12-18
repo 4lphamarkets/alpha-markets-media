@@ -1,0 +1,340 @@
+{
+ "audio": "tmp/voz_e_1812.mp3",
+ "tag": "OPCIONES · RÉCORD",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "OPCIONES · RÉCORD",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "rain",
+     "sym": "usd",
+     "n": 28,
+     "at": 0.3,
+     "spread": 3
+    },
+    {
+     "type": "icon",
+     "name": "boom",
+     "size": 330,
+     "y": 300,
+     "at": 0.05,
+     "enter": "zoom",
+     "anim": "pulse"
+    },
+    {
+     "type": "odo",
+     "value": "7,6",
+     "suffix": " BILLONES $",
+     "size": 150,
+     "y": 760,
+     "at": 0.4,
+     "color": "#fff",
+     "label": "OPCIONES QUE VENCEN HOY",
+     "dur": 1.8
+    },
+    {
+     "type": "stamp",
+     "text": "SEGÚN CITI",
+     "tone": "white",
+     "size": 72,
+     "y": 1190,
+     "at": 2.6,
+     "rot": 3
+    },
+    {
+     "type": "stamp",
+     "text": "RÉCORD HISTÓRICO",
+     "tone": "gold",
+     "size": 110,
+     "y": 1010,
+     "at": 4.4,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     0.2,
+     6.8,
+     "Hoy vencen *7,6 billones de dólares* en opciones, el mayor vencimiento de la #historia#, según *Citi*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#FF3B48",
+     "a": 0.25
+    },
+    {
+     "at": 0.25,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 4.5,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 8
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 6.85,
+   "tag": "VALOR NOCIONAL",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "scales",
+     "size": 400,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "wiggle"
+    },
+    {
+     "type": "headline",
+     "text": "VALOR NOCIONAL",
+     "size": 120,
+     "y": 830,
+     "at": 0.9
+    },
+    {
+     "type": "stamp",
+     "text": "NO CAMBIA DE MANOS",
+     "tone": "gold",
+     "size": 84,
+     "y": 1100,
+     "at": 2.4,
+     "rot": 3
+    }
+   ],
+   "segs": [
+    [
+     6.9,
+     12.0,
+     "Es valor *nocional*, no dinero que cambie de manos, pero puede obligar a mover #coberturas#."
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "id": "s3",
+   "a": 12.02,
+   "tag": "TRIPLE WITCHING",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 440,
+     "y": 330,
+     "at": 0.05,
+     "enter": "slam",
+     "anim": "wiggle"
+    },
+    {
+     "type": "headline",
+     "text": "ÚLTIMO DEL AÑO",
+     "size": 112,
+     "y": 830,
+     "at": 0.4
+    },
+    {
+     "type": "stamp",
+     "text": "22:00 · MADRID",
+     "tone": "red",
+     "size": 120,
+     "y": 1080,
+     "at": 3.3,
+     "rot": -4
+    }
+   ],
+   "segs": [
+    [
+     12.04,
+     17.12,
+     "*Último* triple witching del año: se liquida esta noche al #cierre#, a las *diez* en Madrid."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.4,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 9
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 17.14,
+   "tag": "S&P 500 · JUEVES",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "pump",
+     "style": "candles",
+     "title": "S&P 500 · HASTA EL CIERRE DEL JUEVES",
+     "dur": 3.2,
+     "y": 330,
+     "h": 520,
+     "nopr": true
+    },
+    {
+     "type": "odo",
+     "value": "7.196",
+     "size": 200,
+     "y": 960,
+     "at": 2.2,
+     "color": "#34F5B0",
+     "label": "S&P 500 · CIERRE DEL JUEVES",
+     "dur": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "META: 7.200",
+     "tone": "green",
+     "size": 110,
+     "y": 1260,
+     "at": 4.6,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     17.16,
+     23.6,
+     "Ayer el *S&P 500* cerró en *7.196*, a solo *tres puntos* de los 7.200."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 4.7,
+     "type": "pump",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 23.62,
+   "tag": "DEBATE",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 380,
+     "y": 330,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "¿COBERTURA?",
+     "tone": "red",
+     "size": 110,
+     "y": 820,
+     "at": 0.9,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "¿O DEMANDA?",
+     "tone": "green",
+     "size": 110,
+     "y": 1000,
+     "at": 2.0,
+     "rot": 3
+    },
+    {
+     "type": "stamp",
+     "text": "COMENTA",
+     "tone": "gold",
+     "size": 90,
+     "y": 1200,
+     "at": 3.4,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     23.65,
+     28.0,
+     "¿Lo mueve hoy la *cobertura* o la *demanda real*? Cuéntamelo en *comentarios*."
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "id": "s6",
+   "a": 28.02,
+   "tag": "4LPHA MARKETS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.5,
+     "tapAt": 2.4
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 2.0,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 3.6,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     28.04,
+     33.45,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.0,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}
