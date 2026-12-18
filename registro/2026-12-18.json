@@ -1,0 +1,22 @@
+{
+ "fecha": "2026-12-18",
+ "modo": "cripto+bolsa (viernes)",
+ "huecos": {
+  "06:00": {
+   "estado": "ok",
+   "detalle": "Vídeo A (pub 09:00 IG Reel + YT Short, Metricool id 473948912): 'Micron gana casi 40 $ por acción y aun así cae' (acciones, reparto 75/25; cita semana: resultados Micron). Hechos: StockAnalysis 17-12 (4:24pm ET: ingresos 63.610 M$ +366%, consenso 62.160; BPA aj. 39,93 vs 38,44; guía T2 68.000±1.500 vs 67,38 mil M$; after-hours -4,3%), FX Leaders 17-12 (mismas cifras; caída ~6%), Repute Today 18-12 (caída 4-6%, sube >7% en sesión). Omitido: cierre en $ (discrepa 859,81/860), >200% en 2026 y guía esperada >70.000 M$ (una fuente), 7 billones triple witching (una fuente), CNBC no accesible. Audio 40,6 s, 294 créditos (~31.980 restantes); vídeo 41,8 s (algo >40). Portada subida nº1 (logo Micron sobre verde de marca; el anterior usó nº5). Portada 3 (x4,7) con cifra algo cortada, solo en carpeta. Carpeta Escritorio 2026_12_18_micron_resultados_ingresos_366_cae con 7 portadas. Temporales tmp/2026-12-18_0615_a.* borrados.",
+   "fuentes": [
+    "StockAnalysis",
+    "FX Leaders",
+    "Repute Today"
+   ]
+  }
+ },
+ "noticias": [
+  {
+   "titular": "Micron gana casi 40 $ por acción y aun así cae",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ]
+}
