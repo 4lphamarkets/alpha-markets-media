@@ -70,6 +70,16 @@
     "Reuters",
     "Investing.com"
    ]
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 8 (noticia bolsa/macro, estilo gigante, pub 18:00, Metricool 474715406): Confianza del consumidor Michigan, lectura final dic 56,4 (nov 51,5; +4,9 pts; máx. 10 meses; consenso 55,7), inflación esperada 1 año 3,5% (antes 3,7%) y 5 años 3,2% (antes 3,3%). Publicado 18-12 10:03 ET. Fuentes: StockAnalysis, Quartz, Roic.ai (Bloomberg titular). BTC 15 MIN de la tarde: toca el hueco 19:00 (dado). Temporal borrado.",
+   "fuentes": [
+    "StockAnalysis",
+    "Quartz",
+    "Roic.ai",
+    "Bloomberg"
+   ]
   }
  },
  "noticias": [
@@ -122,10 +132,15 @@
    "titular": "Cash App admite fallos contra el blanqueo: Block paga 964 M$",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "Confianza del consumidor Michigan sube a 56,4, máximo en 10 meses; inflación esperada baja",
+   "hora_pub": "18:00",
+   "tipo": "historia"
   }
  ],
  "btc15m": {
   "manana": "11:00",
-  "tarde": "por decidir"
+  "tarde": "19:00"
  }
 }
