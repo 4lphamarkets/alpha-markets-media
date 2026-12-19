@@ -30,6 +30,15 @@
     "CoinCodex",
     "cryptonews"
    ]
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (bolsa, 'qué pasa el lunes'; pub 14:00 IG Story, Metricool 475786568, estilo noticia→alerta forzado por gráfica engañosa): Nasdaq-100 cambia el lunes 21-12 antes de abrir: entran Anthropic, GM, Hilton, Medline y Kimberly-Clark; salen CoreWeave, Alnylam, DexCom, Microchip y Old Dominion. Fuentes: Yahoo Finance (14-12), EBC (anuncio Nasdaq 11-12). Omitido: caída % de CoreWeave (cifras no coinciden).",
+   "fuentes": [
+    "Yahoo Finance",
+    "EBC",
+    "Nasdaq"
+   ]
   }
  },
  "noticias": [
@@ -47,6 +56,11 @@
    "titular": "Bitcoin rebota a 47.000$ (+5,9%) con miedo extremo (8/100)",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Nasdaq-100: el lunes entran Anthropic, GM, Hilton, Medline y Kimberly-Clark; sale CoreWeave",
+   "hora_pub": "14:00",
+   "tipo": "historia"
   }
  ]
 }
