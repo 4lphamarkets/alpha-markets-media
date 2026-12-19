@@ -56,6 +56,10 @@
   "19:00_verificacion": {
    "estado": "ok",
    "detalle": "19:04 Madrid, sin hueco de vídeo (sábado: 07/11/15). Verificación Buffer: primera publicación Buffer verificada: OK (Reel Nike IG 6b2691899083c9d1d6afab7e sent 18:31 Madrid, sin error). Sin posts en error. Satoshi (IG 6b2689baf5ecdd771cc7f034 y YT 6b2689bb9083c9d1d6ac8f30) siguen scheduled para las 20:00. Pendientes programados: 2 (tope 10 OK)."
+  },
+  "21:00_verificacion": {
+   "estado": "ok",
+   "detalle": "21:04 Madrid, sin hueco de vídeo (sábado: 07/11/15). Verificación Buffer: 0 posts en error, 0 programados/pendientes. Satoshi IG 6b2689baf5ecdd771cc7f034 sent 20:03 y YT 6b2689bb9083c9d1d6ac8f30 sent 20:00 Madrid, sin error. Sin notificación."
   }
  },
  "noticias": [
