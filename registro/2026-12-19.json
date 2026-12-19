@@ -48,6 +48,10 @@
     "StockAnalysis",
     "Yahoo Finance"
    ]
+  },
+  "15:45_prueba": {
+   "estado": "ok",
+   "detalle": "Prueba Buffer pedida por Antonio: atemporal_62_vix_el_indice_del_miedo (solo Reel IG, id 6b2698a37424fca923e56f6e) programado 15:58 y SENT a las 15:59:12 sin error. Primera publicacion real con Buffer verificada: OK (IG). YouTube sigue limitado a 1 post programado/dia. Carpeta del atemporal sigue en PENDIENTES DE SUBIR (borrar cuando se suba tambien el Short o a decision de Antonio)."
   }
  },
  "noticias": [
