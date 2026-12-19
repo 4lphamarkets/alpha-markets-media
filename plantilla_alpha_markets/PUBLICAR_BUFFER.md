@@ -17,7 +17,7 @@ Metricool se da de baja el 19-12-2026 (orden de Antonio). **Toda mención a Metr
 
 ## Formatos
 - **Historia de Instagram:** `assets: [{image:{id}}]`, `metadata.instagram: {type:"story", shouldShareToFeed:false}`, sin texto.
-- **Reel de Instagram:** `assets: [{video:{id}}]`, `text` = descripción + hashtags, `metadata.instagram: {type:"reel", shouldShareToFeed:true}`. Portada: `video.metadata.thumbnailOffset` (ms) elige un fotograma; Buffer no acepta imagen de portada aparte, así que **el primer fotograma del vídeo debe ser ya una buena portada**.
+- **Reel de Instagram:** `assets: [{video:{id}}]`, `text` = descripción + hashtags, `metadata.instagram: {type:"reel", shouldShareToFeed:true}`. Portada: `video.metadata.thumbnailOffset` (ms) elige un fotograma; Buffer no acepta imagen de portada aparte, así que **el primer fotograma del vídeo debe ser ya la portada: usar SIEMPRE `scripts/portada_en_video.py` (v40) y `thumbnailOffset: 0`**.
 - **Short de YouTube:** otro `create_post` al canal YouTube con el mismo vídeo (subir el asset una vez, reutilizar el `id`), `metadata.youtube: {type:"short", title:<título ≤100>, categoryId:"27", privacy:"public", madeForKids:false}`, `text` = descripción (+ `#Shorts`).
 - **Recordatorios manuales** (p. ej. subir un vídeo largo a YouTube Studio): ya no se programan como borrador; avisar con notificación push en su momento.
 
