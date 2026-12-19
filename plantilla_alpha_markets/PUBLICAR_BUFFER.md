@@ -30,3 +30,9 @@ Siguen siendo la cola de reserva en el Escritorio, pero **ya no están programad
 
 ## REGLA DE TOPE (19-12-2026, orden de Antonio): NUNCA MÁS DE 10 CONTENIDOS PROGRAMADOS
 Antes de CADA `create_post`: `list_posts` (organizationId, status `scheduled`, `draft` y `needs_approval`, first 50) y contar. Un vídeo necesita 2 huecos libres (Reel + Short). Si `pendientes + nuevos > 10`: NO programar; esperar o borrar nada ajeno; anotar en el registro y reintentar en el siguiente hueco (nunca borrar posts programados sin orden). Programar siempre con hora de publicación ≤ ~3 h. Si Buffer devuelve error de límite, anotarlo y avisar en el resumen. Si ya hay posts viejos de otros días acumulados, avisar con notificación.
+
+## VERIFICACIÓN DE PUBLICACIÓN (19-12-2026, orden de Antonio)
+Estrenamos Buffer: hay que comprobar que lo programado SALE de verdad.
+1. Justo tras cada `create_post`: `list_posts` y confirmar `status: scheduled`, sin `error`, con el asset ready. Si falla, **PushNotification inmediata** (qué falló, canal, mensaje de error).
+2. **En CADA ejecución, aunque la hora no tenga hueco de vídeo** (comprobación de 1 minuto, antes de terminar): `list_posts` con status `error` y con status `sent` recientes. Cualquier post con `status: error`, o un post programado cuya hora ya pasó hace >15 min y no está `sent`, → **PushNotification** con el id, el canal y el error, y anotarlo en el registro. Si todo está bien, silencio (sin notificación).
+3. La primera publicación con Buffer (vídeo W3 del 19-12, publica a las 18:30) se confirma en la ejecución de las 19:00: anotar en el registro «primera publicación Buffer verificada: OK/FALLO».
