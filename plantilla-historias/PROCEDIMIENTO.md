@@ -1,5 +1,8 @@
 # PROCEDIMIENTO · historias diarias ALPHA MARKETS (Cripto hoy / Wall Street hoy / BTC 15 MIN) · v26
 
+> **v37 (19-12-2026, orden de Antonio): Metricool se da de baja; se publica con BUFFER. Leer `plantilla_alpha_markets/PUBLICAR_BUFFER.md` y aplicarlo donde este documento diga «Metricool».**
+
+
 Carpeta: `plantilla-historias/` del repo `4lphamarkets/alpha-markets-media`. **NO SE BORRA NUNCA** (ver `LEEME_NO_BORRAR.md`).
 Actualizado el 26-11-2026 (activos nuevos, lectura por API de CoinMarketCap, gráfica BTC 15 MIN). Probado con datos reales.
 
@@ -50,7 +53,7 @@ Actualizado el 26-11-2026 (activos nuevos, lectura por API de CoinMarketCap, gr�
 4. Si imprime `OK ...`: revisar la imagen con `Read`:
    - 1080x1920, cabecera con logo y fecha de HOY, titular, **6 filas + Fear & Greed** (cripto) o **9 filas** (bolsa), signos y colores correctos (verde sube, rojo baja), pie con la hora.
 
-## 4. Publicar (Metricool, sin pedir OK; Antonio lo autorizó)
+## 4. Publicar (Buffer desde el 19-12-2026, ver PUBLICAR_BUFFER.md; sin pedir OK)
 1. Copiar a `stories/AAAA-MM-DD-cripto.png` (o `-bolsa.png`) en la raíz del repo, `git pull --rebase`, `git add`, commit, `git push origin main` (el aviso "push negotiation failed" es normal).
 2. `createScheduledPost`: blogId `8199629`, Instagram, type `STORY`, sin texto, media = URL `https://raw.githubusercontent.com/4lphamarkets/alpha-markets-media/main/stories/<archivo>.png`, a la hora de la tabla (L-V: Cripto 21:30 y Bolsa 21:31; Sáb/Dom: Cripto 22:00). Si ya es esa hora o faltan <3 min, ahora + 3 minutos.
 3. `getScheduledPosts`: comprobar que existe y que el media ya apunta a `static.metricool.com`; entonces `git rm` del PNG de `stories/`, commit y push (la carpeta `stories/` se puede limpiar; **la plantilla no**).

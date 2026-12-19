@@ -1,4 +1,7 @@
 # REFERENCIA TÉCNICA · ALPHA MARKETS (antiguo LEEME de la v22)
+
+> **v37 (19-12-2026, orden de Antonio): Metricool se da de baja; se publica con BUFFER. Leer `plantilla_alpha_markets/PUBLICAR_BUFFER.md` y aplicarlo donde este documento diga «Metricool».**
+
 > **v23:** la entrada rápida es ahora `LEEME.md` (montaje con `scripts/montar.py`, mapa de archivos, reglas fijas, novedades v23). Este documento conserva el detalle completo: portadas (v8-v11), sonidos, insertos, momentos dibujados, motor de dinamismo e historial de versiones. En esta copia se han corregido las contradicciones de la v22 (duración 30-45 s → 40 s–1:20, ALFA/ALPHA en el audio, entrega con zip → sin zip) y los comandos del flujo (`transcribir.py`, `prep_clasico.py`, `montar.py`, `qa_video.py`). Los scripts por vídeo (`prep_oro.py`, `prep_nvidia.py`, `prep3/4.py`, `asr_run*.py`) están en `archivo/scripts_por_video/`.
 
 ## Plantilla ALPHA MARKETS v22 (vídeos verticales 9:16)
