@@ -4,7 +4,7 @@ Metricool se da de baja el 19-12-2026 (orden de Antonio). **Toda mención a Metr
 
 ## Datos
 - Organización Buffer: `6b21692aeb95e80e647f399d` («My organization», plan gratuito). Zona del usuario: Europe/Madrid.
-- Canales: Instagram @4lphamarkets y YouTube. **Sus `channelId` se obtienen con `list_channels`** (los conecta Antonio en Buffer: Channels > Connect). Si `list_channels` devuelve `[]`, no se puede publicar: anotarlo en el registro y avisar con notificación (una sola vez al día).
+- Canales: Instagram @4lphamarkets y YouTube. Conectados el 19-12-2026: **Instagram `6b268955b77058c04023f0d1`** (business) y **YouTube `6b26899ab77058c04023f379`**. Si hace falta confirmarlos: `list_channels`. Si `list_channels` devuelve `[]`, no se puede publicar: anotarlo en el registro y avisar con notificación (una sola vez al día).
 - Límites del plan gratis: 3 canales, **10 posts programados a la vez**, 100 ideas. Por eso: **programar solo lo inmediato** (hueco actual, hora de publicación ≤ ~3 h) y comprobar antes con `list_posts` (status `scheduled`) que no se llega a 10. Ya no hay «cola» programada con días de antelación.
 - Herramientas MCP: `mcp__Buffer__*` (cargar con ToolSearch si están diferidas).
 
@@ -25,5 +25,5 @@ Metricool se da de baja el 19-12-2026 (orden de Antonio). **Toda mención a Metr
 Siguen siendo la cola de reserva en el Escritorio, pero **ya no están programados**: para subir uno, `device_stage_files` del `.mp4` (+ `_descripcion.txt`), copiarlo al repo temporal y seguir el procedimiento de Reel + Short. Título y descripción están en `_descripcion.txt`. Borrar su carpeta del Escritorio cuando `list_posts` muestre `sent` (mantenimiento de las 21:00).
 
 ## Pendiente de migración (19-12-2026)
-- Metricool aún tenía programado el vídeo de Satoshi Nakamoto (Reel + Short, 19-12 20:00, id 442454246/442454320) → hay que programarlo en Buffer (su mp4 está en `static.metricool.com`, accesible mientras dure la cuenta).
+- HECHO 19-12: el vídeo de Satoshi Nakamoto (Reel + Short, 20:00) ya está programado en Buffer (ids 6b2689baf5ecdd771cc7f034 IG, 6b2689bb9083c9d1d6ac8f30 YT). Buffer descarga el vídeo desde cualquier URL pública con `upload_asset url`.
 - Análisis semanal (`RETENCION_Y_GANCHO.md` §7): sin Metricool se mide con `get_aggregated_post_metrics` de Buffer o a mano.
