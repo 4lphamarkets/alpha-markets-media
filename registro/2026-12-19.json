@@ -39,6 +39,15 @@
     "EBC",
     "Nasdaq"
    ]
+  },
+  "15:00": {
+   "estado": "ok_parcial",
+   "detalle": "Vídeo W3 (Buffer, Reel IG id 6b2691899083c9d1d6afab7e pub 18:30 OK scheduled). Short YouTube NO programado: Buffer plan gratis permite 1 post de YouTube programado al día y ya estaba el de Satoshi (20:00) → push enviado. Tema: 'Nike pierde un 29% de sus ventas en la Gran China' (acciones/CEO, reparto 75/25: W1 acciones, W2 cripto, W3 acciones). Hechos (resultados Q2 FY2027, 17-12-2026): ventas 11.023 M$ -11%, BPA 0,37$ vs 0,53$, Gran China 1.014 M$ -29%, previsiones FY27 mantenidas, CEO Elliott Hill 'va a llevar tiempo'; fuentes: comunicado Nike vía Finviz/BusinessWire, StockAnalysis (17-12), Yahoo Finance (18-12), Univest. Acciones cayeron el viernes 18-12 (Yahoo -4% por la mañana; SA -6%): cifra omitida. Audio: 1ª toma (682 créditos) descartada por error de cifra propio ('casi un tercio más hace un año'), 2ª toma 669 créditos, 40,4 s; vídeo 41,5 s (--max 45). Portada subida: ninguna (Buffer usa 1er fotograma); portadas v35 en carpeta Escritorio 2026_12_19_nike_china_cae_29_resultados (recomendada nº4 alerta roja; W1 y W2 usaron nº1). Primera publicación Buffer: pendiente de verificar a las 19:00.",
+   "fuentes": [
+    "Nike",
+    "StockAnalysis",
+    "Yahoo Finance"
+   ]
   }
  },
  "noticias": [
@@ -61,6 +70,14 @@
    "titular": "Nasdaq-100: el lunes entran Anthropic, GM, Hilton, Medline y Kimberly-Clark; sale CoreWeave",
    "hora_pub": "14:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Nike pierde un 29% de sus ventas en la Gran China (resultados Q2 FY27)",
+   "hora_pub": "18:30",
+   "tipo": "video"
   }
+ ],
+ "avisos": [
+  "Buffer: limite plan gratis 1 post YouTube programado/dia; Shorts de YouTube restantes del dia no se pueden programar (necesita plan superior o priorizar 1 Short/dia)."
  ]
 }
