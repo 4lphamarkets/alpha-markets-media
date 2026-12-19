@@ -1,377 +1,409 @@
 {
  "audio": "tmp/voz.mp3",
- "tag": "ÓRDENES",
+ "tag": "NIKE · CHINA",
  "scenes": [
   {
    "id": "s1",
-   "a": 0.0,
-   "tag": "ÓRDENES",
-   "mood": "",
+   "a": 0,
+   "tag": "NIKE · CHINA",
+   "mood": "red",
    "comps": [
     {
      "type": "logo",
-     "src": "img/logos/wallstreet_velas.png",
-     "size": 360,
-     "y": 330,
-     "at": 0.1,
-     "enter": "zoom"
+     "src": "img/logos/nike.png",
+     "size": 420,
+     "y": 300,
+     "at": 0.05,
+     "enter": "zoom",
+     "bg": "#111111"
+    },
+    {
+     "type": "odo",
+     "value": "-29",
+     "suffix": " %",
+     "size": 230,
+     "y": 820,
+     "at": 0.3,
+     "color": "#FF4D5E",
+     "label": "VENTAS EN LA GRAN CHINA"
     },
     {
      "type": "stamp",
-     "text": "PRECIOS DISTINTOS",
-     "tone": "gold",
-     "size": 96,
-     "y": 930,
-     "at": 0.7,
-     "rot": -3
-    },
-    {
-     "type": "stamp",
-     "text": "SEGÚN LA ORDEN",
-     "tone": "white",
-     "size": 80,
-     "y": 1090,
-     "at": 1.8,
-     "rot": 2
+     "text": "GRAN CHINA",
+     "tone": "red",
+     "size": 120,
+     "y": 1130,
+     "at": 2.3,
+     "rot": -4
     }
    ],
-   "fx": [],
+   "fx": [
+    {
+     "at": 1.1,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
    "segs": [
     [
-     0.05,
-     4.14,
-     "La misma compra puede salir a *precios distintos* según la orden que uses."
+     0.2,
+     4.2,
+     "*Nike* pierde un #29 %# de sus ventas en la *Gran China*"
     ]
    ]
   },
   {
    "id": "s2",
-   "a": 4.24,
-   "tag": "MERCADO",
-   "mood": "green",
+   "a": 4.22,
+   "tag": "TRIMESTRE",
+   "mood": "red",
    "comps": [
     {
      "type": "icon",
-     "name": "bolt",
-     "size": 380,
-     "y": 340,
+     "name": "down",
+     "size": 430,
+     "y": 330,
      "at": 0.1,
-     "enter": "slam",
-     "anim": "bob"
+     "enter": "drop"
+    },
+    {
+     "type": "odo",
+     "value": "1.014",
+     "prefix": "$",
+     "suffix": " M",
+     "size": 200,
+     "y": 850,
+     "at": 0.5,
+     "color": "#fff",
+     "label": "INGRESOS EN LA GRAN CHINA"
     },
     {
      "type": "stamp",
-     "text": "MERCADO",
-     "tone": "green",
-     "size": 130,
-     "y": 900,
-     "at": 0.6,
-     "rot": -3
-    },
-    {
-     "type": "stamp",
-     "text": "COMPRA YA",
-     "tone": "white",
-     "size": 80,
-     "y": 1080,
-     "at": 1.6,
+     "text": "UN TRIMESTRE",
+     "tone": "red",
+     "size": 100,
+     "y": 1150,
+     "at": 2.2,
      "rot": -3
     }
    ],
-   "fx": [],
    "segs": [
     [
-     4.24,
-     7.98,
-     "La orden de *mercado* compra ya, al mejor precio disponible."
+     4.25,
+     8.2,
+     "*1.014 millones* de dólares en un #trimestre#"
     ]
    ]
   },
   {
    "id": "s3",
-   "a": 8.08,
-   "tag": "EL PRECIO SORPRENDE",
+   "a": 8.3,
+   "tag": "VENTAS TOTALES",
    "mood": "red",
    "comps": [
     {
-     "type": "candles",
-     "trend": "crash",
-     "style": "candles",
-     "title": "",
-     "y": 360,
-     "h": 520,
-     "w": 900,
-     "at": 0.2,
-     "dur": 2.4
+     "type": "odo",
+     "value": "-11",
+     "suffix": " %",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "color": "#FF4D5E",
+     "label": "VENTAS TOTALES"
+    },
+    {
+     "type": "odo",
+     "value": "11.023",
+     "prefix": "$",
+     "suffix": " M",
+     "size": 150,
+     "y": 760,
+     "at": 1.2,
+     "color": "#fff"
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 260,
+     "y": 1000,
+     "at": 2.3,
+     "enter": "drop"
     },
     {
      "type": "stamp",
-     "text": "¡SORPRESA!",
+     "text": "TRIMESTRE FLOJO",
      "tone": "red",
-     "size": 120,
-     "y": 960,
-     "at": 0.9,
+     "size": 96,
+     "y": 1200,
+     "at": 3.3,
      "rot": -3
-    }
-   ],
-   "fx": [
-    {
-     "at": 0.4,
-     "type": "zoom",
-     "dur": 0.8,
-     "amt": 1.1
     }
    ],
    "segs": [
     [
-     8.08,
-     12.82,
-     "Es rápida, pero el precio final puede #sorprenderte# si el mercado se mueve deprisa."
+     8.35,
+     12.9,
+     "Las ventas totales bajaron un #11 %#, hasta *11.023 millones*"
     ]
+   ],
+   "fx": [
+    {
+     "at": 2.3,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 7
+    }
    ]
   },
   {
    "id": "s4",
-   "a": 12.92,
-   "tag": "LÍMITE",
-   "mood": "",
+   "a": 13.0,
+   "tag": "BENEFICIO",
+   "mood": "red",
    "comps": [
     {
+     "type": "vs",
+     "a": {
+      "label": "HACE UN AÑO",
+      "value": "$0,53",
+      "sub": "por acción",
+      "tone": "g"
+     },
+     "b": {
+      "label": "AHORA",
+      "value": "$0,37",
+      "sub": "por acción",
+      "tone": "r"
+     },
+     "y": 380,
+     "at": 0.2,
+     "size": 90
+    },
+    {
      "type": "icon",
-     "name": "lock",
-     "size": 380,
-     "y": 340,
-     "at": 0.1,
-     "enter": "slam",
-     "anim": "bob"
-    },
-    {
-     "type": "stamp",
-     "text": "LÍMITE",
-     "tone": "gold",
-     "size": 140,
-     "y": 900,
-     "at": 0.6,
-     "rot": -3
-    },
-    {
-     "type": "stamp",
-     "text": "PRECIO MÁXIMO",
-     "tone": "white",
-     "size": 80,
-     "y": 1080,
-     "at": 1.6,
-     "rot": -3
+     "name": "down",
+     "size": 280,
+     "y": 1000,
+     "at": 2.6,
+     "enter": "slam"
     }
    ],
-   "fx": [],
+   "fx": [
+    {
+     "at": 2.6,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 8
+    }
+   ],
    "segs": [
     [
-     12.92,
-     16.42,
-     "La orden *límite* fija el precio máximo que aceptas pagar."
+     13.0,
+     18.4,
+     "El beneficio por acción, *37 céntimos* frente a *53* hace un año"
     ]
    ]
   },
   {
    "id": "s5",
-   "a": 16.52,
-   "tag": "QUIZÁ NO SE EJECUTA",
-   "mood": "red",
+   "a": 18.45,
+   "tag": "PERO OJO",
+   "mood": "green",
    "comps": [
     {
      "type": "icon",
-     "name": "clock",
-     "size": 340,
-     "y": 340,
+     "name": "shield",
+     "size": 420,
+     "y": 330,
      "at": 0.1,
-     "enter": "slam",
-     "anim": "bob"
+     "enter": "slam"
+    },
+    {
+     "type": "headline",
+     "text": "MANTIENE PREVISIONES",
+     "size": 120,
+     "y": 850,
+     "at": 0.9
     },
     {
      "type": "stamp",
-     "text": "QUIZÁ NUNCA",
-     "tone": "red",
-     "size": 110,
-     "y": 900,
-     "at": 0.7,
-     "rot": -3
-    },
-    {
-     "type": "stamp",
-     "text": "SE EJECUTE",
-     "tone": "red",
-     "size": 110,
-     "y": 1050,
-     "at": 1.4,
-     "rot": 2
-    }
-   ],
-   "fx": [],
-   "segs": [
-    [
-     16.52,
-     19.71,
-     "Controlas el precio, pero quizá #nunca se ejecute#."
-    ]
-   ]
-  },
-  {
-   "id": "s6",
-   "a": 19.81,
-   "tag": "STOP",
-   "mood": "red",
-   "comps": [
-    {
-     "type": "icon",
-     "name": "siren",
-     "size": 340,
-     "y": 340,
-     "at": 0.1,
-     "enter": "slam",
-     "anim": "bob"
-    },
-    {
-     "type": "stamp",
-     "text": "STOP",
-     "tone": "red",
-     "size": 160,
-     "y": 880,
-     "at": 0.6,
-     "rot": -3
-    },
-    {
-     "type": "stamp",
-     "text": "SE CONVIERTE EN MERCADO",
-     "tone": "white",
-     "size": 66,
-     "y": 1080,
-     "at": 1.8,
+     "text": "AÑO FISCAL 2027",
+     "tone": "gold",
+     "size": 100,
+     "y": 1120,
+     "at": 2.0,
      "rot": -3
     }
    ],
    "fx": [
     {
-     "at": 2.7,
+     "at": 0.1,
      "type": "flash",
      "color": "#34F5B0"
     }
    ],
    "segs": [
     [
-     19.81,
-     25.22,
-     "La orden *stop* se activa al llegar a un precio y entonces se convierte en orden de mercado."
+     18.5,
+     21.7,
+     "Pero *ojo*: Nike *mantiene* sus previsiones del año"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 21.72,
+   "tag": "ELLIOTT HILL · CEO",
+   "mood": "",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/nike.png",
+     "size": 300,
+     "y": 300,
+     "at": 0.1,
+     "enter": "pop",
+     "bg": "#111111"
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "size": 300,
+     "x": 820,
+     "y": 330,
+     "at": 0.6,
+     "enter": "spin"
+    },
+    {
+     "type": "card",
+     "text": "\"VA A LLEVAR TIEMPO\"",
+     "y": 760,
+     "at": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "CEO: ELLIOTT HILL",
+     "tone": "white",
+     "size": 96,
+     "y": 1100,
+     "at": 2.8,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     21.75,
+     27.4,
+     "Su consejero delegado, *Elliott Hill*, admite que el progreso *tardará* en notarse"
     ]
    ]
   },
   {
    "id": "s7",
-   "a": 25.32,
-   "tag": "PEOR QUE EL STOP",
+   "a": 27.42,
+   "tag": "VIERNES 18 DIC",
    "mood": "red",
    "comps": [
     {
-     "type": "candles",
-     "trend": "crash",
-     "style": "candles",
-     "title": "",
-     "y": 340,
-     "h": 520,
-     "w": 900,
-     "at": 0.2,
-     "dur": 2.4
+     "type": "icon",
+     "name": "down",
+     "size": 420,
+     "y": 330,
+     "at": 0.1,
+     "enter": "slam"
     },
     {
-     "type": "vs",
-     "a": {
-      "label": "TU STOP",
-      "value": "PRECIO A",
-      "tone": "g"
-     },
-     "b": {
-      "label": "EJECUCIÓN",
-      "value": "PEOR",
-      "tone": "r"
-     },
+     "type": "logo",
+     "src": "img/logos/nike.png",
+     "size": 260,
+     "x": 820,
+     "y": 380,
+     "at": 0.4,
+     "enter": "pop",
+     "bg": "#111111"
+    },
+    {
+     "type": "stamp",
+     "text": "CAEN LAS ACCIONES",
+     "tone": "red",
+     "size": 104,
      "y": 900,
-     "at": 0.8
+     "at": 0.9,
+     "rot": -4
     }
    ],
    "fx": [
     {
-     "at": 0.3,
-     "type": "crash",
-     "dur": 1.6,
-     "text": "GAP"
+     "at": 0.9,
+     "type": "glitch",
+     "dur": 0.5
     }
    ],
    "segs": [
     [
-     25.32,
-     29.63,
-     "En un movimiento brusco puede ejecutarse #bastante peor# que tu precio stop."
+     27.45,
+     29.6,
+     "Y el *viernes*, las acciones #cayeron#"
     ]
    ]
   },
   {
    "id": "s8",
-   "a": 29.73,
-   "tag": "¿COMPRA O PRECIO?",
-   "mood": "",
+   "a": 29.65,
+   "tag": "¿QUÉ OPINAS?",
+   "mood": "gold",
    "comps": [
     {
      "type": "icon",
-     "name": "scales",
-     "size": 340,
-     "y": 340,
+     "name": "question",
+     "size": 460,
+     "y": 330,
      "at": 0.1,
      "enter": "slam",
-     "anim": "bob"
+     "anim": "wiggle"
     },
     {
      "type": "stamp",
-     "text": "¿COMPRA O PRECIO?",
+     "text": "¿CHINA O LA VUELTA?",
      "tone": "gold",
-     "size": 92,
-     "y": 930,
-     "at": 0.8,
+     "size": 96,
+     "y": 960,
+     "at": 1.3,
      "rot": -3
     },
     {
-     "type": "icon",
-     "name": "question",
-     "size": 200,
-     "y": 1080,
-     "at": 1.8,
-     "enter": "slam",
-     "anim": "bob",
-     "x": 830
+     "type": "stamp",
+     "text": "CUÉNTAMELO",
+     "tone": "white",
+     "size": 90,
+     "y": 1160,
+     "at": 3.3,
+     "rot": 2
     }
    ],
-   "fx": [],
    "segs": [
     [
-     29.73,
-     32.87,
-     "¿Prefieres asegurar la compra o asegurar el precio?"
+     29.68,
+     34.9,
+     "¿Es un problema de *China*, o la vuelta de Nike *no llega nunca*? Cuéntamelo en comentarios"
     ]
    ]
   },
   {
    "id": "s9",
-   "a": 32.97,
+   "a": 34.92,
    "tag": "4LPHA MARKETS",
    "tagTone": "g",
    "comps": [
     {
-     "type": "coin",
-     "sym": "btc",
+     "type": "icon",
+     "name": "bolt",
      "size": 320,
      "y": 340,
      "at": 0.1,
-     "mode": "float",
-     "enter": "pop"
+     "enter": "pop",
+     "anim": "pulse"
     },
     {
      "type": "follow",
@@ -385,29 +417,35 @@
      "at": 1.2
     },
     {
-     "type": "icon",
-     "name": "bolt",
-     "size": 200,
-     "y": 420,
-     "at": 3.6,
-     "enter": "slam",
-     "anim": "bob",
-     "x": 850
-    }
-   ],
-   "fx": [
+     "type": "ticker",
+     "text": "@4LPHAMARKETS",
+     "tone": "g",
+     "y": 1300,
+     "at": 2.4
+    },
     {
-     "at": 3.0,
-     "type": "flash",
-     "color": "#34F5B0"
+     "type": "stamp",
+     "text": "SÍGUEME",
+     "tone": "gold",
+     "size": 100,
+     "y": 1100,
+     "at": 3.6,
+     "rot": -3
     }
    ],
    "segs": [
     [
-     32.97,
-     38.24,
+     34.95,
+     40.4,
      "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
     ]
+   ],
+   "fx": [
+    {
+     "at": 2.0,
+     "type": "flash",
+     "color": "#34F5B0"
+    }
    ]
   }
  ]
