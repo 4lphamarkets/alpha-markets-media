@@ -1,0 +1,431 @@
+{
+ "audio": "tmp/voz_w2_1912.mp3",
+ "tag": "BITCOIN REBOTA",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "BTC 47.000$",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "rain",
+     "sym": "btc",
+     "n": 26,
+     "at": 0.3,
+     "spread": 3,
+     "dir": "up"
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 430,
+     "y": 300,
+     "at": 0.05,
+     "enter": "zoom",
+     "mode": "spin"
+    },
+    {
+     "type": "odo",
+     "value": "47.000",
+     "prefix": "$",
+     "size": 190,
+     "y": 820,
+     "at": 0.5,
+     "color": "#34F5B0",
+     "label": "BITCOIN · +5,9% EN 24 H",
+     "dur": 2.2
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 240,
+     "x": 820,
+     "y": 330,
+     "at": 3.3,
+     "enter": "slam",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "MIEDO: 8/100",
+     "tone": "red",
+     "size": 120,
+     "y": 1120,
+     "at": 5.6,
+     "rot": -4
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "pump",
+     "dur": 1.2
+    },
+    {
+     "at": 5.7,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 8
+    }
+   ],
+   "segs": [
+    [
+     0.32,
+     7.05,
+     "*Bitcoin* rebota casi un *6%* hasta los *47.000 dólares*... ¡y el #miedo# sigue en *8 sobre 100*!"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 7.1,
+   "tag": "ETH +9%",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "coin",
+     "sym": "eth",
+     "size": 400,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "mode": "spin"
+    },
+    {
+     "type": "rain",
+     "sym": "eth",
+     "n": 18,
+     "at": 2.5,
+     "spread": 3,
+     "dir": "up"
+    },
+    {
+     "type": "odo",
+     "value": "1.566",
+     "prefix": "$",
+     "size": 190,
+     "y": 780,
+     "at": 0.4,
+     "color": "#34F5B0",
+     "label": "ETHEREUM · +9,7% EN 24 H",
+     "dur": 2.0
+    },
+    {
+     "type": "stamp",
+     "text": "SOLANA +9%",
+     "tone": "gold",
+     "size": 110,
+     "y": 1040,
+     "at": 5.0,
+     "rot": 3
+    },
+    {
+     "type": "coin",
+     "sym": "sol",
+     "size": 220,
+     "x": 820,
+     "y": 340,
+     "at": 5.1,
+     "enter": "pop",
+     "mode": "float"
+    },
+    {
+     "type": "stamp",
+     "text": "+9,7% EN 24 H",
+     "tone": "green",
+     "size": 90,
+     "y": 1270,
+     "at": 3.6,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.4,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 5.1,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    },
+    {
+     "at": 3.6,
+     "type": "shake",
+     "dur": 0.4,
+     "amp": 7
+    }
+   ],
+   "segs": [
+    [
+     7.12,
+     14.6,
+     "*Ethereum* se dispara casi un *10%*, hasta unos *1.566 dólares*, y *Solana* sube cerca de un *10*."
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 14.65,
+   "tag": "MERCADO",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "pump",
+     "style": "candles",
+     "title": "MERCADO CRIPTO · 24 H",
+     "dur": 3.2,
+     "y": 330,
+     "h": 520,
+     "nopr": true
+    },
+    {
+     "type": "odo",
+     "value": "1,74",
+     "suffix": " BILLONES $",
+     "size": 140,
+     "y": 960,
+     "at": 1.4,
+     "color": "#fff",
+     "label": "CAPITALIZACIÓN TOTAL",
+     "dur": 1.8
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.8,
+     "type": "pump",
+     "dur": 1.0
+    }
+   ],
+   "segs": [
+    [
+     14.68,
+     19.6,
+     "La *capitalización total* del mercado vuelve a *1,74 billones* de dólares."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 19.65,
+   "tag": "MIEDO EXTREMO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "gauge",
+     "from": 45,
+     "to": 8,
+     "label": "MIEDO Y CODICIA · COINMARKETCAP",
+     "y": 330,
+     "at": 0.5,
+     "dur": 2.4
+    },
+    {
+     "type": "stamp",
+     "text": "MIEDO EXTREMO",
+     "tone": "red",
+     "size": 120,
+     "y": 1050,
+     "at": 3.3,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 220,
+     "x": 850,
+     "y": 360,
+     "at": 0.9,
+     "enter": "pop",
+     "anim": "pulse"
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#FF3B48",
+     "a": 0.25
+    },
+    {
+     "at": 3.4,
+     "type": "shake",
+     "dur": 0.5,
+     "amp": 9
+    }
+   ],
+   "segs": [
+    [
+     19.68,
+     25.5,
+     "Pero ojo: el índice de *miedo y codicia* de CoinMarketCap marca *8*, #miedo extremo#."
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 25.55,
+   "tag": "REBOTE ≠ TENDENCIA",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "eye",
+     "size": 380,
+     "y": 310,
+     "at": 0.1,
+     "enter": "zoom",
+     "anim": "bob"
+    },
+    {
+     "type": "headline",
+     "text": "NADIE SE FÍA",
+     "size": 130,
+     "y": 800,
+     "at": 0.9
+    },
+    {
+     "type": "stamp",
+     "text": "REBOTE ≠ TENDENCIA",
+     "tone": "gold",
+     "size": 96,
+     "y": 1080,
+     "at": 3.8,
+     "rot": -3
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.9,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ],
+   "segs": [
+    [
+     25.58,
+     31.35,
+     "Es decir, el mercado *sube* mientras casi nadie *se fía*. Un *rebote* no es una *tendencia*."
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 31.4,
+   "tag": "TU TURNO",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 360,
+     "y": 310,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "¿COMPRAS EL MIEDO?",
+     "tone": "green",
+     "size": 84,
+     "y": 800,
+     "at": 0.9,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "¿O ESPERAS?",
+     "tone": "red",
+     "size": 110,
+     "y": 990,
+     "at": 2.2,
+     "rot": 3
+    },
+    {
+     "type": "stamp",
+     "text": "COMENTA",
+     "tone": "gold",
+     "size": 90,
+     "y": 1240,
+     "at": 3.6,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     31.42,
+     36.85,
+     "¿Tú qué haces: *compras el miedo* o *esperas* confirmación? Cuéntamelo en los *comentarios*."
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "a": 36.9,
+   "tag": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.5,
+     "tapAt": 2.4
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 2.0,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 3.6,
+     "rot": 2
+    }
+   ],
+   "fx": [
+    {
+     "at": 3.0,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "segs": [
+    [
+     36.92,
+     42.2,
+     "*Sígueme* para no perderte nada de los *mercados financieros*, esto es... *Alfa Markets*!!"
+    ]
+   ]
+  }
+ ]
+}
