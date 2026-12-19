@@ -1,0 +1,8 @@
+{"slug":"2026_12_19_anthropic_cierra_record_2_billones_nasdaq100","logo":"anthropic",
+"fecha":"19 DIC 2026","fecha_num":"19-12-2026","pill":"RÉCORD · 18 DIC","kicker":"ANTHROPIC · NASDAQ-100","t1":"ANTHROPIC","t2":"2","t3":"BILLONES $","pie1":"CIERRE RÉCORD 155,07 $ · ENTRA EL LUNES AL NASDAQ-100",
+"q":["¿COMPRA","FORZADA O","CONFIANZA?"],"sub2":"Sube un 12,8 % en un día antes de entrar al Nasdaq-100 el lunes 21 de diciembre.","fuentes":"STOCKANALYSIS · BENZINGA · JPMORGAN",
+"cifra":"+12,8","cifra_txt":"% EN UN DÍA","cifra_sub":"CIERRE RÉCORD: 155,07 $<br>SEXTA SUBIDA SEGUIDA","pie3":"ANTHROPIC · ANT · VIERNES 18 DIC 2026",
+"alerta0":"ANTHROPIC","alerta1":"155 $","alerta2":"RÉCORD","alerta_txt1":"VALE MÁS DE 2 BILLONES","alerta_txt2":"ENTRA EL LUNES AL NASDAQ-100","alerta_sub":"JPMorgan: ~12.700 M$ de compra de fondos","pie4":"ANTHROPIC · VIERNES 18 DIC",
+"diag_top":"ANTHROPIC · 18 DIC","diag1":"¿COMPRA","diag2":"FORZADA?","pie5":"NASDAQ-100 · LUNES 21 DIC",
+"exp_no":"EXP. Nº 18-12-26","expediente":[["EXPEDIENTE","ANTHROPIC"],["CIERRE","155,07 $"],["EN UN DÍA","+12,8 %"],["VALOR","2,07 BILLONES $"],["OPV","83 $"],["COMPRA FONDOS","~12.700 M$ (JPM)"],["ENTRADA","LUN 21 DIC"]],"sello":"+12,8 %","marker1":"¿Compra","marker2":"forzada?",
+"prompt":"ANT@NASDAQ:~$","cmd":"cierre --viernes","term1":"ANTHROPIC","term2":"RÉCORD","terminal":[["VIE 18","CIERRE ...... 155,07 $"],["DÍA","+12,8 % ....... SUBE"],["VALOR","2,07 BILL. $ ..."],["LUN 21","NASDAQ-100 ENTRA_"]],"fin1":"¿COMPRA","fin2":"FORZADA?"}

@@ -1,0 +1,416 @@
+{
+ "audio": "tmp/voz_ant_1912.mp3",
+ "tag": "ANTHROPIC · NASDAQ-100",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "ANTHROPIC · ANT",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "logo",
+     "src": "img/logos/anthropic.png",
+     "size": 300,
+     "y": 280,
+     "at": 0.05,
+     "enter": "zoom"
+    },
+    {
+     "type": "odo",
+     "value": "155,07",
+     "prefix": "$",
+     "size": 230,
+     "y": 700,
+     "at": 0.3,
+     "color": "#34F5B0",
+     "label": "CIERRE RÉCORD · VIERNES 18 DIC",
+     "dur": 1.8
+    },
+    {
+     "type": "stamp",
+     "text": "+2 BILLONES $",
+     "tone": "gold",
+     "size": 120,
+     "y": 1050,
+     "at": 3.6,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "rocket",
+     "size": 230,
+     "x": 830,
+     "y": 420,
+     "at": 1.9,
+     "enter": "slam",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     0.1,
+     5.95,
+     "*Anthropic* cierra en ^récord^ a *155 dólares* y supera los *dos billones* de valor."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.25
+    },
+    {
+     "at": 0.25,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 4.5,
+     "type": "pump",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 6.0,
+   "tag": "ANTHROPIC · SUBIDA",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "12,8",
+     "prefix": "+",
+     "suffix": " %",
+     "size": 230,
+     "y": 330,
+     "at": 0.1,
+     "color": "#34F5B0",
+     "label": "EN UNA SOLA SESIÓN",
+     "dur": 1.4
+    },
+    {
+     "type": "candles",
+     "trend": "pump",
+     "style": "candles",
+     "title": "ANTHROPIC · ANT · 6 SUBIDAS SEGUIDAS",
+     "dur": 3.4,
+     "y": 640,
+     "h": 480,
+     "nopr": true
+    },
+    {
+     "type": "stamp",
+     "text": "6 DÍAS AL ALZA",
+     "tone": "green",
+     "size": 80,
+     "y": 1180,
+     "at": 3.3,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     6.0,
+     10.62,
+     "Subió un *12,8 %* en un solo día, su *sexta subida seguida*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 1.2,
+     "type": "pump",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 10.64,
+   "tag": "NASDAQ-100",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 230,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "headline",
+     "text": "NASDAQ-100",
+     "size": 150,
+     "y": 700,
+     "at": 0.8
+    },
+    {
+     "type": "stamp",
+     "text": "ENTRA EL LUNES 21 DIC",
+     "tone": "gold",
+     "size": 84,
+     "y": 1000,
+     "at": 2.4,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     10.64,
+     13.5,
+     "¿El motivo? El lunes entra en el *Nasdaq-100*,"
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "id": "s4",
+   "a": 13.55,
+   "tag": "NASDAQ-100 · FONDOS",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 230,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop"
+    },
+    {
+     "type": "odo",
+     "value": "12.700",
+     "prefix": "$",
+     "suffix": " M",
+     "size": 200,
+     "y": 660,
+     "at": 0.4,
+     "color": "#FFC93C",
+     "label": "COMPRA ESTIMADA POR JPMORGAN",
+     "dur": 2.2
+    },
+    {
+     "type": "rain",
+     "sym": "usd",
+     "n": 16,
+     "at": 0.5,
+     "spread": 3,
+     "floor": 1250
+    },
+    {
+     "type": "stamp",
+     "text": "AL CIERRE DEL VIERNES",
+     "tone": "gold",
+     "size": 76,
+     "y": 1180,
+     "at": 3.8,
+     "rot": 2
+    },
+    {
+     "type": "stamp",
+     "text": "FONDOS COMPRAN",
+     "tone": "green",
+     "size": 84,
+     "y": 960,
+     "at": 1.8,
+     "rot": 2
+    },
+    {
+     "type": "icon",
+     "name": "magnet",
+     "size": 220,
+     "x": 850,
+     "y": 330,
+     "at": 2.9,
+     "enter": "pop",
+     "anim": "wiggle"
+    }
+   ],
+   "segs": [
+    [
+     13.56,
+     19.85,
+     "y *JPMorgan* calcula que los fondos debían comprar unos *12.700 millones* de dólares al cierre del viernes."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 1.8,
+     "type": "zoom",
+     "dur": 0.4,
+     "amt": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 19.84,
+   "tag": "ANTHROPIC · SALIDA A BOLSA",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "vs",
+     "a": {
+      "label": "SALIDA A BOLSA",
+      "value": "$83",
+      "sub": "precio de la OPV",
+      "tone": "y"
+     },
+     "b": {
+      "label": "CIERRE VIERNES",
+      "value": "$155",
+      "sub": "récord",
+      "tone": "g"
+     },
+     "y": 340,
+     "at": 0.2
+    },
+    {
+     "type": "odo",
+     "value": "87",
+     "prefix": "+",
+     "suffix": " %",
+     "size": 230,
+     "y": 700,
+     "at": 2.4,
+     "color": "#34F5B0",
+     "label": "DESDE EL PRECIO DE SALIDA",
+     "dur": 1.6
+    }
+   ],
+   "segs": [
+    [
+     19.84,
+     24.85,
+     "Salió a bolsa a *83 dólares*: hoy vale un *87 %* más."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 4.0,
+     "type": "pump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 24.9,
+   "tag": "ANTHROPIC · DEBATE",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 240,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "¿COMPRA FORZADA?",
+     "tone": "red",
+     "size": 100,
+     "y": 700,
+     "at": 0.4,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "¿O CONFIANZA REAL?",
+     "tone": "gold",
+     "size": 100,
+     "y": 950,
+     "at": 1.6,
+     "rot": 2
+    },
+    {
+     "type": "stamp",
+     "text": "COMENTA",
+     "tone": "green",
+     "size": 70,
+     "y": 1230,
+     "at": 3.0,
+     "rot": -2
+    }
+   ],
+   "segs": [
+    [
+     24.88,
+     28.7,
+     "¿Compra *forzada* o *confianza* real? Cuéntamelo en *comentarios*."
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "id": "s7",
+   "a": 28.75,
+   "tag": "4LPHA MARKETS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.5,
+     "tapAt": 2.4
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 2.0,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 3.6,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     28.72,
+     33.8,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 3.0,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}
