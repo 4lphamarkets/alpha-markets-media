@@ -1,0 +1,23 @@
+{
+ "fecha": "2026-12-19",
+ "modo": "cripto+bolsa (sábado)",
+ "huecos": {
+  "07:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W1 (pub 09:00 IG Reel + YT Short, Metricool 475532646): 'Anthropic cierra en récord sobre 2 billones antes del Nasdaq-100' (acciones/IA, reparto 75/25: W1 acciones). Hechos: cierre vie 18-12 155,07$ +12,8% sexta subida seguida, valor ~2,07 billones $, +87% sobre OPV 83$ (StockAnalysis 18-12, Benzinga 18-12, Unbiased Headlines/Clash Report 18-12); JPMorgan ~12.700 M$ de compra de fondos al cierre del viernes (StockAnalysis, Clash Report; atribuido como estimación); entrada Nasdaq-100 antes de apertura lun 21-12 (Nasdaq vía StockAnalysis, TNW). Omitido: 18.700 M$ (BeInCrypto/CNBC, discrepa), capitalización 1,11 billones (Yahoo, discrepa), adelantar a Meta/TSMC/Broadcom (una fuente). Audio 33,7 s, 248 créditos (~13.640 restantes); vídeo 34,9 s. Portada subida nº1 (logo Anthropic sobre verde; E de ayer usó nº2). Portada 3 con cifra cortada (solo en carpeta). Carpeta Escritorio 2026_12_19_anthropic_cierra_record_2_billones_nasdaq100.",
+   "fuentes": [
+    "StockAnalysis",
+    "Benzinga",
+    "Clash Report",
+    "JPMorgan"
+   ]
+  }
+ },
+ "noticias": [
+  {
+   "titular": "Anthropic cierra en récord (155,07$, +12,8%, >2 billones) antes de entrar al Nasdaq-100",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ]
+}
