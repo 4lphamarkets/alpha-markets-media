@@ -27,3 +27,6 @@ Siguen siendo la cola de reserva en el Escritorio, pero **ya no están programad
 ## Pendiente de migración (19-12-2026)
 - HECHO 19-12: el vídeo de Satoshi Nakamoto (Reel + Short, 20:00) ya está programado en Buffer (ids 6b2689baf5ecdd771cc7f034 IG, 6b2689bb9083c9d1d6ac8f30 YT). Buffer descarga el vídeo desde cualquier URL pública con `upload_asset url`.
 - Análisis semanal (`RETENCION_Y_GANCHO.md` §7): sin Metricool se mide con `get_aggregated_post_metrics` de Buffer o a mano.
+
+## REGLA DE TOPE (19-12-2026, orden de Antonio): NUNCA MÁS DE 10 CONTENIDOS PROGRAMADOS
+Antes de CADA `create_post`: `list_posts` (organizationId, status `scheduled`, `draft` y `needs_approval`, first 50) y contar. Un vídeo necesita 2 huecos libres (Reel + Short). Si `pendientes + nuevos > 10`: NO programar; esperar o borrar nada ajeno; anotar en el registro y reintentar en el siguiente hueco (nunca borrar posts programados sin orden). Programar siempre con hora de publicación ≤ ~3 h. Si Buffer devuelve error de límite, anotarlo y avisar en el resumen. Si ya hay posts viejos de otros días acumulados, avisar con notificación.
