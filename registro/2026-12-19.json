@@ -20,6 +20,16 @@
     "TechFlow",
     "Finexus"
    ]
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W2 cripto (pub 12:00 IG Reel + YT Short, Metricool 475696199): 'Bitcoin rebota a 47.000$ y el miedo sigue en 8/100' (reparto 75/25: W1 acciones, W2 cripto). Hechos (19-12): BTC 47.003$ +5,87% 24h, ETH 1.566$ +9,75%, SOL +9,5%, cap. total 1,74 billones, Fear&Greed 8 (CoinMarketCap leído en navegador 11:05 Madrid); BTC +5,23% a 46.935$ y ETH +9,22% (TokenPost 19-12), BTC +5,05%, ETH +9,48%, cap 1,73T (CoinCodex 19-12 06:00 UTC), BTC máx 47.279$ (cryptonews 19-12 04:12 UTC). Omitido: liquidaciones (cifras discrepan 280M/493M), ballenas Binance (sin causalidad), mínimo 42.507 (una fuente). Audio 42,2 s (>40 s, aviso asumido; --max 45), 316 créditos (~13.325 restantes); vídeo 43,4 s. Portada subida nº1 (logo BTC sobre verde; distinta de W1). Carpeta Escritorio 2026_12_19_bitcoin_47000_rebote_miedo_extremo_8.",
+   "fuentes": [
+    "CoinMarketCap",
+    "TokenPost",
+    "CoinCodex",
+    "cryptonews"
+   ]
   }
  },
  "noticias": [
@@ -32,6 +42,11 @@
    "titular": "Wall Street cierra al alza el viernes; Micron cae 6,2%",
    "hora_pub": "10:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "Bitcoin rebota a 47.000$ (+5,9%) con miedo extremo (8/100)",
+   "hora_pub": "12:00",
+   "tipo": "video"
   }
  ]
 }
