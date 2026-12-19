@@ -1,5 +1,7 @@
 # RUTINA DIARIA v31 — ALPHA MARKETS (desde el 1-12-2026)
 
+> **v39 (19-12-2026, orden de Antonio): SE ELIMINAN TODAS LAS HISTORIAS DE INSTAGRAM. SOLO VÍDEOS.** No se publican historias de noticia, ni BTC 15 MIN, ni las historias de precios de las 21:30/21:31 (sáb/dom 22:00). **Solo cuentan los huecos de vídeo:** L-V a las 06:00 (A), 09:00 (B), 14:00 (C), 16:00 (D) y 19:00 (E) (los de historia de esas horas se ignoran; en 09:00, 16:00 y 19:00 se hace solo el vídeo); Sáb/Dom a las 07:00 (W1), 11:00 (W2) y 15:00 (W3). En cualquier otra hora, terminar sin hacer nada (a las 21:00 solo mantenimiento y resumen, sin historias). Total: **5 vídeos al día = 10 posts en Buffer (5 Reels + 5 Shorts)**; fin de semana 3 nuevos + 2 atemporales. Como se programa just-in-time, nunca se llega al tope de 10 posts a la vez. El resto del documento sobre historias queda sin efecto.
+
 > **v37 (19-12-2026, orden de Antonio): Metricool se da de baja; se publica con BUFFER. Leer `plantilla_alpha_markets/PUBLICAR_BUFFER.md` y aplicarlo donde este documento diga «Metricool».**
 
 
