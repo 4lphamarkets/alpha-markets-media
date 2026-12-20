@@ -28,6 +28,10 @@
   "10:29_atemporal": {
    "estado": "ok",
    "detalle": "Vídeo atemporal 91 'Qué es un smart contract' (orden de Antonio, subir ya). Metricool id 476794688, IG Reel + YT Short + TikTok, programado 10:36 Madrid; los tres PENDING sin error al crear; medio copiado a static.metricool.com. Portada _portada_SUBIR incrustada (portada_en_video.py). Carpeta en Escritorio PENDIENTES DE SUBIR/atemporal_91_smart_contract_que_es (borrar cuando salga). Primer vídeo publicado con Metricool tras la migración: verificar IG/YT/TikTok a las 11:00."
+  },
+  "10:45_limpieza_pendientes": {
+   "estado": "ok",
+   "detalle": "A petición de Antonio: cruzados los textos de los Reels IG publicados (20-nov a 20-dic, analytics Metricool) con la descripción de cada carpeta de PENDIENTES DE SUBIR. Publicados: atemporal_02_halving_bitcoin (18-12), atemporal_23_reserva_federal (9-12) -> carpetas BORRADAS del Escritorio. atemporal_62_vix (IG Reel 19-12 vía Buffer; el Short de YT no se subió) se CONSERVA hasta subir también el Short. atemporal_91 programado hoy 10:36: conservar hasta que salga. Quedan ~77 carpetas atemporales."
   }
  },
  "noticias": [
