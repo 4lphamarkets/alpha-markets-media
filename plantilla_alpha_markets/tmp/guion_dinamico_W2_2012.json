@@ -1,0 +1,375 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "S&P 500 · NAVIDAD",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "S&P 500 · 1941",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "headline",
+     "text": "S&P 500",
+     "size": 210,
+     "y": 330,
+     "at": 0.1
+    },
+    {
+     "type": "odo",
+     "value": "1941",
+     "size": 260,
+     "y": 640,
+     "at": 0.4,
+     "color": "#FFC93C",
+     "label": "LA ÚLTIMA VEZ QUE PASÓ",
+     "dur": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "4 MESES A LA BAJA",
+     "tone": "red",
+     "size": 100,
+     "y": 1050,
+     "at": 5.4,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     0.1,
+     8.6,
+     "El *S&P 500* busca evitar algo que no pasa desde *1941*: cerrar el año con *cuatro meses* seguidos a la ^baja^."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 3.6,
+     "type": "shake",
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 8.68,
+   "tag": "S&P 500 · MÁXIMO",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "-6",
+     "suffix": " %",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "color": "#FF4D5E",
+     "label": "BAJO SU RÉCORD DEL 6 DE OCTUBRE",
+     "dur": 1.6
+    },
+    {
+     "type": "candles",
+     "trend": "down",
+     "style": "candles",
+     "title": "S&P 500 · DESDE EL MÁXIMO",
+     "dur": 3.0,
+     "y": 700,
+     "h": 460,
+     "nopr": true
+    },
+    {
+     "type": "stamp",
+     "text": "MÁS DE UN 6 %",
+     "tone": "red",
+     "size": 84,
+     "y": 1230,
+     "at": 2.4,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     8.68,
+     12.7,
+     "Sigue más de un *6 %* por debajo de su ^récord^ del 6 de octubre."
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "id": "s3",
+   "a": 12.74,
+   "tag": "S&P 500 · REBOTE",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "3",
+     "prefix": "+",
+     "suffix": " %",
+     "size": 230,
+     "y": 300,
+     "at": 0.2,
+     "color": "#34F5B0",
+     "label": "JUEVES 17 DIC",
+     "dur": 1.4
+    },
+    {
+     "type": "odo",
+     "value": "1,5",
+     "prefix": "+",
+     "suffix": " %",
+     "size": 230,
+     "y": 720,
+     "at": 2.2,
+     "color": "#34F5B0",
+     "label": "VIERNES 18 DIC",
+     "dur": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "UNOS 7.300 PUNTOS",
+     "tone": "green",
+     "size": 84,
+     "y": 1130,
+     "at": 5.2,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 210,
+     "x": 840,
+     "y": 330,
+     "at": 0.6,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     12.74,
+     20.9,
+     "Pero llega con *fuerza*: subió más de un *3 %* el jueves y un *1,5 %* el viernes, hasta unos *7.300 puntos*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 1.459999999999999,
+     "type": "pump",
+     "dur": 1.0
+    },
+    {
+     "at": 3.6599999999999984,
+     "type": "pump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "a": 20.98,
+   "tag": "RALLY DE NAVIDAD",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "headline",
+     "text": "RALLY DE NAVIDAD",
+     "size": 120,
+     "y": 300,
+     "at": 0.1
+    },
+    {
+     "type": "stamp",
+     "text": "24 DIC → 5 ENE",
+     "tone": "gold",
+     "size": 100,
+     "y": 620,
+     "at": 1.6,
+     "rot": -3
+    },
+    {
+     "type": "odo",
+     "value": "1,2",
+     "prefix": "+",
+     "suffix": " %",
+     "size": 260,
+     "y": 900,
+     "at": 4.4,
+     "color": "#FFC93C",
+     "label": "MEDIA DESDE 1950",
+     "dur": 1.6
+    }
+   ],
+   "segs": [
+    [
+     20.98,
+     29.8,
+     "Ahora llega el *rally de Navidad*: del *24 de diciembre* al *5 de enero*, ha subido de media un *1,2 %* desde *1950*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 4.4,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 29.84,
+   "tag": "INFLACIÓN PCE",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "warning",
+     "size": 240,
+     "y": 300,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "MIÉRCOLES 23 DIC",
+     "tone": "gold",
+     "size": 96,
+     "y": 720,
+     "at": 0.5,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "INFLACIÓN PCE",
+     "tone": "red",
+     "size": 100,
+     "y": 980,
+     "at": 1.7,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     29.84,
+     33.0,
+     "Antes, el *miércoles*, sale la inflación *PCE*."
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "id": "s6",
+   "a": 33.02,
+   "tag": "S&P 500 · DEBATE",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 240,
+     "y": 300,
+     "at": 0.05,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "¿HABRÁ RALLY?",
+     "tone": "gold",
+     "size": 110,
+     "y": 720,
+     "at": 0.4,
+     "rot": -3
+    },
+    {
+     "type": "stamp",
+     "text": "COMENTA",
+     "tone": "green",
+     "size": 80,
+     "y": 1000,
+     "at": 1.8,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     33.02,
+     36.1,
+     "¿Habrá *rally* este año? Cuéntamelo en *comentarios*."
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "id": "s7",
+   "a": 36.14,
+   "tag": "4LPHA MARKETS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.4,
+     "tapAt": 2.2
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 0.9
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 1.8,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 3.0,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     36.14,
+     41.3,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 2.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}

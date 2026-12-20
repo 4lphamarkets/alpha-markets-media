@@ -1,0 +1,8 @@
+{"slug":"2026_12_20_sp500_cuatro_meses_baja_1941_rally_navidad","logo":"wallstreet_velas",
+"fecha":"20 DIC 2026","fecha_num":"20-12-2026","pill":"S&P 500 · 18 DIC","kicker":"S&P 500 · RALLY DE NAVIDAD","t1":"S&P 500","t2":"1941","t3":"LA ÚLTIMA VEZ","pie1":"BUSCA EVITAR 4 MESES SEGUIDOS A LA BAJA · RALLY DE NAVIDAD EL 24-DIC",
+"q":["¿HABRÁ","RALLY DE","NAVIDAD?"],"sub2":"El S&P 500 sube más de un 3 % el jueves y un 1,5 % el viernes, pero sigue más de un 6 % bajo su récord.","fuentes":"REUTERS · BUSINESS STANDARD",
+"cifra":"+1,2","cifra_txt":"% MEDIA EN NAVIDAD","cifra_sub":"24 DIC – 5 ENE<br>MEDIA DESDE 1950","pie3":"S&P 500 · VIERNES 18 DIC 2026",
+"alerta0":"S&P 500","alerta1":"4º MES","alerta2":"A LA BAJA","alerta_txt1":"NO PASA DESDE 1941","alerta_txt2":"MÁS DE UN 6 % BAJO SU RÉCORD","alerta_sub":"Inflación PCE el miércoles 23 de diciembre","pie4":"S&P 500 · 20 DIC",
+"diag_top":"S&P 500 · 18 DIC","diag1":"¿HABRÁ","diag2":"RALLY?","pie5":"RALLY DE NAVIDAD · 24 DIC – 5 ENE",
+"exp_no":"EXP. Nº 20-12-26","expediente":[["EXPEDIENTE","S&P 500"],["CIERRE VIE 18","~7.300 PTS"],["JUEVES","+3 %"],["VIERNES","+1,5 %"],["BAJO RÉCORD","MÁS DE 6 %"],["RACHA","4 MESES A LA BAJA"],["PCE","MIÉ 23 DIC"]],"sello":"1941","marker1":"¿Habrá","marker2":"rally?",
+"prompt":"SPX@NYSE:~$","cmd":"semana --navidad","term1":"S&P 500","term2":"1941","terminal":[["JUE 17","+3 % ........ SUBE"],["VIE 18","+1,5 % ...... SUBE"],["MIE 23","INFLACION PCE ..."],["JUE 24","RALLY NAVIDAD_"]],"fin1":"¿HABRÁ","fin2":"RALLY?"}
