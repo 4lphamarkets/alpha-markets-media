@@ -32,6 +32,10 @@
   "10:45_limpieza_pendientes": {
    "estado": "ok",
    "detalle": "A petición de Antonio: cruzados los textos de los Reels IG publicados (20-nov a 20-dic, analytics Metricool) con la descripción de cada carpeta de PENDIENTES DE SUBIR. Publicados: atemporal_02_halving_bitcoin (18-12), atemporal_23_reserva_federal (9-12) -> carpetas BORRADAS del Escritorio. atemporal_62_vix (IG Reel 19-12 vía Buffer; el Short de YT no se subió) se CONSERVA hasta subir también el Short. atemporal_91 programado hoy 10:36: conservar hasta que salga. Quedan ~77 carpetas atemporales."
+  },
+  "10:50_atemporales_publicados": {
+   "estado": "ok",
+   "detalle": "10:36 atemporal_91 smart contract PUBLISHED en IG (reel DhKmJARpDkZ), TikTok (7721317760063786243) y YouTube (shorts/GiU9up-BPrM): primera publicación Metricool con las 3 redes verificada OK. 10:43 atemporal_62 VIX: Short de YouTube PUBLISHED (shorts/ikbYFdPJSHo, Metricool 476799186; el Reel de IG ya salió el 19-12 por Buffer). Carpetas atemporal_62 y atemporal_91 BORRADAS de PENDIENTES DE SUBIR a petición de Antonio. primera publicación Metricool verificada: OK (IG, YouTube y TikTok)."
   }
  },
  "noticias": [
