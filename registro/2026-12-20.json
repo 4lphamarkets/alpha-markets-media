@@ -94,6 +94,10 @@
   "18:00_verificacion": {
    "estado": "ok",
    "detalle": "18:05 Madrid: Metricool OK (marca 8199629). Posts 10:36, 10:43, 12:00 y historia 14:00 PUBLISHED; historia 3 (18:00) PUBLISHING (hora recien pasada); W3 18:30 PENDING x3 sin error. ElevenLabs quedan 7.024 (>=700), sin aviso. Sin hueco a las 18:00 (fin de semana). Sin notificación."
+  },
+  "19:00_verificacion": {
+   "estado": "ok",
+   "detalle": "19:05 Madrid: Metricool OK. Todos los posts de hoy PUBLISHED (10:36, 10:43, 12:00, historias 14:00 y 18:00, W3 18:30 IG/TikTok/YT), 0 errores. ElevenLabs quedan 7.024 (>=700), sin aviso. Sin hueco a las 19:00 (fin de semana). Sin notificación."
   }
  },
  "noticias": [
