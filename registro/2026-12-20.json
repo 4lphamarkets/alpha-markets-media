@@ -1,0 +1,29 @@
+{
+ "fecha": "2026-12-20",
+ "modo": "cripto+bolsa (domingo; bolsa cerrada, tema de acciones/macro del lunes-semana)",
+ "huecos": {
+  "07:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W1 (Buffer, pub 09:00 Madrid): 'El miércoles sale la inflación que vigila la Fed (PCE)'. IG Reel id 6b27727fba690c34a1248c15, YT Short id 6b27727f8853afb10b1010ab, ambos scheduled sin error (verificado con list_posts). Reparto 75/25: W1 acciones/macro. Hechos: PCE nov sale mié 23-12 13:30 UTC=14:30 Madrid (forexfundamentals, jorgai calendario); PCE oct 3,8% anual (Fox Business 25-11, forexfundamentals); Fed subió 25 pb el 9-12 a 4-4,25% (CBS12, Cboe; Fox Business anticipaba 4-4,25), presidente Kevin Warsh (Fox Business, CBS12); jue 24-12 cierre 13:00 ET=19:00 Madrid y vie 25-12 cerrado (jorgai, calendario NYSE de la rutina). Omitido: PCE core 3,3% (una fuente), dots 2 subidas en 2027 (solo Cboe). Audio 35,3 s, 538 créditos (cuenta ElevenLabs payg: ~8.100 restantes de 10.000); vídeo 36,5 s. Portada subida nº1 (logo FED sobre verde). Portada 3 con cifra cortada (solo en carpeta). Carpeta Escritorio 2026_12_20_pce_miercoles_fed_inflacion_3_8.",
+   "fuentes": [
+    "Fox Business",
+    "CBS12",
+    "Cboe",
+    "forexfundamentals",
+    "jorgai"
+   ]
+  },
+  "07:00_verificacion": {
+   "estado": "ok",
+   "detalle": "07:04 Madrid: 0 posts en error, 0 pendientes. W3 Nike IG sent 18:31 del 19-12, Satoshi IG/YT sent. Sin notificación. Nota: plan gratuito Buffer limita YouTube a 1 post programado al día; hoy YT W1 programado OK, W2/W3 YouTube pueden fallar."
+  }
+ },
+ "noticias": [
+  {
+   "titular": "PCE del miércoles y Fed (inflación 3,8%, tipos 4-4,25%)",
+   "hora_pub": "09:00",
+   "tipo": "video"
+  }
+ ],
+ "avisos": []
+}
