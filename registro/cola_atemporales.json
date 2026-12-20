@@ -1,0 +1,176 @@
+{
+ "descripcion": "Cola de atemporales (v47, 20-12-2026). Programados lun 21 a dom 27 dic. Tras ver PUBLISHED en las 3 redes: borrar carpeta de PENDIENTES DE SUBIR y poner carpeta_borrada=true. Para rellenar: elegir carpetas atemporal_* NO listadas aquí.",
+ "atemporales": [
+  {
+   "slug": "atemporal_21_que_es_el_sp500",
+   "metricool_id": 477608087,
+   "fecha": "2026-12-21",
+   "hora": "10:00",
+   "portada": "3",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_06_como_funciona_blockchain",
+   "metricool_id": 477608108,
+   "fecha": "2026-12-21",
+   "hora": "15:00",
+   "portada": "4",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_38_warren_buffett_estrategia",
+   "metricool_id": 477608136,
+   "fecha": "2026-12-21",
+   "hora": "21:00",
+   "portada": "5",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_05_bitcoin_vs_oro",
+   "metricool_id": 477608503,
+   "fecha": "2026-12-22",
+   "hora": "10:00",
+   "portada": "6",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_32_interes_compuesto",
+   "metricool_id": 477608532,
+   "fecha": "2026-12-22",
+   "hora": "15:00",
+   "portada": "7",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_41_ftx_quiebra_exchange",
+   "metricool_id": 477608582,
+   "fecha": "2026-12-22",
+   "hora": "21:00",
+   "portada": "1",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_31_que_es_un_etf",
+   "metricool_id": 477608609,
+   "fecha": "2026-12-23",
+   "hora": "10:00",
+   "portada": "2",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_11_wallet_claves_publica_privada",
+   "metricool_id": 477608651,
+   "fecha": "2026-12-23",
+   "hora": "15:00",
+   "portada": "3",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_67_nvidia_de_gpu_a_ia",
+   "metricool_id": 477608686,
+   "fecha": "2026-12-23",
+   "hora": "21:00",
+   "portada": "SUBIR",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_08_ethereum_vs_bitcoin",
+   "metricool_id": 477615114,
+   "fecha": "2026-12-24",
+   "hora": "10:00",
+   "portada": "4",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_25_inflacion_ipc",
+   "metricool_id": 477615139,
+   "fecha": "2026-12-24",
+   "hora": "15:00",
+   "portada": "5",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_42_mt_gox_bitcoin_perdido",
+   "metricool_id": 477615174,
+   "fecha": "2026-12-24",
+   "hora": "21:00",
+   "portada": "6",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_37_siete_magnificas_sp500",
+   "metricool_id": 477615209,
+   "fecha": "2026-12-25",
+   "hora": "10:00",
+   "portada": "7",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_12_defi_finanzas_descentralizadas",
+   "metricool_id": 477615250,
+   "fecha": "2026-12-25",
+   "hora": "15:00",
+   "portada": "1",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_29_crisis_2008_lehman",
+   "metricool_id": 477615694,
+   "fecha": "2026-12-25",
+   "hora": "21:00",
+   "portada": "2",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_01_mayores_hackeos_cripto",
+   "metricool_id": 477615757,
+   "fecha": "2026-12-26",
+   "hora": "10:00",
+   "portada": "3",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_82_dca_vs_entrar_de_golpe",
+   "metricool_id": 477615810,
+   "fecha": "2026-12-26",
+   "hora": "21:00",
+   "portada": "SUBIR",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_07_timos_cripto",
+   "metricool_id": 477615839,
+   "fecha": "2026-12-27",
+   "hora": "10:00",
+   "portada": "4",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_40_venta_en_corto_gamestop",
+   "metricool_id": 477615873,
+   "fecha": "2026-12-27",
+   "hora": "21:00",
+   "portada": "5",
+   "estado": "programado",
+   "carpeta_borrada": false
+  }
+ ]
+}

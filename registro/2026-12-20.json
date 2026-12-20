@@ -106,6 +106,10 @@
   "21:00_verificacion": {
    "estado": "ok",
    "detalle": "21:04 Madrid: Metricool OK; todos los posts de hoy PUBLISHED (10:36, 10:43, 12:00, 14:00, 18:00, 18:30), 0 errores. ElevenLabs quedan 7.024 (>=700), sin aviso. Sin notificación."
+  },
+  "23:30_cambio_regimen_v47": {
+   "estado": "ok",
+   "detalle": "Orden de Antonio: pausa creación de vídeos; solo atemporales 10:00/15:00/21:00 L-V y 10:00/21:00 sáb-dom; solo historia Cripto hoy; borrar carpeta tras PUBLISHED; portadas sin repetir (rotación). Rutina (cron 10,15,21) y prompt actualizados. 19 atemporales programados en Metricool (ver registro/cola_atemporales.json), IG+YT+TikTok, medio ya copiado a static.metricool.com. Portadas incrustadas en el primer fotograma."
   }
  },
  "noticias": [
