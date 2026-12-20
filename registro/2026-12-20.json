@@ -77,6 +77,19 @@
   "15:00_verificacion": {
    "estado": "ok",
    "detalle": "15:03 Madrid: Metricool OK; 10:36, 10:43, 12:00 (W2) y historia 14:00 PUBLISHED, 0 errores. ElevenLabs quedaban 7.539 antes de W3 (>=700), sin aviso. Sin notificación."
+  },
+  "17:00": {
+   "estado": "ok",
+   "detalle": "Historia 3 (STORY IG, estilo gigante, sin texto), Metricool id 477168424, pub 18:00 Madrid, PENDING sin error, medio en static.metricool.com. 'SpaceX Starship Flight 16: doble catch esta noche 22:00 Madrid (21:00 UTC), 24 satélites Starlink V3'. Sin cifras de precio.",
+   "fuentes": [
+    "Spaceflight Now",
+    "Forbes",
+    "Investing.com"
+   ]
+  },
+  "17:00_verificacion": {
+   "estado": "ok",
+   "detalle": "17:06 Madrid: Metricool OK; posts 10:36, 10:43, 12:00 y historia 14:00 PUBLISHED; W3 18:30 (IG/TikTok/YT) PENDING sin error. ElevenLabs quedan 7.024 (>=700), sin aviso. Sin notificación."
   }
  },
  "noticias": [
@@ -104,6 +117,11 @@
    "titular": "ETF de bitcoin: -902 M$ en 5 días (IBIT, Fidelity)",
    "hora_pub": "18:30",
    "tipo": "video"
+  },
+  {
+   "titular": "SpaceX Starship Flight 16: doble catch 22:00 Madrid",
+   "hora_pub": "18:00",
+   "tipo": "historia"
   }
  ],
  "avisos": [
