@@ -1,5 +1,6 @@
 # RUTINA DIARIA v31 — ALPHA MARKETS (desde el 1-12-2026)
 
+> **v44 (20-12-2026, orden de Antonio): VOZ DE RESERVA = VOICEBOX («Hugo efusivo»).** Los créditos de ElevenLabs se gastan hasta el final (el límite de 4.000 queda anulado; usar ElevenLabs mientras queden ≥ 700). Cuando se acaben, los audios se generan en la app Voicebox del PC de Antonio con computer use. Procedimiento en `VOZ_VOICEBOX.md`.
 > **v43 (20-12-2026, orden de Antonio): TikTok conectado en Metricool. TODOS los vídeos se publican también en TikTok** (Reel IG + Short YT + TikTok, misma hora y mismo archivo). Las historias siguen solo en Instagram. Ver `PUBLICAR_METRICOOL.md`.
 > **v42 (20-12-2026, orden de Antonio): VUELVEN LAS HISTORIAS DE INSTAGRAM (10 al día L-V, como en la rutina de Metricool).** Esto ANULA v39 (solo vídeos). Se vuelve al mapa de huecos de las secciones 1 y 2 de este documento: **L-V = 5 vídeos (A-E) + 10 historias de noticia (incl. la gráfica BTC 15 MIN) + historias de precios 21:30/21:31; Sáb/Dom = 3 vídeos (W1-W3) + 3 historias + «Cripto hoy» a las 22:00** (el fin de semana se ejecuta en 07, 09, 11, 13, 15, 17 y 21). Publicación en **Metricool** (`PUBLICAR_METRICOOL.md`): vídeo = Reel IG + Short YT; historia = STORY de Instagram sin texto. Las horas de publicación son las de la tabla de cada sección. Los vídeos atemporales de la cola no se programan por ahora.
 
