@@ -20,6 +20,10 @@
   "09:00_verificacion": {
    "estado": "fallo",
    "detalle": "09:03 Madrid: YT Short W1 id 6b27727f8853afb10b1010ab en status error: 'The daily posting limit for this channel has been reached' (límite diario YouTube del plan gratis). IG Reel W1 sent OK. Notificado por push. Sin hueco de vídeo a las 09:00."
+  },
+  "10:00_verificacion": {
+   "estado": "ok",
+   "detalle": "10:05 Madrid: Metricool responde (marca 8199629 OK). getScheduledPosts hoy: 0 posts programados, 0 con error. Sin hueco a las 10:00 (fin de semana solo 07,09,11,13,15,17,21). Sin notificación."
   }
  },
  "noticias": [
