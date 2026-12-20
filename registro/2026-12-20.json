@@ -50,6 +50,20 @@
   "11:00_verificacion": {
    "estado": "ok",
    "detalle": "11:15 Madrid: Metricool responde (marca 8199629). Posts 10:36 (IG/YT/TikTok) y 10:43 (YT) PUBLISHED; W2 476826801 PENDING x3 sin error. aviso_elevenlabs: saldo ~7.540 >= 700, sin aviso."
+  },
+  "13:00": {
+   "estado": "ok",
+   "detalle": "Historia 2 (STORY IG, estilo noticia, sin texto), Metricool id 476919503, pub 14:00 Madrid, PENDING sin error, medio en static.metricool.com. 'Anthropic entra en el Nasdaq-100 el lunes 21-12': ANT +12,8% a 155,07$ el vie 18 (MLQ), Nasdaq Comp 24.888 +5,5% semana, S&P 500 7.301 +3,3% semana (MLQ y MetaTradingClub coinciden); entrada Nasdaq-100 efectiva 21-12 (Bloomberg, Newsquawk, MLQ).",
+   "fuentes": [
+    "Bloomberg",
+    "Newsquawk",
+    "MLQ",
+    "MetaTradingClub"
+   ]
+  },
+  "13:00_verificacion": {
+   "estado": "ok",
+   "detalle": "13:07 Madrid: Metricool OK; posts 10:36, 10:43 y 12:00 (W2, IG+TikTok+YT) PUBLISHED; historia 2 PENDING. ElevenLabs quedan 7.539 (>=700), sin aviso. Sin notificacion."
   }
  },
  "noticias": [
@@ -67,6 +81,11 @@
    "titular": "S&P 500: 4º mes a la baja (1941) y rally de Navidad",
    "hora_pub": "12:00",
    "tipo": "video"
+  },
+  {
+   "titular": "Anthropic entra en el Nasdaq-100 (21-12)",
+   "hora_pub": "14:00",
+   "tipo": "historia"
   }
  ],
  "avisos": [
