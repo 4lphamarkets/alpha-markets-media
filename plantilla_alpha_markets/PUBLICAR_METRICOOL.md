@@ -23,6 +23,11 @@ Orden de Antonio (20-12-2026): Buffer se abandona (límite diario de YouTube del
 3. Verificar con `getScheduledPosts` (fromDate/toDate del día) que aparecen programados, y anotar el `id` en el registro.
 4. `git rm` del temporal y push (la plantilla NO se borra nunca), cuando Metricool haya copiado el medio (comprobar que la entrada tiene el medio en `static.metricool.com`).
 
+## Historia de Instagram (v42: vuelven, 10 al día L-V)
+1. Subir el PNG al repo temporal (`tmp/AAAA-MM-DD_HHMM_hN.png`, `git pull --rebase`, push). URL raw como en los vídeos.
+2. `createScheduledPost` con `blogId "8199629"`, `date` = hora de publicación de la tabla (siempre futura; si ya pasó, ahora + 3 min), `info`: `providers: [{"network":"instagram"}]`, `text: ""` (sin texto), `media: [<URL del png>]`, `instagramData: {"type":"STORY"}`, `autoPublish: true`, `draft: false`, `publicationDate: {"dateTime":"...","timezone":"Europe/Madrid"}`.
+3. Verificar con `getScheduledPosts`; esperar a que Metricool copie el medio a `static.metricool.com` y entonces `git rm` del temporal + push.
+
 ## VERIFICACIÓN en CADA ejecución
 `getScheduledPosts` de hoy (y de las últimas horas): si hay un post con error, o uno cuya hora pasó hace >15 min y sigue PENDING / no PUBLISHED, → **PushNotification** (id, red, error) y anotarlo en el registro. Si todo va bien, silencio.
 - **Primera publicación con Metricool:** el primer hueco de vídeo tras la migración (20-12, W2 de las 11:00). Anotar en el registro «primera publicación Metricool verificada: OK/FALLO» al comprobarla en la ejecución siguiente (12:00). Si falla el Short de YouTube, avisar con notificación.
