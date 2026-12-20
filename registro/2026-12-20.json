@@ -36,6 +36,20 @@
   "10:50_atemporales_publicados": {
    "estado": "ok",
    "detalle": "10:36 atemporal_91 smart contract PUBLISHED en IG (reel DhKmJARpDkZ), TikTok (7721317760063786243) y YouTube (shorts/GiU9up-BPrM): primera publicación Metricool con las 3 redes verificada OK. 10:43 atemporal_62 VIX: Short de YouTube PUBLISHED (shorts/ikbYFdPJSHo, Metricool 476799186; el Reel de IG ya salió el 19-12 por Buffer). Carpetas atemporal_62 y atemporal_91 BORRADAS de PENDIENTES DE SUBIR a petición de Antonio. primera publicación Metricool verificada: OK (IG, YouTube y TikTok)."
+  },
+  "11:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W2 (Metricool id 476826801, pub 12:00 Madrid, IG Reel + YT Short + TikTok, los 3 PENDING sin error; medio copiado a static.metricool.com): 'El S&P 500 busca evitar algo que no pasa desde 1941 (4º mes seguido a la baja): ¿rally de Navidad?' (acciones; reparto 75/25: W1 acciones, W2 acciones, W3 cripto). Hechos: S&P 500 camino de 4º mes de caídas, no ocurre al cierre de año desde 1941 (Reuters vía Kitco 18-12, Business Standard vía News Minimalist 20-12); >6% bajo máximo 6-oct (Business Standard, Robert Trades 20-12); +3% jueves 17 y +1,5% viernes 18 (Business Standard, Reuters; cierre ~7.300: Robert Trades/StockAnalysis); rally de Navidad 24-dic a 5-ene media +1,2% desde 1950 (Stock Trader's Almanac vía Reuters/BS); PCE miércoles 23-dic. Omitido: 'S&P ~8% bajo máximo' (Reuters, discrepa), mínimo 6.893 y +5,9% en 3 sesiones (una fuente). Audio ElevenLabs 41,2 s, 572 créditos (~7.540 restantes); vídeo 42,6 s (>40, aviso asumido). Voz: ElevenLabs Jaime. Portada subida nº1 (logo velas Wall Street sobre verde; no hay logo oficial S&P 500). Portadas 3 y 4 con texto cortado (solo en carpeta). Carpeta Escritorio 2026_12_20_sp500_cuatro_meses_baja_1941_rally_navidad.",
+   "fuentes": [
+    "Reuters/Kitco",
+    "Business Standard",
+    "Robert Trades",
+    "Stock Trader's Almanac"
+   ]
+  },
+  "11:00_verificacion": {
+   "estado": "ok",
+   "detalle": "11:15 Madrid: Metricool responde (marca 8199629). Posts 10:36 (IG/YT/TikTok) y 10:43 (YT) PUBLISHED; W2 476826801 PENDING x3 sin error. aviso_elevenlabs: saldo ~7.540 >= 700, sin aviso."
   }
  },
  "noticias": [
@@ -47,6 +61,11 @@
   {
    "titular": "Atemporal 91: qué es un smart contract",
    "hora_pub": "10:36",
+   "tipo": "video"
+  },
+  {
+   "titular": "S&P 500: 4º mes a la baja (1941) y rally de Navidad",
+   "hora_pub": "12:00",
    "tipo": "video"
   }
  ],
