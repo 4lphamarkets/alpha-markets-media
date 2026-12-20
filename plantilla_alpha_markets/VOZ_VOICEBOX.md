@@ -19,5 +19,6 @@ Herramientas `mcp__remote-devices__computer_*` (cárgalas con ToolSearch «compu
 7. Comprobar con `ffprobe` que la duración es ≈ 28-38 s y escuchar/transcribir para asegurar que la pronunciación de cifras y siglas es correcta (Voicebox puede leer mal «PCE», «ETF», «BTC»: escribirlas como se pronuncian, p. ej. «pe-ce-e»). Si hay un fallo, regenerar en Voicebox con el texto corregido.
 
 ## Notas
+- **La ventana de Voicebox NO puede estar minimizada** (Windows no la dibuja y no se puede ver ni escribir en ella; `computer_open_application` no la restaura). Puede estar detrás de otras ventanas. Si `computer_app_screenshot` dice «minimized»: notificar a Antonio («restaura Voicebox, no la minimices») y hacer historia en vez de vídeo. El 20-12 se minimizó sola durante la prueba.
 - Este procedimiento se documentó el 20-12-2026 mirando la interfaz; **la exportación (paso 5) aún no se ha probado**: la primera vez, anotar aquí la ruta real y los pasos exactos que funcionaron.
 - Si la voz sale con una velocidad o tono muy distintos de ElevenLabs, ajustar el guion (frases más cortas), no el estilo del vídeo.
