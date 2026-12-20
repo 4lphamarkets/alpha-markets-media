@@ -8,10 +8,11 @@ Orden de Antonio (20-12-2026): Buffer se abandona (límite diario de YouTube del
 - Starter: publicación ilimitada (uso razonable). **Ya NO rige el tope de 10 posts programados** (era de Buffer). Se puede programar como antes, pero se mantiene la costumbre de programar solo el hueco actual (hora de publicación ≤ ~3 h).
 - `getScheduledPosts` exige `brandId`, `fromDate`, `toDate` (ISO con offset) y `timezone`.
 
-## Procedimiento (vídeo = 1 Reel IG + 1 Short YT, UNA sola llamada)
+## Procedimiento (vídeo = 1 Reel IG + 1 Short YT + 1 TikTok, UNA sola llamada; v43)
 1. Subir el MP4 (y la portada) al repo temporal con nombre único: `tmp/AAAA-MM-DD_HHMM_xxx.mp4`, `git pull --rebase`, push. URL: `https://raw.githubusercontent.com/4lphamarkets/alpha-markets-media/main/tmp/<archivo>` (los vídeos grandes tardan 30-60 s en dar 200).
 2. `createScheduledPost` con `blogId: "8199629"`, `date` ISO con offset de Madrid (+01:00 invierno / +02:00 verano), siempre en el futuro (si la hora ya pasó o faltan <3 min, ahora + 3 min) e `info` JSON:
-   - `providers: [{"network":"instagram"},{"network":"youtube"}]`
+   - `providers: [{"network":"instagram"},{"network":"youtube"},{"network":"tiktok"}]` (TikTok añadido el 20-12-2026, orden de Antonio: TODOS los vídeos también a TikTok)
+   - `tiktokData: {"title":<≤90, titular del vídeo>,"privacyOption":"PUBLIC_TO_EVERYONE","disableComment":false,"disableDuet":false,"disableStitch":false,"isAigc":true}` (el vídeo lleva voz sintética y gráficos generados: declarar `isAigc` true). Si TikTok rechaza la portada (`videoThumbnailUrl`), reintentar con `videoCoverMilliseconds: 0`.
    - `text`: descripción + hashtags
    - `media: [<URL del mp4>]`
    - `videoThumbnailUrl`: portada elegida (jpg/png). Si Metricool rechaza con VIDEO_THUMBNAIL_NOT_APPLICABLE, reintentar con `videoCoverMilliseconds: 0` y, si también falla, sin ninguno de los dos (el primer fotograma ya es la portada: usar `scripts/portada_en_video.py`).
@@ -19,7 +20,7 @@ Orden de Antonio (20-12-2026): Buffer se abandona (límite diario de YouTube del
    - `autoPublish: true`, `draft: false`
    - `instagramData: {"type":"REEL","showReelOnFeed":true}`
    - `youtubeData: {"title":<≤100>,"type":"short","privacy":"public","category":"NEWS_POLITICS" (o "EDUCATION"),"madeForKids":false,"tags":[...]}`
-   - Si una sola llamada con los dos providers diera problemas, hacer dos llamadas (una por red).
+   - Si una sola llamada con los tres providers diera problemas, hacer llamadas separadas (una por red) para que el fallo de una red no bloquee las otras. Las historias NO van a TikTok ni a YouTube: solo Instagram.
 3. Verificar con `getScheduledPosts` (fromDate/toDate del día) que aparecen programados, y anotar el `id` en el registro.
 4. `git rm` del temporal y push (la plantilla NO se borra nunca), cuando Metricool haya copiado el medio (comprobar que la entrada tiene el medio en `static.metricool.com`).
 
