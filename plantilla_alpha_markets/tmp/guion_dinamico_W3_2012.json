@@ -1,0 +1,409 @@
+{
+ "audio": "tmp/voz.mp3",
+ "tag": "ETF BITCOIN · SALIDAS",
+ "scenes": [
+  {
+   "id": "s1",
+   "a": 0,
+   "tag": "ETF BITCOIN · SALIDAS",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "headline",
+     "text": "ETF DE BITCOIN",
+     "size": 160,
+     "y": 330,
+     "at": 0.1
+    },
+    {
+     "type": "odo",
+     "value": "-902",
+     "suffix": " M$",
+     "size": 240,
+     "y": 620,
+     "at": 0.4,
+     "color": "#FF4D5E",
+     "label": "SALIDAS EN 5 DÍAS",
+     "dur": 1.6
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 260,
+     "y": 1000,
+     "at": 1.0,
+     "mode": "spin",
+     "enter": "pop"
+    },
+    {
+     "type": "stamp",
+     "text": "SOLO 5 DÍAS",
+     "tone": "red",
+     "size": 100,
+     "y": 1230,
+     "at": 3.6,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     0.1,
+     6.2,
+     "*902 millones* de dólares se han ido de los *ETF* de *bitcoin* en solo ^cinco días^."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    },
+    {
+     "at": 1.2,
+     "type": "crash",
+     "dur": 2.0,
+     "text": "SALIDAS"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "a": 6.2,
+   "tag": "LUN 14 → VIE 18 DIC",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "stamp",
+     "text": "LUN 14 → VIE 18",
+     "tone": "gold",
+     "size": 84,
+     "y": 300,
+     "at": 0.2,
+     "rot": -3
+    },
+    {
+     "type": "icon",
+     "name": "bank",
+     "size": 230,
+     "y": 520,
+     "at": 2.6,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "odo",
+     "value": "-433",
+     "suffix": " M$",
+     "size": 230,
+     "y": 820,
+     "at": 3.6,
+     "color": "#FF4D5E",
+     "label": "IBIT · BLACKROCK",
+     "dur": 1.5
+    }
+   ],
+   "segs": [
+    [
+     6.2,
+     12.86,
+     "Entre el *lunes 14* y el *viernes 18*, el *IBIT* de *BlackRock* vio salir *433 millones*."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 4.0,
+     "type": "shake",
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "a": 12.86,
+   "tag": "FIDELITY",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "-395",
+     "suffix": " M$",
+     "size": 250,
+     "y": 380,
+     "at": 0.4,
+     "color": "#FF4D5E",
+     "label": "FIDELITY",
+     "dur": 1.4
+    },
+    {
+     "type": "icon",
+     "name": "down",
+     "size": 240,
+     "y": 700,
+     "at": 0.2,
+     "enter": "pop",
+     "anim": "bob"
+    }
+   ],
+   "segs": [
+    [
+     12.86,
+     15.6,
+     "*Fidelity*, otros *395*."
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "id": "s4",
+   "a": 15.62,
+   "tag": "IBIT + FIDELITY",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "odo",
+     "value": ">90",
+     "suffix": " %",
+     "size": 280,
+     "y": 330,
+     "at": 0.4,
+     "color": "#FFC93C",
+     "label": "DEL TOTAL SALIDO",
+     "dur": 1.5
+    },
+    {
+     "type": "stamp",
+     "text": "DOS FONDOS",
+     "tone": "red",
+     "size": 100,
+     "y": 900,
+     "at": 1.8,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     15.62,
+     19.0,
+     "Entre los dos, *más del 90 %* del ^total^."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 1.4,
+     "type": "zoom",
+     "dur": 0.5,
+     "amt": 0.06
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "a": 19.02,
+   "tag": "VIERNES 18 DIC",
+   "mood": "green",
+   "comps": [
+    {
+     "type": "odo",
+     "value": "+12,6",
+     "suffix": " M$",
+     "size": 230,
+     "y": 330,
+     "at": 0.2,
+     "color": "#34F5B0",
+     "label": "ENTRADAS EL VIERNES 18",
+     "dur": 1.5
+    },
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 200,
+     "y": 620,
+     "at": 0.6,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "APENAS UN RESPIRO",
+     "tone": "gold",
+     "size": 90,
+     "y": 900,
+     "at": 3.6,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     19.02,
+     24.1,
+     "El viernes, por fin, entraron *12,6 millones*: apenas un ^respiro^."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 1.4,
+     "type": "pump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "a": 24.1,
+   "tag": "BITCOIN · 46.000 $",
+   "mood": "red",
+   "comps": [
+    {
+     "type": "candles",
+     "trend": "down",
+     "style": "candles",
+     "title": "BITCOIN · 20 DIC",
+     "dur": 2.6,
+     "y": 330,
+     "h": 560,
+     "nopr": true
+    },
+    {
+     "type": "coin",
+     "sym": "btc",
+     "size": 220,
+     "x": 170,
+     "y": 980,
+     "at": 0.5,
+     "mode": "spin",
+     "enter": "pop"
+    },
+    {
+     "type": "odo",
+     "value": "46.000",
+     "prefix": "$",
+     "size": 200,
+     "y": 1000,
+     "at": 1.0,
+     "color": "#FFC93C",
+     "label": "BITCOIN, DOMINGO 20 DIC",
+     "dur": 1.4
+    }
+   ],
+   "segs": [
+    [
+     24.1,
+     27.14,
+     "Y *bitcoin* ronda los *46.000 dólares*."
+    ]
+   ],
+   "fx": []
+  },
+  {
+   "id": "s7",
+   "a": 27.15,
+   "tag": "¿MIEDO O PAUSA?",
+   "mood": "gold",
+   "comps": [
+    {
+     "type": "headline",
+     "text": "¿MIEDO O PAUSA?",
+     "size": 130,
+     "y": 330,
+     "at": 0.1
+    },
+    {
+     "type": "icon",
+     "name": "question",
+     "size": 260,
+     "y": 700,
+     "at": 0.6,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "stamp",
+     "text": "CUÉNTAMELO",
+     "tone": "gold",
+     "size": 100,
+     "y": 1080,
+     "at": 2.9,
+     "rot": -3
+    }
+   ],
+   "segs": [
+    [
+     27.15,
+     31.6,
+     "¿Es *miedo* de verdad o solo una ^pausa^? *Cuéntamelo* en los comentarios."
+    ]
+   ],
+   "fx": [
+    {
+     "at": 0.2,
+     "type": "flash",
+     "color": "#FFC93C",
+     "a": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "a": 31.62,
+   "tag": "4LPHA MARKETS",
+   "mood": "",
+   "comps": [
+    {
+     "type": "icon",
+     "name": "up",
+     "size": 260,
+     "y": 330,
+     "at": 0.1,
+     "enter": "pop",
+     "anim": "bob"
+    },
+    {
+     "type": "follow",
+     "y": 700,
+     "at": 0.4,
+     "tapAt": 2.2
+    },
+    {
+     "type": "disc",
+     "y": 930,
+     "at": 0.9
+    },
+    {
+     "type": "stamp",
+     "text": "@4LPHAMARKETS",
+     "tone": "green",
+     "size": 64,
+     "y": 1120,
+     "at": 1.8,
+     "rot": -2
+    },
+    {
+     "type": "stamp",
+     "text": "ALERTAS ACTIVADAS",
+     "tone": "gold",
+     "size": 64,
+     "y": 1270,
+     "at": 3.0,
+     "rot": 2
+    }
+   ],
+   "segs": [
+    [
+     31.62,
+     37.6,
+     "Sígueme para no perderte nada de los *mercados financieros*, esto es... *4LPHA MARKETS*"
+    ]
+   ],
+   "fx": [
+    {
+     "at": 2.6,
+     "type": "flash",
+     "color": "#34F5B0",
+     "a": 0.3
+    }
+   ],
+   "tagTone": "g"
+  }
+ ]
+}

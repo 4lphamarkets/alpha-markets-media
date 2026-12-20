@@ -1,0 +1,8 @@
+{"slug":"2026_12_20_etf_bitcoin_salidas_902m_semana","logo":"bitcoin",
+"fecha":"20 DIC 2026","fecha_num":"20-12-2026","pill":"ETF BITCOIN · 14-18 DIC","kicker":"ETF DE BITCOIN · SALIDAS","t1":"ETF BITCOIN","t2":"-902 M$","t3":"EN 5 DÍAS","pie1":"SALIDAS NETAS DE LOS ETF SPOT DE EEUU · LUN 14 – VIE 18 DIC",
+"q":["¿MIEDO O","SOLO","UNA PAUSA?"],"sub2":"Los ETF de bitcoin pierden 902 millones en cinco días; IBIT y Fidelity suman más del 90 % de las salidas.","fuentes":"FARSIDE · SOSOVALUE · CRYPTO.NEWS",
+"cifra":"902","cifra_txt":"M$ SALIERON EN 5 DÍAS","cifra_sub":"IBIT -433 M$ · FIDELITY -395 M$<br>VIERNES: +12,6 M$","pie3":"ETF SPOT DE BITCOIN · 14-18 DIC 2026",
+"alerta0":"ETF BITCOIN","alerta1":"-902","alerta2":"MILLONES $","alerta_txt1":"SALIDAS EN 5 DÍAS","alerta_txt2":"IBIT -433 M$ · FIDELITY -395 M$","alerta_sub":"El viernes entraron solo 12,6 M$","pie4":"ETF BITCOIN · 20 DIC",
+"diag_top":"ETF BITCOIN · 14-18 DIC","diag1":"¿MIEDO","diag2":"O PAUSA?","pie5":"SALIDAS NETAS · SEMANA 14-18 DIC",
+"exp_no":"EXP. Nº 20-12-26","expediente":[["EXPEDIENTE","ETF BITCOIN"],["SEMANA","14-18 DIC"],["SALIDAS","902 M$"],["IBIT","-433 M$"],["FIDELITY","-395 M$"],["VIERNES 18","+12,6 M$"],["BTC","~46.000 $"]],"sello":"-902 M$","marker1":"¿Miedo","marker2":"o pausa?",
+"prompt":"BTC-ETF:~$","cmd":"flujos --semana","term1":"ETF BITCOIN","term2":"-902 M$","terminal":[["IBIT","-433 M$ ...... SALE"],["FIDELITY","-395 M$ ..... SALE"],["VIE 18","+12,6 M$ ..... ENTRA"],["BTC","~46.000 $ ........_"]],"fin1":"¿MIEDO","fin2":"O PAUSA?"}
