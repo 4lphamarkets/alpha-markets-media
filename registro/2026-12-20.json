@@ -64,6 +64,19 @@
   "13:00_verificacion": {
    "estado": "ok",
    "detalle": "13:07 Madrid: Metricool OK; posts 10:36, 10:43 y 12:00 (W2, IG+TikTok+YT) PUBLISHED; historia 2 PENDING. ElevenLabs quedan 7.539 (>=700), sin aviso. Sin notificacion."
+  },
+  "15:00": {
+   "estado": "ok",
+   "detalle": "Vídeo W3 (cripto; reparto 75/25: W1 acciones, W2 acciones, W3 cripto). Metricool id 477049700, pub 18:30 Madrid, IG Reel + YT Short + TikTok, los 3 PENDING sin error; medio copiado a static.metricool.com. 'Los ETF de bitcoin pierden 902 M$ en 5 días (14-18 dic)'. Hechos: salidas netas ~902,3-902,4 M$ semana 14-18 dic (Farside vía crypto.news/CryptoBriefing 19-20-12; SoSoValue vía The Crypto Times 20-12); IBIT -433,2 M$, Fidelity -394,7 M$ (ambas fuentes), >90% del total (827,9/902,4=91,7%); vie 18 entraron +12,6 M$ (ambas); BTC ~46.000$ (crypto.news 20-12: 46.236; ticker 46.342). Omitido: Fear&Greed 8 y -3,7% semanal (una fuente), entradas previas 571 M$ (una fuente). Audio ElevenLabs Jaime 37,0 s, 515 créditos (quedan ~7.024); vídeo 38,3 s. Portada subida nº2 (editorial crema '¿Miedo o solo una pausa?'); 3, 4 y 5 con texto cortado/ajustado (solo en carpeta). Carpeta Escritorio 2026_12_20_etf_bitcoin_salidas_902m_semana.",
+   "fuentes": [
+    "crypto.news (Farside)",
+    "CryptoBriefing (Farside)",
+    "The Crypto Times (SoSoValue)"
+   ]
+  },
+  "15:00_verificacion": {
+   "estado": "ok",
+   "detalle": "15:03 Madrid: Metricool OK; 10:36, 10:43, 12:00 (W2) y historia 14:00 PUBLISHED, 0 errores. ElevenLabs quedaban 7.539 antes de W3 (>=700), sin aviso. Sin notificación."
   }
  },
  "noticias": [
@@ -86,6 +99,11 @@
    "titular": "Anthropic entra en el Nasdaq-100 (21-12)",
    "hora_pub": "14:00",
    "tipo": "historia"
+  },
+  {
+   "titular": "ETF de bitcoin: -902 M$ en 5 días (IBIT, Fidelity)",
+   "hora_pub": "18:30",
+   "tipo": "video"
   }
  ],
  "avisos": [
