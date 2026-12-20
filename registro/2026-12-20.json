@@ -98,6 +98,14 @@
   "19:00_verificacion": {
    "estado": "ok",
    "detalle": "19:05 Madrid: Metricool OK. Todos los posts de hoy PUBLISHED (10:36, 10:43, 12:00, historias 14:00 y 18:00, W3 18:30 IG/TikTok/YT), 0 errores. ElevenLabs quedan 7.024 (>=700), sin aviso. Sin hueco a las 19:00 (fin de semana). Sin notificación."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "Historia 'Cripto hoy' (STORY IG sin texto), Metricool id 477442783, pub 22:00 Madrid, PENDING sin error, medio en static.metricool.com. Datos CoinMarketCap leídos 21:05: BTC 46.825 (-0,1%), ETH 1.554 (+0,8%), HYPE 67,01 (+1,1%), SOL 60,31 (+0,85%), BNB 453,44 (+0,26%), LIT 2,51 (-2,51%), Fear&Greed 8. Sin Wall Street hoy (domingo)."
+  },
+  "21:00_verificacion": {
+   "estado": "ok",
+   "detalle": "21:04 Madrid: Metricool OK; todos los posts de hoy PUBLISHED (10:36, 10:43, 12:00, 14:00, 18:00, 18:30), 0 errores. ElevenLabs quedan 7.024 (>=700), sin aviso. Sin notificación."
   }
  },
  "noticias": [
