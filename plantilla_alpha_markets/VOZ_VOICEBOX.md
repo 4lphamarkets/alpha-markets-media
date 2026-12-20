@@ -2,6 +2,9 @@
 
 Cuando se acaben los créditos de ElevenLabs, los audios de los vídeos se generan con **Voicebox**, aplicación de escritorio en el PC de Antonio (modelo local Qwen3-TTS 1.78, español), con la voz **«Hugo efusivo»**. Antonio la deja abierta en el PC.
 
+## AVISO DE RENOVACIÓN (orden de Antonio, 20-12-2026)
+Antonio renovará ElevenLabs (plan Creator) cuando el saldo ya no permita generar audio. **En CADA ejecución** (aunque no haya hueco de vídeo) hacer `account_get_usage`; si créditos restantes (`character_limit` − `character_count`) < 700, enviar **una** `PushNotification`: «ElevenLabs sin créditos suficientes (quedan N): renueva el plan Creator para seguir con ElevenLabs. Mientras tanto los audios se generan con Voicebox». Enviarla una sola vez por tramo bajo: anotar en el registro del día `"aviso_elevenlabs": "enviado HH:MM"` y no repetir mientras el saldo siga <700; si el saldo vuelve a ≥700 (renovación), anotar `"elevenlabs_renovado"` y reanudar los avisos futuros.
+
 ## Cuándo usar cada una
 1. Antes de cada audio: `account_get_usage` de ElevenLabs. Créditos restantes = `character_limit` − `character_count`.
 2. **Si quedan ≥ 700 créditos → ElevenLabs** como siempre (≈540-600 por audio, una sola generación, sin reintentos). El límite de 4.000 de la v29 queda ANULADO: se gastan hasta el final.
