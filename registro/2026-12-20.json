@@ -16,6 +16,10 @@
   "07:00_verificacion": {
    "estado": "ok",
    "detalle": "07:04 Madrid: 0 posts en error, 0 pendientes. W3 Nike IG sent 18:31 del 19-12, Satoshi IG/YT sent. Sin notificación. Nota: plan gratuito Buffer limita YouTube a 1 post programado al día; hoy YT W1 programado OK, W2/W3 YouTube pueden fallar."
+  },
+  "09:00_verificacion": {
+   "estado": "fallo",
+   "detalle": "09:03 Madrid: YT Short W1 id 6b27727f8853afb10b1010ab en status error: 'The daily posting limit for this channel has been reached' (límite diario YouTube del plan gratis). IG Reel W1 sent OK. Notificado por push. Sin hueco de vídeo a las 09:00."
   }
  },
  "noticias": [
@@ -25,5 +29,7 @@
    "tipo": "video"
   }
  ],
- "avisos": []
+ "avisos": [
+  "YT Short W1 (6b27727f8853afb10b1010ab) error por límite diario de YouTube en Buffer; W2/W3 YouTube fallarán igual."
+ ]
 }
