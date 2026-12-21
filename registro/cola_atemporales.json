@@ -1,5 +1,5 @@
 {
- "descripcion": "Cola de atemporales (v47, 20-12-2026). Programados lun 21 a dom 27 dic. Tras ver PUBLISHED en las 3 redes: borrar carpeta de PENDIENTES DE SUBIR y poner carpeta_borrada=true. Para rellenar: elegir carpetas atemporal_* NO listadas aquí.",
+ "descripcion": "Cola de atemporales (v47, 20-12-2026). Programados lun 21 a lun 28 dic. Tras ver PUBLISHED en las 3 redes: borrar carpeta de PENDIENTES DE SUBIR y poner carpeta_borrada=true. Para rellenar: elegir carpetas atemporal_* NO listadas aquí.",
  "atemporales": [
   {
    "slug": "atemporal_21_que_es_el_sp500",
@@ -7,8 +7,8 @@
    "fecha": "2026-12-21",
    "hora": "10:00",
    "portada": "3",
-   "estado": "programado",
-   "carpeta_borrada": false
+   "estado": "publicado",
+   "carpeta_borrada": true
   },
   {
    "slug": "atemporal_06_como_funciona_blockchain",
@@ -169,6 +169,33 @@
    "fecha": "2026-12-27",
    "hora": "21:00",
    "portada": "5",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_18_bitcoin_pizza_day",
+   "metricool_id": 478213267,
+   "fecha": "2026-12-28",
+   "hora": "10:00",
+   "portada": "6",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_22_nasdaq_dow_sp500",
+   "metricool_id": 478213323,
+   "fecha": "2026-12-28",
+   "hora": "15:00",
+   "portada": "7",
+   "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_03_stablecoin_terra",
+   "metricool_id": 478213401,
+   "fecha": "2026-12-28",
+   "hora": "21:00",
+   "portada": "1",
    "estado": "programado",
    "carpeta_borrada": false
   }

@@ -1,0 +1,10 @@
+{
+ "fecha": "2026-12-21",
+ "modo": "v47 solo atemporales",
+ "huecos": {
+  "10:00": {
+   "estado": "ok",
+   "detalle": "10:13 Madrid: Metricool OK (marca 8199629). atemporal_21 (477608087) PUBLISHED en IG/TikTok/YT; carpeta borrada del Escritorio. 0 errores, 0 atrasados. Cola completa 21-27; rellenado lun 28: 10:00 atemporal_18 (478213267, portada 6), 15:00 atemporal_22 (478213323, portada 7), 21:00 atemporal_03 (478213401, portada 1; se tapó la fecha '1 DIC 2026' de la portada). Los tres PENDING, medio copiado a static.metricool.com, temporales borrados de tmpmedia. Siguiente portada: 2. Sin notificación."
+  }
+ }
+}
