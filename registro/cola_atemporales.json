@@ -16,8 +16,8 @@
    "fecha": "2026-12-21",
    "hora": "15:00",
    "portada": "4",
-   "estado": "programado",
-   "carpeta_borrada": false
+   "estado": "publicado",
+   "carpeta_borrada": true
   },
   {
    "slug": "atemporal_38_warren_buffett_estrategia",
@@ -25,8 +25,8 @@
    "fecha": "2026-12-21",
    "hora": "21:00",
    "portada": "5",
-   "estado": "programado",
-   "carpeta_borrada": false
+   "estado": "publicado",
+   "carpeta_borrada": true
   },
   {
    "slug": "atemporal_05_bitcoin_vs_oro",

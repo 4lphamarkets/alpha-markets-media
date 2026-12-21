@@ -5,6 +5,10 @@
   "10:00": {
    "estado": "ok",
    "detalle": "10:13 Madrid: Metricool OK (marca 8199629). atemporal_21 (477608087) PUBLISHED en IG/TikTok/YT; carpeta borrada del Escritorio. 0 errores, 0 atrasados. Cola completa 21-27; rellenado lun 28: 10:00 atemporal_18 (478213267, portada 6), 15:00 atemporal_22 (478213323, portada 7), 21:00 atemporal_03 (478213401, portada 1; se tapó la fecha '1 DIC 2026' de la portada). Los tres PENDING, medio copiado a static.metricool.com, temporales borrados de tmpmedia. Siguiente portada: 2. Sin notificación."
+  },
+  "21:00": {
+   "estado": "ok",
+   "detalle": "21:10-21:30 Madrid: Metricool OK (marca 8199629). 15:00 atemporal_06 (477608108) y 21:00 atemporal_38 (477608136) PUBLISHED en IG/TikTok/YT; carpeta 38 borrada del Escritorio (la 06 ya no estaba). 0 errores, 0 atrasados. Cola completa hasta lun 28 21:00 (22 posts, 73 atemporales sin usar en PENDIENTES). Historia Cripto hoy (BTC 44472 -4.98%, F&G 7) programada 21:33 (id 479262103, IG STORY, medio copiado, temporal borrado). Siguiente portada: 2. Sin notificación."
   }
  }
 }
