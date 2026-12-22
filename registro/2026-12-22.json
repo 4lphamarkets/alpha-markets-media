@@ -5,6 +5,10 @@
   "14:12": {
    "estado": "ok",
    "detalle": "Ejecución real 14:12 Madrid (la de 10:00 se retrasó). Metricool OK (marca 8199629). 10:00 atemporal_05 (477608503) PUBLISHED en IG/TikTok/YT; carpeta borrada del Escritorio. 0 errores, 0 atrasados (15:00 y 21:00 PENDING). Cola rellenada lun 29: 10:00 atemporal_33 (480439805, portada 2), 15:00 atemporal_14 (480439881, portada 3), 21:00 atemporal_35 (480439967, portada 4; se descartó atemporal_34 por portada 4 con texto cortado). Medios copiados a static.metricool.com y temporales borrados. Quedan 69 atemporales en PENDIENTES. Siguiente portada: 5. Sin notificación."
+  },
+  "17:37": {
+   "estado": "ok",
+   "detalle": "Ejecución 15:10 (continuada). Metricool OK (marca 8199629). 15:00 atemporal_32 (477608532) PUBLISHED en IG/TikTok/YT; carpeta borrada del Escritorio. 0 errores, 0 atrasados (21:00 y resto PENDING). Cola cubierta sin huecos hasta lun 29 21:00 (22 posts, 21 pendientes); nada que rellenar. Quedan 71 carpetas en PENDIENTES (incl. programados). Siguiente portada: 5. Sin notificación."
   }
  }
 }
