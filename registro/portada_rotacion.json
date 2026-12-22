@@ -1,5 +1,5 @@
 {
- "siguiente": 2,
+ "siguiente": 5,
  "descripcion": "Rotación de portadas (v45). 'siguiente' = nº de portada (1-7) que usará el PRÓXIMO vídeo. Tras publicar un vídeo, poner siguiente = siguiente % 7 + 1 y registrar ultimo_video.",
- "ultimo_video": "atemporal_03 (28-12 21:00) usó nº1"
+ "ultimo_video": "atemporal_35 (29-12 21:00) usó nº4"
 }
