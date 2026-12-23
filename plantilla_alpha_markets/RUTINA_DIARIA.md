@@ -162,3 +162,4 @@ A las 21:00 L-V (tras publicar los precios) dejar al dueño un resumen de 5 lín
 ## Estilo de vídeo "Claude" (decisión de Antonio 23-12-2026)
 - Voz en off: SIEMPRE Jaime EUFÓRICO (voice_id 43h7ymOnaaYdWr3dRbsS, eleven_v4, prefijo de texto `[eufórico, con mucha energía]`, 1 generación por clip).
 - Edición 100% estilo Claude (gráficas/barras animadas), hooks de entrada, SFX mínimos (sin pitidos agudos), cierre con logos Instagram/YouTube/TikTok + botón "SEGUIR" con clic.
+- DECISIÓN 23-12-2026 (Antonio): TODOS los vídeos que se suban de ahora en adelante van con este estilo Claude. No subir más atemporales con el estilo antiguo. Pipeline de referencia: HTML con render(t) + Playwright + ffmpeg (ver sesión 23-12; fuentes en btc_test: pce.html, build2.py).
