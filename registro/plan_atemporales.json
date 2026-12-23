@@ -1,0 +1,363 @@
+{
+ "descripcion": "Plan de programacion de TODOS los atemporales restantes (orden de Antonio 23-12-2026). 3/dia 10:00,15:00,21:00 desde 30-dic. Nuevos atemporales hay que generarlos a partir del 16-01-2027 (generar antes del 14-ene).",
+ "siguiente_portada_tras_plan": 7,
+ "plan": [
+  {
+   "slug": "atemporal_04_custodia_exchange_wallet",
+   "fecha": "2026-12-30",
+   "hora": "10:00",
+   "portada": 5,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_24_tipos_interes_acciones",
+   "fecha": "2026-12-30",
+   "hora": "15:00",
+   "portada": 6,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_10_fundamentales_cripto",
+   "fecha": "2026-12-30",
+   "hora": "21:00",
+   "portada": 7,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_27_crash_1929",
+   "fecha": "2026-12-31",
+   "hora": "10:00",
+   "portada": 1,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_13_nft_boom_2021_que_quedo",
+   "fecha": "2026-12-31",
+   "hora": "15:00",
+   "portada": 2,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_28_burbuja_puntocom",
+   "fecha": "2026-12-31",
+   "hora": "21:00",
+   "portada": 3,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_15_altcoins_diferencia_bitcoin",
+   "fecha": "2027-01-01",
+   "hora": "10:00",
+   "portada": 4,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_30_crash_covid_2020",
+   "fecha": "2027-01-01",
+   "hora": "15:00",
+   "portada": 5,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_16_etf_bitcoin_aprobacion",
+   "fecha": "2027-01-01",
+   "hora": "21:00",
+   "portada": 6,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_34_que_es_el_per",
+   "fecha": "2027-01-02",
+   "hora": "10:00",
+   "portada": 7,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_17_satoshi_nakamoto_wallets",
+   "fecha": "2027-01-02",
+   "hora": "15:00",
+   "portada": 1,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_36_recompra_split_opa",
+   "fecha": "2027-01-02",
+   "hora": "21:00",
+   "portada": 2,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_19_memecoins_casi_todas_a_cero",
+   "fecha": "2027-01-03",
+   "hora": "10:00",
+   "portada": 3,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_39_bonos_curva_invertida",
+   "fecha": "2027-01-03",
+   "hora": "15:00",
+   "portada": 4,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_20_cbdc_vs_bitcoin",
+   "fecha": "2027-01-03",
+   "hora": "21:00",
+   "portada": 5,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_57_triple_witching_vencimiento_opciones",
+   "fecha": "2027-01-04",
+   "hora": "10:00",
+   "portada": 6,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_43_silk_road_mercado_negro",
+   "fecha": "2027-01-04",
+   "hora": "15:00",
+   "portada": 7,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_58_como_funciona_una_opv_salida_a_bolsa",
+   "fecha": "2027-01-04",
+   "hora": "21:00",
+   "portada": 1,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_44_disco_duro_bitcoin_vertedero",
+   "fecha": "2027-01-05",
+   "hora": "10:00",
+   "portada": 2,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_59_lock_up_por_que_cae_una_accion",
+   "fecha": "2027-01-05",
+   "hora": "15:00",
+   "portada": 3,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_46_the_merge_ethereum",
+   "fecha": "2027-01-05",
+   "hora": "21:00",
+   "portada": 4,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_60_como_entra_una_empresa_en_el_sp500",
+   "fecha": "2027-01-06",
+   "hora": "10:00",
+   "portada": 5,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_47_staking_rentabilidad",
+   "fecha": "2027-01-06",
+   "hora": "15:00",
+   "portada": 6,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_61_opciones_call_put",
+   "fecha": "2027-01-06",
+   "hora": "21:00",
+   "portada": 7,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_48_lightning_network",
+   "fecha": "2027-01-07",
+   "hora": "10:00",
+   "portada": 1,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_63_bid_ask_spread_precio_accion",
+   "fecha": "2027-01-07",
+   "hora": "15:00",
+   "portada": 2,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_50_exchange_centralizado_vs_descentralizado",
+   "fecha": "2027-01-07",
+   "hora": "21:00",
+   "portada": 3,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_64_pre_market_after_hours_por_que_reaccionan",
+   "fecha": "2027-01-08",
+   "hora": "10:00",
+   "portada": 4,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_51_capitalizacion_mercado_cripto",
+   "fecha": "2027-01-08",
+   "hora": "15:00",
+   "portada": 5,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_65_bpa_por_que_gana_y_la_accion_cae",
+   "fecha": "2027-01-08",
+   "hora": "21:00",
+   "portada": 6,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_52_dominancia_bitcoin",
+   "fecha": "2027-01-09",
+   "hora": "10:00",
+   "portada": 7,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_66_guia_de_resultados_guidance",
+   "fecha": "2027-01-09",
+   "hora": "15:00",
+   "portada": 1,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_53_ballenas_una_cartera_mueve_mercado",
+   "fecha": "2027-01-09",
+   "hora": "21:00",
+   "portada": 2,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_68_apple_de_casi_quebrar_a_gigante",
+   "fecha": "2027-01-10",
+   "hora": "10:00",
+   "portada": 3,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_54_futuros_perpetuos_tasa_financiacion",
+   "fecha": "2027-01-10",
+   "hora": "15:00",
+   "portada": 4,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_69_amazon_por_que_tardo_en_dar_beneficios",
+   "fecha": "2027-01-10",
+   "hora": "21:00",
+   "portada": 5,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_92_ataque_51_por_ciento_bitcoin",
+   "fecha": "2027-01-11",
+   "hora": "10:00",
+   "portada": 6,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_70_tesla_como_sobrevivio_a_la_crisis_de_2008",
+   "fecha": "2027-01-11",
+   "hora": "15:00",
+   "portada": 7,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_71_tsmc_fabrica_ia",
+   "fecha": "2027-01-11",
+   "hora": "21:00",
+   "portada": 1,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_75_cuanto_cobra_un_ceo_acciones_opciones_bonus",
+   "fecha": "2027-01-12",
+   "hora": "10:00",
+   "portada": 2,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_76_musk_compra_twitter_44000_millones",
+   "fecha": "2027-01-12",
+   "hora": "15:00",
+   "portada": 3,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_77_microsoft_de_windows_a_la_nube_y_la_ia",
+   "fecha": "2027-01-12",
+   "hora": "21:00",
+   "portada": 4,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_78_meta_del_metaverso_a_la_apuesta_por_la_ia",
+   "fecha": "2027-01-13",
+   "hora": "10:00",
+   "portada": 5,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_79_como_leer_un_informe_de_resultados_60_segundos",
+   "fecha": "2027-01-13",
+   "hora": "15:00",
+   "portada": 6,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_80_sp500_ponderacion_capitalizacion",
+   "fecha": "2027-01-13",
+   "hora": "21:00",
+   "portada": 7,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_81_vender_en_panico_sesgo",
+   "fecha": "2027-01-14",
+   "hora": "10:00",
+   "portada": 1,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_83_etf_apalancados_destruyen_dinero",
+   "fecha": "2027-01-14",
+   "hora": "15:00",
+   "portada": 2,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_84_alphabet_google_como_gana_dinero_mas_alla_de_las_busquedas",
+   "fecha": "2027-01-14",
+   "hora": "21:00",
+   "portada": 3,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_88_free_cash_flow_dinero_real",
+   "fecha": "2027-01-15",
+   "hora": "10:00",
+   "portada": 4,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_89_oracle_bases_de_datos_a_centros_ia",
+   "fecha": "2027-01-15",
+   "hora": "15:00",
+   "portada": 5,
+   "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_90_once_sectores_sp500",
+   "fecha": "2027-01-15",
+   "hora": "21:00",
+   "portada": 6,
+   "estado": "pendiente"
+  }
+ ]
+}
