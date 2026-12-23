@@ -158,3 +158,7 @@ A las 21:00 L-V (tras publicar los precios) dejar al dueño un resumen de 5 lín
 
 
 > **REGLA DE PORTADAS (04-12-2026, Antonio):** portadas SERIAS y VISUALES para adultos; nada simple ni infantil (sin pegatinas de dibujos tipo balanza, ojo, cohete, moneda). Usar logo real, foto real del CEO/protagonista o gráfica real.
+
+## Estilo de vídeo "Claude" (decisión de Antonio 23-12-2026)
+- Voz en off: SIEMPRE Jaime EUFÓRICO (voice_id 43h7ymOnaaYdWr3dRbsS, eleven_v4, prefijo de texto `[eufórico, con mucha energía]`, 1 generación por clip).
+- Edición 100% estilo Claude (gráficas/barras animadas), hooks de entrada, SFX mínimos (sin pitidos agudos), cierre con logos Instagram/YouTube/TikTok + botón "SEGUIR" con clic.
