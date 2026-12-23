@@ -9,6 +9,10 @@
   "11:35": {
    "estado": "ok",
    "detalle": "Vídeo noticia PCE+PIB (estilo Claude, con audio SFX/pad sin voz, portada nº5) programado a petición de Antonio hoy 12:00 en IG/YT/TikTok (id 482106925). Medio copiado a static.metricool.com y temporal borrado. Siguiente portada: 6."
+  },
+  "11:40": {
+   "estado": "ok",
+   "detalle": "Vídeo PCE+PIB rehecho con voz en off (ElevenLabs, Jaime, 6 clips, 1 generación c/u, ~300 créditos) + SFX; 45 s. Post 12:00 actualizado (nuevo id 482119460, uuid 7490889934694533096), medio en static.metricool.com, temporal borrado. Portada nº5."
   }
  }
 }
