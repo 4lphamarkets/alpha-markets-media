@@ -1,0 +1,245 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url("file://PLAT/fonts/ttf/Anton-Regular.ttf")}
+@font-face{font-family:Mont;src:url("file://PLAT/fonts/ttf/MontserratAlpha-ExtraBold.ttf")}
+:root{--bg:#040706;--mint:#34F5B0;--ink:#F4FFF9;--mute:#8FA39A;--red:#FF5A5F;--gold:#F2C744}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:Mont,sans-serif;color:var(--ink)}
+#stage{position:absolute;inset:0;overflow:hidden}
+.abs{position:absolute}
+#bg{inset:0;background:radial-gradient(ellipse 80% 55% at 50% 38%,#0f2a21 0%,#08130f 45%,var(--bg) 100%)}
+#grid{inset:-120px 0 0 0;background-image:linear-gradient(rgba(52,245,176,.35) 2px,transparent 2px),linear-gradient(90deg,rgba(52,245,176,.35) 2px,transparent 2px);background-size:120px 120px;opacity:.12}
+#goldwash{inset:0;background:radial-gradient(ellipse 90% 60% at 50% 45%,rgba(242,199,68,.22),transparent 70%);opacity:0}
+#vig{inset:0;background:radial-gradient(ellipse 75% 60% at 50% 45%,transparent 55%,rgba(0,0,0,.6) 100%)}
+#flash{inset:0;background:#fff;opacity:0}
+.scene{inset:0;opacity:0}
+.an{font-family:Anton,sans-serif;letter-spacing:2px;line-height:1}
+.lab{font-family:Mont;font-size:40px;letter-spacing:5px;color:var(--mute);text-transform:uppercase}
+.center{left:0;width:1080px;text-align:center}
+#brand{left:60px;top:70px;height:150px;filter:drop-shadow(0 0 18px rgba(52,245,176,.35))}
+#prog{left:0;bottom:0;height:10px;background:var(--mint);width:0;box-shadow:0 0 20px var(--mint)}
+.pill{padding:16px 36px;border-radius:60px;font-size:36px;letter-spacing:4px;border:3px solid;display:inline-block}
+.hl{font-size:168px;white-space:nowrap}
+.card{border-radius:36px;border:3px solid;background:rgba(8,19,15,.85)}
+</style></head><body><div id="stage">
+<div id="bg" class="abs"></div><div id="grid" class="abs"></div><div id="goldwash" class="abs"></div>
+<img id="brand" class="abs" src="file://PLAT/img/logo_alpha_wordmark.png">
+
+<!-- S0 HOOK -->
+<div id="S0" class="scene abs">
+ <div id="h_tag" class="abs center" style="top:330px"><span class="pill" style="color:var(--red);border-color:var(--red);font-size:40px">● DATO DE HOY</span></div>
+ <div id="h1" class="abs center an hl" style="top:480px">ESTA ES LA</div>
+ <div id="h2" class="abs center an hl" style="top:690px">NOTICIA MÁS</div>
+ <div id="h3" class="abs center an hl" style="top:900px">IMPORTANTE</div>
+ <div id="h4" class="abs center an hl" style="top:1110px;color:var(--gold);text-shadow:0 0 60px rgba(242,199,68,.55)">DE LA SEMANA</div>
+ <div id="h5" class="abs center lab" style="top:1420px;font-size:54px;color:var(--mint)">HOY EN ALPHA MARKETS…</div>
+</div>
+
+<!-- S1 CLOCK + SABIAS -->
+<div id="S1" class="scene abs">
+ <div class="abs center lab" style="top:290px;font-size:38px;color:var(--ink)">HOY · HORA DE ESPAÑA</div>
+ <svg class="abs" style="left:0;top:380px" width="1080" height="800" viewBox="0 0 1080 800">
+  <defs><filter id="g2"><feGaussianBlur stdDeviation="8"/></filter></defs>
+  <g id="ticks"></g>
+  <circle cx="540" cy="400" r="300" fill="none" stroke="rgba(244,255,249,.10)" stroke-width="26"/>
+  <circle id="ringg" cx="540" cy="400" r="300" fill="none" stroke="#34F5B0" stroke-width="30" filter="url(#g2)" opacity=".6" transform="rotate(-90 540 400)"/>
+  <circle id="ring" cx="540" cy="400" r="300" fill="none" stroke="#34F5B0" stroke-width="26" stroke-linecap="round" transform="rotate(-90 540 400)"/>
+ </svg>
+ <div id="s1_time" class="abs center an" style="top:640px;font-size:250px">14:30</div>
+ <div id="s1_chips" class="abs center" style="top:1230px"></div>
+ <div id="chipA" class="abs" style="left:90px;top:1220px"><span class="pill" style="color:var(--mint);border-color:var(--mint);font-size:42px">INFLACIÓN PCE</span></div>
+ <div id="chipB" class="abs" style="right:90px;top:1220px"><span class="pill" style="color:var(--gold);border-color:var(--gold);font-size:42px">PIB 3T</span></div>
+ <div id="sab" class="abs card" style="left:70px;top:1340px;width:940px;height:400px;border-color:var(--gold)">
+  <div class="lab" style="position:absolute;left:50px;top:36px;color:var(--gold);font-size:46px">¿SABÍAS QUE…?</div>
+  <div class="an" style="position:absolute;left:50px;top:120px;width:840px;font-size:70px;line-height:1.12">EL PCE ES EL DATO DE INFLACIÓN QUE MÁS MIRA <span style="color:var(--mint)">LA FED</span></div>
+ </div>
+</div>
+
+<!-- S2 EXPECTED -->
+<div id="S2" class="scene abs">
+ <div class="abs center lab" style="top:290px;font-size:40px;color:var(--ink)">LO QUE ESPERA EL MERCADO</div>
+ <div class="abs lab" style="left:70px;top:400px;font-size:32px">CORE PCE · VARIACIÓN MENSUAL</div>
+ <div class="abs" style="left:70px;top:460px;height:96px;width:940px;border-radius:16px;background:rgba(244,255,249,.07)"></div>
+ <div id="p_b1" class="abs" style="left:70px;top:460px;height:96px;width:0;border-radius:16px;background:linear-gradient(90deg,#8FA39A,#d6e3dc)"></div>
+ <div id="p_t1" class="abs an" style="left:95px;top:478px;font-size:60px;color:#04120c">OCT · 0,3 %</div>
+ <div class="abs" style="left:70px;top:590px;height:96px;width:940px;border-radius:16px;background:rgba(244,255,249,.07)"></div>
+ <div id="p_b2" class="abs" style="left:70px;top:590px;height:96px;width:0;border-radius:16px;background:linear-gradient(90deg,#1fb98a,var(--mint))"></div>
+ <div id="p_t2" class="abs an" style="left:95px;top:608px;font-size:60px;color:#04120c">NOV · PREVISIÓN 0,2 %</div>
+ <div class="abs lab" style="left:70px;top:800px;font-size:32px">PIB 3T · ANUALIZADO</div>
+ <svg class="abs" style="left:0;top:850px" width="1080" height="700" viewBox="0 0 1080 700">
+  <circle cx="540" cy="340" r="260" fill="none" stroke="rgba(244,255,249,.10)" stroke-width="44"/>
+  <circle id="g_ring" cx="540" cy="340" r="260" fill="none" stroke="#F2C744" stroke-width="44" stroke-linecap="round" transform="rotate(-90 540 340)"/>
+ </svg>
+ <div id="g_num" class="abs center an" style="top:1110px;font-size:170px;color:var(--gold)">0,0 %</div>
+ <div id="g_lab" class="abs center lab" style="top:1510px;font-size:38px;color:var(--ink)">PREVISIÓN · 3ª ESTIMACIÓN</div>
+ <div class="abs center" style="top:1780px;font-size:24px;color:var(--mute);letter-spacing:3px">FUENTES: TRADING ECONOMICS · CNBC</div>
+</div>
+
+<!-- S3 FED -->
+<div id="S3" class="scene abs">
+ <div class="abs center lab" style="top:290px;font-size:40px;color:var(--ink)">LA FED YA HA SUBIDO TIPOS</div>
+ <svg class="abs" style="left:0;top:380px" width="1080" height="780" viewBox="0 0 1080 780">
+  <defs><filter id="g3"><feGaussianBlur stdDeviation="6"/></filter></defs>
+  <g stroke="rgba(244,255,249,.08)" stroke-width="2"><line x1="60" x2="1020" y1="130" y2="130"/><line x1="60" x2="1020" y1="330" y2="330"/><line x1="60" x2="1020" y1="530" y2="530"/><line x1="60" x2="1020" y1="730" y2="730"/></g>
+  <path id="st1" d="M70 600 L420 600 L420 420 L650 420" fill="none" stroke="#FF5A5F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="st2" d="M650 420 L650 250 L760 250 L760 100 L1000 100" fill="none" stroke="#FF5A5F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 22"/>
+  <circle id="sdot" r="20" fill="#fff" stroke="#FF5A5F" stroke-width="8"/>
+ </svg>
+ <div id="f_a" class="abs lab" style="left:70px;top:1000px;font-size:34px;color:var(--ink)">ANTES</div>
+ <div id="f_b" class="abs" style="left:450px;width:560px;top:830px;text-align:left;transform-origin:left center"><div class="an" style="font-size:74px;color:var(--red)">4,00–4,25 %</div><div class="lab" style="font-size:28px;letter-spacing:3px;color:var(--ink)">SUBIDA DE 0,25 · 9 DIC</div></div>
+ <div id="f_c" class="abs" style="left:70px;top:410px;width:560px;text-align:left"><div class="an" style="font-size:66px;color:var(--gold)">+2 SUBIDAS MÁS</div><div class="lab" style="font-size:28px;letter-spacing:3px;color:var(--ink)">PROYECCIÓN PARA 2027</div></div>
+ <div id="f_p" class="abs" style="left:70px;top:1330px;width:940px;opacity:0">
+  <div class="lab" style="font-size:32px">PROBABILIDAD DE SUBIDA EN ENERO</div>
+  <div style="margin-top:16px;height:70px;border-radius:16px;background:rgba(244,255,249,.08);position:relative;overflow:hidden"><div id="f_pbar" style="position:absolute;left:0;top:0;height:70px;width:0;background:linear-gradient(90deg,#b8383c,var(--red))"></div></div>
+  <div id="f_pnum" class="an" style="margin-top:12px;font-size:140px;color:var(--red)">≈ 84 %</div>
+ </div>
+ <div class="abs center" style="top:1790px;font-size:24px;color:var(--mute);letter-spacing:3px">FUENTES: CNBC · CME FEDWATCH</div>
+</div>
+
+<!-- S4 SCENARIOS -->
+<div id="S4" class="scene abs">
+ <div class="abs center lab" style="top:290px;font-size:40px;color:var(--ink)">¿QUÉ PUEDE PASAR A LAS 14:30?</div>
+ <div id="c1" class="abs card" style="left:70px;top:390px;width:940px;height:480px;border-color:var(--red)">
+  <div class="lab" style="position:absolute;left:50px;top:40px;color:var(--red);font-size:36px">SI EL CORE PCE SALE</div>
+  <div class="an" style="position:absolute;left:50px;top:130px;font-size:120px;color:var(--red);white-space:nowrap">POR ENCIMA ▲</div>
+  <div class="lab" style="position:absolute;left:50px;top:300px;font-size:36px;color:var(--ink);letter-spacing:3px;line-height:1.35;width:860px">PUEDE REFORZAR EL CASO<br>DE MÁS SUBIDAS EN 2027</div>
+ </div>
+ <div id="c2" class="abs card" style="left:70px;top:910px;width:940px;height:480px;border-color:var(--mint)">
+  <div class="lab" style="position:absolute;left:50px;top:40px;color:var(--mint);font-size:36px">SI SALE EN LÍNEA O MENOR</div>
+  <div class="an" style="position:absolute;left:50px;top:130px;font-size:120px;color:var(--mint);white-space:nowrap">MENOS PRESIÓN ▼</div>
+  <div class="lab" style="position:absolute;left:50px;top:300px;font-size:36px;color:var(--ink);letter-spacing:3px;line-height:1.35;width:860px">SOBRE LA FED Y<br>SOBRE LOS MERCADOS</div>
+ </div>
+ <div id="c3" class="abs" style="left:70px;top:1460px;width:940px">
+  <div class="lab" style="font-size:30px;margin-bottom:18px">AYER</div>
+  <div style="display:flex;justify-content:space-between">
+   <div style="text-align:center"><div class="an" style="font-size:78px;color:var(--red)">−0,42 %</div><div class="lab" style="font-size:28px;letter-spacing:3px;color:var(--ink)">S&amp;P 500</div></div>
+   <div style="text-align:center"><div class="an" style="font-size:78px;color:var(--red)">−1,08 %</div><div class="lab" style="font-size:28px;letter-spacing:3px;color:var(--ink)">NASDAQ</div></div>
+   <div style="text-align:center"><div class="an" style="font-size:78px;color:var(--mint)">+6,63 %</div><div class="lab" style="font-size:28px;letter-spacing:3px;color:var(--ink)">BITCOIN</div></div>
+  </div>
+ </div>
+ <div class="abs center" style="top:1790px;font-size:24px;color:var(--mute);letter-spacing:3px">FUENTES: TECHFLOW · BINANCE · CNBC · 22-DIC-2026</div>
+</div>
+
+<!-- S5 CLOSE -->
+<div id="S5" class="scene abs">
+ <div id="e_glow" class="abs" style="left:-100px;top:380px;width:1280px;height:1000px;border-radius:50%;background:radial-gradient(circle,rgba(52,245,176,.32),rgba(52,245,176,.07) 45%,transparent 70%)"></div>
+ <div id="e_q1" class="abs center an" style="top:330px;font-size:128px">¿QUÉ ESPERAS</div>
+ <div id="e_q2" class="abs center an" style="top:490px;font-size:128px;color:var(--mint);white-space:nowrap">DEL DATO DE HOY?</div>
+ <img id="e_logo" class="abs" src="file://PLAT/img/logo_alpha_wordmark.png" style="left:230px;top:770px;width:620px;filter:drop-shadow(0 0 40px rgba(52,245,176,.55))">
+ <div id="e_txt" class="abs center lab" style="top:1010px;font-size:40px;color:var(--ink)">SÍGUEME PARA NO PERDERTE NADA</div>
+ <div id="ic0" class="abs" style="left:150px;top:1090px;width:180px;text-align:center"><img src="file:///home/claude/btc_test/assets/ig.png" style="width:170px;height:170px;object-fit:contain"><div class="lab" style="font-size:26px;color:var(--mute);margin-top:8px">INSTAGRAM</div></div>
+ <div id="ic1" class="abs" style="left:450px;top:1090px;width:180px;text-align:center"><img src="file:///home/claude/btc_test/assets/yt.png" style="width:170px;height:170px;object-fit:contain"><div class="lab" style="font-size:26px;color:var(--mute);margin-top:8px">YOUTUBE</div></div>
+ <div id="ic2" class="abs" style="left:750px;top:1090px;width:180px;text-align:center"><img src="file:///home/claude/btc_test/assets/tt.png" style="width:170px;height:170px;object-fit:contain"><div class="lab" style="font-size:26px;color:var(--mute);margin-top:8px">TIKTOK</div></div>
+ <div id="e_pill" class="abs center" style="top:1370px"><span class="pill" style="color:#04120c;background:var(--mint);border-color:var(--mint);font-size:56px;letter-spacing:2px">@4lphamarkets</span></div>
+ <div id="e_btn" class="abs" style="left:260px;top:1500px;width:560px;height:120px;border-radius:60px;background:var(--mint);color:#04120c;font-family:Anton,sans-serif;font-size:62px;letter-spacing:4px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 50px rgba(52,245,176,.55)"><span id="e_btxt">+ SEGUIR</span></div>
+ <div id="e_rip" class="abs" style="left:740px;top:1585px;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;border:6px solid #fff;opacity:0"></div>
+ <svg id="e_cur" class="abs" style="left:0;top:0;width:90px;height:110px;opacity:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.6))" viewBox="0 0 24 30"><path d="M3 2 L3 24 L9 18.5 L13 27.5 L16.5 26 L12.5 17.2 L21 17 Z" fill="#fff" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/></svg>
+ <div class="abs center" style="top:1740px;font-size:26px;color:var(--mute);letter-spacing:3px">CONTENIDO INFORMATIVO · NO ES CONSEJO FINANCIERO</div>
+</div>
+
+<div id="prog" class="abs"></div><div id="vig" class="abs"></div><div id="flash" class="abs"></div>
+</div>
+<script>
+const c=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const seg=(t,a,b)=>c((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const eb=x=>{const s=1.70158;return 1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2)};
+const $=id=>document.getElementById(id);
+const fmt=(n,d=0)=>n.toLocaleString('de-DE',{minimumFractionDigits:d,maximumFractionDigits:d});
+const T=28.4;
+const W={S0:[0,3.3],S1:[3.0,8.3],S2:[8.0,13.8],S3:[13.5,19.3],S4:[19.0,24.0],S5:[23.7,28.41]};
+function vis(id,t,fi=.01,fo=.3){const [a,b]=W[id];const o=Math.min(seg(t,a,a+fi),1-seg(t,b-fo,b));$(id).style.opacity=o;return o}
+// ticks
+(function(){let s="";for(let i=0;i<60;i++){const a=i/60*2*Math.PI,r1=i%5?335:350,r2=375;s+=`<line x1="${540+Math.sin(a)*r1}" y1="${400-Math.cos(a)*r1}" x2="${540+Math.sin(a)*r2}" y2="${400-Math.cos(a)*r2}" stroke="rgba(244,255,249,${i%5?.18:.5})" stroke-width="${i%5?3:6}"/>`}$("ticks").innerHTML=s})();
+const R1=2*Math.PI*300, R2=2*Math.PI*260;
+$("ring").style.strokeDasharray=R1;$("ringg").style.strokeDasharray=R1;$("g_ring").style.strokeDasharray=R2;
+const st1=$("st1"),st2=$("st2"),L1=st1.getTotalLength(),L2=st2.getTotalLength();
+st1.style.strokeDasharray=L1;
+function shake(t,amp){return [Math.sin(t*90)*amp,Math.cos(t*77)*amp]}
+function slam(id,lt,delay){const l=lt-delay;const k=l<0?0:eb(seg(l,0,.35));const sh=shake(l,l>=0&&l<.4?(1-l/.4)*12:0);
+ $(id).style.opacity=l<0?0:seg(l,0,.05);$(id).style.transform="translate("+sh[0]+"px,"+sh[1]+"px) scale("+(1.6-.6*k)+")"}
+function render(t){
+ $("grid").style.transform="translateY("+((t*40)%120)+"px)";
+ $("prog").style.width=(t/T*1080)+"px";
+ $("brand").style.opacity=Math.min(seg(t,.1,.5),1-seg(t,23.5,23.8));
+ let f=0;[0.15,0.7,1.25,1.8,3.0,8.0,13.5,19.0].forEach(k=>{f=Math.max(f,(k<2?.22:.5)*(1-seg(t,k,k+.18))*(t>=k?1:0))});f=Math.max(f,.7*(1-seg(t,23.7,23.95))*(t>=23.7?1:0));
+ $("flash").style.opacity=f;
+ $("goldwash").style.opacity=(t>1.2&&t<3.3)?seg(t,1.2,1.5)*(1-seg(t,3.0,3.3))*(.6+.4*Math.sin(t*8)):0;
+ // S0 hook
+ let o=vis("S0",t,.01,.3);
+ if(o>0){
+  $("h_tag").style.opacity=seg(t,0,.15);
+  slam("h1",t,.15);slam("h2",t,.7);slam("h3",t,1.25);slam("h4",t,1.8);
+  $("h4").style.transform+=" ";
+  $("h5").style.opacity=seg(t,2.3,2.6);$("h5").style.transform="translateY("+(1-eo(seg(t,2.3,2.8)))*30+"px)";
+  $("S0").style.transform="translateY("+(-120*seg(t,3.0,3.3))+"px)";
+ }
+ // S1
+ o=vis("S1",t,.25,.3);
+ if(o>0){
+  const lt=t-3.0;
+  const p=eio(seg(lt,.2,2.4));
+  $("ring").style.strokeDashoffset=R1*(1-p);$("ringg").style.strokeDashoffset=R1*(1-p);
+  $("s1_time").style.transform="scale("+(1+.05*Math.sin(t*5)*seg(lt,2.4,3))+")";
+  $("s1_time").style.opacity=seg(lt,.1,.4);
+  $("chipA").style.opacity=seg(lt,1.4,1.7);$("chipA").style.transform="translateX("+(-(1-eo(seg(lt,1.4,1.9)))*200)+"px)";
+  $("chipB").style.opacity=seg(lt,1.7,2.0);$("chipB").style.transform="translateX("+((1-eo(seg(lt,1.7,2.2)))*200)+"px)";
+  $("sab").style.opacity=seg(lt,2.3,2.6);$("sab").style.transform="translateY("+((1-eb(seg(lt,2.3,3.0)))*-1*-120)+"px) scale("+(.92+.08*eb(seg(lt,2.3,3.0)))+")";
+ }
+ // S2
+ o=vis("S2",t,.25,.3);
+ if(o>0){
+  const lt=t-8.0;
+  $("p_b1").style.width=(940*(.3/.3)*eo(seg(lt,.4,1.4)))+"px";
+  $("p_b2").style.width=(940*(.2/.3)*eo(seg(lt,1.2,2.2)))+"px";
+  $("p_t1").style.opacity=seg(lt,.8,1.1);$("p_t2").style.opacity=seg(lt,1.7,2.0);
+  const g=eo(seg(lt,2.4,4.2));
+  $("g_ring").style.strokeDashoffset=R2*(1-(4.3/6)*g);
+  $("g_num").textContent=fmt(4.3*g,1)+" %";$("g_num").style.opacity=seg(lt,2.3,2.6);
+  $("g_lab").style.opacity=seg(lt,3.4,3.8);
+ }
+ // S3
+ o=vis("S3",t,.25,.3);
+ if(o>0){
+  const lt=t-13.5;
+  const a=eio(seg(lt,.3,2.0)), b=eio(seg(lt,2.0,3.6));
+  st1.style.strokeDashoffset=L1*(1-a);
+  st2.style.strokeDasharray="6 22";st2.style.opacity=seg(lt,2.0,2.4);
+  let pt;
+  if(lt<2.0){pt=st1.getPointAtLength(L1*a)}else{pt=st2.getPointAtLength(L2*b)}
+  $("sdot").setAttribute("cx",pt.x);$("sdot").setAttribute("cy",pt.y);
+  $("f_a").style.opacity=seg(lt,.2,.5);
+  $("f_b").style.opacity=seg(lt,1.4,1.8);$("f_b").style.transform="scale("+(.8+.2*eb(seg(lt,1.4,2.0)))+")";
+  $("f_c").style.opacity=seg(lt,3.0,3.4);$("f_c").style.transform="translateX("+(-(1-eo(seg(lt,3.0,3.6)))*80)+"px)";
+  $("f_p").style.opacity=seg(lt,3.6,4.0);
+  const pb=eo(seg(lt,3.8,5.0));$("f_pbar").style.width=(940*.84*pb)+"px";$("f_pnum").textContent="≈ "+Math.round(84*pb)+" %";
+ }
+ // S4
+ o=vis("S4",t,.25,.3);
+ if(o>0){
+  const lt=t-19.0;
+  const k1=eb(seg(lt,.3,.9)),k2=eb(seg(lt,1.1,1.7));
+  $("c1").style.opacity=seg(lt,.3,.6);$("c1").style.transform="translateX("+((1-k1)*-300)+"px)";
+  $("c2").style.opacity=seg(lt,1.1,1.4);$("c2").style.transform="translateX("+((1-k2)*300)+"px)";
+  $("c3").style.opacity=seg(lt,2.4,2.8);$("c3").style.transform="translateY("+((1-eo(seg(lt,2.4,3.0)))*50)+"px)";
+ }
+ // S5
+ o=vis("S5",t,.01,.01);
+ if(o>0){
+  const lt=t-23.7;
+  $("e_glow").style.opacity=.7+.3*Math.sin(t*4);
+  slam("e_q1",lt,.1);slam("e_q2",lt,.5);
+  $("e_logo").style.transform="scale("+(.6+.4*eb(seg(lt,1.0,1.7)))+")";$("e_logo").style.opacity=seg(lt,1.0,1.3);
+  $("e_txt").style.opacity=seg(lt,1.5,1.8);$("e_txt").style.transform="translateY("+(1-eo(seg(lt,1.5,2.0)))*30+"px)";
+  [1.8,2.0,2.2].forEach((d,i)=>{const e=$("ic"+i);e.style.opacity=seg(lt,d,d+.2);e.style.transform="scale("+(0.3+.7*eb(seg(lt,d,d+.5)))+")"});
+  $("e_pill").style.opacity=seg(lt,2.5,2.8);$("e_pill").style.transform="scale("+(0.7+.3*eb(seg(lt,2.5,3.1)))+")";
+  const bk=seg(lt,2.9,3.4), cl=lt-3.7, fol=lt>=3.8;
+  let sc=.5+.5*eb(bk); if(cl>0&&cl<.18) sc*=1-.1*Math.sin(cl/.18*Math.PI);
+  $("e_btn").style.opacity=bk;$("e_btn").style.transform="scale("+sc+")";
+  $("e_btn").style.background=fol?"#fff":"var(--mint)";$("e_btxt").textContent=fol?"SIGUIENDO ✓":"+ SEGUIR";
+  const ca=seg(lt,3.0,3.5), ce=1-Math.pow(1-ca,3);
+  const cx=900+(730-900)*ce, cy=1850+(1565-1850)*ce;
+  $("e_cur").style.opacity=seg(lt,3.0,3.2);$("e_cur").style.transform="translate("+cx+"px,"+cy+"px) scale("+(cl>0&&cl<.15?.85:1)+")";
+  const rp=seg(lt,3.7,4.3);$("e_rip").style.opacity=cl>0?(1-rp)*.9:0;$("e_rip").style.transform="scale("+(1+rp*9)+")";
+ }
+}
+render(0);
+</script></body></html>
