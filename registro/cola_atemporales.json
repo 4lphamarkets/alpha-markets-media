@@ -61,8 +61,8 @@
    "fecha": "2026-12-23",
    "hora": "10:00",
    "portada": "2",
-   "estado": "programado",
-   "carpeta_borrada": false
+   "estado": "publicado",
+   "carpeta_borrada": true
   },
   {
    "slug": "atemporal_11_wallet_claves_publica_privada",
