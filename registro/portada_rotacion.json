@@ -1,5 +1,5 @@
 {
- "siguiente": 6,
- "descripcion": "Rotación de portadas (v45). 'siguiente' = nº de portada (1-7) que usará el PRÓXIMO vídeo. Tras publicar un vídeo, poner siguiente = siguiente % 7 + 1 y registrar ultimo_video.",
- "ultimo_video": "noticia PCE+PIB 23-12 12:00 usó nº5 (barras)"
+ "siguiente": 2,
+ "descripcion": "Rotación de portadas SOLO de los vídeos de noticia (mañana, tarde y resultados). Los atemporales tienen sus propias portadas y no cuentan. 'siguiente' = nº (1-7) que usará el PRÓXIMO vídeo de noticia, en orden estricto. Tras publicar: siguiente = siguiente % 7 + 1 y registrar ultimo_video.",
+ "ultimo_video": "noticia BTC 50.000 $ 25-12 11:37 usó nº1"
 }
