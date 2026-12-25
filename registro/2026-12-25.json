@@ -11,7 +11,7 @@
    "detalle": "Noticia tarde: ballenas +80.000 BTC (Santiment) y ETF +282 M$ en Nochebuena (SoSoValue). Estilo Claude, voz Jaime, 5 clips, ~327 créditos. Programado IG+YT+TikTok (id 485647646). Portada v35 nº2."
   },
   "21:30": {
-   "estado": "programado",
+   "estado": "publicado",
    "detalle": "Historia Cripto hoy programada en Instagram (id 485964288). Datos CoinMarketCap 21:15, F&G 12."
   }
  },
@@ -27,6 +27,10 @@
   {
    "hora": "21:15",
    "detalle": "Metricool 24-26 dic sin errores ni retrasos; noticia 17:00 y atemporal 21:00 PUBLISHED en IG/YT/TikTok. Viernes: nada borrado. Escritorio sin conectar: la carpeta de la noticia de la tarde (ballenas) no está guardada en PENDIENTES DE SUBIR."
+  },
+  {
+   "hora": "21:38",
+   "detalle": "Historia Cripto hoy (485964288) PUBLISHED en Instagram; atemporal 21:00 y noticia 17:00 PUBLISHED en IG/YT/TikTok, sin errores."
   }
  ]
 }
