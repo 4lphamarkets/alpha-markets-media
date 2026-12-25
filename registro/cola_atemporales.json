@@ -1,5 +1,5 @@
 {
- "descripcion": "Cola de atemporales. Programados 21-dic a 15-ene-2027 21:00 (3/día). SE AGOTA el 15-01-2027: alarma 12-01 (trigger trig_016jsWjJtDA6Co4SF2R3C2Co). Tras PUBLISHED en las 3 redes: borrar carpeta de PENDIENTES DE SUBIR y poner carpeta_borrada=true.",
+ "descripcion": "Cola de atemporales. Programados hasta el 31-01-2027 21:00 (3/día). SE AGOTA el 31-01-2027: avisar y generar más antes del 28-01. Tras PUBLISHED en las 3 redes: borrar carpeta de PENDIENTES DE SUBIR y poner carpeta_borrada=true.",
  "atemporales": [
   {
    "slug": "atemporal_21_que_es_el_sp500",
@@ -683,6 +683,486 @@
    "hora": "21:00",
    "portada": "SUBIR",
    "estado": "programado",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_93_regla_72",
+   "metricool_id": "485440577",
+   "fecha": "2027-01-16",
+   "hora": "10:00",
+   "portada": 7,
+   "estado": "programado",
+   "carpeta": "CLAUDE_21_atemporal_93_regla_72",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_94_halving_bitcoin",
+   "metricool_id": "485440658",
+   "fecha": "2027-01-16",
+   "hora": "15:00",
+   "portada": 1,
+   "estado": "programado",
+   "carpeta": "CLAUDE_22_atemporal_94_halving_bitcoin",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_95_lunes_negro_1987",
+   "metricool_id": "485440704",
+   "fecha": "2027-01-16",
+   "hora": "21:00",
+   "portada": 2,
+   "estado": "programado",
+   "carpeta": "CLAUDE_23_atemporal_95_lunes_negro_1987",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_96_caida_50_subida_100",
+   "metricool_id": "485440760",
+   "fecha": "2027-01-17",
+   "hora": "10:00",
+   "portada": 3,
+   "estado": "programado",
+   "carpeta": "CLAUDE_24_atemporal_96_caida_50_subida_100",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_97_tulipomania",
+   "metricool_id": "485440828",
+   "fecha": "2027-01-17",
+   "hora": "15:00",
+   "portada": 4,
+   "estado": "programado",
+   "carpeta": "CLAUDE_25_atemporal_97_tulipomania",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_98_frase_semilla",
+   "metricool_id": "485440865",
+   "fecha": "2027-01-17",
+   "hora": "21:00",
+   "portada": 5,
+   "estado": "programado",
+   "carpeta": "CLAUDE_26_atemporal_98_frase_semilla",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_99_comisiones_2_por_ciento",
+   "metricool_id": "485440918",
+   "fecha": "2027-01-18",
+   "hora": "10:00",
+   "portada": 6,
+   "estado": "programado",
+   "carpeta": "CLAUDE_27_atemporal_99_comisiones_2_por_ciento",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_100_quiebra_svb_2023",
+   "metricool_id": "485440963",
+   "fecha": "2027-01-18",
+   "hora": "15:00",
+   "portada": 7,
+   "estado": "programado",
+   "carpeta": "CLAUDE_28_atemporal_100_quiebra_svb_2023",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_101_orden_mercado_limitada",
+   "metricool_id": "485441005",
+   "fecha": "2027-01-18",
+   "hora": "21:00",
+   "portada": 1,
+   "estado": "programado",
+   "carpeta": "CLAUDE_29_atemporal_101_orden_mercado_limitada",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_102_satoshi_unidad",
+   "metricool_id": "485441062",
+   "fecha": "2027-01-19",
+   "hora": "10:00",
+   "portada": 2,
+   "estado": "programado",
+   "carpeta": "CLAUDE_30_atemporal_102_satoshi_unidad",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_103_vix_indice_miedo",
+   "metricool_id": "485441096",
+   "fecha": "2027-01-19",
+   "hora": "15:00",
+   "portada": 3,
+   "estado": "programado",
+   "carpeta": "CLAUDE_31_atemporal_103_vix_indice_miedo",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_104_netflix_blockbuster",
+   "metricool_id": "485441139",
+   "fecha": "2027-01-19",
+   "hora": "21:00",
+   "portada": 4,
+   "estado": "programado",
+   "carpeta": "CLAUDE_32_atemporal_104_netflix_blockbuster",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_105_mercado_bajista_alcista",
+   "metricool_id": "485441198",
+   "fecha": "2027-01-20",
+   "hora": "10:00",
+   "portada": 5,
+   "estado": "programado",
+   "carpeta": "CLAUDE_33_atemporal_105_mercado_bajista_alcista",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_106_apalancamiento_liquidacion",
+   "metricool_id": "485441235",
+   "fecha": "2027-01-20",
+   "hora": "15:00",
+   "portada": 6,
+   "estado": "programado",
+   "carpeta": "CLAUDE_34_atemporal_106_apalancamiento_liquidacion",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_107_fondo_emergencia",
+   "metricool_id": "485441272",
+   "fecha": "2027-01-20",
+   "hora": "21:00",
+   "portada": 7,
+   "estado": "programado",
+   "carpeta": "CLAUDE_35_atemporal_107_fondo_emergencia",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_108_burbuja_japon_1989",
+   "metricool_id": "485441305",
+   "fecha": "2027-01-21",
+   "hora": "10:00",
+   "portada": 1,
+   "estado": "programado",
+   "carpeta": "CLAUDE_36_atemporal_108_burbuja_japon_1989",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_109_minado_prueba_trabajo",
+   "metricool_id": "485441342",
+   "fecha": "2027-01-21",
+   "hora": "15:00",
+   "portada": 2,
+   "estado": "programado",
+   "carpeta": "CLAUDE_37_atemporal_109_minado_prueba_trabajo",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_110_fomo",
+   "metricool_id": "485441373",
+   "fecha": "2027-01-21",
+   "hora": "21:00",
+   "portada": 3,
+   "estado": "programado",
+   "carpeta": "CLAUDE_38_atemporal_110_fomo",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_111_madoff_ponzi",
+   "metricool_id": "485441403",
+   "fecha": "2027-01-22",
+   "hora": "10:00",
+   "portada": 4,
+   "estado": "programado",
+   "carpeta": "CLAUDE_39_atemporal_111_madoff_ponzi",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_112_stop_loss",
+   "metricool_id": "485441464",
+   "fecha": "2027-01-22",
+   "hora": "15:00",
+   "portada": 5,
+   "estado": "programado",
+   "carpeta": "CLAUDE_40_atemporal_112_stop_loss",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_113_nixon_patron_oro",
+   "metricool_id": "485441501",
+   "fecha": "2027-01-22",
+   "hora": "21:00",
+   "portada": 6,
+   "estado": "programado",
+   "carpeta": "CLAUDE_41_atemporal_113_nixon_patron_oro",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_114_smart_contracts",
+   "metricool_id": "485441540",
+   "fecha": "2027-01-23",
+   "hora": "10:00",
+   "portada": 7,
+   "estado": "programado",
+   "carpeta": "CLAUDE_42_atemporal_114_smart_contracts",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_115_interes_real",
+   "metricool_id": "485441579",
+   "fecha": "2027-01-23",
+   "hora": "15:00",
+   "portada": 1,
+   "estado": "programado",
+   "carpeta": "CLAUDE_43_atemporal_115_interes_real",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_116_kodak_camara_digital",
+   "metricool_id": "485441621",
+   "fecha": "2027-01-23",
+   "hora": "21:00",
+   "portada": 2,
+   "estado": "programado",
+   "carpeta": "CLAUDE_44_atemporal_116_kodak_camara_digital",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_117_gas_ethereum",
+   "metricool_id": "485441696",
+   "fecha": "2027-01-24",
+   "hora": "10:00",
+   "portada": 3,
+   "estado": "programado",
+   "carpeta": "CLAUDE_45_atemporal_117_gas_ethereum",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_118_volkswagen_2008",
+   "metricool_id": "485441735",
+   "fecha": "2027-01-24",
+   "hora": "15:00",
+   "portada": 4,
+   "estado": "programado",
+   "carpeta": "CLAUDE_46_atemporal_118_volkswagen_2008",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_119_aversion_perdida",
+   "metricool_id": "485441777",
+   "fecha": "2027-01-24",
+   "hora": "21:00",
+   "portada": 5,
+   "estado": "programado",
+   "carpeta": "CLAUDE_47_atemporal_119_aversion_perdida",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_120_capas_2",
+   "metricool_id": "485441809",
+   "fecha": "2027-01-25",
+   "hora": "10:00",
+   "portada": 6,
+   "estado": "programado",
+   "carpeta": "CLAUDE_48_atemporal_120_capas_2",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_121_flash_crash_2010",
+   "metricool_id": "485441835",
+   "fecha": "2027-01-25",
+   "hora": "15:00",
+   "portada": 7,
+   "estado": "programado",
+   "carpeta": "CLAUDE_49_atemporal_121_flash_crash_2010",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_122_capitalizacion_precio_accion",
+   "metricool_id": "485441874",
+   "fecha": "2027-01-25",
+   "hora": "21:00",
+   "portada": 1,
+   "estado": "programado",
+   "carpeta": "CLAUDE_50_atemporal_122_capitalizacion_precio_accion",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_123_usdc_2023",
+   "metricool_id": "485441912",
+   "fecha": "2027-01-26",
+   "hora": "10:00",
+   "portada": 2,
+   "estado": "programado",
+   "carpeta": "CLAUDE_51_atemporal_123_usdc_2023",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_124_gestion_activa_pasiva",
+   "metricool_id": "485441953",
+   "fecha": "2027-01-26",
+   "hora": "15:00",
+   "portada": 3,
+   "estado": "programado",
+   "carpeta": "CLAUDE_52_atemporal_124_gestion_activa_pasiva",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_125_phishing_sim_swap",
+   "metricool_id": "485441997",
+   "fecha": "2027-01-26",
+   "hora": "21:00",
+   "portada": 4,
+   "estado": "programado",
+   "carpeta": "CLAUDE_53_atemporal_125_phishing_sim_swap",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_126_recesion",
+   "metricool_id": "485442047",
+   "fecha": "2027-01-27",
+   "hora": "10:00",
+   "portada": 5,
+   "estado": "programado",
+   "carpeta": "CLAUDE_54_atemporal_126_recesion",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_127_dao_hack_2016",
+   "metricool_id": "485442096",
+   "fecha": "2027-01-27",
+   "hora": "15:00",
+   "portada": 6,
+   "estado": "programado",
+   "carpeta": "CLAUDE_55_atemporal_127_dao_hack_2016",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_128_archegos_margin_call",
+   "metricool_id": "485442153",
+   "fecha": "2027-01-27",
+   "hora": "21:00",
+   "portada": 7,
+   "estado": "programado",
+   "carpeta": "CLAUDE_56_atemporal_128_archegos_margin_call",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_129_margenes_ingresos_beneficio",
+   "metricool_id": "485442224",
+   "fecha": "2027-01-28",
+   "hora": "10:00",
+   "portada": 1,
+   "estado": "programado",
+   "carpeta": "CLAUDE_57_atemporal_129_margenes_ingresos_beneficio",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_130_tokenomics_desbloqueos",
+   "metricool_id": "485442260",
+   "fecha": "2027-01-28",
+   "hora": "15:00",
+   "portada": 2,
+   "estado": "programado",
+   "carpeta": "CLAUDE_58_atemporal_130_tokenomics_desbloqueos",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_131_coste_oportunidad",
+   "metricool_id": "485442302",
+   "fecha": "2027-01-28",
+   "hora": "21:00",
+   "portada": 3,
+   "estado": "programado",
+   "carpeta": "CLAUDE_59_atemporal_131_coste_oportunidad",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_132_mempool_comisiones",
+   "metricool_id": "485442333",
+   "fecha": "2027-01-29",
+   "hora": "10:00",
+   "portada": 4,
+   "estado": "programado",
+   "carpeta": "CLAUDE_60_atemporal_132_mempool_comisiones",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_133_ltcm_1998",
+   "metricool_id": "485442374",
+   "fecha": "2027-01-29",
+   "hora": "15:00",
+   "portada": 5,
+   "estado": "programado",
+   "carpeta": "CLAUDE_61_atemporal_133_ltcm_1998",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_134_oraculos",
+   "metricool_id": "485442405",
+   "fecha": "2027-01-29",
+   "hora": "21:00",
+   "portada": 6,
+   "estado": "programado",
+   "carpeta": "CLAUDE_62_atemporal_134_oraculos",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_135_ingresos_recurrentes",
+   "metricool_id": "485442439",
+   "fecha": "2027-01-30",
+   "hora": "10:00",
+   "portada": 7,
+   "estado": "programado",
+   "carpeta": "CLAUDE_63_atemporal_135_ingresos_recurrentes",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_136_tokenizacion_activos",
+   "metricool_id": "485442467",
+   "fecha": "2027-01-30",
+   "hora": "15:00",
+   "portada": 1,
+   "estado": "programado",
+   "carpeta": "CLAUDE_64_atemporal_136_tokenizacion_activos",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_137_deuda_ebitda",
+   "metricool_id": "485442506",
+   "fecha": "2027-01-30",
+   "hora": "21:00",
+   "portada": 2,
+   "estado": "programado",
+   "carpeta": "CLAUDE_65_atemporal_137_deuda_ebitda",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_138_airdrops",
+   "metricool_id": "485442545",
+   "fecha": "2027-01-31",
+   "hora": "10:00",
+   "portada": 3,
+   "estado": "programado",
+   "carpeta": "CLAUDE_66_atemporal_138_airdrops",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_139_sesgo_confirmacion",
+   "metricool_id": "485442596",
+   "fecha": "2027-01-31",
+   "hora": "15:00",
+   "portada": 4,
+   "estado": "programado",
+   "carpeta": "CLAUDE_67_atemporal_139_sesgo_confirmacion",
+   "carpeta_borrada": false
+  },
+  {
+   "slug": "atemporal_140_banco_central",
+   "metricool_id": "485442657",
+   "fecha": "2027-01-31",
+   "hora": "21:00",
+   "portada": 5,
+   "estado": "programado",
+   "carpeta": "CLAUDE_68_atemporal_140_banco_central",
    "carpeta_borrada": false
   }
  ]

@@ -1,6 +1,6 @@
 {
- "descripcion": "Plan de programacion de TODOS los atemporales restantes (orden de Antonio 23-12-2026). 3/dia 10:00,15:00,21:00 desde 30-dic. Nuevos atemporales hay que generarlos a partir del 16-01-2027 (generar antes del 14-ene).",
- "siguiente_portada_tras_plan": 7,
+ "descripcion": "Plan de atemporales. 3/dia 10:00,15:00,21:00, programados hasta el 31-01-2027. Nuevos a partir del 01-02-2027 (generar antes del 28-01).",
+ "siguiente_portada_tras_plan": 6,
  "plan": [
   {
    "slug": "atemporal_04_custodia_exchange_wallet",
@@ -358,6 +358,342 @@
    "hora": "21:00",
    "portada": 6,
    "estado": "pendiente"
+  },
+  {
+   "slug": "atemporal_93_regla_72",
+   "fecha": "2027-01-16",
+   "hora": "10:00",
+   "portada": 7,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_94_halving_bitcoin",
+   "fecha": "2027-01-16",
+   "hora": "15:00",
+   "portada": 1,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_95_lunes_negro_1987",
+   "fecha": "2027-01-16",
+   "hora": "21:00",
+   "portada": 2,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_96_caida_50_subida_100",
+   "fecha": "2027-01-17",
+   "hora": "10:00",
+   "portada": 3,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_97_tulipomania",
+   "fecha": "2027-01-17",
+   "hora": "15:00",
+   "portada": 4,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_98_frase_semilla",
+   "fecha": "2027-01-17",
+   "hora": "21:00",
+   "portada": 5,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_99_comisiones_2_por_ciento",
+   "fecha": "2027-01-18",
+   "hora": "10:00",
+   "portada": 6,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_100_quiebra_svb_2023",
+   "fecha": "2027-01-18",
+   "hora": "15:00",
+   "portada": 7,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_101_orden_mercado_limitada",
+   "fecha": "2027-01-18",
+   "hora": "21:00",
+   "portada": 1,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_102_satoshi_unidad",
+   "fecha": "2027-01-19",
+   "hora": "10:00",
+   "portada": 2,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_103_vix_indice_miedo",
+   "fecha": "2027-01-19",
+   "hora": "15:00",
+   "portada": 3,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_104_netflix_blockbuster",
+   "fecha": "2027-01-19",
+   "hora": "21:00",
+   "portada": 4,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_105_mercado_bajista_alcista",
+   "fecha": "2027-01-20",
+   "hora": "10:00",
+   "portada": 5,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_106_apalancamiento_liquidacion",
+   "fecha": "2027-01-20",
+   "hora": "15:00",
+   "portada": 6,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_107_fondo_emergencia",
+   "fecha": "2027-01-20",
+   "hora": "21:00",
+   "portada": 7,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_108_burbuja_japon_1989",
+   "fecha": "2027-01-21",
+   "hora": "10:00",
+   "portada": 1,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_109_minado_prueba_trabajo",
+   "fecha": "2027-01-21",
+   "hora": "15:00",
+   "portada": 2,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_110_fomo",
+   "fecha": "2027-01-21",
+   "hora": "21:00",
+   "portada": 3,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_111_madoff_ponzi",
+   "fecha": "2027-01-22",
+   "hora": "10:00",
+   "portada": 4,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_112_stop_loss",
+   "fecha": "2027-01-22",
+   "hora": "15:00",
+   "portada": 5,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_113_nixon_patron_oro",
+   "fecha": "2027-01-22",
+   "hora": "21:00",
+   "portada": 6,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_114_smart_contracts",
+   "fecha": "2027-01-23",
+   "hora": "10:00",
+   "portada": 7,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_115_interes_real",
+   "fecha": "2027-01-23",
+   "hora": "15:00",
+   "portada": 1,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_116_kodak_camara_digital",
+   "fecha": "2027-01-23",
+   "hora": "21:00",
+   "portada": 2,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_117_gas_ethereum",
+   "fecha": "2027-01-24",
+   "hora": "10:00",
+   "portada": 3,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_118_volkswagen_2008",
+   "fecha": "2027-01-24",
+   "hora": "15:00",
+   "portada": 4,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_119_aversion_perdida",
+   "fecha": "2027-01-24",
+   "hora": "21:00",
+   "portada": 5,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_120_capas_2",
+   "fecha": "2027-01-25",
+   "hora": "10:00",
+   "portada": 6,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_121_flash_crash_2010",
+   "fecha": "2027-01-25",
+   "hora": "15:00",
+   "portada": 7,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_122_capitalizacion_precio_accion",
+   "fecha": "2027-01-25",
+   "hora": "21:00",
+   "portada": 1,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_123_usdc_2023",
+   "fecha": "2027-01-26",
+   "hora": "10:00",
+   "portada": 2,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_124_gestion_activa_pasiva",
+   "fecha": "2027-01-26",
+   "hora": "15:00",
+   "portada": 3,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_125_phishing_sim_swap",
+   "fecha": "2027-01-26",
+   "hora": "21:00",
+   "portada": 4,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_126_recesion",
+   "fecha": "2027-01-27",
+   "hora": "10:00",
+   "portada": 5,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_127_dao_hack_2016",
+   "fecha": "2027-01-27",
+   "hora": "15:00",
+   "portada": 6,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_128_archegos_margin_call",
+   "fecha": "2027-01-27",
+   "hora": "21:00",
+   "portada": 7,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_129_margenes_ingresos_beneficio",
+   "fecha": "2027-01-28",
+   "hora": "10:00",
+   "portada": 1,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_130_tokenomics_desbloqueos",
+   "fecha": "2027-01-28",
+   "hora": "15:00",
+   "portada": 2,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_131_coste_oportunidad",
+   "fecha": "2027-01-28",
+   "hora": "21:00",
+   "portada": 3,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_132_mempool_comisiones",
+   "fecha": "2027-01-29",
+   "hora": "10:00",
+   "portada": 4,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_133_ltcm_1998",
+   "fecha": "2027-01-29",
+   "hora": "15:00",
+   "portada": 5,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_134_oraculos",
+   "fecha": "2027-01-29",
+   "hora": "21:00",
+   "portada": 6,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_135_ingresos_recurrentes",
+   "fecha": "2027-01-30",
+   "hora": "10:00",
+   "portada": 7,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_136_tokenizacion_activos",
+   "fecha": "2027-01-30",
+   "hora": "15:00",
+   "portada": 1,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_137_deuda_ebitda",
+   "fecha": "2027-01-30",
+   "hora": "21:00",
+   "portada": 2,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_138_airdrops",
+   "fecha": "2027-01-31",
+   "hora": "10:00",
+   "portada": 3,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_139_sesgo_confirmacion",
+   "fecha": "2027-01-31",
+   "hora": "15:00",
+   "portada": 4,
+   "estado": "programado"
+  },
+  {
+   "slug": "atemporal_140_banco_central",
+   "fecha": "2027-01-31",
+   "hora": "21:00",
+   "portada": 5,
+   "estado": "programado"
   }
  ]
 }
