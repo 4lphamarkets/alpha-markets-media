@@ -27,6 +27,15 @@
   {
    "hora": "16:20",
    "detalle": "Metricool 28-29 dic sin errores ni retrasos; noticia 17:00 programada. Escritorio sin acceso (app de Claude sin ventana): carpetas de los vídeos de 11:00 y 17:00 sin guardar. MP4 y portada de las 17:00: git show 4e72900:tmp/2026-12-28_1700_cuba.mp4 (y .jpg)."
+  },
+  {
+   "hora": "21:12",
+   "detalle": "Metricool 28-dic a 11-ene: 28-dic todo PUBLISHED en IG+YT+TikTok (incl. 17:00 y 21:00), sin errores; todos los pendientes con portada. Sin 6º vídeo. Lunes: no se borran carpetas. Ventana de la app de Claude no disponible: carpetas de los vídeos de 11:00 y 17:00 siguen sin guardar en el Escritorio."
   }
- ]
+ ],
+ "historia_cripto_hoy": {
+  "estado": "programada 21:30",
+  "id": 490743878,
+  "detalle": "IG STORY, datos CoinMarketCap 21:10. Comprobar PUBLISHED en la ejecución de las 10:07."
+ }
 }
