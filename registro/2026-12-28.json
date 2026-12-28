@@ -1,0 +1,18 @@
+{
+ "fecha": "2026-12-28",
+ "modo": "v52",
+ "huecos": {
+  "11:00": {
+   "estado": "programado",
+   "slug": "2026_12_28_veto_chips_ia_china_trump",
+   "detalle": "Noticia veto de chips de IA a China (estilo Claude, voz Jaime, 6 clips, ~480 créditos) IG+YT+TikTok (id 489588662). Portada v35 nº3. No es dato pendiente: sin 6º vídeo.",
+   "carpeta_guardada": false
+  }
+ },
+ "verificaciones": [
+  {
+   "hora": "10:20",
+   "detalle": "Metricool 26-29 dic sin errores ni retrasos (atemporal 10:00 PUBLISHED en las 3 redes). Escritorio no accesible (app de Claude cerrada o sin ventana): carpeta PENDIENTES DE SUBIR/2026_12_28_veto_chips_ia_china_trump sin guardar; reintentar en la siguiente ejecución (archivos en el chat de la sesión de las 10:07)."
+  }
+ ]
+}
