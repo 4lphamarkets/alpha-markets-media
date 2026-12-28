@@ -7,6 +7,12 @@
    "slug": "2026_12_28_veto_chips_ia_china_trump",
    "detalle": "Noticia veto de chips de IA a China (estilo Claude, voz Jaime, 6 clips, ~480 créditos) IG+YT+TikTok (id 489588662). Portada v35 nº3. No es dato pendiente: sin 6º vídeo.",
    "carpeta_guardada": false
+  },
+  "17:00": {
+   "estado": "programado",
+   "slug": "2026_12_28_eeuu_ataca_cuba",
+   "detalle": "Noticia ataque de EE. UU. a Cuba y reacción de mercados (estilo Claude, voz Jaime, 6 clips, ~444 créditos) IG+YT+TikTok (id 490182980). Portada v35 nº4. Fuentes: CBS, Al Jazeera, Reuters, The National.",
+   "carpeta_guardada": false
   }
  },
  "verificaciones": [
@@ -17,6 +23,10 @@
   {
    "hora": "15:10",
    "detalle": "Metricool 27-28 dic sin errores ni retrasos: atemporal 15:00 y noticia 11:00 PUBLISHED en IG+YT+TikTok; 21:00 pendiente. Sin 6º vídeo (la noticia de la mañana no era un dato pendiente). Escritorio sigue sin acceso (ventana de la app de Claude no disponible): carpeta del vídeo de la mañana sin guardar. MP4 y portada recuperables: git show c35c832:tmp/2026-12-28_1100_chips.mp4 (y .jpg); descripción en el post 489588662 de Metricool."
+  },
+  {
+   "hora": "16:20",
+   "detalle": "Metricool 28-29 dic sin errores ni retrasos; noticia 17:00 programada. Escritorio sin acceso (app de Claude sin ventana): carpetas de los vídeos de 11:00 y 17:00 sin guardar. MP4 y portada de las 17:00: git show 4e72900:tmp/2026-12-28_1700_cuba.mp4 (y .jpg)."
   }
  ]
 }
