@@ -1,0 +1,18 @@
+{
+ "fecha": "2026-12-29",
+ "modo": "v52",
+ "huecos": {
+  "11:00": {
+   "estado": "programado",
+   "slug": "2026_12_29_mtgox_mueve_34358_btc",
+   "detalle": "Noticia Mt. Gox mueve 34.358 BTC (estilo Claude, voz Jaime, 6 clips, ~390 créditos) IG+YT+TikTok (id 491695780). Portada v35 nº5. Fuentes: The Block, CoinDesk, BeInCrypto, cryptonomist. No es dato pendiente: sin 6º vídeo.",
+   "carpeta_guardada": false
+  }
+ },
+ "verificaciones": [
+  {
+   "hora": "10:15",
+   "detalle": "Metricool 28-dic a 12-ene sin errores ni retrasos (atemporal 10:00 y la historia del 28 PUBLISHED); todos los pendientes con portada. Escritorio sin acceso (ventana de la app de Claude no disponible): carpeta del vídeo de la mañana sin guardar. MP4 y portada: git show 97a3743:tmp/2026-12-29_1100_mtgox.mp4 (y .jpg)."
+  }
+ ]
+}
