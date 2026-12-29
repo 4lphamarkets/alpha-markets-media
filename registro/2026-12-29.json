@@ -13,6 +13,11 @@
    "slug": "2026_12_29_bono_10_anos_5_1",
    "detalle": "Noticia bono EE. UU. a 10 años toca el 5,1 % (estilo Claude, voz Jaime, 6 clips, ~409 créditos) IG+YT+TikTok (id 492279436). Portada v35 nº6. Fuentes: cryptonomist, financialmarkets.com, marketspeaker, stocktitan.",
    "carpeta_guardada": false
+  },
+  "21:30": {
+   "estado": "programado",
+   "slug": "historia_cripto_hoy",
+   "detalle": "Historia IG Cripto hoy (CoinMarketCap 21:10, F&G 12) en Metricool, id 492809816."
   }
  },
  "verificaciones": [
@@ -27,6 +32,10 @@
   {
    "hora": "16:20",
    "detalle": "Metricool 29-dic a 12-ene sin errores ni retrasos; todos los pendientes con portada. Noticia 17:00 programada. Escritorio sin acceso (ventana de la app de Claude no disponible): carpetas de 11:00 y 17:00 sin guardar. MP4 y portada de las 17:00: git show 981443f:tmp/2026-12-29_1700_bono.mp4 (y .jpg)."
+  },
+  {
+   "hora": "21:12",
+   "detalle": "Metricool 28-dic a 12-ene sin errores ni retrasos (atemporal 21:00 PUBLISHED en las 3); todos los vídeos pendientes con portada. Martes: no se borran carpetas. Escritorio sin acceso (ventana de la app de Claude no disponible): carpetas de 11:00 y 17:00 siguen sin guardar."
   }
  ]
 }
