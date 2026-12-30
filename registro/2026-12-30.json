@@ -9,8 +9,8 @@
    "carpeta_guardada": false
   },
   "6º resultados": {
-   "estado": "tarea de una sola vez creada para las 20:12",
-   "detalle": "Resultado de las actas de la Fed. No duplicar desde otras ejecuciones."
+   "estado": "PENDIENTE: lo hace la ejecución de las 21:07",
+   "detalle": "Resultado de las actas de la Fed (salen 20:00). No se pudo crear la tarea de las 20:12 (requiere aprobación de Antonio). En las 21:07: si no hay vídeo de resultados en Metricool/registro, verificar las actas en ≥2 fuentes, hacerlo (portada según rotación, base plantilla_alpha_markets/estilo_claude/build_actas_fed_ejemplo.py + shot_ejemplo.js) y publicarlo de inmediato."
   }
  },
  "verificaciones": [
