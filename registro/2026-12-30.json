@@ -9,7 +9,7 @@
    "carpeta_guardada": false
   },
   "6º resultados": {
-   "estado": "programado",
+   "estado": "publicado",
    "slug": "2026_12_30_actas_fed_mas_subidas",
    "detalle": "Resultado actas de la Fed (más subidas; un par ve posibles pasos >0,25). Estilo Claude, voz Jaime, 6 clips, ~374 créditos. IG+YT+TikTok 21:39 (id 494908406). Portada v35 nº2. Fuentes: Axios, investingLive, StockAnalysis. Carpeta: git show ab3c004:tmp/2026-12-30_2150_actas.mp4 y tmp/2026-12-30_2150_actas_carpeta/.",
    "carpeta_guardada": false
@@ -21,7 +21,7 @@
    "carpeta_guardada": false
   },
   "21:30": {
-   "estado": "programado",
+   "estado": "publicado",
    "slug": "historia_cripto_hoy",
    "detalle": "Historia IG Cripto hoy (CoinMarketCap 21:31, F&G 13), 21:35, id 494901271."
   }
@@ -38,6 +38,10 @@
   {
    "hora": "16:15",
    "detalle": "Metricool sin errores; pendientes hasta el 14-ene con portada. Escritorio sin acceso (app de Claude sin ventana): carpeta del vídeo de las 17:00 sin guardar (ya avisado hoy)."
+  },
+  {
+   "hora": "21:52",
+   "detalle": "Metricool 29-dic a 13-ene sin errores ni retrasos (atemporal 21:00, historia y vídeo de las actas PUBLISHED); todos los vídeos pendientes con portada. Miércoles: no se borran carpetas. Escritorio sin acceso (ventana de la app de Claude no disponible): carpetas de hoy (3 vídeos) y del 29 sin guardar."
   }
  ]
 }
