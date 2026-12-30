@@ -9,14 +9,21 @@
    "carpeta_guardada": false
   },
   "6º resultados": {
-   "estado": "PENDIENTE: lo hace la ejecución de las 21:07",
-   "detalle": "Resultado de las actas de la Fed (salen 20:00). No se pudo crear la tarea de las 20:12 (requiere aprobación de Antonio). En las 21:07: si no hay vídeo de resultados en Metricool/registro, verificar las actas en ≥2 fuentes, hacerlo (portada según rotación, base plantilla_alpha_markets/estilo_claude/build_actas_fed_ejemplo.py + shot_ejemplo.js) y publicarlo de inmediato."
+   "estado": "programado",
+   "slug": "2026_12_30_actas_fed_mas_subidas",
+   "detalle": "Resultado actas de la Fed (más subidas; un par ve posibles pasos >0,25). Estilo Claude, voz Jaime, 6 clips, ~374 créditos. IG+YT+TikTok 21:39 (id 494908406). Portada v35 nº2. Fuentes: Axios, investingLive, StockAnalysis. Carpeta: git show ab3c004:tmp/2026-12-30_2150_actas.mp4 y tmp/2026-12-30_2150_actas_carpeta/.",
+   "carpeta_guardada": false
   },
   "17:00": {
    "estado": "programado",
    "slug": "2026_12_30_bitcoin_dos_anos_rojo",
    "detalle": "Noticia: Bitcoin a punto de cerrar 2º año seguido en rojo (estilo Claude, voz Jaime, 6 clips, ~390 créditos) IG+YT+TikTok (id 494309407). Portada v35 nº1. Fuentes: CryptoRank, Crypto Economy, Coinotag, CryptoTicker, KuCoin. Carpeta (mp4, portadas, descripcion): git show 83d42d4:tmp/2026-12-30_1700_btc.mp4 y tmp/2026-12-30_1700_btc_carpeta/.",
    "carpeta_guardada": false
+  },
+  "21:30": {
+   "estado": "programado",
+   "slug": "historia_cripto_hoy",
+   "detalle": "Historia IG Cripto hoy (CoinMarketCap 21:31, F&G 13), 21:35, id 494901271."
   }
  },
  "verificaciones": [
