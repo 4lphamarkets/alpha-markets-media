@@ -11,6 +11,12 @@
   "6º resultados": {
    "estado": "PENDIENTE: lo hace la ejecución de las 21:07",
    "detalle": "Resultado de las actas de la Fed (salen 20:00). No se pudo crear la tarea de las 20:12 (requiere aprobación de Antonio). En las 21:07: si no hay vídeo de resultados en Metricool/registro, verificar las actas en ≥2 fuentes, hacerlo (portada según rotación, base plantilla_alpha_markets/estilo_claude/build_actas_fed_ejemplo.py + shot_ejemplo.js) y publicarlo de inmediato."
+  },
+  "17:00": {
+   "estado": "programado",
+   "slug": "2026_12_30_bitcoin_dos_anos_rojo",
+   "detalle": "Noticia: Bitcoin a punto de cerrar 2º año seguido en rojo (estilo Claude, voz Jaime, 6 clips, ~390 créditos) IG+YT+TikTok (id 494309407). Portada v35 nº1. Fuentes: CryptoRank, Crypto Economy, Coinotag, CryptoTicker, KuCoin. Carpeta (mp4, portadas, descripcion): git show 83d42d4:tmp/2026-12-30_1700_btc.mp4 y tmp/2026-12-30_1700_btc_carpeta/.",
+   "carpeta_guardada": false
   }
  },
  "verificaciones": [
@@ -21,6 +27,10 @@
   {
    "hora": "15:10",
    "detalle": "Metricool 29-dic a 13-ene sin errores ni retrasos (noticia 11:00 y atemporal 15:00 PUBLISHED en las 3); todos los vídeos pendientes con portada. Sin datos de las 14:30 para esta ejecución; el 6º vídeo (actas Fed) sigue para las 21:07. Escritorio sin acceso (ventana de la app de Claude no disponible): carpetas sin guardar; avisado a Antonio por notificación hoy."
+  },
+  {
+   "hora": "16:15",
+   "detalle": "Metricool sin errores; pendientes hasta el 14-ene con portada. Escritorio sin acceso (app de Claude sin ventana): carpeta del vídeo de las 17:00 sin guardar (ya avisado hoy)."
   }
  ]
 }
