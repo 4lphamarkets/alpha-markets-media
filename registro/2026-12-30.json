@@ -1,0 +1,22 @@
+{
+ "fecha": "2026-12-30",
+ "modo": "v52",
+ "huecos": {
+  "11:00": {
+   "estado": "programado",
+   "slug": "2026_12_30_actas_fed_20h",
+   "detalle": "Noticia: actas de la Fed hoy 20:00 (estilo Claude, voz Jaime, 6 clips, ~390 créditos) IG+YT+TikTok (id 493740672). Portada v35 nº7. Fuentes: Newsquawk, Admiral Markets, Traders4Traders, Longbridge. MP4: git show db0605f:tmp/2026-12-30_1100_actas_fed.mp4 (y .jpg).",
+   "carpeta_guardada": false
+  },
+  "6º resultados": {
+   "estado": "tarea de una sola vez creada para las 20:12",
+   "detalle": "Resultado de las actas de la Fed. No duplicar desde otras ejecuciones."
+  }
+ },
+ "verificaciones": [
+  {
+   "hora": "10:15",
+   "detalle": "Metricool 29-dic a 13-ene sin errores ni retrasos (atemporal 10:00 PUBLISHED en las 3); todos los vídeos pendientes con portada. Escritorio sin acceso (ventana de la app de Claude no disponible): carpeta del vídeo de las 11:00 sin guardar (tampoco las dos del 29-dic)."
+  }
+ ]
+}
