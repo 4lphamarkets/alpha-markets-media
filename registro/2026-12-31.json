@@ -13,6 +13,10 @@
   {
    "hora": "10:15",
    "detalle": "Metricool 30-dic a 14-ene sin errores ni retrasos (atemporal 10:00 PUBLISHED en las 3); todos los vídeos pendientes con portada. Escritorio sin acceso (ventana de la app de Claude no disponible): carpeta del vídeo de las 11:00 sin guardar."
+  },
+  {
+   "hora": "15:10",
+   "detalle": "Metricool 31-dic a 14-ene: sin errores ni retrasos; 10:00, 11:00 y 15:00 PUBLISHED en las 3 redes; 21:00 pendiente; ningún post sin portada. Sin 6º vídeo (la noticia de la mañana no dependía de un dato). Escritorio sin carpeta conectada y la solicitud de acceso fue rechazada: carpeta del vídeo de las 11:00 sigue sin guardar (está en el repo, commit 8a267e6, tmp/2026-12-31_1100_carpeta/ y el MP4)."
   }
  ]
 }
