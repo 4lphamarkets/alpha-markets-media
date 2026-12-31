@@ -7,6 +7,12 @@
    "slug": "2026_12_31_wall_street_cierra_2026",
    "detalle": "Noticia: Wall Street cierra 2026 (S&P +7 %, Bitcoin -43 %) (estilo Claude, voz Jaime, 6 clips, ~390 créditos) IG+YT+TikTok (id 495789426). Portada v35 nº3. Fuentes: AP (Decatur Daily), TokenPost, IC Markets, Coinotag, CryptoDaily. Sin 6º vídeo: el tema no depende de un dato pendiente. MP4: git show 8a267e6:tmp/2026-12-31_1100_wallstreet.mp4; carpeta: tmp/2026-12-31_1100_carpeta/.",
    "carpeta_guardada": false
+  },
+  "17:00": {
+   "estado": "programado",
+   "slug": "2026_12_31_petroleo_iran",
+   "detalle": "Noticia: el petróleo se dispara (Brent ~+6 %, ~89 $) porque Trump se plantea nuevos ataques a Irán (estilo Claude, voz Jaime, 6 clips, ~354 créditos) IG+YT+TikTok (id 496311489). Portada v35 nº4. Fuentes: Oilprice/Yahoo, Invezz, Quartz, Al Jazeera. Sin 6º vídeo: no depende de un dato pendiente. MP4 y carpeta: git show a87bd01:tmp/2026-12-31_1700_petroleo.mp4 ; tmp/2026-12-31_1700_carpeta/.",
+   "carpeta_guardada": false
   }
  },
  "verificaciones": [
@@ -17,6 +23,10 @@
   {
    "hora": "15:10",
    "detalle": "Metricool 31-dic a 14-ene: sin errores ni retrasos; 10:00, 11:00 y 15:00 PUBLISHED en las 3 redes; 21:00 pendiente; ningún post sin portada. Sin 6º vídeo (la noticia de la mañana no dependía de un dato). Escritorio sin carpeta conectada y la solicitud de acceso fue rechazada: carpeta del vídeo de las 11:00 sigue sin guardar (está en el repo, commit 8a267e6, tmp/2026-12-31_1100_carpeta/ y el MP4)."
+  },
+  {
+   "hora": "16:17",
+   "detalle": "Metricool 31-dic a 14-ene: sin errores ni retrasos; todos los vídeos pendientes con portada. Escritorio sin carpeta conectada: no se repite la solicitud rechazada a las 15:10; carpetas sin guardar."
   }
  ]
 }
