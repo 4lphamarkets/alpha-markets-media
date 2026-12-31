@@ -1,0 +1,18 @@
+{
+ "fecha": "2026-12-31",
+ "modo": "v52",
+ "huecos": {
+  "11:00": {
+   "estado": "programado",
+   "slug": "2026_12_31_wall_street_cierra_2026",
+   "detalle": "Noticia: Wall Street cierra 2026 (S&P +7 %, Bitcoin -43 %) (estilo Claude, voz Jaime, 6 clips, ~390 créditos) IG+YT+TikTok (id 495789426). Portada v35 nº3. Fuentes: AP (Decatur Daily), TokenPost, IC Markets, Coinotag, CryptoDaily. Sin 6º vídeo: el tema no depende de un dato pendiente. MP4: git show 8a267e6:tmp/2026-12-31_1100_wallstreet.mp4; carpeta: tmp/2026-12-31_1100_carpeta/.",
+   "carpeta_guardada": false
+  }
+ },
+ "verificaciones": [
+  {
+   "hora": "10:15",
+   "detalle": "Metricool 30-dic a 14-ene sin errores ni retrasos (atemporal 10:00 PUBLISHED en las 3); todos los vídeos pendientes con portada. Escritorio sin acceso (ventana de la app de Claude no disponible): carpeta del vídeo de las 11:00 sin guardar."
+  }
+ ]
+}
