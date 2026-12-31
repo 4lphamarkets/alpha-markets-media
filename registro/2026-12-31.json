@@ -13,6 +13,11 @@
    "slug": "2026_12_31_petroleo_iran",
    "detalle": "Noticia: el petróleo se dispara (Brent ~+6 %, ~89 $) porque Trump se plantea nuevos ataques a Irán (estilo Claude, voz Jaime, 6 clips, ~354 créditos) IG+YT+TikTok (id 496311489). Portada v35 nº4. Fuentes: Oilprice/Yahoo, Invezz, Quartz, Al Jazeera. Sin 6º vídeo: no depende de un dato pendiente. MP4 y carpeta: git show a87bd01:tmp/2026-12-31_1700_petroleo.mp4 ; tmp/2026-12-31_1700_carpeta/.",
    "carpeta_guardada": false
+  },
+  "21:30": {
+   "estado": "publicado",
+   "slug": "historia_cripto_hoy",
+   "detalle": "Historia IG Cripto hoy (CoinMarketCap 21:10, F&G 14), 21:30, id 496779045. PUBLISHED, verificada 21:35."
   }
  },
  "verificaciones": [
@@ -27,6 +32,10 @@
   {
    "hora": "16:17",
    "detalle": "Metricool 31-dic a 14-ene: sin errores ni retrasos; todos los vídeos pendientes con portada. Escritorio sin carpeta conectada: no se repite la solicitud rechazada a las 15:10; carpetas sin guardar."
+  },
+  {
+   "hora": "21:35",
+   "detalle": "Metricool 31-dic a 14-ene sin errores ni retrasos (atemporal 21:00, noticias 11:00 y 17:00 PUBLISHED en las 3); todos los vídeos pendientes con portada. Jueves: no se borran carpetas. Escritorio sin carpeta conectada en la sesión (solicitud rechazada a las 15:10, no se repite): carpetas sin guardar; avisado a Antonio."
   }
  ]
 }
