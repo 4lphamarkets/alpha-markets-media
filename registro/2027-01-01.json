@@ -13,6 +13,11 @@
    "slug": "2027_01_01_record_robos_cripto_2026",
    "detalle": "Noticia: 2026 cierra con récord de robos cripto (>10.000 M$; Binance ≈6.300 M$) (estilo Claude, voz Jaime, 6 clips, ~826 créditos) IG+YT+TikTok (id 497851907). Portada v35 nº6. Fuentes: Quartz (Chainalysis/TRM), Tech Times, Cryptonomist. MP4 y carpeta: git show 0d85d78:tmp/2027-01-01_1700_robos.mp4 ; tmp/2027-01-01_1700_carpeta/.",
    "carpeta_guardada": true
+  },
+  "21:30": {
+   "estado": "programado",
+   "slug": "historia_cripto_hoy",
+   "detalle": "Historia IG Cripto hoy (CoinMarketCap 21:10, F&G 14), 21:30, id 498287131."
   }
  },
  "verificaciones": [
@@ -27,6 +32,10 @@
   {
    "hora": "16:17",
    "detalle": "Metricool 1 a 14-ene: sin errores ni retrasos; todos los vídeos pendientes con portada. Carpeta del 17:00 guardada en PENDIENTES DE SUBIR. Viernes: no se borran carpetas."
+  },
+  {
+   "hora": "21:12",
+   "detalle": "Metricool 1 a 14-ene: sin errores ni retrasos (atemporales 10/15/21h y noticias 11/17h PUBLISHED en las 3); todos los vídeos pendientes con portada. Viernes: no se borran carpetas. Atemporales programados hasta 31-ene."
   }
  ]
 }
