@@ -7,6 +7,12 @@
    "slug": "2027_01_01_bitcoin_dos_anios_rojo",
    "detalle": "Noticia: Bitcoin encadena por primera vez dos años en pérdidas (2025 -6,3 %, 2026 -43,6 %) (estilo Claude, voz Jaime, 6 clips, ~858 créditos) IG+YT+TikTok (id 497452886). Portada v35 nº5. Fuentes: CoinInsider, Tilt, Finwire, The Crypto Times, Coingabbar. Sin 6º vídeo: no depende de un dato pendiente. MP4 y carpeta: git show 96bc169:tmp/2027-01-01_1100_btc.mp4 ; tmp/2027-01-01_1100_carpeta/.",
    "carpeta_guardada": true
+  },
+  "17:00": {
+   "estado": "programado",
+   "slug": "2027_01_01_record_robos_cripto_2026",
+   "detalle": "Noticia: 2026 cierra con récord de robos cripto (>10.000 M$; Binance ≈6.300 M$) (estilo Claude, voz Jaime, 6 clips, ~826 créditos) IG+YT+TikTok (id 497851907). Portada v35 nº6. Fuentes: Quartz (Chainalysis/TRM), Tech Times, Cryptonomist. MP4 y carpeta: git show 0d85d78:tmp/2027-01-01_1700_robos.mp4 ; tmp/2027-01-01_1700_carpeta/.",
+   "carpeta_guardada": true
   }
  },
  "verificaciones": [
@@ -17,6 +23,10 @@
   {
    "hora": "15:12",
    "detalle": "Metricool 1 a 14-ene: sin errores ni retrasos; 10:00, 11:00 y 15:00 PUBLISHED en las 3; todos los vídeos pendientes con portada. Sin 6º vídeo (festivo, la noticia de la mañana no dependía de un dato). Escritorio ya conectado: guardadas las carpetas de 01-01 11:00 y 31-12 11:00/17:00."
+  },
+  {
+   "hora": "16:17",
+   "detalle": "Metricool 1 a 14-ene: sin errores ni retrasos; todos los vídeos pendientes con portada. Carpeta del 17:00 guardada en PENDIENTES DE SUBIR. Viernes: no se borran carpetas."
   }
  ]
 }
