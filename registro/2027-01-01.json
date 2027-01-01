@@ -6,13 +6,17 @@
    "estado": "programado",
    "slug": "2027_01_01_bitcoin_dos_anios_rojo",
    "detalle": "Noticia: Bitcoin encadena por primera vez dos años en pérdidas (2025 -6,3 %, 2026 -43,6 %) (estilo Claude, voz Jaime, 6 clips, ~858 créditos) IG+YT+TikTok (id 497452886). Portada v35 nº5. Fuentes: CoinInsider, Tilt, Finwire, The Crypto Times, Coingabbar. Sin 6º vídeo: no depende de un dato pendiente. MP4 y carpeta: git show 96bc169:tmp/2027-01-01_1100_btc.mp4 ; tmp/2027-01-01_1100_carpeta/.",
-   "carpeta_guardada": false
+   "carpeta_guardada": true
   }
  },
  "verificaciones": [
   {
    "hora": "10:15",
    "detalle": "Metricool 31-dic a 15-ene: sin errores ni retrasos (atemporal 10:00 PUBLISHED en las 3); todos los vídeos pendientes con portada. Acceso al Escritorio pedido, pendiente de aprobar en el ordenador (prompt abierto ~2 h)."
+  },
+  {
+   "hora": "15:12",
+   "detalle": "Metricool 1 a 14-ene: sin errores ni retrasos; 10:00, 11:00 y 15:00 PUBLISHED en las 3; todos los vídeos pendientes con portada. Sin 6º vídeo (festivo, la noticia de la mañana no dependía de un dato). Escritorio ya conectado: guardadas las carpetas de 01-01 11:00 y 31-12 11:00/17:00."
   }
  ]
 }
