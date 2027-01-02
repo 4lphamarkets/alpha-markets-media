@@ -1,5 +1,5 @@
 {
- "siguiente": 7,
+ "siguiente": 1,
  "descripcion": "Rotación de portadas SOLO de los vídeos de noticia (mañana, tarde y resultados). Los atemporales tienen sus propias portadas y no cuentan. 'siguiente' = nº (1-7) que usará el PRÓXIMO vídeo de noticia, en orden estricto. Tras publicar: siguiente = siguiente % 7 + 1 y registrar ultimo_video.",
- "ultimo_video": "noticia tarde récord de robos cripto (01-01 17:00) usó nº6"
+ "ultimo_video": "noticia mañana Irán/bitcoin (02-01 11:00) usó nº7"
 }
