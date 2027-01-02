@@ -7,6 +7,12 @@
    "carpeta_guardada": true,
    "slug": "2027_01_02_iran_bitcoin_se_desploma",
    "detalle": "Noticia: EE. UU. e Israel vuelven a atacar Irán y bitcoin cae hacia 46.400 $ (estilo Claude, voz Jaime, 6 clips, ~761 créditos) IG+YT+TikTok (id 499130919). Portada v35 nº7. Fuentes: Stars and Stripes, Washington Times, crypto.news, Bitcoin.com, Koin Bülteni. Sin 6º vídeo: no depende de un dato pendiente. MP4 y carpeta: git show a61eacb:tmp/2027-01-02_1100_iran.mp4 ; tmp/2027-01-02_1100_carpeta/."
+  },
+  "17:00": {
+   "estado": "programado",
+   "slug": "2027_01_02_21shares_cierra_etf_cripto",
+   "detalle": "Noticia: 21Shares liquida 9 de sus 15 fondos cripto en EE. UU., incluidos ETH, SOL y DOGE (estilo Claude, voz Jaime, 6 clips, ~800 créditos) IG+YT+TikTok (id 499618766). Portada v35 nº1. Fuentes: crypto.news, The Crypto Times, Coinpaper. Sin 6º vídeo: no depende de un dato pendiente. MP4 y carpeta: git show 93bf3ba:tmp/2027-01-02_1700_21shares.mp4 ; tmp/2027-01-02_1700_carpeta/.",
+   "carpeta_guardada": true
   }
  },
  "verificaciones": [
@@ -17,6 +23,10 @@
   {
    "hora": "15:10",
    "detalle": "Metricool 2 a 16-ene: sin errores ni retrasos (10:00, 11:00 y 15:00 PUBLISHED en IG+YT+TikTok); los 46 posts revisados tienen portada. Sin 6º vídeo hoy. Vídeo de la tarde: lo hace la ejecución de las 16:07."
+  },
+  {
+   "hora": "16:15",
+   "detalle": "Metricool 2 a 15-ene: sin errores ni retrasos; todos los vídeos pendientes con portada. Vídeo de la tarde programado a las 17:00 y carpeta guardada en PENDIENTES DE SUBIR. Sábado: no se borran carpetas."
   }
  ]
 }
