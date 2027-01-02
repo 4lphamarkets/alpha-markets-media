@@ -3,7 +3,7 @@
  "modo": "v52",
  "huecos": {
   "11:00": {
-   "estado": "programado",
+   "estado": "publicado",
    "carpeta_guardada": true,
    "slug": "2027_01_02_iran_bitcoin_se_desploma",
    "detalle": "Noticia: EE. UU. e Israel vuelven a atacar Irán y bitcoin cae hacia 46.400 $ (estilo Claude, voz Jaime, 6 clips, ~761 créditos) IG+YT+TikTok (id 499130919). Portada v35 nº7. Fuentes: Stars and Stripes, Washington Times, crypto.news, Bitcoin.com, Koin Bülteni. Sin 6º vídeo: no depende de un dato pendiente. MP4 y carpeta: git show a61eacb:tmp/2027-01-02_1100_iran.mp4 ; tmp/2027-01-02_1100_carpeta/."
@@ -13,6 +13,10 @@
   {
    "hora": "10:15",
    "detalle": "Metricool 1 a 16-ene: sin errores ni retrasos (10:00 PUBLISHED en las 3); todos los vídeos pendientes con portada. Sábado: no se borran carpetas."
+  },
+  {
+   "hora": "15:10",
+   "detalle": "Metricool 2 a 16-ene: sin errores ni retrasos (10:00, 11:00 y 15:00 PUBLISHED en IG+YT+TikTok); los 46 posts revisados tienen portada. Sin 6º vídeo hoy. Vídeo de la tarde: lo hace la ejecución de las 16:07."
   }
  ]
 }
